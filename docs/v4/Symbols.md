@@ -82,6 +82,26 @@ Reference fields must remain unique. TinyCAD tools can help auto-generate or re-
 
 You can add extra attributes for project metadata, PCB flow, or simulation metadata as required.
 
+## Change the font and size of symbol attributes
+
+1. Select a placed symbol and open **Text Size** in the **Symbol Properties** panel at the bottom of the editor.
+2. For each attribute you want to format, choose a **Font** or adjust its **Size**. The tab lists only attributes shown on the schematic. To include a hidden attribute, tick its **Show** box in the properties list first.
+3. Select **Reset** in an attribute’s row to restore both the drawing’s default font and size for that attribute.
+
+Changes apply as you edit and preserve the attribute’s text and position. To format several symbols at once, select them together and open **Text Size**. **Mixed** marks differing settings. Editing a row applies the change to matching visible attributes on the selected symbols.
+
+![Text Size tab for a selected transistor, with Ref set to size 18 and Name inheriting the drawing default of 12](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### Set defaults for the drawing
+
+1. Select **Defaults** beside the **Text Size** tabs, or choose **Settings → Default Symbol Attribute Fonts**.
+2. Set the **Font** and **Size** for each attribute you want to change. The dialog lists attributes that are visible on at least one sheet.
+3. Select **OK** to apply the changes across all sheets.
+
+Existing and newly placed symbols inherit these settings. If you override just the font or just the size on a symbol, it still inherits the other setting. Defaults and overrides are saved with the drawing.
+
+![Default Symbol Attribute Fonts dialog showing size 14 for Ref and size 12 for Name](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
+
 ## Related pages
 
 - [Wires](../Wires/)
