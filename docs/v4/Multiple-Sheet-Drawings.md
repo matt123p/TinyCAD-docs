@@ -19,7 +19,7 @@ Multiple sheets let you organise a design around understandable sections instead
 
 This makes each section easier to draw, review and print at a readable size. You can keep related components together, give each page a clear purpose, and arrange the pages in a useful reading order. For a small design, a single sheet may still be clearer.
 
-A sheet is part of the current drawing, not a separate file or browser tab. Opening two unrelated drawing files does not connect them, even if they contain identical labels.
+A sheet is part of the current drawing. In Project mode, you can combine multiple sheets with [hierarchical designs](../Hierarchical-Designs/). Place linked child drawings on any schematic sheet in the parent. Each child can also have multiple sheets.
 
 ## Create and switch sheets
 

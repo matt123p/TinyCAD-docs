@@ -20,18 +20,18 @@ Choose **File → Open Example**, below **Open Recent**. Use **View → View Exp
 
 </div>
 
-1. Choose a group: **Examples**, **SPICE tutorial**, or **XSPICE and digital tutorial**.
-2. Select a drawing to see its preview and description. This selection does not yet replace your current drawing.
-3. Choose **Open drawing**. If you have unsaved changes, respond to the save prompt before continuing.
-4. Read the explanation, inspect the connections and change the editable copy. Use **Save As** to keep your version.
+1. Choose **Electronics**, **Schematics**, **SPICE tutorial**, or **XSPICE and digital tutorial**.
+2. Select an example to see its preview and description.
+3. For an individual schematic, choose **Open drawing** and respond to any prompt about unsaved changes.
+4. Read the explanation, inspect the connections and try changes. Use **Save As** to keep your version.
 
-Use **Search groups and examples** to find a named item. Clear the search and choose **All groups** if a filter hides a group you need.
+Choose **All groups** to return to the group list.
 
 {% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Open the network example and show its explanation beside the drawing." %}
 
 ## Equipment and layout examples
 
-Choose the **Examples** group for these seven drawings.
+Open **Electronics** for the original transistor amplifier and the ESP32 station. Open **Schematics** for the other drawings in this table.
 
 | Drawing | What it demonstrates | Things to try |
 | --- | --- | --- |
@@ -46,6 +46,12 @@ Choose the **Examples** group for these seven drawings.
 The six equipment layouts include explanations of their connections, assumptions and possible extensions. They are physical/system drawings, without SPICE models. The original amplifier is also a drawing example; opening it does not automatically turn it into a runnable simulation.
 
 Open sockets can be intentional. Wires touching other endpoints or sockets form real connections, so inspect those carefully when adapting a layout. Embedded graphics and pins make these examples portable, but they do not replace the actual device's wiring documentation.
+
+## Stereo transistor headphone amplifier project
+
+This project example is available in TinyCAD v4 Desktop. In the example browser, choose **Electronics → Stereo transistor headphone amplifier → Open project**. Save or close any unsaved files first. Choose a destination folder and TinyCAD installs a fresh copy of the project in an **Amplifier Example** subfolder.
+
+The stereo schematic links to two instances of the same mono circuit and a separate power supply. Use the [hierarchy walkthrough](../Hierarchical-Designs/#try-the-stereo-amplifier-project) to explore the three drawings.
 
 ## Simulation examples
 

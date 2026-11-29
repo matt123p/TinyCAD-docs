@@ -28,6 +28,7 @@ new screenshots, and expanded examples.
 - [Getting started](Getting-started/)
 - [AI assistant](AI-Assistant/)
 - [Drawing](User-guide/)
+- [Projects](Projects/)
 - [Symbols & Libraries](Symbols-and-Libraries/)
 - [Bundled libraries](Bundled-Libraries/)
 - [Bundled examples](Bundled-Examples/)

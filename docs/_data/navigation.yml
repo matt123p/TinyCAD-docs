@@ -91,6 +91,13 @@ v4:
         url: /v4/Page-Size/
       - title: Bill Of Materials
         url: /v4/Bill-Of-Materials/
+  - title: Projects
+    url: /v4/Projects/
+    children:
+      - title: Project Source Control
+        url: /v4/Project-Source-Control/
+      - title: Hierarchical Designs
+        url: /v4/Hierarchical-Designs/
   - title: Symbols & Libraries
     url: /v4/Symbols-and-Libraries/
     children:

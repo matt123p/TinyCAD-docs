@@ -57,6 +57,27 @@ This page summarizes key differences between TinyCAD web and desktop.
 				<td>ZIP-based drawing files containing simulation setup and optional results. See <a href="../Simulation/#dzn-simulation-drawings">simulation files</a>.</td>
 			</tr>
 			<tr>
+				<th scope="row">Project folders, Files panel and file tabs</th>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td>Open a folder as a workspace for drawings and supporting files. See <a href="../Projects/">Projects</a>.</td>
+			</tr>
+			<tr>
+				<th scope="row">Project-specific custom libraries</th>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td>Project mode remembers a custom library list for each folder. All editions also support ordinary custom libraries.</td>
+			</tr>
+			<tr>
+				<th scope="row">Integrated Git source control</th>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td>Available in Project mode with Git installed. See <a href="../Project-Source-Control/">Project Source Control</a>.</td>
+			</tr>
+			<tr>
 				<th scope="row">Markdown formatting in text boxes</th>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
@@ -235,9 +256,23 @@ This page summarizes key differences between TinyCAD web and desktop.
 			<tr>
 				<th scope="row">Multi-file hierarchical drawings</th>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td>Use <a href="../Hierarchical-Designs/">Project mode</a> in v4 Desktop. In v3, use the <a href="/v3/Using-multiple-sheet-schematics/#using-hierarchical-designs">legacy hierarchy commands</a>.</td>
+			</tr>
+			<tr>
+				<th scope="row">Hierarchy panel and Child Design files picker</th>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
-				<td></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td>Browse, search and place linked drawings in v4 Desktop Project mode.</td>
+			</tr>
+			<tr>
+				<th scope="row">Bundled stereo amplifier project</th>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td>The example installs three linked drawings in a local project folder. See <a href="../Bundled-Examples/#stereo-transistor-headphone-amplifier-project">Bundled examples</a>.</td>
 			</tr>
 
 			<tr class="comparison-table-section">
