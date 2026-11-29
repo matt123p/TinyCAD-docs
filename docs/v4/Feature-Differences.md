@@ -58,14 +58,14 @@ This page summarizes key differences between TinyCAD web and desktop.
 			</tr>
 			<tr>
 				<th scope="row">Project folders, Files panel and file tabs</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Google Drive</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
-				<td>Open a folder as a workspace for drawings and supporting files. See <a href="../Projects/">Projects</a>.</td>
+				<td>Open a local folder in Desktop or a folder directly in My Drive. Drop local files in the Files panel to copy them into the project. See <a href="../Projects/">Projects</a>.</td>
 			</tr>
 			<tr>
 				<th scope="row">Project-specific custom libraries</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Google Drive</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
 				<td>Project mode remembers a custom library list for each folder. All editions also support ordinary custom libraries.</td>
@@ -248,31 +248,31 @@ This page summarizes key differences between TinyCAD web and desktop.
 			</tr>
 			<tr>
 				<th scope="row">VHDL file output</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
-				<td>Desktop app only. See <a href="../VHDL-output/">VHDL output</a>.</td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td>Save to a chosen destination in Desktop or Google Drive. The local-file browser edition downloads the output. See <a href="../VHDL-output/">VHDL output</a>.</td>
 			</tr>
 			<tr>
 				<th scope="row">Multi-file hierarchical drawings</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Google Drive</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
-				<td>Use <a href="../Hierarchical-Designs/">Project mode</a> in v4 Desktop. In v3, use the <a href="/v3/Using-multiple-sheet-schematics/#using-hierarchical-designs">legacy hierarchy commands</a>.</td>
+				<td>Use <a href="../Hierarchical-Designs/">Project mode</a> in v4 Desktop or Google Drive. In v3, use the <a href="/v3/Using-multiple-sheet-schematics/#using-hierarchical-designs">legacy hierarchy commands</a>.</td>
 			</tr>
 			<tr>
 				<th scope="row">Hierarchy panel and Child Design files picker</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Google Drive</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
-				<td>Browse, search and place linked drawings in v4 Desktop Project mode.</td>
+				<td>Browse, search and place linked drawings in Project mode.</td>
 			</tr>
 			<tr>
 				<th scope="row">Bundled stereo amplifier project</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Google Drive</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
-				<td>The example installs three linked drawings in a local project folder. See <a href="../Bundled-Examples/#stereo-transistor-headphone-amplifier-project">Bundled examples</a>.</td>
+				<td>The example copies three linked drawings into a new project folder. See <a href="../Bundled-Examples/#stereo-transistor-headphone-amplifier-project">Bundled examples</a>.</td>
 			</tr>
 
 			<tr class="comparison-table-section">

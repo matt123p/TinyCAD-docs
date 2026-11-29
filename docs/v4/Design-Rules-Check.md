@@ -16,7 +16,7 @@ Aim for zero design errors to increase confidence in schematic correctness.
 ## Run Design Rules Check
 
 1. Open your design.
-2. Run **Check Design Rules** from the Special tools menu.
+2. In Desktop, choose **Tools → Check Design Rules**.
 3. In the rules dialog, enable or disable the rule checks you want.
 4. Select **OK** to run the check.
 
@@ -33,6 +33,7 @@ Aim for zero design errors to increase confidence in schematic correctness.
 - Each detected error is marked on the schematic with a red circle.
 - An error list appears next to the design.
 - Selecting an error in the list centers that location in the drawing.
+- In a [hierarchical project](../Hierarchical-Designs/), run the check from the parent schematic. It follows linked drawings and reports hierarchy errors, such as missing files or unmatched ports. The **File / instance** column identifies the source. Select a result to open the affected drawing and go to the reported location.
 
 ## Clear and re-check
 

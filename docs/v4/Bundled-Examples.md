@@ -16,7 +16,7 @@ Choose **Open Example** at the right of the dark title bar. After opening an exa
 
 ### Desktop App
 
-Choose **File → Open Example**, below **Open Recent**. Use **View → View Explanation** to show or hide the current example's instructions. The command is unavailable when the drawing has no associated explanation.
+Choose **File → Open Example**. Use **View → View Explanation** to show or hide the current example's instructions. The command is unavailable when the drawing has no associated explanation.
 
 </div>
 
@@ -43,13 +43,13 @@ Open **Electronics** for the original transistor amplifier and the ESP32 station
 | **DC load and waveform bench** | Physical supply, load, waveform generator, oscilloscope and meter connections | Distinguish complete instrument cables from individual conductors. |
 | **DC motor and limit-control bench** | A motor driver, geared motor, control connections and limit switches | Trace motor power separately from PWM/direction and limit signals. |
 
-The six equipment layouts include explanations of their connections, assumptions and possible extensions. They are physical/system drawings, without SPICE models. The original amplifier is also a drawing example; opening it does not automatically turn it into a runnable simulation.
+The six equipment layouts include explanations of their connections, assumptions and possible extensions. The office network, solar and battery plan, and podcast studio also use editable [Netlist Types](../Netlist-Editor/#what-you-can-do-in-netlist-types) to distinguish cable groups by colour and thickness. They are physical/system drawings, without SPICE models. The original amplifier is also a drawing example; opening it does not automatically turn it into a runnable simulation.
 
 Open sockets can be intentional. Wires touching other endpoints or sockets form real connections, so inspect those carefully when adapting a layout. Embedded graphics and pins make these examples portable, but they do not replace the actual device's wiring documentation.
 
 ## Stereo transistor headphone amplifier project
 
-This project example is available in TinyCAD v4 Desktop. In the example browser, choose **Electronics → Stereo transistor headphone amplifier → Open project**. Save or close any unsaved files first. Choose a destination folder and TinyCAD installs a fresh copy of the project in an **Amplifier Example** subfolder.
+This example is available in TinyCAD Desktop and TinyCAD Web with Google Drive. Save or close any unsaved files, then choose **Electronics → Stereo transistor headphone amplifier → Open project**. In Desktop, choose a destination and TinyCAD creates an **Amplifier Example** subfolder there. In Google Drive mode, TinyCAD creates the folder directly in **My Drive**. Opening the example again creates a fresh copy with a unique folder name.
 
 The stereo schematic links to two instances of the same mono circuit and a separate power supply. Use the [hierarchy walkthrough](../Hierarchical-Designs/#try-the-stereo-amplifier-project) to explore the three drawings.
 

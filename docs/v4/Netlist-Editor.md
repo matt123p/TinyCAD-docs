@@ -75,7 +75,7 @@ TinyCAD jumps to the related item in the correct sheet.
 
 ## How to assign a type to a net
 
-With the **Netlist** view open, click a wire on the schematic to highlight its net's row. Use the **Type** list on that row to choose an existing type. To create a type with its own wire style, open **Netlist Types** and define the style first.
+Select a wire on the schematic and use **Wire Properties → Netlist type** to change the type of its connected net. You can also open the **Netlist** view and use the **Type** list on the highlighted row. To create a type with its own wire style, open **Netlist Types** and define the style first.
 
 A net type is a reusable set of drawing styles. Assign the same type to several nets to give them the same appearance. Editing that type updates every net using it. You can also give nets of a type their own label and power symbol colours, or store notes as attributes. Styling changes the drawing's appearance while preserving its electrical connections.
 

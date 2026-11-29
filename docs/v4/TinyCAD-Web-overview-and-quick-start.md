@@ -46,9 +46,11 @@ First-time setup:
 3. If no popup appears, check whether popup blocking is enabled and allow
    popups for the site.
 4. Sign in to your Google account in the popup (if required).
-5. Tick **all** consent checkboxes to allow full Google Drive integration.
+5. Accept the permissions TinyCAD requests to work with its files and settings in Google Drive.
 6. If Google sign-in flow fails after accepting terms, reload the page and try
    again.
+
+To work with several drawings or shared libraries together, choose **File → Open project…**. You can open a folder directly inside **My Drive**, or use **New project** to create one. See [Projects](../Projects/) for drag-and-drop, project libraries and linked schematics.
 
 ## Privacy
 
@@ -59,8 +61,7 @@ No part of your work or other files is sent to TinyCAD servers.
 
 ### Google Drive mode
 
-Drawings are stored in your Google Drive. On first use, you must grant access
-for TinyCAD to your Google files to enable integration.
+Drawings are stored in your Google Drive. TinyCAD uses Drive’s per-file access. It can work with files it creates and files you authorize for use with TinyCAD. Existing files inside a project folder still need individual access. [Google Drive permission details](https://developers.google.com/workspace/drive/api/guides/api-specific-auth)
 
 TinyCAD still runs in-browser and writes data to your private Google Drive; no
 part of your work or other files is sent to TinyCAD servers.

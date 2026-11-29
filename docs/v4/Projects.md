@@ -4,29 +4,43 @@ layout: default
 
 # Projects
 
-Project mode in TinyCAD Desktop opens a local folder as a workspace. It keeps your drawings, symbol libraries and supporting files together and lets you switch between them using file tabs. You can also link drawings into a hierarchy and use Git from the same workspace.
+Project mode keeps your drawings, symbol libraries and supporting files in one folder. Use the **Files** panel to browse them, file tabs to switch between open files, and **Hierarchy** to work with linked schematics.
 
-**Availability.** Project folders, file tabs, the Files panel and project-specific libraries are available in **TinyCAD v4 Desktop** for Windows, macOS and Linux. TinyCAD Web can open individual drawings and use symbol libraries. TinyCAD v3 has its own drawing and library tools. The Project workspace is a v4 Desktop feature. See [Feature Differences](../Feature-Differences/).
+Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux and in **TinyCAD Web with Google Drive**. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
 
 ## When to use a project
 
 - **Keep a design and its references together.** Put schematics, datasheets, wiring tables, notes and exports in one folder. Open them alongside the drawing while you work.
 - **Reuse a circuit in more than one place.** Put a circuit such as a power supply or an amplifier channel in its own drawing, then place it as a block in a parent schematic. See [Hierarchical designs](../Hierarchical-Designs/).
-- **Track changes with Git.** Review saved changes, commit revisions and work with branches from the [Source Control panel](../Project-Source-Control/). Git is optional.
+- **Track changes with Git.** Review changed files, commit revisions and work with branches from the [Source Control panel](../Project-Source-Control/). Git is optional.
 
 For an individual drawing, you can use **File → Open**. If you only need more room within that drawing, add [more sheets](../Multiple-Sheet-Drawings/) to the same file.
 
 ## Open, switch or close a project
 
-1. Create or choose a folder for your design. Use a dedicated folder so the file list and hierarchy scan stay focused on your project.
-2. In TinyCAD Desktop, choose **File → Open Project Folder…** and select the folder. You can start with an empty folder or one containing existing drawings. TinyCAD opens the **Files** panel on the left.
-3. Select a drawing in **Files**, or use **New File → Schematic (.dsn)** to start one.
+### Desktop
 
-Use **File → Recent Projects** to return to a folder you opened before. In Project mode, you can also use **Open Project Folder…** on the left toolbar. If TinyCAD has created a `.tcproject` file in the folder, you can open that file from your file manager to return to the project. The drawings remain separate files in the folder.
+Create a dedicated folder in your file manager, or choose an existing folder. In TinyCAD, select **File → Open Project Folder…**, then select the folder. If the project already has a `.tcproject` file, you can also open it from your file manager.
+
+### Google Drive
+
+In the toolbar’s **File** menu, choose **Open project…**. The dialog lists eligible folders directly inside **My Drive**. A project can contain subfolders, and you can browse them from **Files** after opening the project.
+
+- **Open an existing project.** Select a folder and choose **Open project**, or double-click the folder.
+- **Create a project.** Choose **New project**, enter a name and select **Create and open**. TinyCAD creates the folder directly inside My Drive.
+- **Delete a project.** Hover over the folder row or focus it with the keyboard, then select the trash icon. The confirmation replaces the folder list. Type the project’s name exactly and choose **Move to Trash** to send the folder and its contents to Google Drive Trash. Use **Back** to return to the list. Close the current project before deleting it.
+
+Drive grants TinyCAD access to individual items. The project picker and file tree show items TinyCAD can access, including the files it creates. To bring an existing set of drawings into a new Drive project, download the files to your computer and drop them into **Files**. See [Google Drive access](../TinyCAD-Web-overview-and-quick-start/#google-drive-mode).
+
+Use the toolbar’s **Settings** menu to choose **At startup, reopen the recent project** or **At startup, open a blank design**.
+
+### Return to a project
+
+In **Files**, select an existing drawing or use **New File → Schematic (.dsn)** to start one. Use **Recent projects** on the welcome page or in the **File** menu to reopen a project. Drawings opened inside a project are represented by the project in these lists. The welcome page and File menu also list recent standalone drawings. In Project mode, you can use **Open Project Folder…** on the left toolbar to switch projects.
 
 Before opening another project folder, save or close files with unsaved changes. TinyCAD blocks the switch while unsaved work is open. A successful switch closes the previous files and restores the new project's tabs if you have opened it before.
 
-Choose **File → Close Project**, or use the **Close project** button on the left toolbar, to return to the single-drawing workspace. Save the files you want to keep before closing the project.
+Use **Close project** on the left toolbar to return to the single-drawing editor. Save the files you want to keep before closing the project.
 
 ### Video walkthrough
 
@@ -44,20 +58,28 @@ The left toolbar switches between these views.
 | Button | What it opens |
 | --- | --- |
 | **Files** | The project folder tree |
-| **Git** | [Source Control](../Project-Source-Control/) |
+| **Git** | [Source Control](../Project-Source-Control/) in Desktop |
 | **Libraries** | The symbol library browser, including project custom libraries |
 | **Hierarchy** | The active drawing's [hierarchy](../Hierarchical-Designs/) and the **Child Design files** picker. Use **+** in the picker header to [add a symbol sheet](../Hierarchical-Designs/#create-a-child-drawing). |
 
-The file tabs above the editor switch between open files. The sheet tabs below a schematic switch between sheets within that file. A dot on a file tab means it has unsaved changes. **Save** saves the active file, while **Save All** saves changes across the open project files.
+The file tabs above the editor switch between open files. The sheet tabs below a schematic switch between sheets within that file. A dot on a file tab means it has unsaved changes. **Save** saves the active file. Use **Save All** at the right of the file tabs to save changes across all open project files.
 
 ## Files panel
 
 Expand folders with the arrows beside their names. Click a file to preview it. Another preview can take its place until you edit the file or double-click it to keep the tab open. Right-click a tab for commands such as **Pin**, **Close All but This** and **Close All**.
 
 - **New File** creates a schematic, symbol library, text file or another supported type. **New Folder** creates a subfolder.
-- Right-click a file or folder for commands such as **Rename**, **Cut**, **Copy**, **Paste** and **Delete**. To copy files into the project, open **Project file actions** (the three dots) and choose **Import Files…**. Use **Reveal in File Explorer**, **Reveal in Finder** or **Reveal in File Manager** to open an item's location outside TinyCAD.
+- Right-click a file or folder for commands such as **Rename**, **Cut**, **Copy**, **Paste** and **Delete**. In Desktop, use **Reveal in File Explorer**, **Reveal in Finder** or **Reveal in File Manager** to open an item’s location. In Google Drive mode, right-click a file and choose **Download** to save a local copy.
 - Open PDFs and images alongside your drawing for reference. Markdown and CSV files have a **Preview** tab and a **Source** tab for editing the original text.
 - Use **Refresh files** if the tree has not picked up a change made outside TinyCAD.
+
+### Add files by dragging and dropping
+
+1. Open a project and select **Files** in its left toolbar.
+2. In your computer’s file manager, select one or more files.
+3. Drop them onto a folder row to copy them into that folder, or onto empty space in the **Files** panel to copy them into the project’s top-level folder. The destination is highlighted as you drag over it.
+
+TinyCAD keeps the original files in place. To copy the contents of a local folder, first create the destination in **Files**, then open the local folder and drag its files over. To **move** a file already in the project, drag its row inside the **Files** panel onto the destination folder.
 
 ## Project libraries
 

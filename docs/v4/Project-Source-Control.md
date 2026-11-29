@@ -22,19 +22,19 @@ Select **Git** on the left toolbar in [Project mode](../Projects/) to open **Sou
 ## Review and commit changes
 
 1. Save the files you want Git to see. Use **Save All** or **Save open project files** if several tabs have edits.
-2. Under **Changes**, select a file to inspect its saved changes. Use **Stage** to include it in the next commit. Use **Unstage** under **Staged Changes** to take it out of the commit while keeping the saved edits.
+2. Under **Changes**, use **Stage** beside a file to include it in the next commit. Use **Unstage** under **Staged Changes** to take it out of the commit while keeping the saved edits.
 3. Enter a **Commit message**, choose **Review Commit**, then check the staged files and choose **Commit**.
 
 Staging and committing use the saved versions of files. If a tab has further edits, TinyCAD can warn that they are still unsaved. A commit records the staged snapshot in the local repository. Use **Push** when you want to send your commits to the remote.
 
 ### Video walkthrough
 
-{% include video-player.html src="/v4/videos/projects/project-source-control.mp4" poster="/v4/Images/projects/source-control.png" caption="Stage a saved README change, review the staged file and create a local commit." %}
+{% include video-player.html src="/v4/videos/projects/project-source-control.mp4" poster="/v4/Images/projects/source-control.png" caption="Stage a saved README change, review the list of staged files and create a local commit." %}
 
 
 ## Branches, history and remotes
 
-Select **Current branch** to manage branches. Save or close unsaved files before operations that can replace files on disk, such as switching branches or pulling changes. If Git reports a conflict, resolve it before committing.
+Select **Current branch** to open **Branches**. The **Branch graph** shows how branch histories connect. Under **Local branches**, select a branch and choose **Switch to selected** or **Merge selected into current**. Under **Create a branch**, enter a name to start from the current branch. Save or close unsaved files before operations that can replace files on disk, such as switching branches or pulling changes. If Git reports a conflict, resolve it before committing.
 
 Use **Repository actions → Commit History** to review earlier commits. The same menu provides **Stashes…**, **Worktrees…** and **Publish Branch…** when they apply to the repository.
 

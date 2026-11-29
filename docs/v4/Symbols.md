@@ -82,6 +82,12 @@ Reference fields must remain unique. TinyCAD tools can help auto-generate or re-
 
 You can add extra attributes for project metadata, PCB flow, or simulation metadata as required.
 
+## Change the font and size of symbol attributes
+
+Select one or more symbols and open **Text Size** in **Symbol Properties**. Set the font or size for a visible attribute such as **Ref**, **Name** or a custom attribute. **Reset** returns the attribute to the drawing default. Changing the font or size keeps the text value and position.
+
+Choose **Defaults** in the same tab to set font and size defaults for all sheets in the drawing. Existing and newly placed symbols inherit these settings unless they have an individual override.
+
 ## Related pages
 
 - [Wires](../Wires/)

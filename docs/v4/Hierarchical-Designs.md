@@ -6,7 +6,7 @@ layout: default
 
 A hierarchical schematic lets you draw a circuit once, save it in its own file, and use it as a block in another schematic. The **parent** is the drawing that shows the block and the wires around it. The **child** is the linked file containing the components and wires inside that block. The pins on the block define which child connections the parent can wire to.
 
-**Availability.** In **TinyCAD v4 Desktop** for Windows, macOS and Linux, multi-file hierarchy requires [Project mode](../Projects/). That mode also provides the **Hierarchy** panel and **Child Design files** picker. TinyCAD Web supports multiple sheets in a single drawing and has no multi-file hierarchy. See [Feature Differences](../Feature-Differences/).
+Multi-file hierarchy, the **Hierarchy** panel and **Child Design files** are available in [Project mode](../Projects/) in **TinyCAD v4 Desktop** and **TinyCAD Web with Google Drive**. The browser’s local-file edition supports [multiple sheets](../Multiple-Sheet-Drawings/) in a single drawing.
 
 ## What a hierarchy gives you
 
@@ -55,7 +55,7 @@ TinyCAD stores each link relative to the parent drawing and resolves it within t
 
 Select a drawing, then open **Hierarchy** to see the tree or trees that contain it. Expand a row to see its children and click a filename to open that drawing. On the parent schematic, double-click a hierarchical symbol to open the linked drawing on its circuit sheet. If a child is used twice, it appears twice with its separate references. **Search hierarchy** filters the tree by filename, path or reference and also filters **Child Design files** by name or path. Clear the search to see all entries again.
 
-The tree includes changes in drawings that are still open and unsaved. TinyCAD scans project drawings, skips paths ignored by `.gitignore` and reuses its saved index for unchanged files. Use **Refresh hierarchy** after making changes outside TinyCAD. If the panel reports a scan limit, open a smaller project folder containing the relevant drawings.
+The tree includes changes in drawings that are still open and unsaved. TinyCAD scans project drawings and reuses its index for unchanged files. In Desktop, the scan skips paths ignored by `.gitignore`. Use **Refresh hierarchy** after making changes outside TinyCAD. If the panel reports a scan limit, open a smaller project folder containing the relevant drawings.
 
 ## Update symbols and repair links
 
@@ -67,11 +67,11 @@ TinyCAD reloads linked symbols when the parent opens. After editing a child's sy
 | **Cycle detected** in the tree | A link returns to a drawing already on that branch. The tree stops at that link. Remove or replace a link to break the loop. Using the same child in two separate branches is valid. |
 | A hierarchical pin has no matching label | Check the pin name on the symbol sheet and the label on the child's circuit net. |
 
-Read link errors in the **Hierarchy** panel and use [Design Rules Check](../Design-Rules-Check/) from the parent to find unresolved links and unmatched ports. [Generate Netlist](../Generate-Netlist/) stops if a link is unresolved. Fix the reported problems before generating the netlist again.
+Read link errors in the **Hierarchy** panel. In Desktop, you can also run [Design Rules Check](../Design-Rules-Check/) from the parent to find unresolved links and unmatched ports. [Generate Netlist](../Generate-Netlist/) stops if a link is unresolved. Fix the reported problems before generating the netlist again.
 
 ## Try the stereo amplifier project
 
-In TinyCAD Desktop, choose **File → Open Example → Electronics → Stereo transistor headphone amplifier**, then choose **Open project**. Select a destination folder. TinyCAD creates an **Amplifier Example** subfolder, adding a suffix such as `.1` if it needs a unique name, and opens the stereo schematic in Project mode.
+Open [Bundled examples](../Bundled-Examples/#stereo-transistor-headphone-amplifier-project) in Desktop or Google Drive mode. Choose **Electronics → Stereo transistor headphone amplifier → Open project**. TinyCAD copies the example to a project folder and opens the stereo schematic.
 
 In **Hierarchy**, expand **Stereo amplifier.dsn**. References **U1** and **U2** both open **Mono amplifier.dsn**, while **U3** opens **Power supply.dsn**. Compare the left and right wiring in the parent to see how one child design serves two independent channels.
 

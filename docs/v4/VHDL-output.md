@@ -6,7 +6,7 @@ layout: default
 
 TinyCAD uses your schematic connectivity, symbol pin definitions, and VHDL-oriented symbols to generate a VHDL description of the design.
 
-VHDL export is available in the desktop app. The browser version does not currently create VHDL files.
+VHDL export is available in Desktop and TinyCAD Web. Desktop and Google Drive mode let you choose where to save the file. The browser’s local-file mode downloads it.
 
 ## What VHDL is used for
 
@@ -73,9 +73,7 @@ You may still draw a bus join for readability, but for VHDL export the important
 
 ## Generating the VHDL file
 
-When the schematic is ready, run the Create VHDL command in TinyCAD.
-
-TinyCAD automatically runs a design rules check as part of the export process. You can also run the design rules check first yourself if you want to catch wiring or symbol issues before generating output.
+When the schematic is ready, choose **Tools → Create VHDL file** in Desktop or **File → Generate → Create VHDL file** on the browser toolbar. Use [Design Rules Check](../Design-Rules-Check/) first to find wiring or symbol issues before generating output.
 
 ## Practical checklist
 

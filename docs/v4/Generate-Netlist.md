@@ -42,9 +42,9 @@ The same symbol may use different package values in different parts of a design,
 ## How to generate the netlist
 
 1. Open the design you want to export.
-2. Run the netlist export command from TinyCAD's export tools in the UI.
+2. Choose **Tools → Generate Netlist** in Desktop or **File → Generate → Generate Netlist** on the browser toolbar.
 3. Choose the output format required by your destination tool.
-4. Choose the filename and save the exported file.
+4. Use **Save As** to choose the filename and destination in Desktop or Google Drive mode. In the browser’s local-file mode, choose **Download**.
 
 
 ## Formats in the Generate Netlist dialog

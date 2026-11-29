@@ -8,9 +8,7 @@ layout: default
 
 ### Browser
 
-In the File menu, choose **Export to PDF**. TinyCAD opens the drawing as a PDF in a new tab. Use the PDF viewer's print controls to print it.
-
-<img src="/v4/Images/media/image12.png" alt="The File menu"  />
+In the toolbar’s **File** menu, choose **Print…** at the bottom to open Print Preview. To open the drawing as a PDF in a new tab, choose **File → Export → Export to PDF**. Use the PDF viewer to save or print it.
 
 
 ### Desktop App
@@ -37,7 +35,7 @@ Select **Advanced Print…** to create a PDF of the selected sheets at their dra
 
 ## SVG export
 
-You can also export SVG. SVG is useful for embedding in documents/web pages.
+Choose **File → Export → Export to SVG** to create an SVG for use in documents or on web pages.
 Notes:
 
 - SVG export contains the current sheet only (single page format)
