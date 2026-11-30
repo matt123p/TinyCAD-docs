@@ -4,73 +4,44 @@ layout: default
 
 # TinyCAD Web quick start
 
-## TinyCAD for the Web
-
-TinyCAD for the web runs directly in your browser, does not need installing,
-and works on operating systems that support a compatible browser. The file
-formats are compatible with desktop TinyCAD (`.dsn` drawings and `.tclib`
-libraries).
+TinyCAD for the Web runs in your browser without installation. It opens `.dsn` and compressed `.dzn` drawings and `.tclib` libraries that are compatible with TinyCAD Desktop.
 
 ## Before you start
 
-Make sure you have the following:
+Use a current browser. Chrome or Edge provide direct local-file access where the browser supports it; other browsers can use the local-file upload/download flow. Allow the provider’s sign-in popup when connecting cloud storage. Read the [Terms and Conditions](https://www.tinycad.net/TCs) and [Privacy Policy](https://www.tinycad.net/Privacy).
 
-- Chrome or Edge (for local-file mode)
-- For Google Drive mode, Chrome is recommended; Firefox can also work
-- Read the Terms and Conditions: [Terms and Conditions](https://www.tinycad.net/TCs)
+## Open TinyCAD
 
-It is intended to work with Windows, Mac, Chromebooks, and Linux.
+Go to <https://online.tinycad.net/fs>. You can work with a local drawing or connect Google Drive, Microsoft OneDrive or Dropbox in the same browser editor. The older `/ga` address is not required to choose Google Drive.
 
-## Entry points
+The welcome page offers **New drawing** and **Open file…**. Project controls become available after a cloud provider connects. For support, use [TinyCAD Discord](https://discord.gg/bdXnjhrSYQ).
 
-- Local file mode: <https://online.tinycad.net/fs>
-- Google Drive mode: <https://online.tinycad.net/ga>
-- Support: <https://discord.gg/bdXnjhrSYQ>
+## Save a local drawing
 
-## Getting started (saving drawings on local computer)
+Choose **New drawing** or **Open file… → Local file**. Save through the browser’s file picker when available; otherwise, download the saved copy. A cloud connection is not required for individual local files. The local-file browser edition does not create a filesystem-backed project.
 
-This mode relies on browser features available in modern Chrome or Edge.
-Use the latest version of either browser, then open:
+## Save in cloud storage
 
-- <https://online.tinycad.net/fs>
+1. Open **Cloud connections** in the title bar and choose a provider.
+2. Read the connection dialog’s access explanation and choose **Sign in**.
+3. Complete sign-in and consent with the provider, then return to TinyCAD.
+4. Use **File → Open** to select a local file or a connected provider. Save cloud files back to that provider.
+5. Click the connected account name to disconnect, switch providers or enable Google Drive’s **Open with TinyCAD** integration.
 
-## Getting started (saving drawings on Google Drive)
+TinyCAD keeps one cloud provider connected at a time. OneDrive and Dropbox are limited to TinyCAD’s special app folder and subfolders. Google Drive exposes files TinyCAD creates or uploads, plus files you explicitly open with TinyCAD. For the full permission explanation and OneDrive consent-recovery steps, see [Cloud storage](../Cloud-storage/).
 
-Before you start, you must have a Google account.
+## Start a project
 
-First-time setup:
+After connecting, choose **File → Open project…**. Select the provider inside the project dialog, then open an existing folder or choose **New project → Create and open**. Project controls are disabled while the browser is disconnected. See [Projects](../Projects/) for folder operations, shared libraries and linked schematics.
 
-1. Go to <https://online.tinycad.net/ga>.
-2. If you have an ad blocker, turn it off for this site (it can interfere with
-   Google's sign-in process).
-3. If no popup appears, check whether popup blocking is enabled and allow
-   popups for the site.
-4. Sign in to your Google account in the popup (if required).
-5. Accept the permissions TinyCAD requests to work with its files and settings in Google Drive.
-6. If Google sign-in flow fails after accepting terms, reload the page and try
-   again.
-
-To work with several drawings or shared libraries together, choose **File → Open project…**. You can open a folder directly inside **My Drive**, or use **New project** to create one. See [Projects](../Projects/) for drag-and-drop, project libraries and linked schematics.
+While a project is open, **Open** and **Open Recent** keep inside drawings with that project. Outside files open in a separate TinyCAD window or tab, preserving the current project.
 
 ## Privacy
 
-### Local file mode
+Local drawing editing does not upload the drawing through the cloud-storage integration. Cloud operations relay file contents and metadata through TinyCAD’s backend temporarily; TinyCAD does not retain server-side cloud-file copies or manually review their contents. Provider passwords never reach TinyCAD. Authorization tokens and basic profile details are held in an encrypted browser cookie, not in TinyCAD’s account database. Read [Cloud storage privacy](../Cloud-storage/#privacy-and-connection-cookies) and the [full privacy policy](https://www.tinycad.net/Privacy#cloud-storage).
 
-TinyCAD runs entirely in your browser and stores work locally in the browser.
-No part of your work or other files is sent to TinyCAD servers.
-
-### Google Drive mode
-
-Drawings are stored in your Google Drive. TinyCAD uses Drive’s per-file access. It can work with files it creates and files you authorize for use with TinyCAD. Existing files inside a project folder still need individual access. [Google Drive permission details](https://developers.google.com/workspace/drive/api/guides/api-specific-auth)
-
-TinyCAD still runs in-browser and writes data to your private Google Drive; no
-part of your work or other files is sent to TinyCAD servers.
-
-TinyCAD uses Google Analytics to track site usage volumes.
+Optional online searches, analytics, public uploads and AI features have separate data flows. Choosing a local file does not disable those features automatically.
 
 ## Next step
 
-Continue with [Your first drawing](../Your-first-drawing/).
-
-- Back to [Getting started](../Getting-started/)
-- Back to [v4 contents](../CONTENTS/)
+Continue with [Your first drawing](../Your-first-drawing/) or return to [Getting started](../Getting-started/).

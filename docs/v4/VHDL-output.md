@@ -6,7 +6,7 @@ layout: default
 
 TinyCAD uses your schematic connectivity, symbol pin definitions, and VHDL-oriented symbols to generate a VHDL description of the design.
 
-VHDL export is available in Desktop and TinyCAD Web. Desktop and Google Drive mode let you choose where to save the file. The browser’s local-file mode downloads it.
+VHDL export is available in Desktop and TinyCAD Web. Desktop, Workspace and connected cloud storage let you choose where to save the file. The browser’s local-file mode downloads it.
 
 ## What VHDL is used for
 

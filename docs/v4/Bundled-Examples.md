@@ -49,7 +49,7 @@ Open sockets can be intentional. Wires touching other endpoints or sockets form 
 
 ## Stereo transistor headphone amplifier project
 
-This example is available in TinyCAD Desktop and TinyCAD Web with Google Drive. Save or close any unsaved files, then choose **Electronics → Stereo transistor headphone amplifier → Open project**. In Desktop, choose a destination and TinyCAD creates an **Amplifier Example** subfolder there. In Google Drive mode, TinyCAD creates the folder directly in **My Drive**. Opening the example again creates a fresh copy with a unique folder name.
+This example is available in TinyCAD Desktop and TinyCAD Web with Google Drive, Microsoft OneDrive or Dropbox, and the filesystem-backed Workspace edition. Save or close any unsaved files, then choose **Electronics → Stereo transistor headphone amplifier → Open project**. In Desktop, choose a destination and TinyCAD creates an **Amplifier Example** subfolder there. In the browser, connect a provider first and choose it inside the project dialog. Google Drive creates the folder directly in **My Drive**; OneDrive and Dropbox create it inside TinyCAD’s app folder. Opening the example again creates a fresh copy with a unique folder name.
 
 The stereo schematic links to two instances of the same mono circuit and a separate power supply. Use the [hierarchy walkthrough](../Hierarchical-Designs/#try-the-stereo-amplifier-project) to explore the three drawings.
 

@@ -6,7 +6,7 @@ layout: default
 
 A hierarchical schematic lets you draw a circuit once, save it in its own file, and use it as a block in another schematic. The **parent** is the drawing that shows the block and the wires around it. The **child** is the linked file containing the components and wires inside that block. The pins on the block define which child connections the parent can wire to.
 
-Multi-file hierarchy, the **Hierarchy** panel and **Child Design files** are available in [Project mode](../Projects/) in **TinyCAD v4 Desktop** and **TinyCAD Web with Google Drive**. The browser’s local-file edition supports [multiple sheets](../Multiple-Sheet-Drawings/) in a single drawing.
+Multi-file hierarchy, the **Hierarchy** panel and **Child Design files** are available in [Project mode](../Projects/) in **TinyCAD v4 Desktop**, the filesystem-backed Workspace edition, and **TinyCAD Web with Google Drive, Microsoft OneDrive or Dropbox**. The browser’s local-file edition supports [multiple sheets](../Multiple-Sheet-Drawings/) in a single drawing.
 
 ## What a hierarchy gives you
 
@@ -71,7 +71,7 @@ Read link errors in the **Hierarchy** panel. In Desktop, you can also run [Desig
 
 ## Try the stereo amplifier project
 
-Open [Bundled examples](../Bundled-Examples/#stereo-transistor-headphone-amplifier-project) in Desktop or Google Drive mode. Choose **Electronics → Stereo transistor headphone amplifier → Open project**. TinyCAD copies the example to a project folder and opens the stereo schematic.
+Open [Bundled examples](../Bundled-Examples/#stereo-transistor-headphone-amplifier-project) in Desktop, Workspace or a connected browser cloud provider. Choose **Electronics → Stereo transistor headphone amplifier → Open project**. TinyCAD copies the example to a project folder and opens the stereo schematic.
 
 In **Hierarchy**, expand **Stereo amplifier.dsn**. References **U1** and **U2** both open **Mono amplifier.dsn**, while **U3** opens **Power supply.dsn**. Compare the left and right wiring in the parent to see how one child design serves two independent channels.
 

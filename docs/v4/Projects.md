@@ -6,7 +6,7 @@ layout: default
 
 Project mode keeps your drawings, symbol libraries and supporting files in one folder. Use the **Files** panel to browse them, file tabs to switch between open files, and **Hierarchy** to work with linked schematics.
 
-Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux and in **TinyCAD Web with Google Drive**. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
+Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux, in **TinyCAD Web with Google Drive, Microsoft OneDrive or Dropbox**, and in the filesystem-backed Workspace edition. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
 
 ## When to use a project
 
@@ -22,21 +22,29 @@ For an individual drawing, you can use **File → Open**. If you only need more 
 
 Create a dedicated folder in your file manager, or choose an existing folder. In TinyCAD, select **File → Open Project Folder…**, then select the folder. If the project already has a `.tcproject` file, you can also open it from your file manager.
 
-### Google Drive
+### Browser cloud storage
 
-In the toolbar’s **File** menu, choose **Open project…**. The dialog lists eligible folders directly inside **My Drive**. A project can contain subfolders, and you can browse them from **Files** after opening the project.
+Connect a provider from the account menu first; project controls are disabled while disconnected. Choose the provider inside the project dialog. See [Cloud storage](../Cloud-storage/) for account permissions, switching and privacy.
+
+In the toolbar’s **File** menu, choose **Open project…**. The dialog lists eligible top-level folders in the selected provider’s accessible storage: **My Drive** for Google Drive, or TinyCAD’s app folder for OneDrive and Dropbox. A project can contain subfolders, and you can browse them from **Files** after opening the project.
 
 - **Open an existing project.** Select a folder and choose **Open project**, or double-click the folder.
-- **Create a project.** Choose **New project**, enter a name and select **Create and open**. TinyCAD creates the folder directly inside My Drive.
-- **Delete a project.** Hover over the folder row or focus it with the keyboard, then select the trash icon. The confirmation replaces the folder list. Type the project’s name exactly and choose **Move to Trash** to send the folder and its contents to Google Drive Trash. Use **Back** to return to the list. Close the current project before deleting it.
+- **Create a project.** Choose **New project**, enter a name and select **Create and open**. TinyCAD creates the folder directly inside the selected provider’s accessible root.
+- **Delete a project.** Hover over the folder row or focus it with the keyboard, then select the trash icon. The confirmation replaces the folder list. Type the project’s name exactly and choose **Move to Trash** to send the folder and its contents to the provider’s deleted-items area. Use **Back** to return to the list. Close the current project before deleting it.
 
-Drive grants TinyCAD access to individual items. The project picker and file tree show items TinyCAD can access, including the files it creates. To bring an existing set of drawings into a new Drive project, download the files to your computer and drop them into **Files**. See [Google Drive access](../TinyCAD-Web-overview-and-quick-start/#google-drive-mode).
+Drive grants TinyCAD access to individual items. The project picker and file tree show items TinyCAD can access, including the files it creates. To bring an existing set of drawings into a new Drive project, download the files to your computer and drop them into **Files**. See [cloud access limits](../Cloud-storage/#which-files-can-tinycad-access).
+
+### Workspace edition
+
+Workspace projects use the configured server filesystem, not a Google Drive, OneDrive or Dropbox connection. Open or create a project folder using the workspace project picker.
 
 Use the toolbar’s **Settings** menu to choose **At startup, reopen the recent project** or **At startup, open a blank design**.
 
 ### Return to a project
 
 In **Files**, select an existing drawing or use **New File → Schematic (.dsn)** to start one. Use **Recent projects** on the welcome page or in the **File** menu to reopen a project. Drawings opened inside a project are represented by the project in these lists. The welcome page and File menu also list recent standalone drawings. In Project mode, you can use **Open Project Folder…** on the left toolbar to switch projects.
+
+**File → Open** stays available while a project is open. Files inside the project open with its tabs; files outside it open in a separate TinyCAD window or browser tab without closing the project. **Open Recent** uses the same rule in browser, Desktop and Workspace editions.
 
 Before opening another project folder, save or close files with unsaved changes. TinyCAD blocks the switch while unsaved work is open. A successful switch closes the previous files and restores the new project's tabs if you have opened it before.
 
@@ -69,7 +77,7 @@ The file tabs above the editor switch between open files. The sheet tabs below a
 Expand folders with the arrows beside their names. Click a file to preview it. Another preview can take its place until you edit the file or double-click it to keep the tab open. Right-click a tab for commands such as **Pin**, **Close All but This** and **Close All**.
 
 - **New File** creates a schematic, symbol library, text file or another supported type. **New Folder** creates a subfolder.
-- Right-click a file or folder for commands such as **Rename**, **Cut**, **Copy**, **Paste** and **Delete**. In Desktop, use **Reveal in File Explorer**, **Reveal in Finder** or **Reveal in File Manager** to open an item’s location. In Google Drive mode, right-click a file and choose **Download** to save a local copy.
+- Right-click a file or folder for commands such as **Rename**, **Cut**, **Copy**, **Paste** and **Delete**. In Desktop, use **Reveal in File Explorer**, **Reveal in Finder** or **Reveal in File Manager** to open an item’s location. In browser cloud storage, right-click a file and choose **Download** to save a local copy.
 - Open PDFs and images alongside your drawing for reference. Markdown and CSV files have a **Preview** tab and a **Source** tab for editing the original text.
 - Use **Refresh files** if the tree has not picked up a change made outside TinyCAD.
 

@@ -7,12 +7,16 @@ layout: default
 
 ## Unreleased
 
-- [Project mode](../Projects/) is available in Desktop and with Google Drive. Drop local files into the project explorer to copy them to the project or a subfolder. In Google Drive mode, use **Open Project** to open, create or move a project to Trash.
+- Connect [Google Drive, Microsoft OneDrive or Dropbox](../Cloud-storage/) from the account menu. OneDrive and Dropbox use a dedicated TinyCAD app folder; Google Drive uses per-file access. Only one provider is connected at a time, and cloud project controls are disabled while disconnected. A subtle activity indicator shows pending cloud work.
+- **File → Open** and **Open Recent** remain available inside a project. Files outside the project open in a separate window or tab in browser, Desktop and Workspace editions.
+- Interface translations cover all nine supported languages, including project Source Control, simulation and AI connection controls.
+
+- [Project mode](../Projects/) is available in Desktop, Workspace and with Google Drive, Microsoft OneDrive or Dropbox. Drop local files into the project explorer to copy them to the project or a subfolder. In browser cloud storage, use **Open Project** to open, create or move a project to Trash.
 - The [welcome page](../Getting-started/#welcome-page) and File menus show recent projects separately from standalone drawings. The welcome page also includes guides and community help.
 - [Hierarchical designs](../Hierarchical-Designs/) can link to drawings inside a project. Browse the **Hierarchy** panel and use [Design Rules Check](../Design-Rules-Check/) to locate errors in linked files. Explore a working hierarchy in the [stereo amplifier example](../Bundled-Examples/#stereo-transistor-headphone-amplifier-project).
 - Desktop [Source Control](../Project-Source-Control/) includes a branch graph and controls for creating, switching and merging branches.
 - Change the [font and size of symbol attributes](../Symbols/#change-the-font-and-size-of-symbol-attributes) for selected symbols or set drawing-wide defaults. Use [Wire Properties](../Netlist-Editor/) to change the connected net’s type.
-- Use **Save As** to choose where to save [bills of materials](../Bill-Of-Materials/), [netlists](../Generate-Netlist/) and [VHDL files](../VHDL-output/) in Desktop and Google Drive mode. Desktop projects remember export destinations for each schematic. The browser toolbar groups SVG and PDF under **Export** and netlist, SPICE and VHDL output under **Generate**.
+- Use **Save As** to choose where to save [bills of materials](../Bill-Of-Materials/), [netlists](../Generate-Netlist/) and [VHDL files](../VHDL-output/) in Desktop, Workspace and connected cloud storage. Desktop projects remember export destinations for each schematic. The browser toolbar groups SVG and PDF under **Export** and netlist, SPICE and VHDL output under **Generate**.
 
 ## v4.1.2 — 24 November 2026
 {: #v412}

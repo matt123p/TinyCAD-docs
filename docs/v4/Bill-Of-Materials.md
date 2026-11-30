@@ -14,7 +14,7 @@ sorted by symbol reference, with like parts grouped together.
 
 ## Generate a BOM (parts list)
 
-Choose **Tools → Bill of Materials** in Desktop or **File → Bill of Materials** on the browser toolbar. For a parent schematic in [Project mode](../Projects/), the list includes components from linked drawings. Use **Save As** to choose where to save the CSV in Desktop or Google Drive mode. In the browser’s local-file mode, download the CSV.
+Choose **Tools → Bill of Materials** in Desktop or **File → Bill of Materials** on the browser toolbar. For a parent schematic in [Project mode](../Projects/), the list includes components from linked drawings. Use **Save As** to choose where to save the CSV in Desktop, Workspace or connected cloud storage. In the browser’s local-file mode, download the CSV.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 11.mp4"

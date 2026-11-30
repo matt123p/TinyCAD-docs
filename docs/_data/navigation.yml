@@ -42,6 +42,8 @@ v4:
     children:
       - title: TinyCAD Web Quick Start
         url: /v4/TinyCAD-Web-overview-and-quick-start/
+      - title: Cloud Storage
+        url: /v4/Cloud-storage/
       - title: Installation Instructions
         url: /v4/TinyCAD-Desktop-App/
       - title: Bundled Examples

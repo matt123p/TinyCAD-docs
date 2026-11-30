@@ -97,7 +97,7 @@ To save your drawing use the "Save As" or "Save" buttons on the toolbar:
 <img src="/v4/Images/media/image2.png" alt="The toolbar buttons for Save and Save As"  />
 
 
-### Browser Google
+### Browser cloud storage
 
 Your first drawing is complete. To rename it:
 
@@ -107,7 +107,9 @@ Your first drawing is complete. To rename it:
 
 <img src="/v4/Images/media/image13.png" alt="Editable drawing title field used to rename the current design" style="width: 4.15625in; height: 0.92708in;" />
 
-Save to Google Drive using the **Save** icon.
+Connect Google Drive, Microsoft OneDrive or Dropbox from the account menu, then use the **Save** icon. OneDrive and Dropbox save inside TinyCAD’s app folder. Use **File → Open** or **Open Recent** to reopen a drawing. See [Cloud storage](../Cloud-storage/) for permissions and project folders.
+
+Google Drive also offers its own **Open with TinyCAD** command. Enable it in TinyCAD’s account menu before using the following steps.
 
 To load it again from Google Drive:
 

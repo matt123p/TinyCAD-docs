@@ -16,7 +16,7 @@ Symbol](../Editing-a-Symbol/).
 The [AI assistant](../AI-Assistant/) can add components to a library open for editing. Create or open the library first, then describe the required parts and attach their datasheets. Review the generated symbols and save the library normally.
 
 Library files use the `.tclib` extension and can be stored on your computer or,
-with Google integration, on Google Drive. They are cross-compatible between the
+with a cloud connection, in Google Drive, Microsoft OneDrive or Dropbox. OneDrive and Dropbox libraries must be inside TinyCAD’s dedicated app folder. They are cross-compatible between the
 desktop version of TinyCAD and the browser version.
 
 You can also load libraries that were written by the legacy v3 version of TinyCAD.
@@ -33,6 +33,10 @@ You can also load libraries that were written by the legacy v3 version of TinyCA
 
 Once the library is open, you can browse or drag symbols from that window into
 your drawing, or edit the symbol definitions in the library.
+
+#### Make a OneDrive or Dropbox library available
+
+Connect the provider from the account menu. Copy the `.tclib` file into TinyCAD’s dedicated app folder or a project subfolder, then open it with **File → Open**. Libraries outside the app folder are inaccessible. For project-specific library lists, see [Projects](../Projects/).
 
 #### Make a Google Drive library available
 
