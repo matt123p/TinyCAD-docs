@@ -6,7 +6,7 @@ layout: default
 
 Project mode keeps your drawings, symbol libraries and supporting files in one folder. Use the **Files** panel to browse them, file tabs to switch between open files, and **Hierarchy** to work with linked schematics.
 
-Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux, in **TinyCAD Web with Google Drive, Microsoft OneDrive or Dropbox**, and in the filesystem-backed Workspace edition. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
+Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux, in **TinyCAD Web with Google Drive, Microsoft OneDrive, Dropbox or GitHub**, and in the filesystem-backed Workspace edition. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
 
 ## When to use a project
 
@@ -33,6 +33,10 @@ In the toolbar’s **File** menu, choose **Open project…**. The dialog lists e
 - **Delete a project.** Hover over the folder row or focus it with the keyboard, then select the trash icon. The confirmation replaces the folder list. Type the project’s name exactly and choose **Move to Trash** to send the folder and its contents to the provider’s deleted-items area. Use **Back** to return to the list. Close the current project before deleting it.
 
 Drive grants TinyCAD access to individual items. The project picker and file tree show items TinyCAD can access, including the files it creates. To bring an existing set of drawings into a new Drive project, download the files to your computer and drop them into **Files**. See [cloud access limits](../Cloud-storage/#which-files-can-tinycad-access).
+
+### GitHub repositories
+
+Choose **GitHub** in the browser project dialog and select a repository. Files open on demand without cloning. Saved changes remain in the browser until staged and committed through **Git** in the project sidebar. Repository and branch workflows differ from folder storage; see [GitHub repositories](../Cloud-storage/#github-repositories).
 
 ### Workspace edition
 
