@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # 功能差异
 {: #feature-differences}
 
@@ -79,9 +80,9 @@ layout: default
 		</tr>
 			<tr>
 				<th scope="row">内置设备/模型库和示例浏览器</th>
-				<td>是</td>
-				<td>是</td>
-				<td>否</td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> 是</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> 是</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> 否</span></td>
 				<td>请参见 <a href="../Bundled-Libraries/">内置库</a> 和 <a href="../Bundled-Examples/">示例</a>。</td>
 		</tr>
 			<tr>

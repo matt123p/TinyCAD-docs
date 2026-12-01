@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # まずはこちら：チュートリアルの使い方
 {: #start-here-how-to-use-these-tutorials}
 
@@ -12,21 +13,22 @@ title: "Start here: how to use these tutorials"
 
 シミュレーションが初めてなら、SPICEコースから始めてください。電圧、電流、簡単な回路から始まり、波形、フィルター、増幅器、設計の検討へと進みます。別コースのXSPICEでは、イベント駆動型ロジックとミックスドシグナルシミュレーションを扱います。このコースでは**TinyCAD Desktop**を使用してください。ブラウザーエンジンにはXSPICEが含まれていません。
 
-## 同梱の例を探して開く
+## 同梱された例を見つけて開く
 {: #find-and-open-the-bundled-examples}
 
-1. TinyCAD を開き、ブラウザーのタイトルバー右側にある **Open Example**、またはデスクトップの **File → Open Example** を探します。フォルダーを開くアイコンが目印です。これにより、サンプルブラウザーが開きます。
-2. アナログのレッスンには **SPICE tutorial**、デジタルのレッスンには **XSPICE and digital tutorial** を選択します。これらのグループは、ブラウザーのナビゲーション領域にも表示されます。
-3. グループの **Drawings** リストから、レッスンで指定されているサンプルを選択します。最初に試すときは、**SPICE tutorial** 内の **divider** を選択します。
-4. 説明を読み、回路のプレビューを確認します。サンプルを選択すると詳細が表示されますが、この時点ではまだ図面は置き換わりません。
-5. ブラウザー下部の **Open drawing** を選択します。TinyCAD でサンプルの編集可能なコピーが開きます。保存していない作業がある場合は、続行する前に保存の確認に対応してください。
+1. TinyCADを開き、ブラウザーのタイトルバー右側にある **Open Example**、またはDesktopの **File → Open Example** を探します。フォルダーを開くアイコンが付いています。これを選ぶと、ウェルカムページが開きます。
+2. **サンプルを見る** で、アナログのレッスンには **SPICE tutorial**、デジタルのレッスンには **XSPICE and digital tutorial** を選びます。
+3. グループの **Drawings** リストで、レッスンに記載された例を選びます。最初の実験では、**SPICE tutorial** の **divider** を選んでください。
+4. 説明を読み、回路のプレビューを確認します。例を選ぶと詳細が表示されますが、まだ図面は置き換わりません。
+5. ブラウザーの下部にある **Open drawing** を選びます。TinyCADで、その例の編集可能なコピーが開きます。未保存の作業がある場合は、続行する前に保存確認に対応してください。
 
-短い指示 **例を開く（Open Example）→ SPICEチュートリアル（SPICE tutorial）→ divider → 図面を開く（Open drawing）** は、これらと同じ手順を意味します。**divider**、**rc-ac**、**logic-counter**のような名前は、このブラウザー内での例の名前であり、探す必要のあるファイル名ではありません。
+短い指示の **Open Example → SPICE tutorial → divider → Open drawing** は、これらと同じ手順を表します。**divider**、**rc-ac**、**logic-counter** などの名前は、このブラウザー内の例の名前であり、探す必要のあるファイル名ではありません。
 
-名前を指定して例を探すには、**グループと例を検索 (Search groups and examples)** を使用します。フィルターによって必要な項目が表示されない場合は、検索をクリアし、**すべてのグループ (All groups)** を使用してグループ一覧に戻ります。例を選択すると、**図面を開く (Open drawing)** が使用可能になります。
-**ここから開始 — チュートリアルの使い方 (Start here — using the tutorials)** の項目でもこのガイドが表示され、同じ最初の分圧回路が開きます。
+現在のグループ名が表示された戻るボタンを使うと、そのグループの図面一覧に戻れます。**All groups** を選ぶと、ウェルカムページに戻ります。
+例を選択すると **Open drawing** が使用可能になります。
+**Start here — using the tutorials** の項目には、このガイドも表示され、最初のdivider回路も開きます。
 
-[dividerを開き、実行し、変更する](/v4/videos/simulation-tutorials/spice/first-run.mp4)の字幕付き解説動画で、これらの手順と最初の2つの取得データをご覧ください。
+[dividerを開いて実行し、変更する](/v4/videos/simulation-tutorials/spice/first-run.mp4) の動画では、字幕付きでこれらの手順と最初の2つの取得結果を解説します。
 
 ## 回路と並べてレッスンを進める
 {: #follow-a-lesson-alongside-its-circuit}

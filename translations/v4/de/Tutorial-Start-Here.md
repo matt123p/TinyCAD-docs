@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # Hier beginnen: So verwendest du diese Tutorials
 {: #start-here-how-to-use-these-tutorials}
 
@@ -21,31 +22,30 @@ Engine enthält XSPICE nicht.
 ## Die enthaltenen Beispiele finden und öffnen
 {: #find-and-open-the-bundled-examples}
 
-1. Öffne TinyCAD und suche rechts in der Titelleiste des Browsers nach **Beispiel öffnen** oder in Desktop nach **Datei → Beispiel öffnen**. Das Symbol zeigt einen
-   geöffneten Ordner. Damit öffnest du den Beispielbrowser.
-2. Wähle **SPICE-Tutorial** für die Analog-Lektionen oder **XSPICE- und Digital-
-   Tutorial** für die digitalen Lektionen. Die Gruppen werden auch im Navigationsbereich
-   des Browsers angezeigt.
-3. Wähle in der Liste **Zeichnungen** der Gruppe das in der Lektion genannte Beispiel aus.
-   Wähle für dein erstes Experiment **divider** im **SPICE-Tutorial** aus.
-4. Lies die Beschreibung und prüfe die Schaltungsvorschau. Wenn du das Beispiel auswählst,
-   werden seine Details angezeigt; deine Zeichnung wird dadurch noch nicht ersetzt.
-5. Wähle unten im Browser **Zeichnung öffnen**. TinyCAD öffnet eine
-   bearbeitbare Kopie des Beispiels. Wenn du ungespeicherte Arbeit hast, beantworte die
-   Speicherabfrage, bevor du fortfährst.
+1. Öffnen Sie TinyCAD und suchen Sie rechts in der Titelleiste des Browsers nach **Beispiel öffnen** (Open Example) oder in Desktop nach **Datei → Beispiel öffnen** (File → Open Example). Das Symbol zeigt einen
+   geöffneten Ordner. Dadurch wird die Willkommensseite geöffnet.
+2. Wählen Sie unter **Beispiele erkunden** (Explore examples) **SPICE tutorial** für die Analog-Lektionen
+   oder **XSPICE and digital tutorial** für die digitalen Lektionen.
+3. Wählen Sie in der Liste **Zeichnungen** (Drawings) der Gruppe das in der Lektion genannte Beispiel aus.
+   Wählen Sie für Ihr erstes Experiment **divider** im **SPICE-Tutorial**.
+4. Lesen Sie die Beschreibung und prüfen Sie die Schaltungsvorschau. Durch Auswählen des Beispiels
+   werden dessen Details angezeigt; Ihre Zeichnung wird dadurch noch nicht ersetzt.
+5. Wählen Sie unten im Browser **Zeichnung öffnen** (Open drawing). TinyCAD öffnet eine
+   bearbeitbare Kopie des Beispiels. Falls Sie nicht gespeicherte Arbeit haben, bearbeiten Sie die
+   Speicherabfrage, bevor Sie fortfahren.
 
-Die Kurzangabe **Beispiel öffnen → SPICE-Tutorial → divider → Zeichnung öffnen**
-bedeutet genau diese Schritte. Ein Name wie **divider**, **rc-ac** oder **logic-counter**
-ist der Name des Beispiels in diesem Browser und keine Datei, die du suchen musst.
+Die kurze Anweisung **Beispiel öffnen → SPICE-Tutorial → divider → Zeichnung öffnen**
+bezeichnet dieselben Schritte. Ein Name wie **divider**, **rc-ac** oder **logic-counter**
+ist der Name des Beispiels in diesem Browser und kein Dateiname, den Sie suchen müssen.
 
-Verwende **Gruppen und Beispiele suchen**, um ein benanntes Beispiel zu finden. Wenn ein Filter
-das Gesuchte ausblendet, lösche die Suche und verwende **Alle Gruppen**, um zur Gruppenliste
-zurückzukehren. **Zeichnung öffnen** wird verfügbar, sobald du ein Beispiel ausgewählt hast.
-Der Eintrag **Hier beginnen — Tutorials verwenden** zeigt außerdem diese Anleitung an und
-öffnet denselben ersten divider-Schaltkreis.
+Verwenden Sie die Schaltfläche „Zurück“, die mit dem Namen der aktuellen Gruppe beschriftet ist, um zu deren
+Zeichnungen zurückzukehren. Wählen Sie **Alle Gruppen** (All groups), um zur Willkommensseite zurückzukehren.
+**Zeichnung öffnen** wird verfügbar, nachdem Sie ein Beispiel ausgewählt haben.
+Der Eintrag **Hier beginnen — Tutorials verwenden** zeigt ebenfalls diese Anleitung an und
+öffnet dieselbe erste Teilerschaltung.
 
-Sieh dir [divider öffnen, ausführen und ändern](/v4/videos/simulation-tutorials/spice/first-run.mp4) an, um eine untertitelte
-Schritt-für-Schritt-Anleitung zu diesen Schritten und deinen ersten beiden Erfassungen zu sehen.
+Sehen Sie sich [Teiler öffnen, ausführen und ändern](/v4/videos/simulation-tutorials/spice/first-run.mp4) an – eine kommentierte
+Videoanleitung zu diesen Schritten und Ihren ersten beiden Erfassungen.
 
 ## Einer Lektion zusammen mit der zugehörigen Schaltung folgen
 {: #follow-a-lesson-alongside-its-circuit}

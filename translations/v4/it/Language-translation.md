@@ -1,10 +1,20 @@
 ---
 layout: default
 ---
+
 # Traduzione della lingua
 {: #language-translation}
 
-È possibile impostare TinyCAD in diverse lingue dell'interfaccia.
+TinyCAD utilizza la prima lingua supportata nelle preferenze di sistema del
+computer desktop o nelle preferenze del browser sul Web. Se nessuna di queste
+lingue è supportata, utilizza l'inglese.
+
+Per cambiare lingua, scegli una lingua dal menu delle bandiere nella pagina di
+benvenuto o nella barra degli strumenti dell'editor. TinyCAD memorizza la tua
+selezione. I collegamenti alla guida nella pagina di benvenuto e **Aiuto →
+Manuale online (Online Manual)** aprono il manuale in quella lingua. Puoi anche
+usare il menu delle lingue sul sito del manuale per leggere un'altra
+traduzione.
 
 ## Lingue disponibili
 {: #available-languages}

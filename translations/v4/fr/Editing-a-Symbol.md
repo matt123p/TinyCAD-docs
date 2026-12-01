@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Modifier un symbole
 {: #editing-a-symbol}
 
@@ -199,15 +200,17 @@ Pour les éléments hétérogènes :
 ## Attributs et propriétés du symbole
 {: #symbol-attributes-and-properties}
 
-Vous pouvez modifier les attributs du symbole dans le panneau **Symbole**, dans le **panneau inférieur**.
+Vous pouvez modifier les attributs du symbole dans le panneau **Symbol** de la zone du **panneau inférieur**.
 
-Outre le graphisme et les broches, définissez soigneusement les attributs du symbole :
+En plus des graphiques et des broches, définissez soigneusement les attributs du symbole :
 
-- Nom principal du symbole (et alias, le cas échéant),
-- Format **Réf** par défaut (par exemple `U?`, `R?`, `C?`),
+- nom principal du symbole (et alias, le cas échéant),
+- format par défaut de **Ref** (par exemple `U?`, `R?`, `C?`),
 - **Nom/Valeur** par défaut,
-- Attributs/paramètres supplémentaires (par exemple, boîtier/empreinte, champs de
-	modèle de simulation ou métadonnées propres au projet).
+- attributs/paramètres supplémentaires (par exemple le boîtier/l’empreinte, les champs du
+	modèle de simulation ou les métadonnées propres au projet).
+
+Pour modifier la police ou la taille des attributs des symboles placés, consultez [Modifier la police et la taille des attributs des symboles](../Symbols/#change-the-font-and-size-of-symbol-attributes).
 
 ## Définir un modèle SPICE
 {: #set-a-spice-model}

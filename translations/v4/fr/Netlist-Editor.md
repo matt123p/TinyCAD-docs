@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Éditeur de netlist
 {: #netlist-editor}
 
@@ -80,12 +81,14 @@ Cliquez sur une ligne.
 
 TinyCAD accède à l'élément correspondant dans la feuille appropriée.
 
-## Attribuer un type à un réseau
+## Comment attribuer un type à un réseau
 {: #how-to-assign-a-type-to-a-net}
 
-Lorsque la vue **Netlist** est ouverte, cliquez sur un fil du schéma pour mettre en évidence la ligne de son réseau. Utilisez la liste **Type** de cette ligne pour choisir un type existant. Pour créer un type avec son propre style de fil, ouvrez **Netlist Types** et définissez d'abord le style.
+Sélectionnez un seul fil sur le schéma. Dans **Wire Properties** (Propriétés du fil), en bas de l’éditeur, utilisez **Netlist type** (Type de netlist) pour choisir un type pour le réseau connecté. Vous pouvez également saisir un nouveau nom et appuyer sur **Enter** pour créer et attribuer un type avec le style par défaut. Choisissez **Netlist Types** (Types de netlist) pour personnaliser ce style.
 
-Un type de réseau est un ensemble réutilisable de styles de dessin. Attribuez le même type à plusieurs réseaux pour leur donner la même apparence. La modification de ce type met à jour tous les réseaux qui l'utilisent. Vous pouvez également définir des couleurs propres aux étiquettes et aux symboles d'alimentation des réseaux de ce type, ou enregistrer des notes sous forme d'attributs. La mise en forme modifie l'apparence du dessin tout en préservant ses connexions électriques.
+Dans la vue **Netlist**, recherchez le réseau par son nom et utilisez la liste **Type** de sa ligne.
+
+Un type de réseau est un ensemble réutilisable de styles de dessin. Attribuez le même type à plusieurs réseaux pour leur donner la même apparence. La modification de ce type met à jour tous les réseaux qui l’utilisent. Vous pouvez également attribuer aux réseaux d’un type leurs propres couleurs d’étiquette et de symbole d’alimentation, ou enregistrer des notes sous forme d’attributs. La mise en forme modifie l’apparence du dessin tout en préservant ses connexions électriques.
 
 ## Exemple – Mettre en vert et épaissir le fil OUT du diviseur
 {: #example--make-the-dividers-out-wire-green-and-thicker}
@@ -109,20 +112,22 @@ Ouvrez le dessin `divider` fourni, depuis **Open Example** → **SPICE tutorial*
 ### Appliquer le style à OUT
 {: #apply-the-style-to-out}
 
-1. Cliquez sur le fil juste au-dessus de **R2** dans le schéma. TinyCAD met en évidence la ligne **OUT** dans le panneau **Netlist**.
-2. Ouvrez la liste **Type** de la ligne mise en évidence et choisissez `control`.
-3. Cliquez sur une zone vide du schéma pour effacer la sélection. Le fil entre **R1.2** et **R2.1** est maintenant vert et plus épais. Choisissez `default` dans la liste **Type** pour rétablir le style de fil normal.
+1. Cliquez sur le fil juste au-dessus de **R2** dans le schéma pour ouvrir **Wire Properties**.
+2. Dans **Netlist type**, choisissez `control`. Le fil entre **R1.2** et **R2.1** est maintenant vert et plus épais.
+3. Pour rétablir le style de fil normal, choisissez `default` dans **Netlist type**.
 
-![Fil OUT sélectionné dans le schéma et sa ligne Netlist mise en évidence, avec control sélectionné](../Images/netlist-editor/netlist-wire-assignment.png)
+Vous pouvez également effacer la sélection et rechercher **OUT** dans la vue **Netlist**, puis choisir `control` dans la colonne **Type** correspondante.
 
-![Diviseur après la mise en forme, montrant le fil OUT épaissi et vert entre R1 et R2](../Images/netlist-editor/netlist-wire-after.png)
+![Ligne Netlist indiquant que le type OUT est défini sur control dans une version précédente](../Images/netlist-editor/netlist-wire-assignment.png)
 
-Utilisez **Save As** pour conserver votre copie modifiée de l'exemple.
+![Diviseur après la mise en forme, montrant le fil OUT vert et plus épais entre R1 et R2](../Images/netlist-editor/netlist-wire-after.png)
 
-### Suivre la démonstration
+Utilisez **Save As** (Enregistrer sous) pour conserver votre copie modifiée de l’exemple.
+
+### Regarder la présentation
 {: #watch-the-walkthrough}
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Passez à Netlist, créez un style de fil vert, puis cliquez sur le fil OUT pour trouver sa ligne et lui appliquer le style." %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Créez un style de fil vert dans Netlist Types. Dans la version 4.1.3, sélectionnez le fil OUT et utilisez Wire Properties pour appliquer le style." %}
 
 ## Fonctions disponibles dans Netlist Types
 {: #what-you-can-do-in-netlist-types}
@@ -155,10 +160,12 @@ Cette fonction est utile lorsque vous souhaitez créer un type similaire à un t
 3. Renommez la copie et modifiez ses couleurs ou son épaisseur.
 4. Cliquez sur `OK`.
 
-## Couleurs des étiquettes et des symboles d'alimentation
+## Couleurs des étiquettes et des symboles d’alimentation
 {: #label-and-power-symbol-colours}
 
-Utilisez les onglets **Wire**, **Label** et **Power** du sélecteur de couleurs pour modifier chaque couleur séparément. Pour un type personnalisé, activez **Override colour** dans chaque onglet à personnaliser. Un onglet où cette option est désactivée utilise la couleur par défaut du dessin pour l'élément concerné.
+Utilisez les onglets **Wire**, **Label** et **Power** du sélecteur de couleurs pour modifier chaque couleur indépendamment. Choisissez un échantillon prédéfini, saisissez une valeur **Hex** ou **RGB**, ou ajustez la teinte, la saturation et la luminosité. Pour un type personnalisé, activez **Override colour** dans chaque onglet à personnaliser. Un onglet pour lequel cette option est désactivée utilise la couleur par défaut du dessin pour l’élément concerné.
+
+Pour définir les couleurs standard du dessin, choisissez **Settings → Colours** (Paramètres → Couleurs). Sélectionnez un élément, par exemple l’arrière-plan, un fil ou une étiquette, puis utilisez le même sélecteur de couleurs.
 
 ## Ajouter des attributs
 {: #how-to-add-attributes}

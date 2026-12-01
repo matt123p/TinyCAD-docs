@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Text
 {: #text}
 
@@ -61,15 +62,16 @@ Markdown-Textfelder sind ab [TinyCAD v4.0.11](../Changelog/#v4011) verfügbar.
 {: #editable-markdown-source}
 
 Überschriften, Fettdruck, Kursivschrift und Durchstreichungen werden formatiert angezeigt, während ihre
-Zeichen sichtbar und bearbeitbar bleiben. Cursor, Auswahl und Zeilenumbruch
-folgen dem formatierten Text. Eingezäunte und eingerückte Codeblöcke bleiben wörtlich erhalten; eine Syntaxfärbung
-wird nicht angewendet.
+Marker sichtbar und bearbeitbar bleiben. Cursor, Auswahl und Zeilenumbruch
+richten sich nach dem formatierten Text. In v4.1.3 wird fetter und kursiver Text innerhalb des Felds umgebrochen,
+sowohl während der Bearbeitung als auch beim Anzeigen der fertigen Notiz. Eingezäunter und eingerückter
+Code wird wörtlich angezeigt, ohne Syntaxhervorhebung.
 
-Die ausgewählte Schriftfamilie, Schriftgröße sowie die Einstellungen für Fett- und Kursivschrift bilden den Grundstil.
-Überschriften werden relativ zu dieser Größe skaliert; für Code wird ebenfalls die ausgewählte Schriftfamilie verwendet. Rückgängigmachen,
+Die gewählte Schriftfamilie, Schriftgröße sowie die Einstellungen für Fettdruck und Kursivschrift bilden den Grundstil.
+Überschriften werden relativ zu dieser Größe skaliert; auch für Code wird die gewählte Schriftfamilie verwendet. Rückgängigmachen,
 Kopieren/Einfügen und Speichern erhalten die Markdown-Quelle.
 
-![Bearbeitung derselben Notiz mit sichtbaren Markierungen für Überschrift, Fettdruck, Liste, Aufgabenliste und Codeblock.](../Images/markdown-source-editor.png)
+![Bearbeitung derselben Notiz mit sichtbaren Markern für Überschrift, Fettdruck, Liste, Aufgabenliste und Codeblock.](../Images/markdown-source-editor.png)
 
 ### Unterstützte Formatierungen
 {: #supported-formatting}

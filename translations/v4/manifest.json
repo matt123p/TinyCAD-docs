@@ -26,8 +26,8 @@
       "promptVersion": 1
     },
     "nl/Changelog.md": {
-      "fingerprint": "9b98b9bd82599392be4fc9b60eda7a8447134ab9ea048180c1d995e78efd7e1f",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "530be1747cfb614e1e390885d7ec60bafca6bc5b50cd9abeeab7f1748d04ecc6",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -56,14 +56,14 @@
       "promptVersion": 1
     },
     "nl/Editing-a-Symbol.md": {
-      "fingerprint": "bd3582acbcf342979dc3c45d383b46a04514005c9c6cd7753eab24fb986b9340",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "713a830eabc7b4623b8f2e80d65bb8969b0ca25f250b13e768e1a31c050fc66e",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Feature-Differences.md": {
-      "fingerprint": "0a3c57805a3a0fe4bbbaf75128c09bbb97d02e53e1acbfb2fa2b3ceaaabd2c26",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "d947e34813cef7829ad12af4f88ffed02954fb0b1e7bdf710999ad3ef155094b",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -74,8 +74,8 @@
       "promptVersion": 1
     },
     "nl/Getting-started.md": {
-      "fingerprint": "7c18bb7d61459ed5bcebd914b347088f920547390536b1a2015af18ad0e9ac2e",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "d8665a2d74527e1d3f8c05bb27d6fa77e0c288fa7e27e0c14b840459579f5ef9",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -92,8 +92,8 @@
       "promptVersion": 1
     },
     "nl/Language-translation.md": {
-      "fingerprint": "7ea65d6c574f374b7e54b6018edfab544a1bc7a51917686a4b08530f0057498f",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "9986cb985d61251e2d145f5a9750052e96da392e85461267a892b50daeecb8ec",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -116,8 +116,8 @@
       "promptVersion": 1
     },
     "nl/Netlist-Editor.md": {
-      "fingerprint": "c14c2f99294622a4e22458668a0f6a36dc50e55ae6e7501a68dac899863b218d",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "31ad48e00e2dd3ffbbaa9727bd471b7cb80565cac70e571396b69d180cd212fc",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -188,8 +188,8 @@
       "promptVersion": 1
     },
     "nl/Symbols.md": {
-      "fingerprint": "13df602a15db2b6b71f0da2792f0dc6428661d640fc96897a9ec4657a19a94df",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "20b418b6c4943732be6db6b2b21116d825acd54ea395a23fbf2b224714d7a716",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -236,8 +236,8 @@
       "promptVersion": 1
     },
     "nl/Wires.md": {
-      "fingerprint": "fa876c1a4fccbf34394702849487b711eca35e096264aec5ca851e8982e4adab",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "28a7bac8b5d94326dfd87be9545ad618d66d30ef3465547e3d611035c9ba9f50",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -278,8 +278,8 @@
       "promptVersion": 1
     },
     "fr/Changelog.md": {
-      "fingerprint": "8ff57dea52c5f2ea8d01902132828f6e16b9a699756874a277afb04d8b3f57bc",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "1ad6c121d46ead9d5a63dffa1c2944f42d329676c7c5fd336d76d3e320ad0284",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -308,14 +308,14 @@
       "promptVersion": 1
     },
     "fr/Editing-a-Symbol.md": {
-      "fingerprint": "6d1b23af3993c544ef2c3d6c6b1ed7454c7431d58bcd4455f87d1a716192b57d",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "6ca658cfb1d4075fa617b4b90e60dc86478554ab9f7c0855f367420510096eaf",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/Feature-Differences.md": {
-      "fingerprint": "11ff0ce7a8c6f075834bc8d2919bbea89e243b74490c52ffe25d830be63d1762",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "95dde3509c7940781fb76c58ce4869ebd6c7c182a26d3efa0e85c64051c496c8",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -326,8 +326,8 @@
       "promptVersion": 1
     },
     "fr/Getting-started.md": {
-      "fingerprint": "59aec8782f7f7366758c8297dc4d8e750d0ace1708d3352e8c333854fa3d2fcf",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "eb58e3852bf56cc1d6a661bfc3cf41a3d7db19ea43939a23dcfc9d99799fd75e",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -344,8 +344,8 @@
       "promptVersion": 1
     },
     "fr/Language-translation.md": {
-      "fingerprint": "f6e74599397fbd7f645758727d6b7972d441cbfd5eb4917a8ded9ee205278c9f",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "3e9acf1044cc0f882a4af5f727e4fb494a26825f6c6679096de45f97cbbac73d",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -368,8 +368,8 @@
       "promptVersion": 1
     },
     "fr/Netlist-Editor.md": {
-      "fingerprint": "1325343b1713f9cdd8b73b0a1de3ae2fc8498522a0836fe088c054dd29cc80be",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "f5a14ed344ef571013299be8f6d50b0ed6dcafaaefe2ef914e8f669d674fc28d",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -440,8 +440,8 @@
       "promptVersion": 1
     },
     "fr/Symbols.md": {
-      "fingerprint": "c29fafd2a7223f0146788b50cee3fd69adda05209de2460de41fc55e8cb32851",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "87c6b751abda69da2aafeed478da925eccafba775dad4d09d7cc2234d5feafe5",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -488,8 +488,8 @@
       "promptVersion": 1
     },
     "fr/Wires.md": {
-      "fingerprint": "8238dbd48d223487764de83b84a49007dfe2f6426d7ca0fffa55e38e37a4d730",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "3495326722ba21303895fc0ea104ab29493880fc7236c900a98d5a0f30c28533",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -530,8 +530,8 @@
       "promptVersion": 1
     },
     "es/Changelog.md": {
-      "fingerprint": "5cac300ea724f176d88115741330dd42903133f80160ced6c67cec872002920e",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "d9bc8939edb552f7b9fff2e0295ae70339a52ec92917a1a51c05fec52c337bd4",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -560,8 +560,8 @@
       "promptVersion": 1
     },
     "es/Editing-a-Symbol.md": {
-      "fingerprint": "019ffdb07ad61bc7323fd7b9446806ba79f8c193861781eb7be18d1862549e19",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "0a63e821e5e2023de8b79ac4510af7ff133407aab9578907891b3b518c4f9204",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -572,8 +572,8 @@
       "promptVersion": 1
     },
     "es/Getting-started.md": {
-      "fingerprint": "450b3ec0f200696d04d92b1e6fbd2255269f7f059272b28b03315a558779d58d",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "e81b6170a210e9ab57534288df440f3ff130d231fcbc7807f13818af8c522ab3",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -590,8 +590,8 @@
       "promptVersion": 1
     },
     "es/Language-translation.md": {
-      "fingerprint": "bf10ff69ef543dc8d17becae7520c11a2ab5669a84f46e0a9d2080c749eda2a9",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "ecd43e6cdd1fba585a08e7d5e0acf3a3eb08c0c7e1e8d2eb0ab91c7c06eb2a7c",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -614,8 +614,8 @@
       "promptVersion": 1
     },
     "es/Netlist-Editor.md": {
-      "fingerprint": "7d67892ff3715b8dcbd28604277e5e3c18b273bccad9e5903febce52cf04a4c0",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "6b8521c4bbc50f7bd2892f1dbd35c862a0c7bd1cb9bab123d77a6a6dd0d9278a",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -686,8 +686,8 @@
       "promptVersion": 1
     },
     "es/Symbols.md": {
-      "fingerprint": "df5eb049b5ff4344619dadc80ef20adbe662a9fd0257bb9544354f8f5ed8054d",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "a4923ad3511c41300a780512463137a1857105aea879dacce8f3af289fe61d6d",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -734,8 +734,8 @@
       "promptVersion": 1
     },
     "es/Wires.md": {
-      "fingerprint": "a2a858c10dbbde3da1e0e2d600f736c3e4560f59be99365f8eb8027b9c84e02e",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "df9025a1b5797260c6b143294428f2ad4942612c32fd211a2ab6b67d39cfe535",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -776,8 +776,8 @@
       "promptVersion": 1
     },
     "de/Changelog.md": {
-      "fingerprint": "4398d098affc83a1a55837f6998b8bac3ec544d3dda6fddcfa483df391cd0599",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "5761e0118d5bfbead408f9e1c2b0c5f35d928a451fb52d0e5c57dfa29a14e831",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -806,14 +806,14 @@
       "promptVersion": 1
     },
     "de/Editing-a-Symbol.md": {
-      "fingerprint": "2c131c423ab42e234badaf245b6d3ff0dbae5ebf8a251471d1b2a576c807ff11",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "199ad23c0d85e69815d8f51bd49bab5488c3d51315f6a67fed4ad1174bb8a1d6",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Feature-Differences.md": {
-      "fingerprint": "12a32ce80e67d5539a891969e83738871ed17479ea4d3f11028874b9b17d3271",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "82974d5419d9efe6e1a4f317bf4d4a1afb5d99d68c7ea083953754b514634a9f",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -824,8 +824,8 @@
       "promptVersion": 1
     },
     "de/Getting-started.md": {
-      "fingerprint": "1e5e2f139d0cde78a69ba809f7261a60330cfc07686d2cfc7e33bd9cfdc2d205",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "360b5168d04a99cb89a5f76991dc9f51c7bd4cea57bc6b0216b50a8c298ad12a",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -842,8 +842,8 @@
       "promptVersion": 1
     },
     "de/Language-translation.md": {
-      "fingerprint": "40a30ebcd80dbdd216b54bfb162fab3d64dec6c88f63e78c0a9d34522fe1089f",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "2f621e9289c203e8072c1d87906c59e2ae45c9edf3f0a783984366621210e8c4",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -932,8 +932,8 @@
       "promptVersion": 1
     },
     "de/Symbols.md": {
-      "fingerprint": "d1da474a82e074d9bea59bce27c8649bcc571a728c157d29c1314e982e88c8ae",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "72bc4d5a2930396cb21855fe1e9c7c6e0bb0b3868c14ac9ee5f7ea2b3afbc91e",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -980,8 +980,8 @@
       "promptVersion": 1
     },
     "de/Wires.md": {
-      "fingerprint": "124ddd64d946f1dfb08578710815ade0796c91d435d9779fa8868976926d6c05",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "d2521ae63c1cdec13c0bb6f8a17cb7ad19cd53d220355d6dd6cc8f36955d043c",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1022,8 +1022,8 @@
       "promptVersion": 1
     },
     "it/Changelog.md": {
-      "fingerprint": "27020d680b07ad8f0fc9579ae5fe2ecf71be219370510376d9958d43f3620a0b",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "99582731f2144869833b115d3f6d5e0e586325cbbba4eae03060ba170cc067cb",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1052,8 +1052,8 @@
       "promptVersion": 1
     },
     "it/Editing-a-Symbol.md": {
-      "fingerprint": "aca0130f4b0dd03bdc7ae51bbbd8dffe32735b295a5489f2f7596e6d3613d6f9",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "f526a270791a8c68364e4eac0e2d1e577236d79b908207712302c603dff54feb",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1064,8 +1064,8 @@
       "promptVersion": 1
     },
     "it/Getting-started.md": {
-      "fingerprint": "eb1ae127fcfc2d2ad7b7348692d58d43576b1dcf7b88cadc236919c466b45651",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "ecc99cfaacb6ca9057bcf7ec2e23c8a43ff9ff83aa1624cae59eec277f0865c5",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1082,8 +1082,8 @@
       "promptVersion": 1
     },
     "it/Language-translation.md": {
-      "fingerprint": "e5bc5616e818ccd9a6f24ab3d9dfc184dc76e7f6c66685d126c2397c7fc91b35",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "87186c30285b508a6d66d5b7b21626f85d4f166e4e8b8393a00526064ee709f0",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1106,8 +1106,8 @@
       "promptVersion": 1
     },
     "it/Netlist-Editor.md": {
-      "fingerprint": "4737ed1063efbb191fc7ddf48909189e9286e5a173e5956abde5018d45cdd5e6",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "87fd20fcea84d9d142d6f25b98ba3cac3e535d44f346c89ea1896caf615e8541",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1178,8 +1178,8 @@
       "promptVersion": 1
     },
     "it/Symbols.md": {
-      "fingerprint": "7dee9ac01e62ad717dcfae74090c4c28ff104c3b276fc13d7b505845eaeb74f3",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "293d2232ba49e7d1d71f4208b8a45c30bc8f4a13d95d13ff1baa064c49bf087f",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1226,8 +1226,8 @@
       "promptVersion": 1
     },
     "it/Wires.md": {
-      "fingerprint": "b3ca356545a7b88cf45c807ebe0c3d4b6bc7334d528815dad2bea1fd811fb673",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "1a3e11dc460b0d5684ab4a55c2cc0a146db93e10554c0f4c691a3b4014ae8677",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1268,8 +1268,8 @@
       "promptVersion": 1
     },
     "ja/Changelog.md": {
-      "fingerprint": "3ed3c4001a92e430b8f7e00ac32084e71c8cda0a2bf6e622d178cb1b89738840",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "928102d4ad5f49236ecb4a8c84718fcb46c7faa73b99cb43499ac071e5b31874",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1286,14 +1286,14 @@
       "promptVersion": 1
     },
     "ja/Editing-a-Symbol.md": {
-      "fingerprint": "658f20031bd833e784f7f65eb71db7cfbfca8d91943abc676f55cf08530ce946",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "cb307ec7fa81412ca01ac827a4d001c2b61950290536370a80618e380c683462",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Feature-Differences.md": {
-      "fingerprint": "9e256211c21cab74b0622fce1e235e37152540c048c37b3c3fdd34a4e75192f9",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "d420c713e345075d214dfadc5e9b9658d733611d0d3b946775873f9a37d51188",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1304,8 +1304,8 @@
       "promptVersion": 1
     },
     "ja/Getting-started.md": {
-      "fingerprint": "08498c8e170d70f6bdbf1010492469034f94e49e4c8af411422bc111c67562c0",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "05843d67009325e13e89bfefaf831d8513e1568bf5a29052c1ee1d74743f433e",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1316,8 +1316,8 @@
       "promptVersion": 1
     },
     "ja/Language-translation.md": {
-      "fingerprint": "6690c1f49be1153c410c8d46a424d424c1fa72c7fad23fb5c54e06691910d8fe",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "873f69df602b578c1f81b7049484c8dd98e7acf32eb48c0a02f09b9aa8eca0cd",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1406,8 +1406,8 @@
       "promptVersion": 1
     },
     "ja/Symbols.md": {
-      "fingerprint": "cf24f53226d7579d6963d61297de1b660636c6d79db0c3edb9f6574cc6f96da9",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "aad7c2c5d8fb7f68635d1eb17512c998df0412317c8f85d9dd9f70af324eebfc",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1448,8 +1448,8 @@
       "promptVersion": 1
     },
     "ja/Wires.md": {
-      "fingerprint": "113c00da27f45c98b2f4af9596de818a0c57663226cae4708ad554b6738ec910",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "58d00e1875330fbbf6933ff6f2377a6a7cf0fcb7ffbd6fa369a466091ae8f017",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1490,8 +1490,8 @@
       "promptVersion": 1
     },
     "pl/Changelog.md": {
-      "fingerprint": "973c238e39aa28a2e616935c2f307e45e64535e6ef2c3688f8fe20477c17396d",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "0dd79ff7bee602356004aec92758de9b7b49a67b7ceb10130736ed657dcc7108",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1520,8 +1520,8 @@
       "promptVersion": 1
     },
     "pl/Editing-a-Symbol.md": {
-      "fingerprint": "5610edd16d66f9c7915c3a84e87f098bdd5abcd982712b4ec0069bacea15a855",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "9438be4e3c69f55afc9887027c121fefa8b45b42efef55773db35a92f40936a2",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1532,8 +1532,8 @@
       "promptVersion": 1
     },
     "pl/Getting-started.md": {
-      "fingerprint": "07caf969d7f8ad671caafc527e8e48dd2de61119138042ba3ab50ccad9a786ab",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "f2f2a2dab2c98cc7e024789a303b37a4af8d9232bb49e7f5959c7b56cce2d5ad",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1550,8 +1550,8 @@
       "promptVersion": 1
     },
     "pl/Language-translation.md": {
-      "fingerprint": "39dc682439c68be8f6e128faa91897d80095302af960576c518adf3aff3ccc18",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "1a2baae9f9d1d883aaee94f8f6a64945762f108c17c4f4541af332aa0b81ca9b",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1574,8 +1574,8 @@
       "promptVersion": 1
     },
     "pl/Netlist-Editor.md": {
-      "fingerprint": "af04c09f0fc29a86533484b32b69fc6df93b38c18af239b815ef0d4532a4bad1",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "a3a13f011f9eb87fc08f207d9c8632ecd78d49b82ba339c8253af5d627f29842",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1646,8 +1646,8 @@
       "promptVersion": 1
     },
     "pl/Symbols.md": {
-      "fingerprint": "151d6678741c048a644e5cf1314e57db3db612f8b5cb84048299b7dac3732157",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "16143bdc61f94d7ae9f90671d81a02db5cf6378e67d0ceb3c6435bc310280d7f",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1694,8 +1694,8 @@
       "promptVersion": 1
     },
     "pl/Wires.md": {
-      "fingerprint": "9bc26e2cd5e5713ba9cc2c1112d2a9469a27bdf7a744a938b2c837dc56c3b64d",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "2b63ed6041cb575e8be74cee0cf0a3a02e6c002b790f3688463ceca3727e6584",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1736,8 +1736,8 @@
       "promptVersion": 1
     },
     "zh-CN/Changelog.md": {
-      "fingerprint": "7b68479c309fcb88fa59b29e9c54e50cf805724a9d6d2347b9a02a209afd20e3",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "9f5541f6a94262dce72cad6207f33841bd98ab75ab36cf02303df52bc7204be7",
+      "sourceHash": "1899dcc3778fac3c396e6f04660018396029d541c8445c1083becf613f56f59e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1760,8 +1760,8 @@
       "promptVersion": 1
     },
     "zh-CN/Feature-Differences.md": {
-      "fingerprint": "b9e6606fb84e7a2c20e69e3c35509b513696cba7c3499c4902cd3c4e54c21f36",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "ddd4ba17dbd5bb350aa89ea43c553e5ca1bab802b3892cc2b27655f3fbe94281",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1772,8 +1772,8 @@
       "promptVersion": 1
     },
     "zh-CN/Getting-started.md": {
-      "fingerprint": "3ca003f7cb4f7a22a3921b3980c263d055143ce0be6c7092effc8c98e07af0ae",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "ac60a5abf76cdd72dc64f4babcd383c90067ab4f88f16420d522fed832d7eb43",
+      "sourceHash": "b8f02a6750e782098396bc8fdb49fd9dd46b7bc13c8b05d87dc24ff66b76155f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1790,8 +1790,8 @@
       "promptVersion": 1
     },
     "zh-CN/Language-translation.md": {
-      "fingerprint": "5c397d80c0c7d14f129a87bed7ebc656c3d7a1a00ac9f7bbe7c1821193261cc2",
-      "sourceHash": "5a8c3d20da1dfe4d59fbd50719912222206ba58539d2fc2b4306de7ef6c5be97",
+      "fingerprint": "4a26273c2eb24d17351fdcbcb24cbd9d3f380974ed9a4e9b35884d697f6f7f9b",
+      "sourceHash": "532daf3ee32fc28975a486247d80c2c64f3418a12e32161012c69e06d47fc344",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1874,8 +1874,8 @@
       "promptVersion": 1
     },
     "zh-CN/Symbols.md": {
-      "fingerprint": "047e9f7e820f8a7d57aa625f5d29fd77f7d4840f1e63dee06c8b1cf72befb6f4",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "5c827c54add0adb2eb2a4531f7d7b4d84f137b0712ef1e01df9dff393deb257a",
+      "sourceHash": "1c49ac0aa7a2fee4e1b54885fe5ff5fe6511cf2ebd80a2d5e6543ab4ab5ef190",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1922,8 +1922,8 @@
       "promptVersion": 1
     },
     "zh-CN/Wires.md": {
-      "fingerprint": "82e8ad6a8e06c84c3695fada630e1361c26395ed6d6f8e419f7a1136a32cbc71",
-      "sourceHash": "c613aa06c4788bf51ae37115e4c1018f2ffae7d07c858662fdb6ae4736269bea",
+      "fingerprint": "d2550abc1010060b9c05809d320a465d18f873fd5a459dc2d11261364a97796c",
+      "sourceHash": "a0eb05de6636123bfc16ea06a151173515907001c090551d66676329e8af6dff",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1952,8 +1952,8 @@
       "promptVersion": 1
     },
     "nl/Text.md": {
-      "fingerprint": "4e767744b09c458a4ea27e418a78317119c89c42793f70d0584fa58cf98a2e0c",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "b076572004c2b0e17a2f34907b2ad96f1a3a9c36fa9c373a9aa0488d79a3553c",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1970,8 +1970,8 @@
       "promptVersion": 1
     },
     "fr/Text.md": {
-      "fingerprint": "3918e57559b6057a168d7ca97a9c6153d8d13ceb07576332ce6461d9b49e1493",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "b006081576c3da0b2e4171199d40ea3b684dbb74b1eab1bca67d8b877c6d5a94",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1988,8 +1988,8 @@
       "promptVersion": 1
     },
     "es/Text.md": {
-      "fingerprint": "e65a1c950f2b86d6f74bf0158bd8f5d9f0daedffe18abd0e0c2bde4b3e519785",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "af849c8b767005335267f16c5ad8eab16536242021a1685fab6b9deb8fb37c19",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2006,8 +2006,8 @@
       "promptVersion": 1
     },
     "de/Text.md": {
-      "fingerprint": "1f21c25405f8794d6232ff4ccc61453308ecd84224073faedf3e19f385dfa280",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "06d1235e95bf5d228a0cdea82621ff1907679e6d161c4806552580386b226c80",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2024,8 +2024,8 @@
       "promptVersion": 1
     },
     "it/Text.md": {
-      "fingerprint": "04a1e759239e5e529733cdcef72edfcb2ef007d78989e72e9c8f681119065983",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "b9bf56f02799ad63a0a4ccff83f37142cd57a62c98f7c2a926503d697ed86a04",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2048,8 +2048,8 @@
       "promptVersion": 1
     },
     "ja/Text.md": {
-      "fingerprint": "7091cc39ab4998ca981650e36c7e3715aa3714354e3d0d723b71736c2d689a13",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "1b0cc247e94457ee5c511a38cdb0a5faa295493e7066723e89574efa7ae42e13",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2066,8 +2066,8 @@
       "promptVersion": 1
     },
     "pl/Text.md": {
-      "fingerprint": "1192a94fcac604876417d44f1a0b64f63126ab5e45f3d8fd1a103132faf54b34",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "c4830244f141fc03de4e6806b8040bee658ff7820d35677e870f2e2d4477baed",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2084,26 +2084,26 @@
       "promptVersion": 1
     },
     "zh-CN/Text.md": {
-      "fingerprint": "b2511adf0af9c9229885924eecf354f4937719fc45ef54ef3c81c3716c85e144",
-      "sourceHash": "e662e479824e942ab75ac0be082c6fe7163a222691430290b3ed6fd2ace143c3",
+      "fingerprint": "2c18eb9c5796a0a938fc589e5e2df4f5d2935d91d80a38753440816321c3ec4f",
+      "sourceHash": "f3febf34cc715b91ab889cd34003766d51ca9ea08cce452953eff63335d2ec8f",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/Feature-Differences.md": {
-      "fingerprint": "89df55c9ff68b43f0485b890541a3a9843a928e879471a413322f565575381c6",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "78b354bdeafa81da30408ab8c8f4eed548d11b531e5273f305bf07083f154d65",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Netlist-Editor.md": {
-      "fingerprint": "85a8ebd5222891393996a5deda7190d744e62d301e0b73919feb21ebd0e83331",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "2478e965a8aaa72c0c3fe83fb0dcef7e868a93b9a18f06c6f749cbe22d076ac4",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Feature-Differences.md": {
-      "fingerprint": "fe9ebfe97c7b4b8650eee98b33d7a3d8d1cf98fc5b00ec633902fde24be9708e",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "98bc928fe4cfbd56ae5cf0096d00abafae14bf360948493c6e2a60319a38f82a",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2120,8 +2120,8 @@
       "promptVersion": 1
     },
     "pl/Feature-Differences.md": {
-      "fingerprint": "0c576bb593d29b4efb6df7a4979a56f767956d29a99374a3c3cdb78b0bd93b87",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "f9f650bfbc9e2f70aebda6203647b2e489f3011751dd351d9b7bf11e4a5bc67e",
+      "sourceHash": "644b021cd0952c5998bd077511a5b072132eef0ab9cd1a503300c68dfd5f28fa",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2132,8 +2132,8 @@
       "promptVersion": 1
     },
     "ja/Netlist-Editor.md": {
-      "fingerprint": "64f29bddd35f52ed9e2be7dba17505ffcd754cc4f59cae9406b6f7ae689ae029",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "7ebb9b1ef78543d5a0823ebd95afd57f5fbb52dc6a5acaf18f187ee990cafe69",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2144,14 +2144,14 @@
       "promptVersion": 1
     },
     "zh-CN/Editing-a-Symbol.md": {
-      "fingerprint": "3cfa413d286c109d655403b5996aaf82aa8010fe4f4d6860c40045f123202539",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "efb837a9fcd9e2e9e8eeddb115560a87fbd1a3e6a74ed0e4f566d625cccb1adf",
+      "sourceHash": "41f443b5eaea9ddd736891c8205443e6dd2980ec2a01f1f400244b3d8e7668ae",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Netlist-Editor.md": {
-      "fingerprint": "93b0d10c3023fd4c0b5dc479079b6f161f210892b19d4b83a6fa81b0f7c7c91c",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "3cf26df4dc142845f607b78e76f2dc4c6d584bef0ad1ebbc499374c6266123ac",
+      "sourceHash": "f53d1e065a61850b29040b1cf437529899cbaaa31a3dcc69663e14ba63c97310",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2162,38 +2162,38 @@
       "promptVersion": 1
     },
     "es/Bundled-Examples.md": {
-      "fingerprint": "ebda5818d880dd9ab9747294233b9a98b727f3c079b1853aa19c043cc37f8538",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "b881b58b5a4b1f8a5cf3018804724b037e52590d79dde16713fd3807123f8db2",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Bundled-Examples.md": {
-      "fingerprint": "f20514bd9c6e619edd6cae5161182708d6651e9c290c08e5b96226d321521f91",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "fb902bcbf94e7a699a0a257adb01e430b411e50fc50445a9df91c3fa7cf65bba",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Bundled-Examples.md": {
-      "fingerprint": "f5370c03e0914eaf3c42ff55f6f636fbc7a0365d4a58d0ba43bb3c4360dffbfc",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "908624beb1ccdff179a092c0c41b94c7dde42b4983c909fd49f66f788a1a5dc1",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Bundled-Examples.md": {
-      "fingerprint": "c2e6b62e7dd285c34c50a3a8155e5de2104b30a2847b4247fb7a29c088ae9c92",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "f351a7c54ae4f60eed6757664a352d9d9fdd937ef69fb1700205ab0b555b08c6",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Bundled-Examples.md": {
-      "fingerprint": "401dbb03efc4ede302b0240b1b1bfb54e1fbb366914ad0c86495abce1f286713",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "4f57e35d65926a66af5a2f29afa0ee999f965ee31370c64d0b0444b245582299",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Bundled-Examples.md": {
-      "fingerprint": "1c50e977dbe83a5f5c12150ed5aa92d0d1d3821c844a19a71984b1506961379d",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "b4364b77b30209c4c768934f93c2f05b3321eafc9f513dd4fd79fd2a52895d30",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2204,8 +2204,8 @@
       "promptVersion": 1
     },
     "fr/Bundled-Examples.md": {
-      "fingerprint": "bf57be090b29936b3ca59c652029260d2bf2bcdaf9207ac78990b4debb5b51f2",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "8b9250d5423e245de82fe0d87cf7f489be7ea0df478adab5e820594f744bd024",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2240,8 +2240,8 @@
       "promptVersion": 1
     },
     "pl/Bundled-Examples.md": {
-      "fingerprint": "79502052d978d51fd0d6cdd32950fb76262f03cdbbd5692312ba5086c9f05d6a",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "b9c0669b190f3fe22805b8f3a8891f4abf71999cc254d7d34df14b44f0a9e827",
+      "sourceHash": "3ef592a57c8e42236d40d057d48713a69808f9da960b5723d96111238e0af4ed",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2870,8 +2870,8 @@
       "promptVersion": 1
     },
     "nl/Tutorial-Start-Here.md": {
-      "fingerprint": "2d02b7d80b95da2c5954915ef19632460d3fbfcd3a60a98d1dd05c37b6b0e547",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "a48fdcdf3c7acfb219f3c72a84293add5f69538a6b53b27e8fcf0fc556e5b387",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3092,8 +3092,8 @@
       "promptVersion": 1
     },
     "es/Tutorial-Start-Here.md": {
-      "fingerprint": "b869ec3f5a8c20c4a178e3decb6c19636c22a2c7feae08fe361f8323b7e1e5ea",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "3aae83e50cc8587f4a12a98c17f3570c5e9e3b5dc3ba90617d824ae7b9825924",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3134,20 +3134,20 @@
       "promptVersion": 1
     },
     "fr/Tutorial-Start-Here.md": {
-      "fingerprint": "a57f8fa0f8cd972cbc684d58508939dbc1d32358625e34ae74bf8d880944cc76",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "fa407edc1d1ea8f7f2453feedde8d6ec889a49f647d0254a4f0f4e67665c3344",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Tutorial-Start-Here.md": {
-      "fingerprint": "50f371fd18c28a5755d4fbada52f5cb83b66d95de66c6684f01a4de71e398259",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "9579bce9880823a0ef58f42b45297c30f381c67086a82fd21c1240a6d6952f81",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/Tutorial-Start-Here.md": {
-      "fingerprint": "b8e91a2b9a2d3f31a0bcaa5fe0b765c960f5353c3e4c9e6a900f94a2025f7e62",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "6a773ff0bfa7193b702b0d94e37745c70e4a8994658347b2d03cd9d3b18c41c5",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3212,8 +3212,8 @@
       "promptVersion": 1
     },
     "de/Tutorial-Start-Here.md": {
-      "fingerprint": "42de5137249c642a15eb2410f465cd3d3f9565ed4d4d61f02805627641fa9610",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "4a1b63e425269e96a2df57926bb47ced3ba8f4aacb6de504dab5b235d2c87cbb",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3554,8 +3554,8 @@
       "promptVersion": 1
     },
     "ja/Tutorial-Start-Here.md": {
-      "fingerprint": "0705519155d9e414fe74fbdc15892f74cfce43fac53ee1187af553acb03c0ede",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "baf40f8aaa523dbcbcb5a651b0e4f7c0ea8d8004044995ebbbe5c26cfa7ddbab",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3584,8 +3584,8 @@
       "promptVersion": 1
     },
     "zh-CN/Tutorial-Start-Here.md": {
-      "fingerprint": "4148ef20b06abfdc110b6c2d317375c1e68006731affc7806734a79bf0642606",
-      "sourceHash": "9c069a14db0de24d82ad1831354fb13c05416f63664a6a70f4b1633f86c14ad3",
+      "fingerprint": "3d53cb62655d58a748bcc76d11bd216c7128530b3c97f7b33dea58c7c907e22d",
+      "sourceHash": "cdf634c5b2e01c021b75f69404beaefef0d52c6d42aeffbb156515c37bd98ace",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },

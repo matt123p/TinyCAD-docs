@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Cables
 {: #wires}
 
@@ -113,7 +114,13 @@ Use [Ordenar diseño (Auto-layout)](../Layout-Tidy-Up/) para reorganizar los com
 ## Edición de cables
 {: #editing-wires}
 
-Para editar un cable, simplemente haga clic en él. Ahora puede arrastrar el segmento de cable completo arrastrándolo directamente, o mover sus extremos arrastrando los cuadros de movimiento.
+Para editar un cable, simplemente haga clic en él. Ahora puede arrastrar el segmento de cable completo arrastrando el propio cable, o mover sus extremos arrastrando los cuadros de movimiento.
+
+### Cambiar el tipo de lista de conexiones de un cable
+{: #change-a-wires-netlist-type}
+{: #wire-netlist-type}
+
+Seleccione un solo cable y utilice **Tipo de lista de conexiones** en **Propiedades del cable**, en la parte inferior del editor. El tipo se aplica a la red conectada. Elija **Tipos de lista de conexiones** para editar los colores compartidos de los cables, los grosores de línea y otros ajustes de tipo. Consulte el [Editor de listas de conexiones](../Netlist-Editor/) para ver un ejemplo.
 
 - Volver a [Dibujo](../User-guide/)
-- Volver al [índice de v4](../CONTENTS/)
+- Volver al [contenido de v4](../CONTENTS/)

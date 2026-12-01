@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Symbole
 {: #symbols}
 
@@ -89,6 +90,28 @@ Platzierte Symbole enthalten üblicherweise die folgenden wichtigen Attribute:
 Referenzfelder müssen eindeutig bleiben. TinyCAD-Werkzeuge können bei Bedarf Referenzen automatisch erzeugen oder neu annotieren.
 
 Bei Bedarf können Sie zusätzliche Attribute für Projektmetadaten, den PCB-Ablauf oder Simulationsmetadaten hinzufügen.
+
+## Schriftart und Größe von Symbolattributen ändern
+{: #change-the-font-and-size-of-symbol-attributes}
+
+1. Wählen Sie ein platziertes Symbol aus und öffnen Sie unten im Editor im Bereich **Symboleigenschaften** die Registerkarte **Textgröße**.
+2. Wählen Sie für jedes zu formatierende Attribut eine **Schriftart** oder passen Sie dessen **Größe** an. Die Registerkarte führt nur Attribute auf, die im Schaltplan angezeigt werden. Um ein ausgeblendetes Attribut einzubeziehen, aktivieren Sie zunächst in der Eigenschaftsliste das Kontrollkästchen **Anzeigen**.
+3. Wählen Sie in der Zeile eines Attributs **Zurücksetzen**, um sowohl die Standardschriftart als auch die Standardgröße der Zeichnung für dieses Attribut wiederherzustellen.
+
+Änderungen werden während der Bearbeitung übernommen; Text und Position des Attributs bleiben erhalten. Um mehrere Symbole gleichzeitig zu formatieren, wählen Sie diese gemeinsam aus und öffnen Sie **Textgröße**. **Gemischt** kennzeichnet unterschiedliche Einstellungen. Wenn Sie eine Zeile bearbeiten, wird die Änderung auf passende sichtbare Attribute der ausgewählten Symbole angewendet.
+
+![Registerkarte „Textgröße“ für einen ausgewählten Transistor, bei dem Ref auf Größe 18 eingestellt ist und Name die Zeichnungsstandardeinstellung 12 übernimmt](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### Standardeinstellungen für die Zeichnung festlegen
+{: #set-defaults-for-the-drawing}
+
+1. Wählen Sie neben den Registerkarten für **Textgröße** die Option **Standardwerte** oder wählen Sie **Einstellungen → Standardschriftarten für Symbolattribute**.
+2. Legen Sie für jedes zu ändernde Attribut **Schriftart** und **Größe** fest. Im Dialogfeld werden Attribute aufgeführt, die auf mindestens einem Blatt sichtbar sind.
+3. Wählen Sie **OK**, um die Änderungen auf alle Blätter anzuwenden.
+
+Vorhandene und neu platzierte Symbole übernehmen diese Einstellungen. Wenn Sie für ein Symbol nur die Schriftart oder nur die Größe überschreiben, übernimmt es weiterhin die jeweils andere Einstellung. Standardwerte und Überschreibungen werden mit der Zeichnung gespeichert.
+
+![Dialogfeld „Standardschriftarten für Symbolattribute“ mit Größe 14 für Ref und Größe 12 für Name](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
 
 ## Verwandte Seiten
 {: #related-pages}

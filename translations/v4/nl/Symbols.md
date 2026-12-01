@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Symbolen
 {: #symbols}
 
@@ -89,6 +90,28 @@ Geplaatste symbolen bevatten meestal de volgende belangrijke kenmerken:
 Referentievelden moeten uniek blijven. TinyCAD-hulpmiddelen kunnen indien nodig helpen bij het automatisch genereren of opnieuw annoteren van referenties.
 
 Je kunt naar behoefte extra kenmerken toevoegen voor projectmetadata, PCB-processen of simulatiemetadata.
+
+## Het lettertype en de grootte van symboolkenmerken wijzigen
+{: #change-the-font-and-size-of-symbol-attributes}
+
+1. Selecteer een geplaatst symbool en open **Text Size** in het paneel **Symbol Properties** onderaan de editor.
+2. Kies voor elk kenmerk dat je wilt opmaken een **Font** of pas de **Size** aan. Het tabblad bevat alleen kenmerken die op het schema worden weergegeven. Vink eerst het vakje **Show** aan in de eigenschappenlijst om een verborgen kenmerk op te nemen.
+3. Selecteer **Reset** in de rij van een kenmerk om zowel het standaardlettertype als de standaardgrootte van de tekening voor dat kenmerk te herstellen.
+
+Wijzigingen worden tijdens het bewerken toegepast en behouden de tekst en positie van het kenmerk. Als je meerdere symbolen tegelijk wilt opmaken, selecteer je ze samen en open je **Text Size**. **Mixed** geeft aan dat de instellingen verschillen. Als je een rij bewerkt, wordt de wijziging toegepast op overeenkomende zichtbare kenmerken van de geselecteerde symbolen.
+
+![Tabblad Text Size voor een geselecteerde transistor, waarbij Ref is ingesteld op grootte 18 en Name de standaardwaarde 12 van de tekening overneemt](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### Standaardinstellingen voor de tekening instellen
+{: #set-defaults-for-the-drawing}
+
+1. Selecteer **Defaults** naast de tabbladen **Text Size**, of kies **Settings → Default Symbol Attribute Fonts**.
+2. Stel voor elk kenmerk dat je wilt wijzigen het **Font** en de **Size** in. Het dialoogvenster toont kenmerken die op ten minste één blad zichtbaar zijn.
+3. Selecteer **OK** om de wijzigingen op alle bladen toe te passen.
+
+Bestaande en nieuw geplaatste symbolen nemen deze instellingen over. Als je op een symbool alleen het lettertype of alleen de grootte overschrijft, neemt het symbool de andere instelling nog steeds over. Standaardinstellingen en overschrijvingen worden samen met de tekening opgeslagen.
+
+![Dialoogvenster Default Symbol Attribute Fonts met grootte 14 voor Ref en grootte 12 voor Name](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
 
 ## Verwante pagina's
 {: #related-pages}

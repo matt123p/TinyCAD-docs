@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Fili
 {: #wires}
 
@@ -115,7 +116,13 @@ Usa [Riordino layout (Layout automatico)](../Layout-Tidy-Up/) per ridisporre i c
 ## Modifica dei fili
 {: #editing-wires}
 
-Per modificare un filo, fai semplicemente clic su di esso. Ora puoi trascinare l’intero segmento del filo trascinando il filo stesso, oppure spostarne le estremità trascinando i riquadri di spostamento.
+Per modificare un filo, basta fare clic su di esso. Ora puoi trascinare l’intero segmento trascinando il filo stesso, oppure spostarne le estremità trascinando i riquadri di spostamento.
+
+### Modificare il tipo di netlist di un filo
+{: #change-a-wires-netlist-type}
+{: #wire-netlist-type}
+
+Seleziona un singolo filo e usa **Tipo di netlist** in **Proprietà filo** nella parte inferiore dell’editor. Il tipo si applica alla rete connessa. Scegli **Tipi di netlist** per modificare i colori dei fili condivisi, gli spessori delle linee e altre impostazioni dei tipi. Vedi l’[Editor netlist](../Netlist-Editor/) per un esempio.
 
 - Torna a [Disegno](../User-guide/)
-- Torna a [Sommario v4](../CONTENTS/)
+- Torna al [sommario di v4](../CONTENTS/)

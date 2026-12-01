@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Modificare un simbolo
 {: #editing-a-symbol}
 
@@ -197,15 +198,17 @@ Per le parti eterogenee:
 ## Attributi e proprietà del simbolo
 {: #symbol-attributes-and-properties}
 
-Puoi modificare gli attributi del simbolo nel pannello **Simbolo**, nel **pannello inferiore**.
+Puoi modificare gli attributi del simbolo nel pannello **Symbol** nel **pannello inferiore**.
 
-Oltre alla grafica e ai pin, definisci con cura gli attributi del simbolo:
+Oltre agli elementi grafici e ai pin, definisci con attenzione gli attributi del simbolo:
 
-- Nome principale del simbolo (e alias, se utilizzati),
-- Formato predefinito di **Ref** (per esempio `U?`, `R?`, `C?`),
+- Nome principale del simbolo (ed eventuali alias),
+- Formato **Ref** predefinito (per esempio `U?`, `R?`, `C?`),
 - **Nome/Valore** predefinito,
-- Attributi/parametri aggiuntivi (per esempio package/footprint, campi del modello di simulazione
-o metadati specifici del progetto).
+- Attributi/parametri aggiuntivi (per esempio involucro/impronta, campi del modello
+di simulazione o metadati specifici del progetto).
+
+Per modificare il tipo di carattere o le dimensioni degli attributi dei simboli inseriti, consulta [Modificare il tipo di carattere e le dimensioni degli attributi dei simboli](../Symbols/#change-the-font-and-size-of-symbol-attributes).
 
 ## Impostare un modello SPICE
 {: #set-a-spice-model}

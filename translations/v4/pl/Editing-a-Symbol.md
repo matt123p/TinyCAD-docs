@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Edytowanie symbolu
 {: #editing-a-symbol}
 
@@ -199,15 +200,17 @@ W przypadku części niejednorodnych:
 ## Atrybuty i właściwości symbolu
 {: #symbol-attributes-and-properties}
 
-Atrybuty symbolu możesz edytować w panelu **Symbol** w **dolnym panelu**.
+Atrybuty symbolu można edytować w panelu **Symbol** w **dolnym panelu**.
 
-Oprócz grafiki i wyprowadzeń starannie określ atrybuty symbolu:
+Oprócz grafiki i pinów starannie zdefiniuj atrybuty symbolu:
 
 - Główną nazwę symbolu (oraz aliasy, jeśli są używane),
 - Domyślny format **Ref** (na przykład `U?`, `R?`, `C?`),
-- Domyślne **Name/Value** (Nazwa/Wartość),
+- Domyślną **Nazwę/Wartość**,
 - Dodatkowe atrybuty/parametry (na przykład obudowę/footprint, pola
 	modelu symulacyjnego lub metadane specyficzne dla projektu).
+
+Aby zmienić czcionkę lub rozmiar atrybutów umieszczonych symboli, zobacz [Zmiana czcionki i rozmiaru atrybutów symbolu](../Symbols/#change-the-font-and-size-of-symbol-attributes).
 
 ## Ustawianie modelu SPICE
 {: #set-a-spice-model}

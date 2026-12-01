@@ -5,6 +5,21 @@ layout: default
 # TinyCAD Changelog
 
 
+## v4.1.3 — 1 December 2026
+{: #v413}
+
+This release adds a welcome page with localised help, more control over symbol labels, and easier editing of wire styles.
+
+- The [welcome page](../Getting-started/#welcome-page) displays the TinyCAD version and provides shortcuts to start a drawing, open files and return to recent work. Choose whether to show the page on startup.
+- Open the first drawing, simulation and AI Assistant guides in your [selected language](../Language-translation/). TinyCAD starts in the first supported system or browser language and remembers your selection.
+- Set drawing-wide [symbol attribute fonts and sizes](../Symbols/) and override them on one or more selected symbols.
+- Use [Wire Properties](../Wires/#wire-netlist-type) to set the connected net's type. Set wire, label and power symbol colours in the [Netlist Types editor](../Netlist-Editor/) using swatches, Hex and RGB fields, or hue, saturation and brightness controls.
+- [Bundled examples](../Bundled-Examples/) are organised into **Electronics**, **Schematics**, **SPICE tutorial**, and **XSPICE and digital tutorial**. The network, solar and podcast examples distinguish cable groups with editable wire colours and widths.
+- [Bold and italic drawing notes](../Text/#editable-markdown-source) wrap within their text boxes in both viewing and editing modes.
+- The About dialog uses **TinyCAD** as its title.
+
+[Release downloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.3)
+
 ## v4.1.2 — 24 November 2026
 {: #v412}
 

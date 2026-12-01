@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Testo
 {: #text}
 
@@ -60,16 +61,19 @@ Le caselle di testo Markdown sono disponibili in [TinyCAD v4.0.11](../Changelog/
 {: #editable-markdown-source}
 {: #editable-markdown-source}
 
-Titoli, grassetto, corsivo e barrato mostrano la formattazione mentre i relativi
-marcatori restano visibili e modificabili. Il cursore, la selezione e l'a capo
-seguono il testo formattato. Il codice delimitato e rientrato resta letterale; non viene applicata
-la colorazione della sintassi.
+I titoli, il grassetto, il corsivo e il testo barrato mostrano la formattazione,
+mentre i relativi marcatori restano visibili e modificabili. Il cursore, la
+selezione e l'a capo seguono il testo formattato. In v4.1.3, il testo in grassetto
+e in corsivo va a capo all'interno della casella sia durante la modifica sia
+quando si visualizza la nota completata. Il codice delimitato e rientrato resta
+letterale, senza colorazione della sintassi.
 
-La famiglia e la dimensione del carattere scelte, insieme alle impostazioni di grassetto e corsivo, costituiscono lo stile di base.
-I titoli vengono ridimensionati in proporzione a tale dimensione; anche il codice usa la famiglia scelta. Annulla,
-le operazioni di copia/incolla e il salvataggio preservano la sorgente Markdown.
+La famiglia di caratteri, la dimensione, il grassetto e il corsivo scelti
+costituiscono lo stile di base. I titoli vengono ridimensionati rispetto a tale
+dimensione; anche il codice usa la famiglia scelta. Annulla, copia/incolla e
+salvataggio preservano la sorgente Markdown.
 
-![Modifica della stessa nota con i marcatori visibili per titolo, grassetto, elenco, elenco di attività e blocco di codice.](../Images/markdown-source-editor.png)
+![Modifica della stessa nota con i marcatori visibili di titolo, grassetto, elenco, elenco di attività e blocco di codice.](../Images/markdown-source-editor.png)
 
 ### Formattazione supportata
 {: #supported-formatting}

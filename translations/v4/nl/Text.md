@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Tekst
 {: #text}
 
@@ -60,16 +61,16 @@ Markdown-tekstvakken zijn beschikbaar in [TinyCAD v4.0.11](../Changelog/#v4011).
 {: #editable-markdown-source}
 {: #editable-markdown-source}
 
-Koppen, vet, cursief en doorhalen worden opgemaakt weergegeven, terwijl de
-markeringen zichtbaar en bewerkbaar blijven. De cursor, selectie en automatische regelafbreking
-volgen de opgemaakte tekst. Afgebakende en ingesprongen code blijft letterlijk; er wordt geen
-syntaxiskleuring toegepast.
+Koppen, vet, cursief en doorhalen tonen hun opmaak terwijl de markeringen zichtbaar en bewerkbaar blijven. De
+caret, selectie en regelafbreking volgen de opgemaakte tekst. In v4.1.3 lopen vetgedrukte en cursieve tekst
+binnen het vak door naar volgende regels, zowel tijdens het bewerken als bij het bekijken van de voltooide notitie. Afgebakende en ingesprongen
+code blijft letterlijk, zonder syntaxisaccentuering.
 
 De gekozen lettertypefamilie, grootte en instellingen voor vet en cursief vormen de basisstijl.
-Koppen worden ten opzichte van die grootte geschaald; code gebruikt ook de gekozen lettertypefamilie. Ongedaan maken,
+Koppen worden geschaald ten opzichte van die grootte; code gebruikt ook de gekozen lettertypefamilie. Ongedaan maken,
 kopiëren/plakken en opslaan behouden de Markdown-bron.
 
-![Dezelfde notitie bewerken met zichtbare markeringen voor koppen, vet, lijsten, takenlijsten en codeblokken.](../Images/markdown-source-editor.png)
+![Dezelfde notitie bewerken met zichtbare markeringen voor kop, vet, lijst, takenlijst en codeblok.](../Images/markdown-source-editor.png)
 
 ### Ondersteunde opmaak
 {: #supported-formatting}

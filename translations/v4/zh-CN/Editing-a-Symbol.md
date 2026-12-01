@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # 编辑符号
 {: #editing-a-symbol}
 
@@ -204,6 +205,8 @@ TinyCAD 支持一个封装中包含多个逻辑单元的器件（例如四路门
 - 默认  **名称/值** （Name/Value），
 - 其他属性/参数（例如封装/封装库，仿真
 	模型字段，或项目专用元数据）。
+
+要更改已放置符号的属性字体或字号，请参阅[更改符号属性的字体和字号](../Symbols/#change-the-font-and-size-of-symbol-attributes)。
 
 ## 设置 SPICE 模型
 {: #set-a-spice-model}

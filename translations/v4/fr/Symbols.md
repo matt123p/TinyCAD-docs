@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Symboles
 {: #symbols}
 
@@ -89,6 +90,28 @@ Les symboles placés comprennent généralement les attributs principaux suivant
 Les champs de référence doivent rester uniques. Les outils TinyCAD peuvent aider à générer automatiquement ou à réannoter les références au besoin.
 
 Vous pouvez ajouter des attributs supplémentaires pour les métadonnées du projet, le flux PCB ou les métadonnées de simulation, selon les besoins.
+
+## Modifier la police et la taille des attributs d’un symbole
+{: #change-the-font-and-size-of-symbol-attributes}
+
+1. Sélectionnez un symbole placé et ouvrez **Taille du texte** dans le panneau **Propriétés du symbole**, en bas de l’éditeur.
+2. Pour chaque attribut à mettre en forme, choisissez une **Police** ou modifiez sa **Taille**. L’onglet répertorie uniquement les attributs affichés sur le schéma. Pour inclure un attribut masqué, cochez d’abord sa case **Afficher** dans la liste des propriétés.
+3. Sélectionnez **Réinitialiser** dans la ligne d’un attribut pour rétablir la police et la taille par défaut du dessin pour cet attribut.
+
+Les modifications sont appliquées au fur et à mesure et conservent le texte et la position de l’attribut. Pour mettre en forme plusieurs symboles simultanément, sélectionnez-les ensemble et ouvrez **Taille du texte**. **Mixte** indique que les paramètres diffèrent. La modification d’une ligne s’applique aux attributs visibles correspondants des symboles sélectionnés.
+
+![Onglet Taille du texte pour un transistor sélectionné, avec Réf réglé sur la taille 18 et Nom héritant de la taille par défaut du dessin, 12](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### Définir les paramètres par défaut du dessin
+{: #set-defaults-for-the-drawing}
+
+1. Sélectionnez **Valeurs par défaut** à côté des onglets **Taille du texte**, ou choisissez **Paramètres → Polices par défaut des attributs de symbole**.
+2. Définissez la **Police** et la **Taille** de chaque attribut à modifier. La boîte de dialogue répertorie les attributs visibles sur au moins une feuille.
+3. Sélectionnez **OK** pour appliquer les modifications à toutes les feuilles.
+
+Les symboles existants et nouvellement placés héritent de ces paramètres. Si vous remplacez uniquement la police ou la taille d’un symbole, celui-ci continue d’hériter de l’autre paramètre. Les valeurs par défaut et les remplacements sont enregistrés avec le dessin.
+
+![Boîte de dialogue Polices par défaut des attributs de symbole indiquant la taille 14 pour Réf et la taille 12 pour Nom](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
 
 ## Pages connexes
 {: #related-pages}

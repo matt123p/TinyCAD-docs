@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Editor de listas de conexiones
 {: #netlist-editor}
 
@@ -83,9 +84,11 @@ TinyCAD va al elemento correspondiente en la hoja adecuada.
 ## Cómo asignar un tipo a una red
 {: #how-to-assign-a-type-to-a-net}
 
-Con la vista **Lista de conexiones** abierta, haz clic en un cable del esquema para resaltar la fila de su red. Usa la lista **Tipo** de esa fila para elegir un tipo existente. Para crear un tipo con un estilo de cable propio, abre **Tipos de lista de conexiones** y define primero el estilo.
+Seleccione un solo cable en el esquema. En **Propiedades del cable (Wire Properties)**, en la parte inferior del editor, use **Tipo de lista de redes (Netlist type)** para elegir un tipo para la red conectada. También puede escribir un nombre nuevo y pulsar **Enter** para crear y asignar un tipo con el estilo predeterminado. Elija **Tipos de lista de redes (Netlist Types)** para personalizar ese estilo.
 
-Un tipo de red es un conjunto reutilizable de estilos de dibujo. Asigna el mismo tipo a varias redes para darles el mismo aspecto. Al editar ese tipo, se actualizan todas las redes que lo utilizan. También puedes asignar a las redes de un tipo sus propios colores de etiqueta y de símbolo de alimentación, o guardar notas como atributos. El estilo modifica el aspecto del dibujo sin alterar sus conexiones eléctricas.
+En la vista **Lista de redes (Netlist)**, busque la red por nombre y use la lista **Tipo (Type)** de su fila.
+
+Un tipo de red es un conjunto reutilizable de estilos de dibujo. Asigne el mismo tipo a varias redes para darles el mismo aspecto. Al editar ese tipo, se actualizan todas las redes que lo usan. También puede asignar a las redes de un tipo sus propios colores de etiqueta y símbolo de alimentación, o guardar notas como atributos. El estilo cambia el aspecto del dibujo sin alterar sus conexiones eléctricas.
 
 ## Ejemplo: poner en verde y engrosar el cable OUT del divisor
 {: #example--make-the-dividers-out-wire-green-and-thicker}
@@ -109,20 +112,22 @@ Abre el dibujo `divider` incluido desde **Abrir ejemplo** → **Tutorial de SPIC
 ### Aplicar el estilo a OUT
 {: #apply-the-style-to-out}
 
-1. Haz clic en el cable justo encima de **R2** en el esquema. TinyCAD resalta la fila **OUT** en el panel **Lista de conexiones**.
-2. Abre la lista **Tipo** de la fila resaltada y elige `control`.
-3. Haz clic en una zona vacía del esquema para anular la selección. El cable entre **R1.2** y **R2.1** ahora es verde y más grueso. Elige `default` en la lista **Tipo** para restaurar el estilo de cable normal.
+1. Haga clic en el cable justo encima de **R2** en el esquema para abrir **Propiedades del cable (Wire Properties)**.
+2. En **Tipo de lista de redes (Netlist type)**, elija `control`. El cable entre **R1.2** y **R2.1** ahora es verde y más grueso.
+3. Para restaurar el estilo normal del cable, elija `default` en **Tipo de lista de redes (Netlist type)**.
 
-![Cable OUT seleccionado en el esquema y su fila resaltada en la lista de conexiones con control seleccionado](../Images/netlist-editor/netlist-wire-assignment.png)
+También puede quitar la selección y buscar **OUT** en la vista **Lista de redes (Netlist)**; luego elija `control` en la columna **Tipo (Type)**.
 
-![Divisor después de aplicar el estilo; se muestra el cable OUT verde y más grueso entre R1 y R2](../Images/netlist-editor/netlist-wire-after.png)
+![Fila de la lista de redes que muestra el tipo de OUT establecido en control en una versión anterior](../Images/netlist-editor/netlist-wire-assignment.png)
 
-Usa **Guardar como** para conservar la copia editada del ejemplo.
+![Divisor después de aplicar el estilo, con el cable OUT verde y más grueso entre R1 y R2](../Images/netlist-editor/netlist-wire-after.png)
 
-### Ver el tutorial paso a paso
+Use **Guardar como (Save As)** para conservar la copia editada del ejemplo.
+
+### Ver el tutorial guiado
 {: #watch-the-walkthrough}
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Cambia a Lista de conexiones, crea un estilo de cable verde y, a continuación, haz clic en el cable OUT para encontrar su fila y aplicar el estilo." %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Cree un estilo de cable verde en Tipos de lista de redes. En v4.1.3, seleccione el cable OUT y use Propiedades del cable para aplicar el estilo." %}
 
 ## Qué puedes hacer en Tipos de lista de conexiones
 {: #what-you-can-do-in-netlist-types}
@@ -155,10 +160,12 @@ Esto resulta útil cuando quieres crear algo parecido a un tipo existente.
 3. Cambia el nombre de la copia y ajusta sus colores o su grosor.
 4. Haz clic en `OK`.
 
-## Colores de las etiquetas y los símbolos de alimentación
+## Colores de etiquetas y símbolos de alimentación
 {: #label-and-power-symbol-colours}
 
-Usa las pestañas **Cable**, **Etiqueta** y **Alimentación** del selector de color para editar cada color por separado. Para un tipo personalizado, activa **Anular color** en cada pestaña que quieras personalizar. Si se desactiva la anulación en una pestaña, se usa el color predeterminado del dibujo para ese elemento.
+Use las pestañas **Cable (Wire)**, **Etiqueta (Label)** y **Alimentación (Power)** del selector de color para editar cada color por separado. Elija una muestra predefinida, introduzca un valor **Hex** o **RGB**, o ajuste el tono, la saturación y el brillo. Para un tipo personalizado, active **Anular color (Override colour)** en cada pestaña que quiera personalizar. Una pestaña con la anulación desactivada usa el color predeterminado del dibujo para ese elemento.
+
+Para establecer los colores estándar del dibujo, elija **Configuración (Settings) → Colores (Colours)**. Seleccione un elemento, como el fondo, un cable o una etiqueta, y use el mismo selector de color.
 
 ## Cómo añadir atributos
 {: #how-to-add-attributes}

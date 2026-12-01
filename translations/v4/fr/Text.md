@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Texte
 {: #text}
 
@@ -59,16 +60,19 @@ Les zones de texte Markdown sont disponibles dans [TinyCAD v4.0.11](../Changelog
 {: #editable-markdown-source}
 {: #editable-markdown-source}
 
-Les titres, le gras, l’italique et le barré sont affichés avec leur mise en forme, tandis que leurs
-marqueurs restent visibles et modifiables. Le curseur, la sélection et le retour à la ligne
-suivent le texte mis en forme. Le code délimité et indenté reste littéral ; aucune coloration syntaxique
-n’est appliquée.
+Les titres, le gras, l’italique et le texte barré s’affichent avec leur mise en
+forme, tandis que leurs marqueurs restent visibles et modifiables. Le curseur, la
+sélection et le retour à la ligne suivent le texte mis en forme. Dans v4.1.3, le
+texte en gras et en italique revient à la ligne dans la zone, aussi bien pendant
+la modification que lors de l’affichage de la note terminée. Le code délimité
+par des clôtures ou indenté reste littéral, sans coloration syntaxique.
 
-La famille de polices, la taille, le gras et l’italique que vous choisissez constituent le style de base.
-Les titres sont mis à l’échelle par rapport à cette taille ; le code utilise également la famille choisie. Les opérations Annuler,
-copier-coller et enregistrer préservent la source Markdown.
+La famille et la taille de police choisies, ainsi que les réglages gras et
+italique, constituent le style de base. La taille des titres est relative à
+celle-ci ; le code utilise également la famille choisie. Les opérations
+Annuler, copier/coller et l’enregistrement préservent la source Markdown.
 
-![Modification de la même note, avec les marqueurs visibles de titre, de gras, de liste, de liste de tâches et de délimitation du code.](../Images/markdown-source-editor.png)
+![Modification de la même note, avec les marqueurs visibles de titre, de gras, de liste, de liste de tâches et de clôture de code.](../Images/markdown-source-editor.png)
 
 ### Mise en forme prise en charge
 {: #supported-formatting}

@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Dołączone przykłady
 {: #bundled-examples}
 
@@ -14,42 +15,44 @@ Dołączone przykłady to edytowalne rysunki dostarczane z TinyCAD. Pokazują, j
 ### Przeglądarka
 {: #browser}
 
-Wybierz **Open Example** po prawej stronie ciemnego paska tytułu. Po otwarciu przykładu z instrukcjami obok pojawi się przycisk **Explanation**. Użyj go, aby wyświetlić lub ukryć panel z objaśnieniami.
+Wybierz **Open Example** po prawej stronie ciemnego paska tytułu, aby otworzyć stronę powitalną. Po otwarciu przykładu z instrukcjami obok niego pojawi się przycisk **Explanation**. Użyj go, aby wyświetlić lub ukryć panel objaśnień.
 
 ### Aplikacja komputerowa
 {: #desktop-app}
 
-Wybierz **File → Open Example**, poniżej **Open Recent**. Użyj **View → View Explanation**, aby wyświetlić lub ukryć instrukcje dotyczące bieżącego przykładu. To polecenie jest niedostępne, gdy rysunek nie ma przypisanych objaśnień.
+Wybierz **File → Open Example**, poniżej **Open Recent**, aby otworzyć stronę powitalną. Użyj **View → View Explanation**, aby wyświetlić lub ukryć instrukcje dotyczące bieżącego przykładu. To polecenie jest niedostępne, gdy rysunek nie ma powiązanych objaśnień.
 
 </div>
 
-1. Wybierz grupę: **Examples**, **SPICE tutorial** lub **XSPICE and digital tutorial**.
+1. W sekcji **Przeglądaj przykłady** wybierz **Electronics**, **Schematics**, **SPICE tutorial** lub **XSPICE and digital tutorial**.
 2. Wybierz rysunek, aby zobaczyć jego podgląd i opis. Ten wybór nie zastępuje jeszcze bieżącego rysunku.
-3. Wybierz **Open drawing**. Jeśli masz niezapisane zmiany, odpowiedz na monit o zapisanie przed kontynuowaniem.
-4. Przeczytaj objaśnienia, sprawdź połączenia i zmień edytowalną kopię. Użyj **Save As**, aby zachować swoją wersję.
+3. Wybierz **Open drawing**. Jeśli masz niezapisane zmiany, odpowiedz na pytanie o ich zapisanie, zanim przejdziesz dalej.
+4. Przeczytaj objaśnienie, sprawdź połączenia i zmień edytowalną kopię. Użyj **Save As**, aby zachować swoją wersję.
 
-Użyj **Search groups and examples**, aby znaleźć element o określonej nazwie. Wyczyść wyszukiwanie i wybierz **All groups**, jeśli filtr ukrywa potrzebną grupę.
+Aby przejrzeć inną grupę, użyj przycisku Wstecz z nazwą bieżącej grupy, a następnie wybierz **All groups**.
 
-{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Otwórz przykład sieci i wyświetl obok rysunku jego objaśnienia." %}
+{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Zobacz, jak współdziałają rysunek urządzenia i jego objaśnienie. Aby otworzyć ten przykład w wersji v4.1.3, wybierz Schematics na stronie powitalnej." %}
 
-## Przykłady wyposażenia i układów
+## Przykłady urządzeń i układów
 {: #equipment-and-layout-examples}
 
-Wybierz grupę **Examples**, aby uzyskać dostęp do tych siedmiu rysunków.
+Wybierz **Electronics**, aby otworzyć wzmacniacz tranzystorowy i stację klimatyczną ESP32. Wybierz **Schematics**, aby otworzyć pięć pozostałych rysunków.
 
 | Rysunek | Co przedstawia | Co warto wypróbować |
 | --- | --- | --- |
-| **Wzmacniacz tranzystorowy** | Oryginalny schemat wzmacniacza tranzystorowego AMP.dsn | Prześledź polaryzację i tory sygnałowe. Aby uzyskać modelowaną, gotową do uruchomienia rekonstrukcję, skorzystaj z [rozdziału 7 samouczka SPICE.](../SPICE-Tutorial-07/) |
-| **Sieć w małym biurze** | Router, przełącznik PoE, panel krosowy i zaślepka w szafie, a także terminal ISP, punkt dostępowy i biurowy przełącznik | Prześledź łącze nadrzędne szafy i przebieg kabli w biurze; dodaj kolejny pasujący panel 1U. |
-| **Stacja klimatyczna i wyświetlacz ESP32** | Połączenia sterownika, czujnika i modułu wyświetlacza | Prześledź opisane wyprowadzenia zasilania i sygnałowe, a następnie dostosuj wybrane moduły. |
-| **Instalacja fotowoltaiczna i akumulator w domu** | Wytwarzanie energii słonecznej, magazynowanie energii i urządzenia domowego systemu energetycznego na stronie A3 | Prześledź osobno tory zasilania oraz łącza monitorujące i sterujące. |
-| **Studio podcastowe dla dwóch osób** | Mikrofony, mikser/interfejs, komputer do nagrywania i odsłuch | Prześledź wejścia mikrofonowe, wyjście do nagrywania i tory słuchawkowe. |
-| **Stanowisko z obciążeniem DC i przebiegami** | Połączenia zasilacza, obciążenia, generatora przebiegów, oscyloskopu i miernika | Odróżnij kompletne przewody przyrządów od pojedynczych przewodów. |
-| **Stanowisko z silnikiem DC i wyłącznikami krańcowymi** | Sterownik silnika, silnik z przekładnią, połączenia sterujące i wyłączniki krańcowe | Prześledź osobno zasilanie silnika oraz sygnały PWM/kierunku i sygnały krańcowe. |
+| **Wzmacniacz tranzystorowy** | Oryginalny schemat wzmacniacza tranzystorowego AMP.dsn | Prześledź ścieżki polaryzacji i sygnału. Aby uzyskać odtworzony model, który można uruchomić, użyj [rozdziału 7 samouczka SPICE](../SPICE-Tutorial-07/). |
+| **Sieć w małym biurze** | Router, przełącznik PoE, panel krosowy i pusty panel w szafie rack, a także terminal dostawcy Internetu, punkt dostępowy i przełącznik biurkowy | Prześledź łącze nadrzędne szafy rack i przebieg kabli w biurze, a następnie spróbuj dodać kolejny pasujący panel 1U. |
+| **Stacja klimatyczna i wyświetlacz ESP32** | Połączenia kontrolera, czujnika i modułu wyświetlacza | Prześledź oznaczone piny zasilania i sygnałowe, a następnie dostosuj wybrane moduły. |
+| **Domowa instalacja fotowoltaiczna z akumulatorem** | Wytwarzanie energii słonecznej, magazynowanie i urządzenia do zarządzania energią w domu, przedstawione na stronie A3 | Prześledź osobno ścieżki zasilania oraz łącza monitorujące i sterujące. |
+| **Studio podcastowe dla dwóch osób** | Mikrofony, mikser/interfejs, komputer do nagrywania i odsłuch | Prześledź wejścia mikrofonowe, wyjście nagrywania i tory słuchawkowe. |
+| **Stanowisko z obciążeniem DC i generatorem przebiegów** | Połączenia fizycznego zasilacza, obciążenia, generatora przebiegów, oscyloskopu i miernika | Rozróżnij kompletne przewody przyrządów od pojedynczych przewodów. |
+| **Stanowisko z silnikiem DC i wyłącznikami krańcowymi** | Sterownik silnika, silnik z przekładnią, połączenia sterujące i wyłączniki krańcowe | Prześledź osobno zasilanie silnika oraz sygnały PWM/kierunku i sygnały wyłączników krańcowych. |
 
-Sześć układów wyposażenia zawiera objaśnienia połączeń, przyjętych założeń i możliwych rozszerzeń. Są to rysunki fizyczne/systemowe, bez modeli SPICE. Oryginalny wzmacniacz jest również przykładowym rysunkiem; jego otwarcie nie powoduje automatycznego przekształcenia go w symulację gotową do uruchomienia.
+Objaśnienia do sześciu układów urządzeń opisują ich połączenia, założenia i możliwe rozszerzenia. Są to rysunki fizyczne/systemowe, bez modeli SPICE. Oryginalny wzmacniacz jest również przykładem rysunku; jego otwarcie nie powoduje automatycznej zmiany w gotową do uruchomienia symulację.
 
-Otwarte gniazda mogą być zamierzone. Przewody stykające się z innymi punktami końcowymi lub gniazdami tworzą rzeczywiste połączenia, dlatego podczas dostosowywania układu należy je dokładnie sprawdzić. Osadzone grafiki i wyprowadzenia sprawiają, że przykłady można łatwo przenosić, ale nie zastępują dokumentacji okablowania rzeczywistego urządzenia.
+W sieci małego biura, domowej instalacji fotowoltaicznej z akumulatorem i studiu podcastowym użyto [typów sieci](../Netlist-Editor/), aby rozróżnić grupy kabli za pomocą koloru i szerokości linii. Wybierz przewód i otwórz **Netlist Types**, aby edytować wygląd jego typu.
+
+Nieużywane gniazda mogą być zamierzone. Przewody stykające się z innymi punktami końcowymi lub gniazdami tworzą rzeczywiste połączenia, dlatego dokładnie je sprawdź podczas dostosowywania układu. Osadzone grafiki i piny sprawiają, że te przykłady można przenosić, ale nie zastępują dokumentacji okablowania rzeczywistego urządzenia.
 
 ## Przykłady symulacji
 {: #simulation-examples}

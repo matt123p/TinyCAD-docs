@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Een symbool bewerken
 {: #editing-a-symbol}
 
@@ -200,13 +201,14 @@ Voor heterogene onderdelen:
 
 U kunt de attributen van het symbool bewerken in het paneel **Symbool** in het **onderste paneel**.
 
-Definieer naast afbeeldingen en pennen ook zorgvuldig de symboolattributen:
+Definieer naast afbeeldingen en pinnen ook de symboolattributen zorgvuldig:
 
 - Primaire symboolnaam (en eventuele aliassen),
 - Standaardindeling voor **Ref** (bijvoorbeeld `U?`, `R?`, `C?`),
-- Standaardwaarde voor **Naam/Waarde**,
-- Aanvullende attributen/parameters (bijvoorbeeld velden voor behuizing/footprint, simulatiemodel
-	of projectspecifieke metagegevens).
+- Standaardwaarde voor **Naam/waarde**,
+- Aanvullende attributen/parameters (bijvoorbeeld velden voor behuizing/footprint, simulatie-	model of projectspecifieke metagegevens).
+
+Zie [Het lettertype en de grootte van symboolattributen wijzigen](../Symbols/#change-the-font-and-size-of-symbol-attributes) als u het lettertype of de grootte wilt wijzigen van attributen van geplaatste symbolen.
 
 ## Een SPICE-model instellen
 {: #set-a-spice-model}

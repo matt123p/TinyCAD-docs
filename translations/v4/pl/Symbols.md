@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Symbole
 {: #symbols}
 
@@ -89,6 +90,28 @@ Umieszczone symbole zazwyczaj zawierają następujące kluczowe atrybuty:
 Oznaczenia muszą być unikatowe. W razie potrzeby narzędzia TinyCAD mogą pomóc automatycznie wygenerować oznaczenia lub ponownie je przypisać.
 
 W razie potrzeby możesz dodać dodatkowe atrybuty dotyczące metadanych projektu, przepływu PCB lub metadanych symulacji.
+
+## Zmiana czcionki i rozmiaru atrybutów symbolu
+{: #change-the-font-and-size-of-symbol-attributes}
+
+1. Zaznacz umieszczony symbol i otwórz **Text Size** w panelu **Symbol Properties** u dołu edytora.
+2. Dla każdego atrybutu, który chcesz sformatować, wybierz **Font** lub zmień jego **Size**. Karta zawiera tylko atrybuty widoczne na schemacie. Aby uwzględnić ukryty atrybut, najpierw zaznacz jego pole **Show** na liście właściwości.
+3. Wybierz **Reset** w wierszu atrybutu, aby przywrócić domyślną czcionkę i rozmiar rysunku dla tego atrybutu.
+
+Zmiany są stosowane w trakcie edycji, a tekst i pozycja atrybutu pozostają niezmienione. Aby sformatować kilka symboli jednocześnie, zaznacz je razem i otwórz **Text Size**. Wartość **Mixed** oznacza różne ustawienia. Edycja wiersza stosuje zmianę do widocznych atrybutów zgodnych z tym wierszem w zaznaczonych symbolach.
+
+![Karta Text Size dla zaznaczonego tranzystora, z rozmiarem Ref ustawionym na 18 i nazwą Name dziedziczącą domyślny rozmiar rysunku wynoszący 12](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### Ustawianie wartości domyślnych rysunku
+{: #set-defaults-for-the-drawing}
+
+1. Wybierz **Defaults** obok kart **Text Size** lub wybierz **Settings → Default Symbol Attribute Fonts**.
+2. Ustaw **Font** i **Size** dla każdego atrybutu, który chcesz zmienić. W oknie dialogowym są wymienione atrybuty widoczne na co najmniej jednym arkuszu.
+3. Wybierz **OK**, aby zastosować zmiany na wszystkich arkuszach.
+
+Istniejące i nowo umieszczane symbole dziedziczą te ustawienia. Jeśli nadpiszesz w symbolu tylko czcionkę albo tylko rozmiar, nadal będzie on dziedziczyć drugie ustawienie. Wartości domyślne i nadpisania są zapisywane wraz z rysunkiem.
+
+![Okno dialogowe Default Symbol Attribute Fonts pokazujące rozmiar 14 dla Ref i rozmiar 12 dla Name](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
 
 ## Powiązane strony
 {: #related-pages}

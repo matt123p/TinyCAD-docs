@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # Begin hier: deze tutorials gebruiken
 {: #start-here-how-to-use-these-tutorials}
 
@@ -14,18 +15,17 @@ Begin met de SPICE-cursus als simulatie nieuw voor je is. Die begint met spannin
 ## De meegeleverde voorbeelden vinden en openen
 {: #find-and-open-the-bundled-examples}
 
-1. Open TinyCAD en zoek naar **Voorbeeld openen** rechts in de titelbalk van de browser, of **Bestand → Voorbeeld openen** in Desktop. Dit heeft een pictogram van een geopende map. Hiermee wordt de voorbeeldbrowser geopend.
-2. Kies **SPICE-tutorial** voor de analoge lessen, of **XSPICE- en digitale tutorial** voor de digitale lessen. De groepen staan ook in het navigatiegebied van de browser.
-3. Selecteer in de lijst **Tekeningen** van de groep het voorbeeld dat in de les wordt genoemd. Selecteer voor je eerste experiment **divider** in **SPICE-tutorial**.
-4. Lees de beschrijving en bekijk het schakelingvoorbeeld. Als je het voorbeeld selecteert, worden de details weergegeven; je tekening wordt er nog niet door vervangen.
-5. Kies onderaan de browser **Tekening openen**. TinyCAD opent een bewerkbare kopie van het voorbeeld. Als je niet-opgeslagen werk hebt, behandel dan eerst de vraag om op te slaan.
+1. Open TinyCAD en zoek naar **Voorbeeld openen (Open Example)** rechts in de titelbalk van de browser, of naar **Bestand → Voorbeeld openen (File → Open Example)** in Desktop. Dit heeft een pictogram van een geopende map. Hiermee opent u de welkomstpagina.
+2. Kies onder **Voorbeelden bekijken** **SPICE tutorial** voor de analoge lessen of **XSPICE and digital tutorial** voor de digitale lessen.
+3. Selecteer in de lijst **Tekeningen** van de groep het voorbeeld dat in de les wordt genoemd. Selecteer voor uw eerste experiment **divider** in **SPICE-zelfstudie**.
+4. Lees de beschrijving en bekijk de voorbeeldweergave van de schakeling. Als u het voorbeeld selecteert, worden de details weergegeven; uw tekening wordt op dat moment nog niet vervangen.
+5. Kies onderaan de browser **Tekening openen (Open drawing)**. TinyCAD opent een bewerkbare kopie van het voorbeeld. Als u niet-opgeslagen werk hebt, behandel dan eerst de opslagprompt.
 
-De korte instructie **Voorbeeld openen → SPICE-tutorial → divider → Tekening openen** verwijst naar dezelfde stappen. Een naam als **divider**, **rc-ac** of **logic-counter** is de naam van het voorbeeld in deze browser, niet een bestandsnaam die je moet opzoeken.
+De korte instructie **Voorbeeld openen (Open Example) → SPICE-zelfstudie → divider → Tekening openen (Open drawing)** verwijst naar dezelfde stappen. Een naam zoals **divider**, **rc-ac** of **logic-counter** is de naam van het voorbeeld in deze browser, niet een bestandsnaam die u moet zoeken.
 
-Gebruik **Groepen en voorbeelden zoeken** om een voorbeeld op naam te vinden. Als een filter verbergt wat je zoekt, wis dan de zoekopdracht en gebruik **Alle groepen** om terug te keren naar de lijst met groepen. **Tekening openen** wordt beschikbaar nadat je een voorbeeld hebt geselecteerd.
-De vermelding **Begin hier — de tutorials gebruiken** toont ook deze handleiding en opent hetzelfde eerste divider-circuit.
+Gebruik de knop Vorige met de naam van de huidige groep om terug te keren naar de tekeningen ervan. Kies **Alle groepen** om terug te keren naar de welkomstpagina. **Tekening openen (Open drawing)** is beschikbaar nadat u een voorbeeld hebt geselecteerd. De vermelding **Begin hier — de zelfstudies gebruiken** toont deze gids ook en opent dezelfde eerste schakeling met een spanningsdeler.
 
-Bekijk [een divider openen, uitvoeren en wijzigen](/v4/videos/simulation-tutorials/spice/first-run.mp4) voor een walkthrough met bijschriften van deze stappen en je eerste twee meetresultaten.
+Bekijk [Een spanningsdeler openen, uitvoeren en aanpassen](/v4/videos/simulation-tutorials/spice/first-run.mp4) voor een instructievideo met bijschriften over deze stappen en uw eerste twee acquisities.
 
 ## Een les volgen naast de bijbehorende schakeling
 {: #follow-a-lesson-alongside-its-circuit}

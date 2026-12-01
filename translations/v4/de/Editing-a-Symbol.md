@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Bearbeiten eines Symbols
 {: #editing-a-symbol}
 
@@ -198,14 +199,17 @@ Für heterogene Teile:
 ## Symbolattribute und -eigenschaften
 {: #symbol-attributes-and-properties}
 
-Die Symbolattribute können im **Symbol**-Bereich des **unteren Bedienfelds** bearbeitet werden.
+Die Attribute des Symbols können im Bereich **Symbol** im **unteren Bereich** bearbeitet werden.
 
 Definieren Sie neben Grafiken und Pins auch die Symbolattribute sorgfältig:
 
-- Primärer Symbolname (und gegebenenfalls Aliase),
+- Primärer Symbolname (und gegebenenfalls Aliasse),
 - Standardformat für **Ref** (zum Beispiel `U?`, `R?`, `C?`),
 - Standardwert für **Name/Wert**,
-- Zusätzliche Attribute/Parameter (z. B. Gehäuse/Footprint, Simulationsmodellfelder oder projektspezifische Metadaten).
+- zusätzliche Attribute/Parameter (zum Beispiel Gehäuse/Footprint, Felder für Simulationsmodelle
+	oder projektspezifische Metadaten).
+
+Informationen zum Ändern von Schriftart oder Größe der Attribute platzierter Symbole finden Sie unter [Schriftart und Größe von Symbolattributen ändern](../Symbols/#change-the-font-and-size-of-symbol-attributes).
 
 ## SPICE-Modell festlegen
 {: #set-a-spice-model}

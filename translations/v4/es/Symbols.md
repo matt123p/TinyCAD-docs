@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Símbolos
 {: #symbols}
 
@@ -89,6 +90,28 @@ Los símbolos colocados suelen incluir estos atributos clave:
 Las referencias deben ser únicas. Cuando sea necesario, las herramientas de TinyCAD pueden ayudar a generar referencias automáticamente o a volver a anotarlas.
 
 Puede añadir atributos adicionales según sea necesario para los metadatos del proyecto, el flujo de trabajo de PCB o los metadatos de simulación.
+
+## Cambiar la fuente y el tamaño de los atributos de los símbolos
+{: #change-the-font-and-size-of-symbol-attributes}
+
+1. Seleccione un símbolo colocado y abra **Text Size** en el panel **Symbol Properties**, en la parte inferior del editor.
+2. Para cada atributo que quiera dar formato, elija una **Font** o ajuste su **Size**. La pestaña solo muestra los atributos visibles en el esquema. Para incluir un atributo oculto, marque primero su casilla **Show** en la lista de propiedades.
+3. Seleccione **Reset** en la fila de un atributo para restaurar la fuente y el tamaño predeterminados del dibujo para ese atributo.
+
+Los cambios se aplican a medida que edita y conservan el texto y la posición del atributo. Para dar formato a varios símbolos a la vez, selecciónelos conjuntamente y abra **Text Size**. **Mixed** indica que hay ajustes distintos. Al editar una fila, el cambio se aplica a los atributos visibles coincidentes de los símbolos seleccionados.
+
+![Pestaña Text Size de un transistor seleccionado, con Ref configurado en tamaño 18 y Name heredando el tamaño predeterminado del dibujo, 12](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### Definir valores predeterminados para el dibujo
+{: #set-defaults-for-the-drawing}
+
+1. Seleccione **Defaults** junto a las pestañas **Text Size** o elija **Settings → Default Symbol Attribute Fonts**.
+2. Configure **Font** y **Size** para cada atributo que quiera cambiar. El cuadro de diálogo muestra los atributos visibles en al menos una hoja.
+3. Seleccione **OK** para aplicar los cambios a todas las hojas.
+
+Los símbolos existentes y los nuevos heredan estos ajustes. Si solo cambia la fuente o el tamaño de un símbolo, este seguirá heredando el otro ajuste. Los valores predeterminados y las anulaciones se guardan con el dibujo.
+
+![Cuadro de diálogo Default Symbol Attribute Fonts que muestra el tamaño 14 para Ref y el tamaño 12 para Name](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
 
 ## Páginas relacionadas
 {: #related-pages}

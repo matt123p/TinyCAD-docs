@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Functieverschillen
 {: #feature-differences}
 
@@ -79,9 +80,9 @@ Deze pagina geeft een overzicht van de belangrijkste verschillen tussen TinyCAD 
 		</tr>
 		<tr>
 				<th scope="row">Meegeleverde apparatuur-/modelbibliotheken en voorbeeldenbrowser</th>
-				<td>Ja</td>
-				<td>Ja</td>
-				<td>Nee</td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Ja</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Ja</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> Nee</span></td>
 				<td>Zie <a href="../Bundled-Libraries/">meegeleverde bibliotheken</a> en <a href="../Bundled-Examples/">voorbeelden</a>.</td>
 		</tr>
 		<tr>

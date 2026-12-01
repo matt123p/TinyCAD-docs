@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # 网表编辑器
 {: #netlist-editor}
 
@@ -83,7 +84,9 @@ TinyCAD 会跳转到正确图纸页中的相关项目。
 ## 如何为网络指定类型
 {: #how-to-assign-a-type-to-a-net}
 
-打开 **Netlist**（网表）视图后，单击原理图中的导线以突出显示其对应的网络行。使用该行上的 **Type**（类型）列表选择现有类型。若要创建具有专属导线样式的类型，请打开 **Netlist Types**（网表类型）并先定义样式。
+在原理图上选择一根导线。在编辑器底部的 **导线属性** 中，使用 **网表类型** 为相连的网络选择类型。你也可以输入新名称并按 **Enter** 键，以默认样式创建并分配新类型。选择 **网表类型** 编辑按钮可调整此样式。
+
+也可以在 **网表** 视图中按名称查找网络，然后使用该行的 **类型** 列表。
 
 网络类型是一组可重复使用的绘图样式。为多个网络指定相同类型，即可使它们具有相同外观。编辑该类型后，所有使用它的网络都会随之更新。您也可以为某种类型的网络设置专属的标签和电源符号颜色，或将备注保存为属性。样式设置会改变图纸外观，同时保留其电气连接。
 
@@ -109,11 +112,13 @@ TinyCAD 会跳转到正确图纸页中的相关项目。
 ### 将样式应用于 OUT
 {: #apply-the-style-to-out}
 
-1. 单击原理图中 **R2** 正上方的导线。TinyCAD 会在 **Netlist**（网表）面板中突出显示 **OUT** 行。
-2. 打开突出显示行上的 **Type**（类型）列表，然后选择 `control`。
-3. 点击原理图中的空白处以取消选择。**R1.2** 和 **R2.1** 之间的导线现在变成绿色且更粗。选择 `default`（在 **Type** 列表中）即可恢复常规导线样式。
+1. 单击原理图上 **R2** 正上方的导线，以打开 **导线属性**。
+2. 在 **网表类型** 中选择 `control`。**R1.2** 和 **R2.1** 之间的导线会变为较粗的绿色线条。
+3. 若要恢复正常的导线样式，请在 **网表类型** 中选择 `default`。
 
-![原理图中选中的 OUT 导线及其在网表面板中突出显示的行，已选择 control](../Images/netlist-editor/netlist-wire-assignment.png)
+也可以取消选择，在 **网表** 视图中搜索 **OUT**，然后在 **类型** 列中选择 `control`。
+
+![早期版本的网表行，其中 OUT 的类型设为 control](../Images/netlist-editor/netlist-wire-assignment.png)
 
 ![样式设置后的分压器，显示 R1 与 R2 之间较粗的绿色 OUT 导线](../Images/netlist-editor/netlist-wire-after.png)
 
@@ -122,7 +127,7 @@ TinyCAD 会跳转到正确图纸页中的相关项目。
 ### 观看操作演示
 {: #watch-the-walkthrough}
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="切换到网表视图，创建绿色导线样式，然后单击 OUT 导线以找到对应行并应用该样式。" %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="在网表类型编辑器中创建绿色导线样式。在 v4.1.3 中，选择 OUT 导线，然后在导线属性中应用该样式。" %}
 
 ## 网表类型中的可用操作
 {: #what-you-can-do-in-netlist-types}
@@ -158,7 +163,9 @@ TinyCAD 会跳转到正确图纸页中的相关项目。
 ## 标签和电源符号颜色
 {: #label-and-power-symbol-colours}
 
-使用颜色选择器中的 **Wire**（导线）、**Label**（标签）和 **Power**（电源）选项卡，分别编辑各项颜色。对于自定义类型，请在要自定义的每个选项卡中启用 **Override colour**（覆盖颜色）。取消勾选覆盖选项的选项卡会使用图纸中该项目的默认颜色。
+在颜色选择器中，使用 **导线**、**标签** 和 **电源** 选项卡分别设置颜色。可以选择预设色块，输入 **Hex** 或 **RGB** 值，或调整色相、饱和度和亮度。对于自定义类型，请在要更改的各个选项卡中启用 **覆盖颜色**。关闭此选项时，该项目使用图纸的默认颜色。
+
+若要设置图纸的默认颜色，请选择 **设置 → 颜色**。选择背景、导线或标签等项目，然后使用同一个颜色选择器。
 
 ## 如何添加属性
 {: #how-to-add-attributes}

@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Texto
 {: #text}
 
@@ -60,14 +61,15 @@ Los cuadros de texto Markdown están disponibles en [TinyCAD v4.0.11](../Changel
 {: #editable-markdown-source}
 {: #editable-markdown-source}
 
-Los encabezados, la negrita, la cursiva y el tachado muestran su formato, mientras que sus
-marcadores siguen visibles y se pueden editar. El cursor, la selección y el ajuste de línea
-siguen el texto con estilo. El código delimitado y con sangría se mantiene literal; no se aplica
-coloración de sintaxis.
+Los encabezados, la negrita, la cursiva y el tachado muestran su formato mientras sus
+marcadores permanecen visibles y editables. El cursor, la selección y el ajuste de línea
+siguen el texto con estilo. En v4.1.3, el texto en negrita y cursiva se ajusta dentro del cuadro
+tanto durante la edición como al ver la nota terminada. El código delimitado y con sangría
+se mantiene literal, sin resaltado de sintaxis.
 
-La familia tipográfica, el tamaño y las opciones de negrita y cursiva que elijas forman el estilo base.
-Los encabezados cambian de tamaño con respecto a ese tamaño; el código también usa la familia elegida. Deshacer,
-copiar y pegar, y guardar conservan el código fuente Markdown.
+La familia tipográfica, el tamaño y las opciones de negrita y cursiva elegidos forman el estilo base.
+Los encabezados se escalan en relación con ese tamaño; el código también utiliza la familia elegida. Deshacer,
+ copiar/pegar y guardar conservan el código fuente Markdown.
 
 ![Edición de la misma nota con los marcadores visibles de encabezado, negrita, lista, lista de tareas y bloque de código.](../Images/markdown-source-editor.png)
 

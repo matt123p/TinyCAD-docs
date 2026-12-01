@@ -58,8 +58,9 @@ Markdown text boxes are available in [TinyCAD v4.0.11](../Changelog/#v4011).
 
 Headings, bold, italic and strikethrough show their formatting while their
 markers remain visible and editable. The caret, selection and word wrapping
-follow the styled text. Fenced and indented code stays literal; syntax colouring
-is not applied.
+follow the styled text. In v4.1.3, bold and italic text wrap within the box
+both while editing and when viewing the finished note. Fenced and indented
+code stays literal, without syntax colouring.
 
 Your chosen font family, size, bold and italic settings form the base style.
 Headings scale relative to that size; code also uses the chosen family. Undo,

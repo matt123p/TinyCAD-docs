@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Tekst
 {: #text}
 
@@ -60,16 +61,17 @@ Pola tekstowe Markdown są dostępne w [TinyCAD v4.0.11](../Changelog/#v4011).
 {: #editable-markdown-source}
 {: #editable-markdown-source}
 
-Nagłówki, pogrubienie, kursywa i przekreślenie są wyświetlane w odpowiednim formacie, a ich
-znaczniki pozostają widoczne i edytowalne. Kursor, zaznaczenie i zawijanie wierszy
-uwzględniają stylizowany tekst. Kod w blokach ogrodzonych i wciętych pozostaje dosłowny; kolorowanie składni
-nie jest stosowane.
+Nagłówki, pogrubienie, kursywa i przekreślenie są wyświetlane z formatowaniem, a ich
+znaczniki pozostają widoczne i można je edytować. Kursor, zaznaczenie i zawijanie wierszy
+uwzględniają stylizowany tekst. W wersji v4.1.3 tekst pogrubiony i kursywą zawija się w polu
+zarówno podczas edycji, jak i wyświetlania gotowej notatki. Kod ujęty w znaki ogrodzenia lub z wcięciem
+pozostaje dosłowny, bez kolorowania składni.
 
 Wybrana rodzina i wielkość czcionki oraz ustawienia pogrubienia i kursywy tworzą styl podstawowy.
-Nagłówki są skalowane względem tego rozmiaru; kod również używa wybranej rodziny czcionki. Cofanie,
+Nagłówki są skalowane względem tego rozmiaru; kod również używa wybranej rodziny czcionek. Cofanie,
 kopiowanie i wklejanie oraz zapisywanie zachowują źródło Markdown.
 
-![Edycja tej samej uwagi z widocznymi znacznikami nagłówka, pogrubienia, listy, listy zadań i bloku kodu.](../Images/markdown-source-editor.png)
+![Edycja tej samej notatki z widocznymi znacznikami nagłówka, pogrubienia, listy, listy zadań i bloku kodu.](../Images/markdown-source-editor.png)
 
 ### Obsługiwane formatowanie
 {: #supported-formatting}

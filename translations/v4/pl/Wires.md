@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Przewody
 {: #wires}
 
@@ -116,7 +117,13 @@ Użyj polecenia [Porządkowanie układu (Automatyczny układ)](../Layout-Tidy-Up
 ## Edytowanie przewodów
 {: #editing-wires}
 
-Aby edytować przewód, po prostu go kliknij. Możesz teraz przeciągnąć cały segment przewodu albo przesunąć jego końce, przeciągając uchwyty.
+Aby edytować przewód, po prostu go kliknij. Następnie możesz przeciągnąć cały odcinek, przeciągając sam przewód, albo przesunąć jego końce, przeciągając uchwyty przesuwania.
+
+### Zmiana typu listy sieci przewodu
+{: #change-a-wires-netlist-type}
+{: #wire-netlist-type}
+
+Zaznacz pojedynczy przewód i użyj opcji **Typ listy sieci (Netlist type)** w sekcji **Właściwości przewodu (Wire Properties)** u dołu edytora. Typ dotyczy połączonej sieci. Wybierz **Typy listy sieci (Netlist Types)**, aby edytować wspólne kolory przewodów, szerokości linii i inne ustawienia typów. Przykład znajdziesz w [edytorze listy sieci](../Netlist-Editor/).
 
 - Wróć do [Rysowania](../User-guide/)
 - Wróć do [spisu treści v4](../CONTENTS/)

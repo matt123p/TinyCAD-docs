@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Leitungen
 {: #wires}
 
@@ -113,10 +114,16 @@ deren Ecken antippen. Überprüfen Sie die fertige Verbindung und passen Sie bei
 
 Verwenden Sie [Layout tidy-up (Auto-layout) (Layout aufräumen)](../Layout-Tidy-Up/), um vorhandene Bauteile, Leitungen und Beschriftungen auf einem ganzen Blatt oder innerhalb einer Auswahl neu anzuordnen. Point-to-Point Wire erstellt eine neue Verbindung; Auto-layout räumt bereits vorhandene Verbindungen auf.
 
-## Leitungen bearbeiten
+## Drähte bearbeiten
 {: #editing-wires}
 
-Um eine Leitung zu bearbeiten, klicken Sie einfach darauf. Anschließend können Sie entweder das gesamte Leitungssegment verschieben, indem Sie die Leitung selbst ziehen, oder die Enden der Leitung verschieben, indem Sie die Verschiebegriffe ziehen.
+Um einen Draht zu bearbeiten, klicken Sie einfach darauf. Sie können nun entweder das gesamte Drahtsegment verschieben, indem Sie den Draht selbst ziehen, oder die Enden des Drahts verschieben, indem Sie die Verschiebegriffe ziehen.
+
+### Den Netlistentyp eines Drahts ändern
+{: #change-a-wires-netlist-type}
+{: #wire-netlist-type}
+
+Wählen Sie einen einzelnen Draht aus und verwenden Sie unten im Editor unter **Drahteigenschaften (Wire Properties)** die Option **Netlistentyp (Netlist type)**. Der Typ gilt für das verbundene Netz. Wählen Sie **Netlistentypen (Netlist Types)**, um gemeinsame Drahtfarben, Linienstärken und weitere Typeinstellungen zu bearbeiten. Ein Beispiel finden Sie im [Netzlisten-Editor](../Netlist-Editor/).
 
 - Zurück zu [Zeichnen](../User-guide/)
 - Zurück zu [Inhalt von v4](../CONTENTS/)

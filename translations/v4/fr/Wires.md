@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Fils
 {: #wires}
 
@@ -117,5 +118,11 @@ Utilisez [Réorganisation de la disposition (Auto-layout)](../Layout-Tidy-Up/) p
 
 Pour modifier un fil, cliquez simplement dessus. Vous pouvez alors faire glisser le fil lui-même pour déplacer tout le segment, ou déplacer ses extrémités en faisant glisser les poignées de déplacement.
 
+### Modifier le type de liste de connexions d’un fil
+{: #change-a-wires-netlist-type}
+{: #wire-netlist-type}
+
+Sélectionnez un seul fil, puis utilisez **Type de liste de connexions** dans **Propriétés du fil**, au bas de l’éditeur. Le type s’applique au réseau connecté. Choisissez **Types de liste de connexions** pour modifier les couleurs de fil, les épaisseurs de ligne et les autres réglages de type partagés. Consultez l’[Éditeur de listes de connexions](../Netlist-Editor/) pour voir un exemple.
+
 - Retour à [Dessin](../User-guide/)
-- Retour à [Sommaire de v4](../CONTENTS/)
+- Retour au [sommaire de la v4](../CONTENTS/)

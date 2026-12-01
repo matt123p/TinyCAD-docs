@@ -111,5 +111,10 @@ Use [Layout tidy-up (Auto-layout)](../Layout-Tidy-Up/) to rearrange existing com
 
 To edit a wire, simply click on it.  Now you can either drag the entire wire segment by dragging the wire itself or you can move the ends of the wire by dragging the move boxes.
 
+### Change a wire's netlist type
+{: #wire-netlist-type}
+
+Select a single wire and use **Netlist type** in **Wire Properties** at the bottom of the editor. The type applies to the connected net. Choose **Netlist Types** to edit shared wire colours, line widths and other type settings. See the [Netlist Editor](../Netlist-Editor/) for an example.
+
 - Back to [Drawing](../User-guide/)
 - Back to [v4 contents](../CONTENTS/)

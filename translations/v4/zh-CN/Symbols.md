@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # 符号
 {: #symbols}
 
@@ -89,6 +90,28 @@ layout: default
 参考标号必须保持唯一。需要时，TinyCAD 工具可以帮助自动生成或重新编注参考标号。
 
 你可以根据需要添加其他属性，用于项目元数据、PCB 流程或仿真元数据。
+
+## 更改符号属性的字体和字号
+{: #change-the-font-and-size-of-symbol-attributes}
+
+1. 选择已放置的符号，然后在编辑器底部的 **Symbol Properties**（符号属性）面板中打开 **Text Size**（文本大小）。
+2. 对于要设置格式的每个属性，选择 **Font**（字体）或调整其 **Size**（字号）。此选项卡仅列出在原理图上显示的属性。如需包含隐藏属性，请先在属性列表中勾选其 **Show**（显示）框。
+3. 在属性所在行选择 **Reset**（重置），即可将该属性恢复为图纸默认字体和字号。
+
+编辑时更改会立即生效，并保留属性的文本和位置。如需同时设置多个符号的格式，请同时选中它们并打开 **Text Size**。**Mixed** 表示设置不一致。编辑某一行会将更改应用于所选符号中匹配的可见属性。
+
+![所选晶体管的“文本大小”选项卡，其中 Ref 的字号设为 18，Name 继承图纸默认字号 12](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### 设置图纸的默认值
+{: #set-defaults-for-the-drawing}
+
+1. 选择 **Text Size** 选项卡旁边的 **Defaults**（默认值），或选择 **Settings → Default Symbol Attribute Fonts**（设置 → 默认符号属性字体）。
+2. 为要更改的每个属性设置 **Font** 和 **Size**。对话框会列出至少在一个图页上可见的属性。
+3. 选择 **OK**，将更改应用到所有图页。
+
+现有符号和新放置的符号都会继承这些设置。如果你只覆盖某个符号的字体或字号，它仍会继承另一项设置。默认值和覆盖设置会与图纸一同保存。
+
+![默认符号属性字体对话框，显示 Ref 的字号为 14，Name 的字号为 12](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
 
 ## 相关页面
 {: #related-pages}

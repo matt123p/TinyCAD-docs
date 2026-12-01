@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # 機能の違い
 {: #feature-differences}
 
@@ -79,9 +80,9 @@ layout: default
 			</tr>
 			<tr>
 				<th scope="row">同梱の機器／モデルライブラリとサンプルブラウザー</th>
-				<td>はい</td>
-				<td>はい</td>
-				<td>いいえ</td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> はい</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> はい</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> いいえ</span></td>
 				<td><a href="../Bundled-Libraries/">同梱ライブラリ</a>と<a href="../Bundled-Examples/">サンプル</a>を参照してください。</td>
 			</tr>
 			<tr>

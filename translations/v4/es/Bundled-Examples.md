@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Ejemplos incluidos
 {: #bundled-examples}
 
@@ -14,42 +15,44 @@ Los ejemplos incluidos son dibujos editables que se suministran con TinyCAD. Mue
 ### Navegador
 {: #browser}
 
-Elija **Abrir ejemplo (Open Example)** a la derecha de la barra de título oscura. Tras abrir un ejemplo con instrucciones, aparecerá **Explicación (Explanation)** junto a él. Use ese botón para mostrar u ocultar el panel de explicación.
+Elige **Abrir ejemplo (Open Example)** a la derecha de la barra de título oscura para abrir la página de bienvenida. Después de abrir un ejemplo con instrucciones, aparecerá **Explicación (Explanation)** a su lado. Usa ese botón para mostrar u ocultar el panel de explicación.
 
 ### Aplicación de escritorio
 {: #desktop-app}
 
-Elija **Archivo → Abrir ejemplo (File → Open Example)**, debajo de **Abrir recientes (Open Recent)**. Use **Ver → Ver explicación (View → View Explanation)** para mostrar u ocultar las instrucciones del ejemplo actual. El comando no está disponible si el dibujo no tiene una explicación asociada.
+Elige **Archivo → Abrir ejemplo (File → Open Example)**, debajo de **Abrir recientes (Open Recent)**, para abrir la página de bienvenida. Usa **Ver → Ver explicación (View → View Explanation)** para mostrar u ocultar las instrucciones del ejemplo actual. El comando no está disponible cuando el dibujo no tiene una explicación asociada.
 
 </div>
 
-1. Elija un grupo: **Ejemplos (Examples)**, **Tutorial de SPICE (SPICE tutorial)** o **Tutorial de XSPICE y digital (XSPICE and digital tutorial)**.
-2. Seleccione un dibujo para ver su vista previa y descripción. Esta selección aún no reemplaza el dibujo actual.
-3. Elija **Abrir dibujo (Open drawing)**. Si tiene cambios sin guardar, responda al aviso para guardarlos antes de continuar.
-4. Lea la explicación, examine las conexiones y modifique la copia editable. Use **Guardar como (Save As)** para conservar su versión.
+1. En **Explorar ejemplos**, elige **Electronics**, **Schematics**, **SPICE tutorial** o **XSPICE and digital tutorial**.
+2. Selecciona un dibujo para ver su vista previa y descripción. Esta selección aún no reemplaza el dibujo actual.
+3. Elige **Abrir dibujo**. Si tienes cambios sin guardar, responde a la solicitud para guardarlos antes de continuar.
+4. Lee la explicación, inspecciona las conexiones y modifica la copia editable. Usa **Guardar como (Save As)** para conservar tu versión.
 
-Use **Buscar grupos y ejemplos (Search groups and examples)** para encontrar un elemento por su nombre. Borre la búsqueda y elija **Todos los grupos (All groups)** si un filtro oculta un grupo que necesita.
+Para explorar otro grupo, usa el botón de retroceso con el nombre del grupo actual y, después, elige **Todos los grupos**.
 
-{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Abra el ejemplo de red y muestre su explicación junto al dibujo." %}
+{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Descubre cómo funcionan en conjunto un dibujo de equipos y su explicación. Para abrir este ejemplo en v4.1.3, elige Schematics en la página de bienvenida." %}
 
-## Ejemplos de equipos y diseños
+## Ejemplos de equipos y distribución
 {: #equipment-and-layout-examples}
 
-Elija el grupo **Ejemplos (Examples)** para acceder a estos siete dibujos.
+Elige **Electronics** para el amplificador con transistores y la estación climática con ESP32. Elige **Schematics** para los otros cinco dibujos.
 
-| Dibujo | Qué muestra | Qué probar |
+| Dibujo | Qué muestra | Pruebas que puedes hacer |
 | --- | --- | --- |
-| **Amplificador con transistor** | El esquema de amplificador con transistor original AMP.dsn | Siga las trayectorias de polarización y de la señal. Para obtener una reconstrucción modelada y ejecutable, use el [capítulo 7 del tutorial de SPICE](../SPICE-Tutorial-07/). |
-| **Red de pequeña oficina** | Router, switch PoE, panel de conexiones y panel ciego en un rack, con un terminal del ISP, un punto de acceso y un switch de escritorio | Siga el enlace ascendente del rack y los recorridos de los cables de la oficina; añada otro panel 1U igual. |
-| **Estación climática y de visualización ESP32** | Conexiones del controlador, el sensor y el módulo de visualización | Siga los pines de alimentación y señal etiquetados y, después, adapte los módulos elegidos. |
-| **Plan de energía solar y batería para el hogar** | Generación solar, almacenamiento y equipos de energía doméstica en una página A3 | Siga las trayectorias de alimentación por separado de los enlaces de monitorización y control. |
-| **Estudio de pódcast para dos personas** | Micrófonos, mezclador/interfaz, ordenador de grabación y monitorización | Siga las entradas de micrófono, la salida de grabación y las conexiones de auriculares. |
-| **Banco de carga de CC y formas de onda** | Conexiones de la fuente de alimentación física, la carga, el generador de formas de onda, el osciloscopio y el medidor | Distinga los cables completos de los instrumentos de los conductores individuales. |
-| **Banco de motor de CC y control de límites** | Un controlador de motor, un motorreductor, conexiones de control e interruptores de límite | Siga la alimentación del motor por separado de las señales PWM/dirección y de límite. |
+| **Amplificador con transistores** | El esquema original del amplificador con transistores AMP.dsn | Sigue las trayectorias de polarización y señal. Para una reconstrucción modelada y ejecutable, consulta el [capítulo 7 del tutorial de SPICE](../SPICE-Tutorial-07/). |
+| **Red de oficina pequeña** | En un bastidor, un enrutador, un conmutador PoE, un panel de conexiones y un panel vacío, con un terminal del ISP, un punto de acceso y un conmutador de escritorio | Sigue el enlace ascendente del bastidor y los tendidos de cables de la oficina; luego, prueba a añadir otro panel 1U del mismo tipo. |
+| **Estación climática y de visualización con ESP32** | Conexiones del controlador, el sensor y el módulo de visualización | Sigue los pines de alimentación y señal etiquetados y, después, adapta los módulos elegidos. |
+| **Plan de energía solar y baterías para el hogar** | Generación solar, almacenamiento y equipos de energía doméstica en una página A3 | Sigue por separado las trayectorias de alimentación y los enlaces de supervisión y control. |
+| **Estudio de pódcast para dos personas** | Micrófonos, mezclador/interfaz, computadora de grabación y monitorización | Sigue las entradas de micrófono, la salida de grabación y las conexiones de auriculares. |
+| **Banco de carga de CC y formas de onda** | Conexiones de una fuente de alimentación física, una carga, un generador de formas de onda, un osciloscopio y un medidor | Distingue los cables completos de los instrumentos de los conductores individuales. |
+| **Banco de motor de CC y control de límites** | Un controlador de motor, un motorreductor, conexiones de control e interruptores de límite | Sigue la alimentación del motor por separado de las señales PWM/dirección y de límite. |
 
 Los seis diseños de equipos incluyen explicaciones de sus conexiones, supuestos y posibles ampliaciones. Son dibujos físicos o de sistemas, sin modelos SPICE. El amplificador original también es un ejemplo de dibujo; abrirlo no lo convierte automáticamente en una simulación ejecutable.
 
-Los conectores abiertos pueden ser intencionales. Los cables que tocan otros extremos o conectores crean conexiones reales; por tanto, examínelos detenidamente al adaptar un diseño. Los gráficos y pines incrustados hacen que estos ejemplos sean portátiles, pero no sustituyen la documentación de cableado del dispositivo real.
+La red de oficina pequeña, el plan de energía solar y baterías y el estudio de pódcast usan [Tipos de netlist](../Netlist-Editor/) para distinguir grupos de cables por color y grosor de línea. Selecciona un cable y abre **Tipos de netlist** para editar la apariencia de su tipo.
+
+Los conectores sin conectar pueden ser intencionales. Los cables que tocan otros extremos o conectores forman conexiones reales, así que inspecciónalos detenidamente al adaptar un diseño. Los gráficos y pines incrustados hacen que estos ejemplos sean portátiles, pero no sustituyen la documentación de cableado del dispositivo real.
 
 ## Ejemplos de simulación
 {: #simulation-examples}

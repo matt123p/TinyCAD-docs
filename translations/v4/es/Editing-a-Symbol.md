@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Edición de un símbolo
 {: #editing-a-symbol}
 
@@ -203,10 +204,12 @@ Puedes editar los atributos del símbolo en el panel **Symbol** del **panel infe
 Además de los gráficos y los pines, define cuidadosamente los atributos del símbolo:
 
 - Nombre principal del símbolo (y alias, si se usan),
-- Formato predeterminado de **Ref** (por ejemplo, `U?`, `R?`, `C?`),
+- Formato **Ref** predeterminado (por ejemplo, `U?`, `R?`, `C?`),
 - **Nombre/Valor** predeterminado,
-- Atributos/parámetros adicionales (por ejemplo, encapsulado/huella, campos del modelo de
-	simulación o metadatos específicos del proyecto).
+- Atributos/parámetros adicionales (por ejemplo, encapsulado/huella, campos del
+	modelo de simulación o metadatos específicos del proyecto).
+
+Para cambiar la fuente o el tamaño de los atributos en los símbolos colocados, consulta [Cambiar la fuente y el tamaño de los atributos de símbolo](../Symbols/#change-the-font-and-size-of-symbol-attributes).
 
 ## Establecer un modelo SPICE
 {: #set-a-spice-model}

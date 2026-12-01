@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Editor della netlist
 {: #netlist-editor}
 
@@ -83,9 +84,11 @@ TinyCAD passa all'elemento correlato nel foglio corretto.
 ## Come assegnare un tipo a una net
 {: #how-to-assign-a-type-to-a-net}
 
-Con la vista **Netlist** aperta, fai clic su un filo dello schema per evidenziare la riga della relativa net. Usa l'elenco **Type** nella riga per scegliere un tipo esistente. Per creare un tipo con uno stile di filo personalizzato, apri **Netlist Types** e definisci prima lo stile.
+Seleziona un singolo filo nello schema. In **Wire Properties** (Proprietà filo), nella parte inferiore dell'editor, usa **Netlist type** (Tipo di netlist) per scegliere un tipo per la net collegata. Puoi anche digitare un nuovo nome e premere **Enter** per creare e assegnare un tipo con lo stile predefinito. Scegli **Netlist Types** (Tipi di netlist) per personalizzare lo stile.
 
-Un tipo di net è un insieme riutilizzabile di stili grafici. Assegna lo stesso tipo a più net per dar loro lo stesso aspetto. Modificando quel tipo, si aggiornano tutte le net che lo usano. Puoi anche assegnare alle net di un tipo colori personalizzati per le etichette e i simboli di alimentazione, oppure memorizzare note come attributi. La modifica dello stile cambia l'aspetto del disegno preservando le connessioni elettriche.
+Dalla vista **Netlist**, trova la net per nome e usa l'elenco **Type** (Tipo) nella relativa riga.
+
+Un tipo di net è un insieme riutilizzabile di stili di disegno. Assegna lo stesso tipo a più net per dare loro lo stesso aspetto. Modificando quel tipo, si aggiornano tutte le net che lo usano. Puoi anche assegnare alle net di un tipo colori specifici per etichette e simboli di alimentazione oppure memorizzare note come attributi. Lo stile modifica l'aspetto del disegno senza alterarne le connessioni elettriche.
 
 ## Esempio: rendere verde e più spesso il filo OUT del partitore
 {: #example--make-the-dividers-out-wire-green-and-thicker}
@@ -109,20 +112,22 @@ Apri il disegno `divider` incluso da **Open Example** → **SPICE tutorial** e i
 ### Applicare lo stile a OUT
 {: #apply-the-style-to-out}
 
-1. Fai clic sul filo appena sopra **R2** nello schema. TinyCAD evidenzia la riga **OUT** nel pannello **Netlist**.
-2. Apri l'elenco **Type** nella riga evidenziata e scegli `control`.
-3. Fai clic su un'area vuota dello schema per annullare la selezione. Il filo tra **R1.2** e **R2.1** ora è verde e più spesso. Per ripristinare lo stile normale del filo, scegli `default` nell'elenco **Type**.
+1. Fai clic sul filo appena sopra **R2** nello schema per aprire **Wire Properties**.
+2. In **Netlist type**, scegli `control`. Il filo tra **R1.2** e **R2.1** diventa verde e più spesso.
+3. Per ripristinare lo stile normale del filo, scegli `default` in **Netlist type**.
 
-![Filo OUT selezionato nello schema e relativa riga Netlist evidenziata con control selezionato](../Images/netlist-editor/netlist-wire-assignment.png)
+Puoi anche annullare la selezione e cercare **OUT** nella vista **Netlist**, quindi scegliere `control` nella colonna **Type**.
+
+![Riga della netlist con il tipo di OUT impostato su control in una versione precedente](../Images/netlist-editor/netlist-wire-assignment.png)
 
 ![Partitore dopo la modifica dello stile, con il filo OUT verde e più spesso tra R1 e R2](../Images/netlist-editor/netlist-wire-after.png)
 
-Usa **Save As** per conservare la copia modificata dell'esempio.
+Usa **Save As** per conservare la copia dell'esempio che hai modificato.
 
-### Guarda la procedura guidata
+### Guarda la guida video
 {: #watch-the-walkthrough}
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Passa a Netlist, crea uno stile di filo verde, quindi fai clic sul filo OUT per trovare la relativa riga e applicare lo stile." %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Crea uno stile di filo verde in Netlist Types. In v4.1.3, seleziona il filo OUT e usa Wire Properties per applicare lo stile." %}
 
 ## Operazioni disponibili in Netlist Types
 {: #what-you-can-do-in-netlist-types}
@@ -158,7 +163,9 @@ Il tipo `default` ha un nome fisso e uno spessore del filo pari a `1`. TinyCAD u
 ## Colori delle etichette e dei simboli di alimentazione
 {: #label-and-power-symbol-colours}
 
-Usa le schede **Wire**, **Label** e **Power** nel selettore dei colori per modificare separatamente ciascun colore. Per un tipo personalizzato, attiva **Override colour** in ogni scheda che vuoi personalizzare. Se l'opzione di sovrascrittura è disattivata in una scheda, per quell'elemento viene usato il colore predefinito del disegno.
+Usa le schede **Wire**, **Label** e **Power** nel selettore dei colori per modificare separatamente ciascun colore. Scegli un campione preimpostato, inserisci un valore **Hex** o **RGB** oppure regola tonalità, saturazione e luminosità. Per un tipo personalizzato, attiva **Override colour** in ogni scheda che vuoi personalizzare. Una scheda con la sostituzione disattivata usa il colore predefinito del disegno per quell'elemento.
+
+Per impostare i colori standard del disegno, scegli **Settings → Colours**. Seleziona un elemento, ad esempio lo sfondo, un filo o un'etichetta, quindi usa lo stesso selettore dei colori.
 
 ## Come aggiungere attributi
 {: #how-to-add-attributes}

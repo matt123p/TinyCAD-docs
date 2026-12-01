@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Différences entre les fonctionnalités
 {: #feature-differences}
 
@@ -79,9 +80,9 @@ Cette page résume les principales différences entre TinyCAD web et la version 
 		</tr>
 		<tr>
 			<th scope="row">Bibliothèques d’équipements/modèles et navigateur d’exemples intégrés</th>
-				<td>Oui</td>
-				<td>Oui</td>
-				<td>Non</td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Oui</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Oui</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> Non</span></td>
 				<td>Voir les <a href="../Bundled-Libraries/">bibliothèques intégrées</a> et les <a href="../Bundled-Examples/">exemples</a>.</td>
 		</tr>
 		<tr>

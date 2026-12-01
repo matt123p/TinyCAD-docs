@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Netlijsteditor
 {: #netlist-editor}
 
@@ -83,7 +84,9 @@ TinyCAD springt naar het bijbehorende item op het juiste blad.
 ## Een type aan een net toewijzen
 {: #how-to-assign-a-type-to-a-net}
 
-Klik met de weergave **Netlist** geopend op een draad in het schema om de rij van het bijbehorende net te markeren. Gebruik de lijst **Type** op die rij om een bestaand type te kiezen. Als u een type met een eigen draadstijl wilt maken, opent u **Netlist Types** en definieert u eerst de stijl.
+Selecteer één draad in het schema. Kies onderaan de editor bij **Draadeigenschappen** een **Netlijsttype** voor het verbonden net. Je kunt ook een nieuwe naam invoeren en op **Enter** drukken om een type met de standaardstijl te maken en toe te wijzen. Kies **Netlijsttypen** om die stijl aan te passen.
+
+Zoek in de weergave **Netlijst** op de netnaam en gebruik de lijst **Type** in de bijbehorende rij.
 
 Een nettype is een herbruikbare verzameling tekenstijlen. Wijs hetzelfde type aan meerdere netten toe om ze er hetzelfde uit te laten zien. Als u dat type bewerkt, worden alle netten die het gebruiken bijgewerkt. U kunt netten van een type ook hun eigen label- en voedingssymboolkleuren geven, of notities als kenmerken opslaan. Stijlwijzigingen veranderen het uiterlijk van de tekening, maar behouden de elektrische verbindingen.
 
@@ -109,11 +112,13 @@ Open de meegeleverde tekening `divider` via **Open Example** → **SPICE tutoria
 ### De stijl op OUT toepassen
 {: #apply-the-style-to-out}
 
-1. Klik op de draad vlak boven **R2** in het schema. TinyCAD markeert de rij **OUT** in het paneel **Netlist**.
-2. Open de lijst **Type** op de gemarkeerde rij en kies `control`.
-3. Klik op een leeg gebied van het schema om de selectie ongedaan te maken. De draad tussen **R1.2** en **R2.1** is nu groen en dikker. Kies `default` in de lijst **Type** om de normale draadstijl te herstellen.
+1. Klik in het schema op de draad vlak boven **R2** om de **Draadeigenschappen** te openen.
+2. Kies bij **Netlijsttype** het type `control`. De draad tussen **R1.2** en **R2.1** is nu groen en dikker.
+3. Kies bij **Netlijsttype** het type `default` om de normale draadstijl te herstellen.
 
-![Geselecteerde OUT-draad in het schema en de gemarkeerde Netlist-rij met control geselecteerd](../Images/netlist-editor/netlist-wire-assignment.png)
+Je kunt ook de selectie wissen, **OUT** zoeken in de weergave **Netlijst** en `control` kiezen in de kolom **Type**.
+
+![Netlijstrij met het type control voor OUT in een eerdere versie](../Images/netlist-editor/netlist-wire-assignment.png)
 
 ![Deler na het opmaken, met de dikkere groene OUT-draad tussen R1 en R2](../Images/netlist-editor/netlist-wire-after.png)
 
@@ -122,7 +127,7 @@ Gebruik **Save As** om uw bewerkte kopie van het voorbeeld te bewaren.
 ### De uitlegvideo bekijken
 {: #watch-the-walkthrough}
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Schakel over naar Netlist, maak een groene draadstijl en klik vervolgens op de OUT-draad om de bijbehorende rij te vinden en de stijl toe te passen." %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Maak een groene draadstijl in Netlijsttypen. Selecteer in v4.1.3 de OUT-draad en pas de stijl toe via Draadeigenschappen." %}
 
 ## Wat u kunt doen in Netlist Types
 {: #what-you-can-do-in-netlist-types}
@@ -158,7 +163,9 @@ Dit is handig wanneer u iets wilt maken dat lijkt op een bestaand type.
 ## Kleuren van labels en voedingssymbolen
 {: #label-and-power-symbol-colours}
 
-Gebruik de tabbladen **Wire**, **Label** en **Power** in de kleurenkiezer om elke kleur afzonderlijk te bewerken. Schakel voor een aangepast type op elk tabblad dat u wilt aanpassen **Override colour** in. Als de overschrijving op een tabblad is uitgeschakeld, gebruikt dat item de standaardkleur van de tekening.
+Gebruik de tabbladen **Draad**, **Label** en **Voeding** in de kleurkiezer om elke kleur apart te bewerken. Kies een kleurstaal, voer een **Hex**- of **RGB**-waarde in of pas de tint, verzadiging en helderheid aan. Schakel voor een aangepast type **Kleur overschrijven** in op elk tabblad dat je wilt aanpassen. Zonder overschrijving gebruikt het onderdeel de standaardkleur van de tekening.
+
+Kies **Instellingen → Kleuren** om de standaardkleuren van de tekening in te stellen. Selecteer bijvoorbeeld de achtergrond, een draad of een label en gebruik dezelfde kleurkiezer.
 
 ## Kenmerken toevoegen
 {: #how-to-add-attributes}

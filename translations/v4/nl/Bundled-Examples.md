@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Gebundelde voorbeelden
 {: #bundled-examples}
 
@@ -14,42 +15,44 @@ Gebundelde voorbeelden zijn bewerkbare tekeningen die met TinyCAD worden meegele
 ### Browser
 {: #browser}
 
-Kies **Open Example** rechts op de donkere titelbalk. Nadat u een voorbeeld met instructies hebt geopend, verschijnt daarnaast **Explanation**. Gebruik die knop om het uitlegvenster weer te geven of te verbergen.
+Kies **Voorbeeld openen (Open Example)** rechts in de donkere titelbalk om de welkomstpagina te openen. Nadat u een voorbeeld met instructies hebt geopend, verschijnt **Uitleg (Explanation)** ernaast. Gebruik die knop om het uitlegvenster weer te geven of te verbergen.
 
 ### Desktop-app
 {: #desktop-app}
 
-Kies **File → Open Example**, onder **Open Recent**. Gebruik **View → View Explanation** om de instructies bij het huidige voorbeeld weer te geven of te verbergen. De opdracht is niet beschikbaar als er geen uitleg aan de tekening is gekoppeld.
+Kies **Bestand → Voorbeeld openen (File → Open Example)**, onder **Recent geopend (Open Recent)**, om de welkomstpagina te openen. Gebruik **Beeld → Uitleg weergeven (View → View Explanation)** om de instructies bij het huidige voorbeeld weer te geven of te verbergen. De opdracht is niet beschikbaar als er geen uitleg bij de tekening hoort.
 
 </div>
 
-1. Kies een groep: **Examples**, **SPICE tutorial** of **XSPICE and digital tutorial**.
-2. Selecteer een tekening om de voorbeeldweergave en beschrijving te zien. Deze selectie vervangt uw huidige tekening nog niet.
-3. Kies **Open drawing**. Als u niet-opgeslagen wijzigingen hebt, beantwoordt u de vraag om op te slaan voordat u doorgaat.
-4. Lees de uitleg, bekijk de verbindingen en wijzig de bewerkbare kopie. Gebruik **Save As** om uw versie te bewaren.
+1. Kies onder **Voorbeelden bekijken** **Electronics**, **Schematics**, **SPICE tutorial** of **XSPICE and digital tutorial**.
+2. Selecteer een tekening om het voorbeeld en de beschrijving ervan te bekijken. Door deze selectie wordt uw huidige tekening nog niet vervangen.
+3. Kies **Tekening openen (Open drawing)**. Als u niet-opgeslagen wijzigingen hebt, beantwoordt u de vraag over opslaan voordat u verdergaat.
+4. Lees de uitleg, bekijk de verbindingen en wijzig de bewerkbare kopie. Gebruik **Opslaan als (Save As)** om uw versie te bewaren.
 
-Gebruik **Search groups and examples** om een item op naam te zoeken. Wis de zoekopdracht en kies **All groups** als een filter een groep verbergt die u nodig hebt.
+Gebruik de terugknop met de naam van de huidige groep om naar een andere groep te bladeren en kies vervolgens **Alle groepen (All groups)**.
 
-{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Open het netwerkvoorbeeld en toon de uitleg naast de tekening." %}
+{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Bekijk hoe een apparatuurtekening en de bijbehorende uitleg samenwerken. Kies Schematics op de welkomstpagina om dit voorbeeld in v4.1.3 te openen." %}
 
-## Voorbeelden van apparatuur en lay-outs
+## Voorbeelden van apparatuur en indelingen
 {: #equipment-and-layout-examples}
 
-Kies de groep **Examples** voor deze zeven tekeningen.
+Kies **Electronics** voor de transistorversterker en het ESP32-klimaatstation. Kies **Schematics** voor de overige vijf tekeningen.
 
-| Tekening | Wat wordt gedemonstreerd | Probeer dit |
+| Tekening | Wat wordt getoond | Dingen om uit te proberen |
 | --- | --- | --- |
-| **Transistorversterker** | Het oorspronkelijke transistorversterkerschema AMP.dsn | Volg de bias- en signaalpaden. Gebruik voor een gemodelleerde, uitvoerbare reconstructie [SPICE-tutorial, hoofdstuk 7](../SPICE-Tutorial-07/). |
-| **Klein kantoornetwerk** | Router, PoE-switch, patchpaneel en blindpaneel in een rack, met een ISP-terminal, accesspoint en desktopswitch | Volg de uplink van het rack en de kabeltrajecten op kantoor; voeg een bijpassend 1U-paneel toe. |
+| **Transistorversterker** | Het oorspronkelijke transistorversterkerschema AMP.dsn | Volg de bias- en signaalpaden. Gebruik voor een gemodelleerde, uitvoerbare reconstructie [hoofdstuk 7 van de SPICE-tutorial](../SPICE-Tutorial-07/). |
+| **Klein kantoornetwerk** | Router, PoE-switch, patchpaneel en blindpaneel in een rack, met een ISP-terminal, accesspoint en desktopswitch | Volg de uplink van het rack en de kabeltrajecten op kantoor en probeer vervolgens een extra bijpassend 1U-paneel toe te voegen. |
 | **ESP32-klimaat- en displaystation** | Verbindingen van controller, sensor en displaymodule | Volg de gelabelde voedings- en signaalpinnen en pas vervolgens de gekozen modules aan. |
-| **Plan voor zonne-energie en accu thuis** | Zonne-energieopwekking, opslag en energieapparatuur voor thuis op een A3-pagina | Volg voedingspaden afzonderlijk van de bewakings-/besturingsverbindingen. |
-| **Podcaststudio voor twee personen** | Microfoons, mixer/interface, opnamecomputer en afluisterapparatuur | Volg de microfooningangen, opname-uitgang en hoofdtelefoonfeeds. |
-| **DC-belasting- en golfvormtestopstelling** | Aansluitingen van fysieke voeding, belasting, golfvormgenerator, oscilloscoop en meter | Maak onderscheid tussen complete instrumentkabels en afzonderlijke geleiders. |
-| **DC-motor- en eindschakelaaropstelling** | Een motordriver, motor met vertraging, besturingsverbindingen en eindschakelaars | Volg de motorvoeding afzonderlijk van de PWM-/richting- en eindschakelaarsignalen. |
+| **Thuisplan voor zonne-energie en accu** | Zonne-energieopwekking, opslag en energieapparatuur voor thuis op een A3-pagina | Volg voedingspaden afzonderlijk van monitoring- en besturingsverbindingen. |
+| **Podcaststudio voor twee personen** | Microfoons, mixer/interface, opnamecomputer en monitoring | Volg microfooningangen, opname-uitgang en hoofdtelefoonfeeds. |
+| **DC-belasting- en golfvormmeetopstelling** | Verbindingen van fysieke voeding, belasting, golfvormgenerator, oscilloscoop en meter | Maak onderscheid tussen complete instrumentkabels en afzonderlijke geleiders. |
+| **DC-motor- en eindschakelaarmeetopstelling** | Een motordriver, reductiemotor, besturingsverbindingen en eindschakelaars | Volg motorvoeding afzonderlijk van PWM-/richtings- en eindschakelaarsignalen. |
 
-De zes lay-outs van apparatuur bevatten uitleg over hun verbindingen, aannames en mogelijke uitbreidingen. Het zijn fysieke-/systeemtekeningen zonder SPICE-modellen. De oorspronkelijke versterker is ook een tekenvoorbeeld; door deze te openen wordt hij niet automatisch een uitvoerbare simulatie.
+De zes apparatuurindelingen bevatten uitleg over hun verbindingen, aannames en mogelijke uitbreidingen. Het zijn fysieke-/systeemtekeningen, zonder SPICE-modellen. De oorspronkelijke versterker is ook een tekenvoorbeeld; door deze te openen wordt er niet automatisch een uitvoerbare simulatie van gemaakt.
 
-Open aansluitingen kunnen opzettelijk zijn. Draden die andere eindpunten of aansluitingen raken, vormen echte verbindingen; controleer die dus zorgvuldig wanneer u een lay-out aanpast. Ingesloten afbeeldingen en pinnen maken deze voorbeelden draagbaar, maar vervangen niet de bedradingsdocumentatie van het daadwerkelijke apparaat.
+Het kleine kantoornetwerk, het plan voor zonne-energie en accu en de podcaststudio gebruiken [Netlisttypen](../Netlist-Editor/) om kabelgroepen met kleur en lijndikte van elkaar te onderscheiden. Selecteer een draad en open **Netlisttypen (Netlist Types)** om de weergave van het type te bewerken.
+
+Open aansluitingen kunnen opzettelijk zijn. Draden die andere eindpunten of aansluitingen raken, vormen echte verbindingen. Controleer deze dus zorgvuldig wanneer u een indeling aanpast. Ingesloten afbeeldingen en pinnen maken deze voorbeelden draagbaar, maar vervangen niet de bedradingsdocumentatie van het daadwerkelijke apparaat.
 
 ## Simulatievoorbeelden
 {: #simulation-examples}

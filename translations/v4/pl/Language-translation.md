@@ -1,10 +1,19 @@
 ---
 layout: default
 ---
-# Tłumaczenie języka
+
+# Tłumaczenie
 {: #language-translation}
 
-TinyCAD można przełączyć na jeden z kilku języków interfejsu.
+TinyCAD używa pierwszego obsługiwanego języka z preferencji systemu operacyjnego
+na komputerze lub z preferencji przeglądarki w wersji internetowej. Jeśli żaden z tych
+języków nie jest obsługiwany, używa języka angielskiego.
+
+Aby zmienić język, wybierz go z menu flag na stronie powitalnej lub na pasku
+narzędzi edytora. TinyCAD zapamiętuje wybrany język. Linki do pomocy na stronie
+powitalnej oraz **Pomoc → Podręcznik online** otwierają podręcznik w tym języku.
+Możesz też użyć menu języka na stronie podręcznika, aby przeczytać inną wersję
+językową.
 
 ## Dostępne języki
 {: #available-languages}

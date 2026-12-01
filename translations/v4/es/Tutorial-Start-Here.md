@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # Empieza aquí: cómo usar estos tutoriales
 {: #start-here-how-to-use-these-tutorials}
 
@@ -21,31 +22,30 @@ del navegador no incluye XSPICE.
 ## Buscar y abrir los ejemplos incluidos
 {: #find-and-open-the-bundled-examples}
 
-1. Abre TinyCAD y busca **Open Example** a la derecha de la barra de título del navegador, o **Archivo → Abrir ejemplo** en Desktop. Tiene un
-   icono de carpeta abierta. Esto abre el navegador de ejemplos.
-2. Elige **SPICE tutorial** para las lecciones analógicas o **XSPICE and digital
-   tutorial** para las lecciones digitales. Los grupos también aparecen en el área de
-   navegación del navegador.
-3. En la lista **Drawings** del grupo, selecciona el ejemplo mencionado en la lección.
-   Para tu primer experimento, selecciona **divider** en **SPICE tutorial**.
-4. Lee su descripción y comprueba la vista previa del circuito. Al seleccionar el ejemplo
-   se muestran sus detalles; todavía no se sustituye tu dibujo.
-5. Elige **Open drawing** en la parte inferior del navegador. TinyCAD abre una
-   copia editable del ejemplo. Si tienes trabajo sin guardar, resuelve el aviso para
-   guardar antes de continuar.
+1. Abre TinyCAD y busca **Abrir ejemplo** a la derecha de la barra de título del navegador o **Archivo → Abrir ejemplo** en Desktop. Tiene un
+   icono de carpeta abierta. Esto abre la página de bienvenida.
+2. En **Explorar ejemplos**, elige **SPICE tutorial** para las lecciones
+   analógicas o **XSPICE and digital tutorial** para las lecciones digitales.
+3. En la lista **Dibujos** del grupo, selecciona el ejemplo que se menciona en la lección.
+   Para tu primer experimento, selecciona **divider** en **Tutorial de SPICE**.
+4. Lee su descripción y revisa la vista previa del circuito. Al seleccionar el ejemplo
+   se muestran sus detalles; todavía no sustituye tu dibujo.
+5. Elige **Abrir dibujo** en la parte inferior del navegador. TinyCAD abre una
+   copia editable del ejemplo. Si tienes trabajo sin guardar, responde a la solicitud
+   para guardarlo antes de continuar.
 
-La instrucción breve **Open Example → SPICE tutorial → divider → Open drawing**
+La instrucción breve **Abrir ejemplo → Tutorial de SPICE → divider → Abrir dibujo**
 indica estos mismos pasos. Un nombre como **divider**, **rc-ac** o **logic-counter**
-es el nombre del ejemplo en este navegador, no un nombre de archivo que debas buscar.
+es el nombre del ejemplo en este navegador, no el nombre de un archivo que debas buscar.
 
-Usa **Search groups and examples** para buscar un ejemplo por nombre. Si un filtro oculta
-lo que necesitas, borra la búsqueda y usa **All groups** para volver a la lista de grupos.
-**Open drawing** estará disponible después de seleccionar un ejemplo.
-La entrada **Empieza aquí — uso de los tutoriales** también muestra esta guía y
+Usa el botón Atrás, que lleva el nombre del grupo actual, para volver a sus
+dibujos. Elige **Todos los grupos** para volver a la página de bienvenida.
+**Abrir dibujo** estará disponible después de que selecciones un ejemplo.
+La entrada **Primeros pasos — usar los tutoriales** también muestra esta guía y
 abre el mismo primer circuito divisor.
 
-Mira [abrir, ejecutar y modificar un divisor](/v4/videos/simulation-tutorials/spice/first-run.mp4) para ver una guía
-con subtítulos de estos pasos y de tus dos primeras adquisiciones.
+Mira [abrir, ejecutar y modificar un divisor](/v4/videos/simulation-tutorials/spice/first-run.mp4) para ver un recorrido guiado con subtítulos
+por estos pasos y tus dos primeras adquisiciones.
 
 ## Seguir una lección junto con su circuito
 {: #follow-a-lesson-alongside-its-circuit}

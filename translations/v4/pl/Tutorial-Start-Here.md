@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # Zacznij tutaj: jak korzystać z tych samouczków
 {: #start-here-how-to-use-these-tutorials}
 
@@ -21,33 +22,30 @@ Desktop**; silnik przeglądarkowy nie obsługuje XSPICE.
 ## Znajdowanie i otwieranie dołączonych przykładów
 {: #find-and-open-the-bundled-examples}
 
-1. Otwórz TinyCAD i poszukaj polecenia **Open Example** po prawej stronie paska tytułu przeglądarki albo **File → Open Example** w wersji Desktop. Ma ikonę
-   otwartego folderu. Otworzy się przeglądarka przykładów.
-2. Wybierz **SPICE tutorial** w przypadku lekcji analogowych albo **XSPICE and digital
-   tutorial** w przypadku lekcji cyfrowych. Grupy są również widoczne w obszarze
-   nawigacji przeglądarki.
-3. Na liście **Drawings** grupy wybierz przykład wymieniony w lekcji.
-   Na początek wybierz **divider** w grupie **SPICE tutorial**.
-4. Przeczytaj opis i sprawdź podgląd układu. Wybranie przykładu wyświetla jego
-   szczegóły; nie zastępuje jeszcze bieżącego rysunku.
-5. Wybierz **Open drawing** u dołu przeglądarki. TinyCAD otworzy edytowalną
-   kopię przykładu. Jeśli masz niezapisane zmiany, odpowiedz na monit o zapis
+1. Otwórz TinyCAD i poszukaj opcji **Otwórz przykład (Open Example)** po prawej stronie paska tytułu przeglądarki albo **Plik → Otwórz przykład (File → Open Example)** w wersji Desktop. Ma ona
+   ikonę otwartego folderu. Spowoduje to otwarcie strony powitalnej.
+2. W sekcji **Przeglądaj przykłady** wybierz **SPICE tutorial** dla lekcji
+   analogowych albo **XSPICE and digital tutorial** dla lekcji cyfrowych.
+3. Na liście **Rysunki** grupy wybierz przykład wymieniony w lekcji.
+   Do pierwszego eksperymentu wybierz **divider** w grupie **Samouczek SPICE**.
+4. Przeczytaj opis i sprawdź podgląd układu. Wybranie przykładu
+   wyświetla jego szczegóły; nie zastępuje jeszcze bieżącego rysunku.
+5. Wybierz u dołu przeglądarki opcję **Otwórz rysunek**. TinyCAD otworzy
+   edytowalną kopię przykładu. Jeśli masz niezapisane zmiany, odpowiedz na monit o zapisaniu
    przed kontynuowaniem.
 
-Skrócona instrukcja **Open Example → SPICE tutorial → divider → Open drawing**
-oznacza wykonanie tych samych czynności. Nazwa taka jak **divider**, **rc-ac** lub
-**logic-counter** to nazwa przykładu w tej przeglądarce, a nie nazwa pliku, który
-trzeba znaleźć.
+Skrócona instrukcja **Otwórz przykład → Samouczek SPICE → divider → Otwórz rysunek**
+oznacza te same kroki. Nazwa taka jak **divider**, **rc-ac** lub **logic-counter**
+to nazwa przykładu w tej przeglądarce, a nie nazwa pliku, którego trzeba szukać.
 
-Użyj pola **Search groups and examples**, aby znaleźć przykład o określonej nazwie.
-Jeśli filtr ukrywa potrzebny element, wyczyść wyszukiwanie i użyj opcji
-**All groups**, aby wrócić do listy grup. Przycisk **Open drawing** staje się
-dostępny po wybraniu przykładu.
-Pozycja **Start here — using the tutorials** również wyświetla ten przewodnik i
+Użyj przycisku Wstecz z nazwą bieżącej grupy, aby wrócić do jej
+rysunków. Wybierz **Wszystkie grupy**, aby wrócić na stronę powitalną.
+Opcja **Otwórz rysunek** staje się dostępna po wybraniu przykładu.
+Pozycja **Zacznij tutaj — korzystanie z samouczków** również wyświetla ten przewodnik i
 otwiera ten sam pierwszy układ dzielnika.
 
-Obejrzyj [otwieranie, uruchamianie i modyfikowanie dzielnika](/v4/videos/simulation-tutorials/spice/first-run.mp4), aby
-zobaczyć z napisami opis tych czynności i dwa pierwsze pomiary.
+Obejrzyj [otwieranie, uruchamianie i zmienianie dzielnika](/v4/videos/simulation-tutorials/spice/first-run.mp4), aby zobaczyć opatrzony napisami
+przewodnik po tych krokach i dwóch pierwszych akwizycjach.
 
 ## Korzystanie z lekcji równolegle z układem
 {: #follow-a-lesson-alongside-its-circuit}

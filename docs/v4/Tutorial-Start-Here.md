@@ -21,10 +21,9 @@ engine does not include XSPICE.
 ## Find and open the bundled examples
 
 1. Open TinyCAD and look for **Open Example** on the right of the browser title bar, or **File → Open Example** in Desktop. It has an
-   open-folder icon. This opens the example browser.
-2. Choose **SPICE tutorial** for the analogue lessons, or **XSPICE and digital
-   tutorial** for the digital lessons. The groups also appear in the browser's
-   navigation area.
+   open-folder icon. This opens the welcome page.
+2. Under **Explore examples**, choose **SPICE tutorial** for the analogue
+   lessons or **XSPICE and digital tutorial** for the digital lessons.
 3. In the group's **Drawings** list, select the example named in the lesson.
    For your first experiment, select **divider** in **SPICE tutorial**.
 4. Read its description and check the circuit preview. Selecting the example
@@ -37,9 +36,9 @@ The short instruction **Open Example → SPICE tutorial → divider → Open dra
 means these same steps. A name such as **divider**, **rc-ac** or **logic-counter**
 is the example's name in this browser, not a filename you need to locate.
 
-Use **Search groups and examples** to find a named example. If a filter hides
-what you need, clear the search and use **All groups** to return to the group
-list. **Open drawing** becomes available after you select an example.
+Use the back button labelled with the current group name to return to its
+drawings. Choose **All groups** to return to the welcome page.
+**Open drawing** becomes available after you select an example.
 The **Start here — using the tutorials** entry also displays this guide and
 opens the same first divider circuit.
 

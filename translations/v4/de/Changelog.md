@@ -1,56 +1,88 @@
 ---
 layout: default
 ---
+
 # TinyCAD-Änderungsprotokoll
 {: #tinycad-changelog}
 
 
-## Nicht veröffentlicht
-{: #unreleased}
+## v4.1.3 — 1. Dezember 2026
+{: #v413--1-december-2026}
+{: #v413}
 
-### Hinzugefügt
-{: #unreleased-added}
+Diese Version bietet eine Willkommensseite mit lokalisierter Hilfe, mehr Kontrolle über Symbolbeschriftungen und eine einfachere Bearbeitung von Leitungsstilen.
 
-- [Gebündelte SPICE-Modelle](../SPICE-output/) mit Offline-Suche, Modellbeschreibungen, Quell-Links und Pin-Zuordnung. Alle 29 Symbole der SPICE Essentials haben verknüpfte Standardmodelle, einschließlich einfacher passiver Bauteile und der OpenJellyBean-Pakete für LM358 und LM324.
-- Der [Desktop-KI-Assistent](../AI-Assistant/) kann Modelle prüfen und auf Anfrage für SPICE-Unterstützung eine verknüpfte oder benutzerdefinierte Definition festlegen.
-- Der [KiCad-Symbolimport](../Importing-Symbols-from-KiCAD/) kann unterstützte eingebettete oder begleitende SPICE-Modelle als bearbeitbare benutzerdefinierte Definitionen in TinyCAD übernehmen.
+- Die [Willkommensseite](../Getting-started/#welcome-page) zeigt die TinyCAD-Version an und bietet Verknüpfungen zum Starten einer Zeichnung, Öffnen von Dateien und Zurückkehren zu zuletzt bearbeiteten Zeichnungen. Legen Sie fest, ob die Seite beim Start angezeigt werden soll.
+- Öffnen Sie die ersten Anleitungen zu Zeichnungen, Simulationen und KI-Assistenten in Ihrer [ausgewählten Sprache](../Language-translation/). TinyCAD startet in der ersten unterstützten System- oder Browsersprache und merkt sich Ihre Auswahl.
+- Legen Sie [Schriftarten und Schriftgrößen für Symbolattribute](../Symbols/) zeichnungsweit fest und überschreiben Sie diese Einstellungen für ein oder mehrere ausgewählte Symbole.
+- Verwenden Sie [Leitungseigenschaften (Wire Properties)](../Wires/#wire-netlist-type), um den Typ des verbundenen Netzes festzulegen. Legen Sie die Farben von Leitungen, Beschriftungen und Stromversorgungssymbolen im [Editor für Netzlistentypen (Netlist Types editor)](../Netlist-Editor/) mithilfe von Farbfeldern, Hexadezimal- und RGB-Feldern oder Steuerelementen für Farbton, Sättigung und Helligkeit fest.
+- [Mitgelieferte Beispiele](../Bundled-Examples/) sind in **Elektronik**, **Schaltpläne**, **SPICE-Tutorial** und **XSPICE- und Digital-Tutorial** gegliedert. In den Netzwerk-, Solar- und Podcast-Beispielen werden Kabelgruppen durch bearbeitbare Leitungsfarben und -breiten unterschieden.
+- [Fett und kursiv formatierte Zeichnungsnotizen](../Text/#editable-markdown-source) werden sowohl im Anzeige- als auch im Bearbeitungsmodus innerhalb ihrer Textfelder umbrochen.
+- Im Dialogfeld „Info“ wird **TinyCAD** als Titel verwendet.
 
-### Geändert
-{: #unreleased-changed}
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.3)
 
-- Die Standardbauteile in den SPICE- und XSPICE-Tutorials verwenden verknüpfte Modelle und behalten ihre ursprünglichen Simulationsergebnisse bei.
-- Platzierungen aus Standardbibliotheken zeigen das bearbeitbare Feld „Name“ an. Die gebündelten Zeichnungen von Geräten und Netzwerken enthalten in Markdown formatierte Hinweise.
+## v4.1.2 — 24. November 2026
+{: #v412--24-november-2026}
+{: #v412}
+
+Diese Version ermöglicht unter Windows wieder das direkte Drucken, verbessert die Symbolnamen der Standardbibliothek und erweitert den mitgelieferten SPICE-Modellkatalog.
+
+### Drucken und Seiteneinrichtung
+{: #printing-and-page-setup}
+
+- In der [Druckvorschau der Desktop-Version (Desktop Print Preview)](../Printing/) können Sie Blätter auswählen und Drucker, Papierformat, Ausrichtung, Anzahl der Exemplare, Farbmodus und beidseitigen Druck festlegen. Mit **Drucken** werden die ausgewählten Blätter direkt an den gewählten Drucker oder den Systemstandarddrucker gesendet.
+- **Erweitert drucken…** öffnet eine PDF-Datei der ausgewählten Blätter. Unter Linux öffnet TinyCAD außerdem den Systemdruckdialog und lässt die PDF-Datei geöffnet, wenn Sie den Vorgang abbrechen. Direktes Drucken funktioniert auch, wenn TinyCAD über Werkzeuge wie VS Code Snap unter GNOME Wayland gestartet wird.
+- [Papierformat (Page Size)](../Page-Size/) akzeptiert Abmessungen in Millimetern oder Zoll.
+
+### Symbole und Beispiele
+{: #symbols-and-examples}
+
+- Neu platzierte Symbole aus der Standardbibliothek zeigen standardmäßig ihr bearbeitbares Feld **Name** an. Doppelte Namensbeschriftungen wurden aus ihrer Grafik entfernt.
+- Die mitgelieferten Geräte- und Netzwerkzeichnungen veranschaulichen die Markdown-Formatierung in ihren Notizen.
+
+### Simulation
+{: #simulation}
+
+- Durchsuchen Sie [mitgelieferte SPICE-Modelle](../Bundled-SPICE-Models/) offline im Symboleditor oder bei einer platzierten Komponente. Alle 29 Symbole der SPICE-Essentials-Sammlung verfügen über verknüpfte Modelle und voreingestellte Pin-Zuordnungen, einschließlich OpenJellyBean-Modellen für den LM358 und LM324.
+- Wenn SPICE-Unterstützung angefordert wird, kann der [KI-Assistent](../AI-Assistant/) der Desktop-Version den Katalog durchsuchen, Modelltext und Pin-Zuordnungen prüfen sowie ein Modell anhängen oder festlegen.
+- Beim [Import von KiCad-Symbolen](../Importing-Symbols-from-KiCAD/) bleiben unterstützte eingebettete oder mitgelieferte SPICE-Modelle als bearbeitbare benutzerdefinierte Definitionen erhalten, einschließlich Pin-Zuordnungen und Parameterüberschreibungen.
+- Standardbauteile in den SPICE- und XSPICE-Tutorials verwenden verknüpfte Modelle und behalten ihre ursprünglichen Simulationsergebnisse bei.
+
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.2)
 
 ## v4.1.1 — 20. November 2026
+{: #v411--20-november-2026}
 {: #v411}
 
-- Linux-Snap startet jetzt zuverlässig, da die Electron-Laufzeitbibliotheken mitgeliefert und auf Wayland-Desktops XWayland verwendet wird.
+- Der Start des Linux-Snap-Pakets wurde korrigiert: Die Electron-Laufzeitbibliotheken werden mitgeliefert und auf Wayland-Desktops wird XWayland verwendet.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.1)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.1)
 
 ## v4.1.0 — 18. November 2026
+{: #v410--18-november-2026}
 {: #v410}
 
 ### Hinzugefügt
 {: #added}
 
-- [KI-gestützte Bearbeitung von Symbolen, Bibliotheken und Schaltungen](../AI-Assistant/), einschließlich angehängter Datenblätter/Bilder, gebündelter und Online-Symbolsuche, direkter Änderungen am aktiven Dokument, rückgängig machbarer Änderungen, Anbieter-/Modelleinstellungen und Verbindungen zu lokalem Ollama.
+- [KI-gestützte Bearbeitung von Symbolen, Bibliotheken und Schaltungen](../AI-Assistant/), einschließlich angehängter Datenblätter/Bilder, integrierter und Online-Symbolsuche, direkter Änderungen am aktiven Dokument, rückgängig machbarer Änderungen, Anbieter-/Modelleinstellungen und lokaler Ollama-Verbindungen.
 
-- [Integrierte Simulation](../Simulation/) mit lokalem ngspice im Browser und auf dem Desktop, mit Arbeitspunkt-, Transienten-, AC-, DC-Sweep-, Rausch-, Übertragungsfunktions- und Pol-Nullstellen-Analysen. [Ereignisgesteuertes XSPICE](../XSPICE/) wird auf dem Desktop unterstützt.
-- [Quellen, Messsonden und virtuelle Instrumente](../Simulation-Sources-and-Instruments/), einschließlich Oszilloskopen, Multimetern, Funktionsgeneratoren und Laborstromversorgungen.
-- [Circuit Explorer](../Simulation-Charts-and-Measurements/) zum Abstimmen, für Sweeps, benannte Messungen, Anforderungen, DC-Überlagerungen, Toleranzstudien, Testfälle sowie Untersuchungen von Leistung und Belastung.
-- [Komprimierte `.dzn`-Zeichnungen](../Simulation/#dzn-simulation-drawings), die Schaltung, Modelle, Simulationseinstellungen und optionale Ergebnisse zusammenhalten. Ausführungshistorie und Ergebniss-Exporte unterstützen Vergleiche und den Austausch; „Ohne Ergebnisse speichern“ erstellt eine kleinere Kopie.
-- [Gebündelte Bibliotheken](../Bundled-Libraries/) für Netzwerktopologien, eingebettete Platinen und Smart-Home-Module, Audio, Laborgeräte, Motoren/Bewegungssteuerung und Solar-/Batterieplanung sowie modellierte SPICE-, Logik-, Funktions- und Sensorkollektionen. Wählen Sie diese im Bibliotheksauswahldialog auf der Registerkarte „Standard“ aus.
-- [Sieben bearbeitbare Zeichnungsbeispiele](../Bundled-Examples/) zu Transistorverstärkern, Büronetzwerken, ESP32-Klima-/Anzeigestationen, Solar-/Batteriehäusern, Podcast-Studios, Laborarbeitsplätzen und Motorsteuerungs-Arbeitsplätzen, mit eingebetteten Symbolen und Erläuterungen.
-- [SPICE- und XSPICE-Lernprogramme](../Simulation-Tutorials/): elf analoge und sechs digitale Kapitel mit 28 unterschiedlichen ausführbaren Zeichnungen, Modelldefinitionen, Analyseeinstellungen und gespeicherten Referenzmessungen.
-- [Aufräumen des Layouts](../Layout-Tidy-Up/) für ganze Blätter oder ausgewählte Elemente, mit geringer/mittlerer/hoher Stärke, Abbrechen, Verbindungsprüfungen und einstufigem Rückgängigmachen.
+- [Integrierte Simulation](../Simulation/) mit lokalem ngspice im Browser und in der Desktop-Version, einschließlich Arbeitspunkt-, Transienten-, AC-, DC-Sweep-, Rausch-, Übertragungsfunktions- und Pol-Nullstellen-Analysen. [Ereignisgesteuertes XSPICE](../XSPICE/) wird in der Desktop-Version unterstützt.
+- [Quellen, Tastköpfe und virtuelle Messgeräte](../Simulation-Sources-and-Instruments/), darunter Oszilloskope, Multimeter, Funktionsgeneratoren und Labornetzteile.
+- [Schaltungsexplorer (Circuit Explorer)](../Simulation-Charts-and-Measurements/) zum Optimieren, Durchführen von Sweeps, Definieren benannter Messungen und Anforderungen, Anzeigen von DC-Überlagerungen, Untersuchen von Toleranzen, Testfällen sowie Leistungs- und Belastungsanalysen.
+- [Komprimierte `.dzn` Zeichnungen](../Simulation/#dzn-simulation-drawings), die Schaltung, Modelle, Simulationseinstellungen und optional auch Ergebnisse zusammenhalten. Ausführungsverlauf und Ergebnisausgaben ermöglichen Vergleiche und den Austausch; mit „Ohne Ergebnisse speichern“ wird eine kleinere Kopie erstellt.
+- [Mitgelieferte Bibliotheken](../Bundled-Libraries/) für Netzwerklayouts, Embedded-Boards und Smart-Home-Module, Audio, Laborgeräte, Motoren/Bewegungssteuerung sowie Solar-/Batterieplanung, ergänzt durch modellierte SPICE-, Logik-, Funktions- und Sensorsammlungen. Wählen Sie sie im Register „Standard“ der Bibliotheksauswahl aus.
+- [Sieben bearbeitbare Zeichnungsbeispiele](../Bundled-Examples/) zum ursprünglichen Transistorverstärker, Büronetzwerk, ESP32-Klima-/Anzeigestation, Solar-/Batteriehaus, Podcast-Studio, Laborarbeitsplatz und Motorsteuerungs-Arbeitsplatz, mit eingebetteten Symbolen und Erläuterungen.
+- [SPICE- und XSPICE-Tutorials](../Simulation-Tutorials/): elf Analog- und sechs Digitalkapitel mit 28 unterschiedlichen ausführbaren Zeichnungen, Modelldefinitionen, Analyseeinstellungen und gespeicherten Referenzmessungen.
+- [Layout aufräumen](../Layout-Tidy-Up/) für ganze Blätter oder ausgewählte Elemente, mit niedriger/mittlerer/hoher Stärke, Abbruchmöglichkeit, Verbindungsprüfung und einstufigem Rückgängigmachen.
 
 ### Geändert
 {: #changed}
 
-- „Beispiel öffnen“ und „Erklärung“ befinden sich in der Browser-Titelleiste. Auf dem Desktop gibt es „Datei → Beispiel öffnen“ und „Ansicht → Erklärung anzeigen“.
-- Das Menü „Ansicht“ auf dem Desktop enthält „Diagramme anzeigen“; der Simulationsmenüpunkt in der Symbolleiste behält seinen Diagramm-Umschalter.
-- „Automatisches Layout“ befindet sich in der Symbolleiste neben „Simulation“ und ist außerdem im Menü „Werkzeuge“ auf dem Desktop verfügbar.
+- „Beispiel öffnen“ und „Erläuterung anzeigen“ befinden sich in der Titelleiste des Browsers. In der Desktop-Version stehen „Datei“ → „Beispiel öffnen“ und „Ansicht“ → „Erläuterung anzeigen“ zur Verfügung.
+- Das Menü „Ansicht“ der Desktop-Version enthält „Diagramme anzeigen“; im Menü „Simulation“ der Symbolleiste bleibt der Umschalter für Diagramme erhalten.
+- „Automatisches Layout“ befindet sich neben „Simulation“ in der Symbolleiste und ist auch im Menü „Werkzeuge“ der Desktop-Version verfügbar.
 
 ### Behoben
 {: #fixed}
@@ -102,12 +134,13 @@ Diese Version ergänzt formatierte Markdown-Notizen, vektorielle SVG-Ausgabe und
 {: #added-1}
 
 - [Touch-Steuerung](../Touch-controls/), einschließlich direkter Bearbeitung, Verschieben mit zwei Fingern
-  und Pinch-Zoom sowie einer vergrößernden Lupe mit den Steuerelementen „Klicken“, „Ziehen/Ablegen“, „Menü“ und „Schließen“ für präzises Platzieren.
+  und Pinch-Zoom sowie einer Lupe mit den Steuerelementen Klicken, Ziehen/Ablegen, Menü und Schließen
+  für die präzise Platzierung.
 - [Größenveränderbarer Bibliotheksbereich und Symbolsortierung](../Using-Symbol-Libraries/),
   einschließlich alphabetischer Sortierung der Suchergebnisse.
 - [Vorübergehendes Ausblenden ausgewählter Objekte](../User-guide/#temporarily-hiding-objects)
   und ein Befehl zum Wiederherstellen aller ausgeblendeten Objekte auf dem aktuellen Blatt.
-- Polnische Benutzeroberflächenübersetzung und übersetzter Text im Dialog „Symbol ersetzen“.
+- Polnische Benutzeroberflächenübersetzung und übersetzter Text im Dialogfeld „Symbol ersetzen“.
 
 ### Behoben
 {: #fixed-1}
@@ -159,11 +192,12 @@ Diese Version umfasst die unter Version 4.0.5 vorgenommenen Entwicklungsänderun
 ### Hinzugefügt
 {: #added-2}
 
-- Automatische Drahtführung.
-- „Symbol ersetzen“ zum Ändern einer vorhandenen Komponente in ein anderes Bibliothekssymbol.
-- Automatisches Scrollen beim Ziehen nahe am Rand der Zeichnung.
-- Doppelklick zum Auswählen eines vollständigen Drahts und Dreifachklick zum Auswählen über Knoten und T-Stücke hinweg.
-- Eine Option zum Deaktivieren der Verbindungsanzeige für Beschriftungen.
+- Automatische Leitungsführung.
+- „Symbol ersetzen“ zum Ändern eines vorhandenen Bauteils in ein anderes Bibliothekssymbol.
+- Automatisches Scrollen beim Ziehen in der Nähe des Randes der Zeichnung.
+- Doppelklick zum Auswählen einer vollständigen Leitung und Dreifachklick zum Auswählen über
+  Abzweigungen und T-Verbindungen hinaus.
+- Eine Option zum Ausschalten der Verbindungsanzeige für Beschriftungen.
 
 ### Behoben und verbessert
 {: #fixed-and-improved}

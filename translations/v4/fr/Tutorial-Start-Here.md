@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # Commencez ici : comment utiliser ces tutoriels
 {: #start-here-how-to-use-these-tutorials}
 
@@ -21,30 +22,29 @@ ne comprend pas XSPICE.
 ## Rechercher et ouvrir les exemples intégrés
 {: #find-and-open-the-bundled-examples}
 
-1. Ouvrez TinyCAD et recherchez **Ouvrir un exemple** (Open Example) à droite de la barre de titre du navigateur, ou **Fichier → Ouvrir un exemple** (File → Open Example) dans Desktop. L’icône représente un
-   dossier ouvert. Cela ouvre le navigateur d’exemples.
-2. Choisissez **Tutoriel SPICE** pour les leçons analogiques, ou **Tutoriel XSPICE et numérique**
-   pour les leçons numériques. Les groupes apparaissent également dans la zone de navigation du navigateur.
-3. Dans la liste **Dessins** du groupe, sélectionnez l’exemple nommé dans la leçon.
-   Pour votre première expérience, sélectionnez **divider** dans **Tutoriel SPICE**.
-4. Lisez sa description et examinez l’aperçu du circuit. La sélection de l’exemple
+1. Ouvrez TinyCAD et repérez **Ouvrir un exemple (Open Example)** à droite de la barre de titre du navigateur, ou **Fichier → Ouvrir un exemple (File → Open Example)** dans Desktop. L'icône représente un dossier ouvert. Cela ouvre la page d'accueil.
+2. Sous **Explorer les exemples**, choisissez **SPICE tutorial** pour les leçons
+   analogiques ou **XSPICE and digital tutorial** pour les leçons numériques.
+3. Dans la liste **Dessins (Drawings)** du groupe, sélectionnez l'exemple indiqué dans la leçon.
+   Pour votre première expérience, sélectionnez **divider** dans **SPICE tutorial**.
+4. Lisez sa description et vérifiez l'aperçu du circuit. La sélection de l'exemple
    affiche ses détails ; elle ne remplace pas encore votre dessin.
-5. Choisissez **Ouvrir le dessin** au bas du navigateur. TinyCAD ouvre une
-   copie modifiable de l’exemple. Si vous avez des modifications non enregistrées, répondez à la
-   demande d’enregistrement avant de continuer.
+5. Choisissez **Ouvrir le dessin (Open drawing)** au bas du navigateur. TinyCAD ouvre une
+   copie modifiable de l'exemple. Si vous avez du travail non enregistré, répondez à l'invite d'enregistrement
+   avant de continuer.
 
-L’instruction abrégée **Ouvrir un exemple → Tutoriel SPICE → divider → Ouvrir le dessin**
-correspond à ces mêmes étapes. Un nom tel que **divider**, **rc-ac** ou **logic-counter**
-est le nom de l’exemple dans ce navigateur, et non un nom de fichier à rechercher.
+La consigne abrégée **Ouvrir un exemple (Open Example) → Tutoriel SPICE (SPICE tutorial) → divider → Ouvrir le dessin (Open drawing)**
+signifie qu'il faut suivre ces mêmes étapes. Un nom tel que **divider**, **rc-ac** ou **logic-counter**
+est le nom de l'exemple dans ce navigateur, et non un nom de fichier que vous devez rechercher.
 
-Utilisez **Rechercher des groupes et des exemples** pour trouver un exemple par son nom. Si un filtre masque
-ce qu’il vous faut, effacez la recherche et utilisez **Tous les groupes** pour revenir à la liste des groupes.
-**Ouvrir le dessin** devient disponible après la sélection d’un exemple.
-L’entrée **Commencez ici — utiliser les tutoriels** affiche également ce guide et
-ouvre le même premier circuit diviseur.
+Utilisez le bouton de retour portant le nom du groupe actuel pour revenir à ses
+dessins. Choisissez **Tous les groupes (All groups)** pour revenir à la page d'accueil.
+**Ouvrir le dessin (Open drawing)** devient disponible après la sélection d'un exemple.
+L'entrée **Commencez ici — utiliser les tutoriels** affiche également ce guide et
+ouvre le même premier circuit divider.
 
-Regardez [ouvrir, exécuter et modifier un diviseur](/v4/videos/simulation-tutorials/spice/first-run.mp4) pour voir une démonstration
-avec sous-titres de ces étapes et de vos deux premières acquisitions.
+Regardez [ouvrir, exécuter et modifier un divider](/v4/videos/simulation-tutorials/spice/first-run.mp4) pour voir une démonstration commentée
+de ces étapes et de vos deux premières acquisitions.
 
 ## Suivre une leçon avec son circuit
 {: #follow-a-lesson-alongside-its-circuit}

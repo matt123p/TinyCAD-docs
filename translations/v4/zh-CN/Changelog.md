@@ -1,25 +1,55 @@
 ---
 layout: default
 ---
+
 # TinyCAD 更新日志
 {: #tinycad-changelog}
 
 
-## 尚未发布
-{: #unreleased}
+## v4.1.3 — 2026年12月1日
+{: #v413--1-december-2026}
+{: #v413}
 
-### 新增
-{: #unreleased-added}
+此版本新增了带本地化帮助内容的欢迎页面、更多符号标签控制选项，以及更便捷的导线样式编辑功能。
 
-- [捆绑的 SPICE 模型](../SPICE-output/) 支持离线搜索，并提供模型说明、源链接和引脚映射。全部 29 个 SPICE essentials 符号都关联了默认模型，包括 Basic 无源元件以及 OpenJellyBean LM358 和 LM324 封装。
-- [桌面 AI 助手](../AI-Assistant/) 可检查模型，并可在用户请求 SPICE 支持时设置关联定义或自定义定义。
-- [KiCad 符号导入](../Importing-Symbols-from-KiCAD/) 可将受支持的嵌入式或随附 SPICE 模型导入 TinyCAD，并将其作为可编辑的自定义定义。
+- [欢迎页面](../Getting-started/#welcome-page)显示 TinyCAD 版本，并提供快捷方式，方便您开始绘图、打开文件和返回最近的工作。您可以选择是否在启动时显示此页面。
+- 在[所选语言](../Language-translation/)中打开首份绘图、仿真和 AI Assistant 指南。TinyCAD 会以首个受支持的系统或浏览器语言启动，并记住您的选择。
+- 设置整个绘图的[符号属性字体和字号](../Symbols/)，并为一个或多个选定符号覆盖这些设置。
+- 使用[导线属性](../Wires/#wire-netlist-type)设置所连接网络的类型。在[网络表类型编辑器](../Netlist-Editor/)中，通过色板、Hex 和 RGB 字段，或色相、饱和度和亮度控件设置导线、标签和电源符号的颜色。
+- [捆绑示例](../Bundled-Examples/)按 **电子学**、**原理图**、**SPICE 教程**以及 **XSPICE 和数字电路教程**分类整理。网络、太阳能和播客示例使用可编辑的导线颜色和宽度区分电缆组。
+- [粗体和斜体绘图注释](../Text/#editable-markdown-source)在查看和编辑模式下，都会在其文本框内自动换行。
+- “关于”对话框使用 **TinyCAD** 作为标题。
 
-### 更改
-{: #unreleased-changed}
+[版本下载](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.3)
 
-- SPICE 和 XSPICE 教程中的标准元件使用关联模型，并保留原有仿真结果。
-- 标准库中的元件放置后会显示可编辑的 Name 字段。捆绑的设备和网络图纸包含 Markdown 格式的注释。
+## v4.1.2 — 2026年11月24日
+{: #v412--24-november-2026}
+{: #v412}
+
+此版本恢复了 Windows 上的直接打印功能，改进了标准库符号名称，并扩充了随附的 SPICE 模型目录。
+
+### 打印和页面设置
+{: #printing-and-page-setup}
+
+- [桌面打印预览](../Printing/)可让您选择图纸，并保存打印机、纸张尺寸、方向、份数、颜色模式和双面打印设置。**打印 (Print)** 会将所选图纸直接发送到指定打印机或系统默认打印机。
+- **高级打印… (Advanced Print…)** 会打开所选图纸的 PDF。在 Linux 上，TinyCAD 还会打开系统打印对话框；如果您取消操作，则会保持 PDF 打开。从 GNOME Wayland 上的 VS Code Snap 等工具启动 TinyCAD 时，直接打印也能正常工作。
+- [页面尺寸](../Page-Size/)支持以毫米或英寸输入尺寸。
+
+### 符号和示例
+{: #symbols-and-examples}
+
+- 新放置的标准库符号默认显示可编辑的 **名称 (Name)** 字段。符号图形中重复的名称标题已移除。
+- 随附的设备图和网络图展示了如何在注释中使用 Markdown 格式。
+
+### 仿真
+{: #simulation}
+
+- 可在符号编辑器或已放置的元件上离线搜索[随附的 SPICE 模型](../Bundled-SPICE-Models/)。全部 29 个 SPICE essentials 符号都已关联模型并预设引脚映射，其中包括适用于 LM358 和 LM324 的 OpenJellyBean 模型。
+- 当用户请求 SPICE 支持时，桌面版 [AI 助手](../AI-Assistant/)可以搜索目录、检查模型文本和引脚映射，并附加或设置模型。
+- [KiCad 符号导入](../Importing-Symbols-from-KiCAD/)会将受支持的嵌入式或随附 SPICE 模型保留为可编辑的 Custom 定义，包括引脚映射和参数覆盖值。
+- SPICE 和 XSPICE 教程中的标准元件使用关联模型，并保留其原始仿真结果。
+
+[发行版下载](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.2)
 
 ## v4.1.1 — 2026年11月20日
 {: #v411}

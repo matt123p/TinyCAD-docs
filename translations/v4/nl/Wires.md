@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Draden
 {: #wires}
 
@@ -103,7 +104,13 @@ Gebruik [Indeling opruimen (Automatische indeling)](../Layout-Tidy-Up/) om besta
 ## Draden bewerken
 {: #editing-wires}
 
-Klik eenvoudigweg op een draad om deze te bewerken. U kunt nu het volledige draadsegment verslepen door de draad zelf te slepen, of de uiteinden van de draad verplaatsen door de verplaatsingsvakjes te slepen.
+Klik eenvoudig op een draad om deze te bewerken. U kunt nu het volledige draadsegment verslepen door de draad zelf te slepen, of de uiteinden van de draad verplaatsen door de verplaatsingsvakjes te slepen.
+
+### Het netlijsttype van een draad wijzigen
+{: #change-a-wires-netlist-type}
+{: #wire-netlist-type}
+
+Selecteer één draad en gebruik **Netlijsttype** in **Draadeigenschappen** onderaan de editor. Het type is van toepassing op het verbonden net. Kies **Netlijsttypen** om gedeelde draadkleuren, lijndiktes en andere type-instellingen te bewerken. Zie de [Netlijsteditor](../Netlist-Editor/) voor een voorbeeld.
 
 - Terug naar [Tekenen](../User-guide/)
-- Terug naar [Inhoudsopgave v4](../CONTENTS/)
+- Terug naar [inhoudsopgave v4](../CONTENTS/)

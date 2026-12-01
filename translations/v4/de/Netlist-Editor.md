@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Netzlisten-Editor
 {: #netlist-editor}
 
@@ -83,7 +84,9 @@ TinyCAD springt zum zugehörigen Element im richtigen Blatt.
 ## So weisen Sie einem Netz einen Typ zu
 {: #how-to-assign-a-type-to-a-net}
 
-Klicken Sie bei geöffneter Ansicht **Netlist** auf einen Draht im Schaltplan, um die Zeile des zugehörigen Netzes hervorzuheben. Verwenden Sie die Liste **Type** in dieser Zeile, um einen vorhandenen Typ auszuwählen. Um einen Typ mit eigenem Drahtstil zu erstellen, öffnen Sie **Netlist Types** und legen Sie zuerst den Stil fest.
+Wählen Sie im Schaltplan eine einzelne Leitung aus. Wählen Sie unten im Editor unter **Leitungseigenschaften** im Feld **Netzlistentyp** einen Typ für das zugehörige Netz. Geben Sie einen neuen Namen ein und drücken Sie **Enter**, um einen Typ mit der Standarddarstellung zu erstellen und zuzuweisen. Über **Netzlistentypen** passen Sie die Darstellung an.
+
+Suchen Sie in der Ansicht **Netzliste** nach dem Namen des Netzes und verwenden Sie die Liste **Typ** in der zugehörigen Zeile.
 
 Ein Netztyp ist eine wiederverwendbare Sammlung von Zeichnungsstilen. Weisen Sie mehreren Netzen denselben Typ zu, damit sie gleich aussehen. Wenn Sie diesen Typ bearbeiten, werden alle Netze aktualisiert, die ihn verwenden. Sie können Netzen eines Typs auch eigene Farben für Beschriftungen und Stromversorgungssymbole zuweisen oder Notizen als Attribute speichern. Die Gestaltung ändert das Aussehen der Zeichnung, erhält jedoch die elektrischen Verbindungen.
 
@@ -109,11 +112,13 @@ Ein Netztyp ist eine wiederverwendbare Sammlung von Zeichnungsstilen. Weisen Sie
 ### Den Stil auf OUT anwenden
 {: #apply-the-style-to-out}
 
-1. Klicken Sie im Schaltplan auf den Draht direkt über **R2**. TinyCAD hebt die Zeile **OUT** im Bedienfeld **Netlist** hervor.
-2. Öffnen Sie die Liste **Type** in der hervorgehobenen Zeile und wählen Sie `control`.
-3. Klicken Sie auf eine freie Stelle im Schaltplan, um die Auswahl aufzuheben. Der Draht zwischen **R1.2** und **R2.1** ist jetzt grün und dicker. Wählen Sie `default` in der Liste **Typ (Type)**, um den normalen Drahtstil wiederherzustellen.
+1. Klicken Sie im Schaltplan direkt oberhalb von **R2** auf die Leitung, um die **Leitungseigenschaften** zu öffnen.
+2. Wählen Sie unter **Netzlistentyp** den Typ `control`. Die Leitung zwischen **R1.2** und **R2.1** ist nun grün und dicker.
+3. Wählen Sie unter **Netzlistentyp** den Typ `default`, um die Standarddarstellung wiederherzustellen.
 
-![Ausgewählter OUT-Draht im Schaltplan und die hervorgehobene Zeile in Netlist mit ausgewähltem control](../Images/netlist-editor/netlist-wire-assignment.png)
+Sie können auch die Auswahl aufheben, nach **OUT** in der Ansicht **Netzliste** suchen und in der Spalte **Typ** den Eintrag `control` wählen.
+
+![Netzlistenzeile mit dem Typ control für OUT in einer früheren Version](../Images/netlist-editor/netlist-wire-assignment.png)
 
 ![Teiler nach der Gestaltung, mit dem dickeren grünen OUT-Draht zwischen R1 und R2](../Images/netlist-editor/netlist-wire-after.png)
 
@@ -122,7 +127,7 @@ Verwenden Sie **Save As**, um Ihre bearbeitete Kopie des Beispiels zu speichern.
 ### Folgen Sie der Anleitung
 {: #watch-the-walkthrough}
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Wechseln Sie zu Netlist, erstellen Sie einen grünen Drahtstil und klicken Sie dann auf den OUT-Draht, um seine Zeile zu finden und den Stil anzuwenden." %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Erstellen Sie in den Netzlistentypen einen grünen Leitungsstil. Wählen Sie in v4.1.3 die OUT-Leitung und wenden Sie den Stil in den Leitungseigenschaften an." %}
 
 ## Was Sie in Netlist Types tun können
 {: #what-you-can-do-in-netlist-types}
@@ -158,7 +163,9 @@ Dies ist hilfreich, wenn Sie etwas Ähnliches wie einen vorhandenen Typ möchten
 ## Farben für Beschriftungen und Stromversorgungssymbole
 {: #label-and-power-symbol-colours}
 
-Verwenden Sie die Registerkarten **Wire**, **Label** und **Power** im Farbauswahlfeld, um jede Farbe unabhängig zu bearbeiten. Aktivieren Sie bei einem benutzerdefinierten Typ auf jeder Registerkarte, die Sie anpassen möchten, **Override colour**. Bei deaktivierter Überschreibung verwendet eine Registerkarte die Standardfarbe der Zeichnung für dieses Element.
+Verwenden Sie die Registerkarten **Leitung**, **Beschriftung** und **Stromversorgung** der Farbauswahl, um die Farben einzeln zu bearbeiten. Wählen Sie eine Farbe aus den Farbfeldern, geben Sie einen **Hex**- oder **RGB**-Wert ein oder passen Sie Farbton, Sättigung und Helligkeit an. Aktivieren Sie bei einem eigenen Typ **Farbe überschreiben** in jeder Registerkarte, die Sie anpassen möchten. Ohne Überschreibung gilt die Standardfarbe der Zeichnung.
+
+Die Standardfarben ändern Sie unter **Einstellungen → Farben**. Wählen Sie etwa den Hintergrund, eine Leitung oder eine Beschriftung aus und verwenden Sie dieselbe Farbauswahl.
 
 ## So fügen Sie Attribute hinzu
 {: #how-to-add-attributes}

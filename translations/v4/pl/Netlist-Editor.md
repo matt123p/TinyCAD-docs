@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Edytor listy połączeń
 {: #netlist-editor}
 
@@ -80,12 +81,14 @@ Kliknij wiersz.
 
 TinyCAD przejdzie do powiązanego elementu na właściwym arkuszu.
 
-## Jak przypisać typ do sieci
+## Przypisywanie typu do sieci
 {: #how-to-assign-a-type-to-a-net}
 
-Przy otwartym widoku **Netlist** kliknij przewód na schemacie, aby wyróżnić wiersz odpowiadającej mu sieci. Użyj listy **Type** w tym wierszu, aby wybrać istniejący typ. Aby utworzyć typ z własnym stylem przewodu, najpierw otwórz **Netlist Types** i zdefiniuj styl.
+Zaznacz pojedynczy przewód na schemacie. W panelu **Właściwości przewodu (Wire Properties)** u dołu edytora użyj opcji **Typ listy połączeń (Netlist type)**, aby wybrać typ dla połączonej sieci. Możesz też wpisać nową nazwę i nacisnąć **Enter**, aby utworzyć typ z domyślnym stylem i przypisać go. Wybierz **Typy listy połączeń (Netlist Types)**, aby dostosować ten styl.
 
-Typ sieci to zestaw stylów rysowania, którego można używać ponownie. Przypisz ten sam typ do kilku sieci, aby nadać im jednakowy wygląd. Edycja typu aktualizuje wszystkie używające go sieci. Możesz też ustawić dla sieci danego typu własne kolory etykiet i symboli zasilania albo zapisać uwagi jako atrybuty. Zmiany stylu wpływają na wygląd rysunku, ale nie zmieniają połączeń elektrycznych.
+W widoku **Lista połączeń (Netlist)** znajdź sieć według nazwy i użyj listy **Typ (Type)** w jej wierszu.
+
+Typ sieci to wielokrotnego użytku zestaw stylów rysowania. Przypisz ten sam typ kilku sieciom, aby nadać im taki sam wygląd. Edycja typu aktualizuje wygląd wszystkich używających go sieci. Możesz też ustawić własne kolory etykiet i symboli zasilania dla sieci danego typu albo zapisać uwagi jako atrybuty. Zmiany stylu wpływają na wygląd rysunku, nie zmieniając połączeń elektrycznych.
 
 ## Przykład – zmień kolor przewodu OUT dzielnika na zielony i zwiększ jego grubość
 {: #example--make-the-dividers-out-wire-green-and-thicker}
@@ -109,20 +112,22 @@ Otwórz dołączony rysunek `divider` za pomocą **Open Example** → **SPICE tu
 ### Zastosowanie stylu do OUT
 {: #apply-the-style-to-out}
 
-1. Kliknij przewód tuż nad **R2** na schemacie. TinyCAD wyróżni wiersz **OUT** w panelu **Netlist**.
-2. Otwórz listę **Type** w wyróżnionym wierszu i wybierz `control`.
-3. Kliknij pusty obszar schematu, aby usunąć zaznaczenie. Przewód między **R1.2** i **R2.1** jest teraz zielony i grubszy. Wybierz `default` z listy **Type**, aby przywrócić standardowy styl przewodu.
+1. Kliknij przewód tuż nad **R2** na schemacie, aby otworzyć **Właściwości przewodu (Wire Properties)**.
+2. W polu **Typ listy połączeń (Netlist type)** wybierz `control`. Przewód między **R1.2** i **R2.1** będzie teraz zielony i grubszy.
+3. Aby przywrócić standardowy styl przewodu, wybierz `default` w polu **Typ listy połączeń (Netlist type)**.
 
-![Zaznaczony przewód OUT na schemacie i wyróżniony odpowiadający mu wiersz Netlist z wybranym control](../Images/netlist-editor/netlist-wire-assignment.png)
+Możesz też usunąć zaznaczenie, wyszukać **OUT** w widoku **Lista połączeń (Netlist)**, a następnie wybrać `control` w kolumnie **Typ (Type)**.
+
+![Wiersz listy połączeń pokazujący typ OUT ustawiony na control w starszej wersji](../Images/netlist-editor/netlist-wire-assignment.png)
 
 ![Dzielnik po zmianie stylu, z grubszym zielonym przewodem OUT między R1 i R2](../Images/netlist-editor/netlist-wire-after.png)
 
-Użyj polecenia **Save As**, aby zachować edytowaną kopię przykładu.
+Użyj polecenia **Zapisz jako (Save As)**, aby zachować edytowaną kopię przykładu.
 
-### Obejrzyj prezentację
+### Obejrzyj instruktaż
 {: #watch-the-walkthrough}
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Przełącz na Netlist, utwórz zielony styl przewodu, a następnie kliknij przewód OUT, aby znaleźć jego wiersz i zastosować styl." %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Utwórz zielony styl przewodu w oknie Netlist Types. W wersji v4.1.3 zaznacz przewód OUT i użyj Wire Properties, aby zastosować ten styl." %}
 
 ## Co można zrobić w oknie Netlist Types
 {: #what-you-can-do-in-netlist-types}
@@ -158,7 +163,9 @@ Ta funkcja jest przydatna, gdy chcesz utworzyć typ podobny do istniejącego.
 ## Kolory etykiet i symboli zasilania
 {: #label-and-power-symbol-colours}
 
-Użyj kart **Wire**, **Label** i **Power** w oknie wyboru koloru, aby niezależnie edytować każdy kolor. W przypadku typu niestandardowego włącz **Override colour** na każdej karcie, którą chcesz dostosować. Karta z wyłączoną opcją zastępowania używa domyślnego koloru danego elementu na rysunku.
+Użyj kart **Przewód (Wire)**, **Etykieta (Label)** i **Zasilanie (Power)** w selektorze koloru, aby niezależnie edytować poszczególne kolory. Wybierz próbkę z palety, wpisz wartość **Hex** lub **RGB** albo dostosuj odcień, nasycenie i jasność. W przypadku typu niestandardowego włącz opcję **Zastąp kolor (Override colour)** na każdej karcie, którą chcesz dostosować. Karta, na której opcja zastępowania jest wyłączona, używa domyślnego koloru rysunku dla danego elementu.
+
+Aby ustawić standardowe kolory rysunku, wybierz **Ustawienia (Settings) → Kolory (Colours)**. Wybierz element, taki jak tło, przewód lub etykieta, a następnie użyj tego samego selektora koloru.
 
 ## Jak dodawać atrybuty
 {: #how-to-add-attributes}

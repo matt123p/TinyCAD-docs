@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Differenze tra funzionalità
 {: #feature-differences}
 
@@ -79,9 +80,9 @@ Questa pagina riassume le principali differenze tra TinyCAD web e desktop.
 			</tr>
 			<tr>
 				<th scope="row">Librerie di componenti/modelli incluse e browser di esempi</th>
-				<td>Sì</td>
-				<td>Sì</td>
-				<td>No</td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Sì</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Sì</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
 				<td>Vedere <a href="../Bundled-Libraries/">librerie incluse</a> e <a href="../Bundled-Examples/">esempi</a>.</td>
 			</tr>
 			<tr>

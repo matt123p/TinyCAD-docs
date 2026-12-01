@@ -1,10 +1,20 @@
 ---
 layout: default
 ---
+
 # Sprachübersetzung
 {: #language-translation}
 
-TinyCAD kann zwischen mehreren Oberflächensprachen umgeschaltet werden.
+TinyCAD verwendet auf dem Desktop die erste unterstützte Sprache in den
+Spracheinstellungen Ihres Betriebssystems und im Web die erste unterstützte
+Sprache in Ihren Browsereinstellungen. Wenn keine dieser Sprachen unterstützt
+wird, wird Englisch verwendet.
+
+Zum Wechseln wählen Sie eine Sprache im Flaggenmenü auf der Willkommensseite
+oder in der Editor-Symbolleiste aus. TinyCAD merkt sich Ihre Auswahl. Die
+Hilfelinks auf der Willkommensseite und **Hilfe → Online-Handbuch (Online Manual)**
+öffnen das Handbuch in dieser Sprache. Über das Sprachmenü auf der Handbuchseite
+können Sie das Handbuch auch in einer anderen Übersetzung lesen.
 
 ## Verfügbare Sprachen
 {: #available-languages}

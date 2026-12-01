@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # 从这里开始：如何使用这些教程
 {: #start-here-how-to-use-these-tutorials}
 
@@ -14,15 +15,15 @@ title: "Start here: how to use these tutorials"
 ## 查找并打开捆绑示例
 {: #find-and-open-the-bundled-examples}
 
-1. 打开 TinyCAD，在浏览器标题栏右侧查找 **Open Example**，或在 Desktop 中选择 **File → Open Example**。此命令带有打开文件夹图标。它会打开示例浏览器。
-2. 模拟电路课程请选择 **SPICE tutorial**，数字电路课程请选择 **XSPICE and digital tutorial**。这些分组也会显示在浏览器的导航区域中。
-3. 在该分组的 **Drawings** 列表中，选择课程中提到的示例。首次尝试时，请在 **SPICE tutorial** 中选择 **divider**。
+1. 打开 TinyCAD，在浏览器标题栏右侧选择 **打开示例**，或在桌面版中选择 **文件 → 打开示例**。带打开文件夹图标的命令会打开欢迎页。
+2. 在 **浏览示例** 下，模拟电路课程请选择 **SPICE tutorial**，数字电路课程请选择 **XSPICE and digital tutorial**。
+3. 在该分组的 **图纸** 列表中，选择课程中提到的示例。首次尝试时，请在 **SPICE tutorial** 中选择 **divider**。
 4. 阅读说明并查看电路预览。选择示例会显示其详细信息，但尚不会替换你的图纸。
-5. 在浏览器底部选择 **Open drawing**。TinyCAD 会打开该示例的可编辑副本。如果有未保存的工作，请先处理保存提示，再继续。
+5. 在示例浏览区域底部选择 **打开图纸**。TinyCAD 会打开该示例的可编辑副本。如果有未保存的工作，请先处理保存提示，再继续。
 
 简短指令 **Open Example → SPICE tutorial → divider → Open drawing** 表示以上相同步骤。**divider**、**rc-ac** 或 **logic-counter** 这样的名称是此浏览器中的示例名称，并非需要查找的文件名。
 
-使用 **Search groups and examples** 查找指定示例。如果筛选条件隐藏了你需要的内容，请清除搜索，并使用 **All groups** 返回分组列表。选择示例后，**Open drawing** 才会变为可用。
+使用标有当前分组名称的返回按钮回到该组的图纸列表。选择 **所有分组** 返回欢迎页。选中一个示例后，**打开图纸** 按钮即可使用。
 **Start here — using the tutorials** 条目也会显示本指南，并打开同一个初始 divider 电路。
 
 观看[打开、运行并修改分压器](/v4/videos/simulation-tutorials/spice/first-run.mp4)，了解这些步骤以及首次进行两项测量的带字幕演示。

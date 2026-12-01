@@ -1,56 +1,88 @@
 ---
 layout: default
 ---
+
 # Registro delle modifiche di TinyCAD
 {: #tinycad-changelog}
 
 
-## Non rilasciato
-{: #unreleased}
+## v4.1.3 — 1 dicembre 2026
+{: #v413--1-december-2026}
+{: #v413}
 
-### Aggiunto
-{: #unreleased-added}
+Questa versione aggiunge una pagina di benvenuto con guida localizzata, maggiori opzioni per le etichette dei simboli e una modifica più semplice degli stili dei fili.
 
-- [Modelli SPICE inclusi](../SPICE-output/) con ricerca offline, descrizioni dei modelli, collegamenti alle fonti e mappatura dei pin. Tutti i 29 simboli essenziali di SPICE hanno modelli predefiniti collegati, inclusi i componenti passivi di base e i package LM358 e LM324 di OpenJellyBean.
-- L'[assistente AI](../AI-Assistant/) Desktop può esaminare i modelli e impostare una definizione collegata o personalizzata quando gli viene richiesto di fornire supporto SPICE.
-- L'[importazione di simboli KiCad](../Importing-Symbols-from-KiCAD/) può trasferire in TinyCAD i modelli SPICE incorporati o associati supportati, come definizioni personalizzate modificabili.
+- La [pagina di benvenuto](../Getting-started/#welcome-page) mostra la versione di TinyCAD e offre collegamenti rapidi per iniziare un disegno, aprire file e riprendere il lavoro recente. È possibile scegliere se mostrarla all'avvio.
+- Apri le prime guide al disegno, alla simulazione e all'Assistente IA nella [lingua selezionata](../Language-translation/). TinyCAD si avvia nella prima lingua di sistema o del browser supportata e memorizza la selezione.
+- Imposta [tipo di carattere e dimensioni degli attributi dei simboli](../Symbols/) per l'intero disegno e sovrascrivili per uno o più simboli selezionati.
+- Usa [Proprietà filo (Wire Properties)](../Wires/#wire-netlist-type) per impostare il tipo della rete collegata. Imposta i colori di fili, etichette e simboli di alimentazione nell'[editor dei tipi di netlist](../Netlist-Editor/) usando campioni, campi Hex e RGB oppure i controlli di tonalità, saturazione e luminosità.
+- Gli [esempi inclusi](../Bundled-Examples/) sono organizzati in **Elettronica**, **Schemi**, **Esercitazione SPICE** e **Esercitazione XSPICE e digitale**. Gli esempi di rete, solare e podcast distinguono i gruppi di cavi con colori e larghezze dei fili modificabili.
+- Le [note di disegno in grassetto e corsivo](../Text/#editable-markdown-source) vanno a capo all'interno delle rispettive caselle di testo sia in modalità di visualizzazione sia di modifica.
+- La finestra di dialogo Informazioni su usa **TinyCAD** come titolo.
 
-### Modificato
-{: #unreleased-changed}
+[Download della versione](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.3)
 
-- I componenti standard dei tutorial SPICE e XSPICE usano modelli collegati e mantengono i risultati di simulazione originali.
-- I simboli inseriti dalla libreria standard mostrano il campo Nome (Name) modificabile. I disegni di apparecchiature e reti inclusi nel pacchetto contengono note formattate in Markdown.
+## v4.1.2 — 24 novembre 2026
+{: #v412--24-november-2026}
+{: #v412}
+
+Questa versione ripristina la stampa diretta su Windows, migliora i nomi dei simboli della libreria standard e amplia il catalogo di modelli SPICE incluso.
+
+### Stampa e impostazione della pagina
+{: #printing-and-page-setup}
+
+- [L'anteprima di stampa desktop](../Printing/) consente di selezionare i fogli e salvare le impostazioni di stampante, formato carta, orientamento, copie, modalità colore e stampa fronte-retro. **Stampa** invia i fogli selezionati direttamente alla stampante scelta o a quella predefinita del sistema.
+- **Avanzate… (Advanced Print…)** apre un PDF dei fogli selezionati. Su Linux, TinyCAD apre anche la finestra di dialogo di stampa del sistema e mantiene aperto il PDF se si annulla. La stampa diretta funziona anche quando si avvia TinyCAD da strumenti come VS Code Snap su GNOME Wayland.
+- [Formato pagina (Page Size)](../Page-Size/) accetta dimensioni in millimetri o pollici.
+
+### Simboli ed esempi
+{: #symbols-and-examples}
+
+- I simboli della libreria standard appena inseriti mostrano per impostazione predefinita il campo **Nome** modificabile. Le didascalie duplicate dei nomi sono state rimosse dalle immagini dei simboli.
+- I disegni di apparecchiature e reti inclusi dimostrano la formattazione Markdown nelle note.
+
+### Simulazione
+{: #simulation}
+
+- Cerca offline i [modelli SPICE inclusi](../Bundled-SPICE-Models/) nell'editor dei simboli o su un componente inserito. Tutti i 29 simboli SPICE essentials hanno modelli collegati e mappature dei pin preimpostate, compresi i modelli OpenJellyBean per LM358 e LM324.
+- Se viene richiesto supporto SPICE, l'[assistente IA desktop](../AI-Assistant/) può cercare nel catalogo, esaminare il testo dei modelli e le mappature dei pin, nonché allegare o impostare un modello.
+- L'[importazione di simboli KiCad](../Importing-Symbols-from-KiCAD/) conserva i modelli SPICE incorporati o associati supportati come definizioni personalizzate modificabili, incluse le mappature dei pin e le sovrascritture dei parametri.
+- I componenti standard delle esercitazioni SPICE e XSPICE usano modelli collegati e mantengono i risultati di simulazione originali.
+
+[Download della versione](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.2)
 
 ## v4.1.1 — 20 novembre 2026
+{: #v411--20-november-2026}
 {: #v411}
 
-- Risolto il problema di avvio di Linux Snap includendo le librerie di runtime di Electron e usando XWayland sui desktop Wayland.
+- Risolto l'avvio di Linux Snap includendo le librerie di runtime di Electron e usando XWayland sui desktop Wayland.
 
 [Download della versione](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.1)
 
 ## v4.1.0 — 18 novembre 2026
+{: #v410--18-november-2026}
 {: #v410}
 
-### Aggiunto
+### Aggiunte
 {: #added}
 
-- [Modifica assistita dall'IA di simboli, librerie e circuiti](../AI-Assistant/), inclusi datasheet/immagini allegati, ricerca di simboli integrata e online, modifiche dirette al documento attivo, modifiche annullabili, impostazioni di provider/modello e connessioni locali a Ollama.
+- [Modifica assistita dall'IA di simboli, librerie e circuiti](../AI-Assistant/), compresi datasheet/immagini allegati, ricerca di simboli inclusi e online, modifiche dirette al documento attivo, modifiche annullabili, impostazioni di provider/modello e connessioni locali Ollama.
 
-- [Simulazione integrata](../Simulation/) con ngspice locale nel browser e nell'applicazione Desktop, con analisi del punto di funzionamento, transitoria, AC, sweep DC, rumore, funzione di trasferimento e poli-zeri. [XSPICE](../XSPICE/) a eventi è supportato nell'applicazione Desktop.
+- [Simulazione integrata](../Simulation/) con ngspice locale nel browser e nell'applicazione Desktop, con analisi del punto di funzionamento, transitoria, AC, sweep DC, rumore, funzione di trasferimento e poli-zeri. In Desktop è supportata [XSPICE basata su eventi](../XSPICE/).
 - [Sorgenti, sonde e strumenti virtuali](../Simulation-Sources-and-Instruments/), inclusi oscilloscopi, multimetri, generatori di funzioni e alimentatori da banco.
-- [Circuit Explorer](../Simulation-Charts-and-Measurements/) per regolazioni, sweep, misure con nome, requisiti, sovrapposizioni DC, studi di tolleranza, casi di test e analisi di potenza/sollecitazione.
-- Disegni [`.dzn` compressi](../Simulation/#dzn-simulation-drawings) che includono circuito, modelli, impostazioni di simulazione e risultati facoltativi. La cronologia delle esecuzioni e l'esportazione dei risultati consentono il confronto e la condivisione; Salva senza risultati crea una copia più leggera.
-- [Librerie incluse](../Bundled-Libraries/) per reti, schede embedded e moduli per la domotica, audio, apparecchiature di laboratorio, motori/movimento e pianificazione di impianti solari/batterie, oltre a raccolte di modelli SPICE, logica, funzioni e sensori. Selezionale nella scheda Standard del selettore di librerie.
-- [Sette esempi di disegno modificabili](../Bundled-Examples/), che includono l'amplificatore a transistor originale, una rete per ufficio, una stazione ESP32 per clima/display, una casa con impianto solare/batteria, uno studio per podcast, un banco di laboratorio e un banco per il controllo motori, con simboli incorporati e spiegazioni.
-- [Tutorial SPICE e XSPICE](../Simulation-Tutorials/): undici capitoli analogici e sei digitali, con 28 disegni eseguibili distinti, definizioni dei modelli, impostazioni di analisi e acquisizioni di riferimento conservate.
-- [Riordino del layout](../Layout-Tidy-Up/) per interi fogli o elementi selezionati, con intensità Bassa/Media/Alta, annullamento, controlli delle connessioni e un solo passaggio di Annulla.
+- [Circuit Explorer](../Simulation-Charts-and-Measurements/) per regolazioni, sweep, misure denominate, requisiti, sovrapposizioni DC, studi di tolleranza, casi di test e analisi di potenza/sollecitazione.
+- Disegni [TCAD compressi`.dzn`](../Simulation/#dzn-simulation-drawings) che raccolgono circuito, modelli, impostazioni di simulazione e risultati facoltativi. La cronologia delle esecuzioni e l'esportazione dei risultati consentono confronti e condivisione; Salva senza risultati crea una copia più leggera.
+- [Librerie incluse](../Bundled-Libraries/) per layout di rete, schede embedded e moduli domotici, audio, apparecchiature di laboratorio, motori/movimento e progettazione solare/batterie, oltre a raccolte SPICE, logiche, funzionali e di sensori con modelli. Selezionale nella scheda Standard del selettore di librerie.
+- [Sette esempi di disegno modificabili](../Bundled-Examples/), dedicati all'amplificatore a transistor originale, alla rete di un ufficio, alla stazione ESP32 per clima/display, alla casa con impianto solare/batteria, allo studio podcast, al banco di laboratorio e al banco di controllo motore, con simboli incorporati e spiegazioni.
+- [Esercitazioni SPICE e XSPICE](../Simulation-Tutorials/): undici capitoli analogici e sei digitali, con 28 disegni eseguibili distinti, definizioni di modelli, impostazioni di analisi e acquisizioni di riferimento conservate.
+- [Riordino del layout](../Layout-Tidy-Up/) per interi fogli o elementi selezionati, con intensità Bassa/Media/Alta, annullamento, controlli dei collegamenti e un solo passaggio di Annulla.
 
-### Modificato
+### Modifiche
 {: #changed}
 
-- Apri esempio e Spiegazione si trovano nella barra del titolo del browser. Nell'applicazione Desktop sono disponibili File → Apri esempio e Visualizza → Visualizza spiegazione.
-- Il menu Visualizza dell'applicazione Desktop include Mostra grafici; il menu Simulazione della barra degli strumenti mantiene l'interruttore per i grafici.
-- Il layout automatico si trova accanto a Simulazione nella barra degli strumenti ed è disponibile anche nel menu Strumenti dell'applicazione Desktop.
+- Apri esempio e Spiegazione si trovano nella barra del titolo del browser. Desktop offre File → Apri esempio e Visualizza → Visualizza spiegazione.
+- Il menu Visualizza di Desktop include Mostra grafici; il menu Simulazione della barra degli strumenti mantiene l'opzione per mostrare/nascondere i grafici.
+- Layout automatico si trova accanto a Simulazione nella barra degli strumenti ed è disponibile anche nel menu Strumenti di Desktop.
 
 ### Corretto
 {: #fixed}
@@ -98,14 +130,14 @@ Questa versione aggiunge note in Markdown formattato, output vettoriale SVG e co
 ## v4.0.9 — 4 novembre 2026
 {: #v409--4-november-2026}
 
-### Aggiunto
+### Aggiunte
 {: #added-1}
 
-- [Controlli touch](../Touch-controls/), inclusi modifica diretta, panoramica con due dita
-  e zoom con pizzico, nonché una lente di ingrandimento con i controlli Clic,
-  Trascina/Rilascia, Menu e Chiudi per un posizionamento preciso.
+- [Controlli touch](../Touch-controls/), inclusi modifica diretta, panoramica a due dita
+  e zoom con pizzicamento, oltre a una lente d'ingrandimento con controlli Clic, Trascina/Rilascia, Menu e Chiudi
+  per un posizionamento preciso.
 - [Pannello delle librerie ridimensionabile e ordinamento dei simboli](../Using-Symbol-Libraries/),
-  incluso l'ordinamento alfabetico dei risultati di ricerca.
+  compreso l'ordinamento alfabetico dei risultati della ricerca.
 - [Nascondere temporaneamente gli oggetti selezionati](../User-guide/#temporarily-hiding-objects)
   e un comando per ripristinare tutti gli oggetti nascosti nel foglio corrente.
 - Traduzione dell'interfaccia in polacco e testo tradotto nella finestra di dialogo Sostituisci simbolo.
@@ -158,14 +190,14 @@ Questa versione aggiunge note in Markdown formattato, output vettoriale SVG e co
 
 Questa versione include le modifiche di sviluppo apportate con la versione 4.0.5; non esistono un tag 4.0.5 separato né una release GitHub pubblicata.
 
-### Aggiunto
+### Aggiunte
 {: #added-2}
 
 - Instradamento automatico dei fili.
-- Sostituisci simbolo per convertire un componente esistente in un altro simbolo di libreria.
+- Sostituisci simbolo per cambiare un componente esistente con un altro simbolo di libreria.
 - Scorrimento automatico durante il trascinamento vicino al bordo del disegno.
-- Selezione con doppio clic di un filo intero e selezione con triplo clic oltre giunzioni e derivazioni a T.
-- Opzione per disattivare l'indicatore di connessione delle etichette.
+- Selezione con doppio clic di un filo completo e con triplo clic oltre giunzioni e derivazioni a T.
+- Opzione per disattivare l'indicatore di collegamento delle etichette.
 
 ### Corretto e migliorato
 {: #fixed-and-improved}

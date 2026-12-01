@@ -75,7 +75,9 @@ TinyCAD jumps to the related item in the correct sheet.
 
 ## How to assign a type to a net
 
-With the **Netlist** view open, click a wire on the schematic to highlight its net's row. Use the **Type** list on that row to choose an existing type. To create a type with its own wire style, open **Netlist Types** and define the style first.
+Select a single wire on the schematic. In **Wire Properties** at the bottom of the editor, use **Netlist type** to choose a type for its connected net. You can also type a new name and press **Enter** to create and assign a type with the default styling. Choose **Netlist Types** to customise that style.
+
+From the **Netlist** view, find the net by name and use the **Type** list on its row.
 
 A net type is a reusable set of drawing styles. Assign the same type to several nets to give them the same appearance. Editing that type updates every net using it. You can also give nets of a type their own label and power symbol colours, or store notes as attributes. Styling changes the drawing's appearance while preserving its electrical connections.
 
@@ -98,11 +100,13 @@ Open the bundled `divider` drawing from **Open Example** → **SPICE tutorial** 
 
 ### Apply the style to OUT
 
-1. Click the wire just above **R2** on the schematic. TinyCAD highlights the **OUT** row in the **Netlist** panel.
-2. Open the **Type** list on the highlighted row and choose `control`.
-3. Click a blank area of the schematic to clear the selection. The wire between **R1.2** and **R2.1** is now green and thicker. Choose `default` in the **Type** list to restore the normal wire style.
+1. Click the wire just above **R2** on the schematic to open **Wire Properties**.
+2. In **Netlist type**, choose `control`. The wire between **R1.2** and **R2.1** is now green and thicker.
+3. To restore the normal wire style, choose `default` in **Netlist type**.
 
-![Selected OUT wire on the schematic and its highlighted Netlist row with control selected](../Images/netlist-editor/netlist-wire-assignment.png)
+You can also clear the selection and search for **OUT** in the **Netlist** view, then choose `control` in its **Type** column.
+
+![Netlist row showing the OUT type set to control in an earlier version](../Images/netlist-editor/netlist-wire-assignment.png)
 
 ![Divider after styling, showing the thicker green OUT wire between R1 and R2](../Images/netlist-editor/netlist-wire-after.png)
 
@@ -110,7 +114,7 @@ Use **Save As** to keep your edited copy of the example.
 
 ### Watch the walkthrough
 
-{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Switch to Netlist, create a green wire style, then click the OUT wire to find its row and apply the style." %}
+{% include video-player.html src="/v4/videos/netlist-editor/netlist-editor.webm" type="video/webm" poster="/v4/Images/netlist-editor/netlist-walkthrough-start.png" caption="Create a green wire style in Netlist Types. In v4.1.3, select the OUT wire and use Wire Properties to apply the style." %}
 
 ## What you can do in Netlist Types
 
@@ -142,7 +146,9 @@ This is useful when you want something similar to an existing type.
 
 ## Label and power symbol colours
 
-Use the **Wire**, **Label** and **Power** tabs in the colour picker to edit each colour independently. For a custom type, enable **Override colour** on each tab you want to customise. A tab with the override cleared uses the drawing's default colour for that item.
+Use the **Wire**, **Label** and **Power** tabs in the colour picker to edit each colour independently. Choose a preset swatch, enter a **Hex** or **RGB** value, or adjust the hue, saturation and brightness. For a custom type, enable **Override colour** on each tab you want to customise. A tab with the override cleared uses the drawing's default colour for that item.
+
+To set the drawing's standard colours, choose **Settings → Colours**. Select an item such as the background, a wire or a label, then use the same colour picker.
 
 ## How to add attributes
 

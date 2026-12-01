@@ -1,56 +1,88 @@
 ---
 layout: default
 ---
+
 # Wijzigingslogboek van TinyCAD
 {: #tinycad-changelog}
 
 
-## Nog niet uitgebracht
-{: #unreleased}
+## v4.1.3 — 1 december 2026
+{: #v413--1-december-2026}
+{: #v413}
 
-### Toegevoegd
-{: #unreleased-added}
+Deze uitgave voegt een welkomstpagina met gelokaliseerde hulp toe, biedt meer controle over symboollabels en maakt het bewerken van draadstijlen eenvoudiger.
 
-- [Gebundelde SPICE-modellen](../SPICE-output/) met offline zoeken, modelbeschrijvingen, bronlinks en pinaansluitingen. Alle 29 symbolen voor SPICE-essentiële componenten hebben gekoppelde standaardmodellen, waaronder basispassieve componenten en OpenJellyBean LM358- en LM324-behuizingen.
-- De Desktop-[AI-assistent](../AI-Assistant/) kan modellen inspecteren en op verzoek voor SPICE-ondersteuning een gekoppelde of aangepaste definitie instellen.
-- [KiCad-symboolimport](../Importing-Symbols-from-KiCAD/) kan ondersteunde ingesloten of bijbehorende SPICE-modellen naar TinyCAD overbrengen als bewerkbare aangepaste definities.
+- De [welkomstpagina](../Getting-started/#welcome-page) toont de TinyCAD-versie en biedt snelkoppelingen om een tekening te starten, bestanden te openen en terug te keren naar recent werk. Kies of de pagina bij het opstarten moet worden weergegeven.
+- Open de eerste handleidingen voor tekeningen, simulatie en AI-assistent in de [geselecteerde taal](../Language-translation/). TinyCAD start in de eerste ondersteunde systeem- of browsertaal en onthoudt uw keuze.
+- Stel [lettertypen en -grootten voor symboolattributen](../Symbols/) in voor de hele tekening en overschrijf deze voor een of meer geselecteerde symbolen.
+- Gebruik [Draadeigenschappen](../Wires/#wire-netlist-type) om het type van het aangesloten net in te stellen. Stel de kleuren van draden, labels en voedingssymbolen in de editor [Netlisttypen](../Netlist-Editor/) in met kleurstalen, Hex- en RGB-velden of regelaars voor tint, verzadiging en helderheid.
+- [Meegeleverde voorbeelden](../Bundled-Examples/) zijn ingedeeld in **Elektronica**, **Schema's**, **SPICE-zelfstudie** en **XSPICE- en digitale zelfstudie**. De netwerk-, zonne-energie- en podcastvoorbeelden onderscheiden kabelgroepen met bewerkbare draadkleuren en -breedten.
+- [Vetgedrukte en cursieve tekennotities](../Text/#editable-markdown-source) lopen binnen hun tekstvakken door naar een nieuwe regel, zowel in de weergave- als bewerkingsmodus.
+- Het dialoogvenster Info gebruikt **TinyCAD** als titel.
 
-### Gewijzigd
-{: #unreleased-changed}
+[Uitgavedownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.3)
 
-- De standaardonderdelen in de SPICE- en XSPICE-tutorials gebruiken gekoppelde modellen en behouden hun oorspronkelijke simulatieresultaten.
-- Bij plaatsingen uit de standaardbibliotheek wordt het bewerkbare veld Name weergegeven. Bij de meegeleverde apparatuur- en netwerkontwerpen zijn notities in Markdown-indeling opgenomen.
+## v4.1.2 — 24 november 2026
+{: #v412--24-november-2026}
+{: #v412}
+
+Deze uitgave herstelt rechtstreeks afdrukken in Windows, verbetert de symboolnamen van de standaardbibliotheek en breidt de meegeleverde catalogus met SPICE-modellen uit.
+
+### Afdrukken en pagina-instelling
+{: #printing-and-page-setup}
+
+- Met [Afdrukvoorbeeld op desktop](../Printing/) kunt u bladen selecteren en uw printer, papierformaat, afdrukstand, aantal exemplaren, kleurmodus en dubbelzijdige instellingen opslaan. **Afdrukken** stuurt de geselecteerde bladen rechtstreeks naar de gekozen printer of de standaardprinter van het systeem.
+- **Geavanceerd afdrukken…** opent een PDF met de geselecteerde bladen. In Linux opent TinyCAD ook het systeemafdrukvenster en blijft de PDF geopend als u annuleert. Rechtstreeks afdrukken werkt ook wanneer u TinyCAD start vanuit hulpmiddelen zoals de VS Code Snap op GNOME Wayland.
+- [Paginaformaat](../Page-Size/) accepteert afmetingen in millimeters of inches.
+
+### Symbolen en voorbeelden
+{: #symbols-and-examples}
+
+- Nieuw geplaatste standaardsymbolen uit de bibliotheek tonen standaard hun bewerkbare veld **Naam**. Dubbele naamlabels zijn uit de illustraties verwijderd.
+- De meegeleverde apparatuur- en netwerktekeningen demonstreren Markdown-opmaak in hun notities.
+
+### Simulatie
+{: #simulation}
+
+- Zoek offline in [meegeleverde SPICE-modellen](../Bundled-SPICE-Models/) vanuit de symbooleditor of op een geplaatst component. Alle 29 SPICE Essentials-symbolen hebben gekoppelde modellen en vooraf ingestelde pinafbeeldingen, waaronder OpenJellyBean-modellen voor de LM358 en LM324.
+- Wanneer om SPICE-ondersteuning wordt gevraagd, kan de [AI-assistent](../AI-Assistant/) voor desktop de catalogus doorzoeken, modeltekst en pinafbeeldingen bekijken en een model koppelen of instellen.
+- [KiCad-symboolimport](../Importing-Symbols-from-KiCAD/) behoudt ondersteunde ingesloten of bijbehorende SPICE-modellen als bewerkbare aangepaste definities, inclusief pinafbeeldingen en parameteroverschrijvingen.
+- Standaardonderdelen in de SPICE- en XSPICE-zelfstudies gebruiken gekoppelde modellen en behouden hun oorspronkelijke simulatieresultaten.
+
+[Uitgavedownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.2)
 
 ## v4.1.1 — 20 november 2026
+{: #v411--20-november-2026}
 {: #v411}
 
-- De opstartproblemen van Linux Snap zijn verholpen door de Electron-runtimebibliotheken mee te leveren en XWayland te gebruiken op Wayland-desktops.
+- Het opstarten van de Linux Snap is hersteld door de Electron-runtimelibraries mee te leveren en XWayland te gebruiken op Wayland-desktops.
 
-[Downloadbare uitgavebestanden](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.1)
+[Uitgavedownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.1)
 
 ## v4.1.0 — 18 november 2026
+{: #v410--18-november-2026}
 {: #v410}
 
 ### Toegevoegd
 {: #added}
 
-- [AI-ondersteunde bewerking van symbolen, bibliotheken en schakelingen](../AI-Assistant/), inclusief bijgevoegde datasheets/afbeeldingen, zoeken naar gebundelde en online symbolen, directe bewerkingen van het actieve document, ongedaan te maken wijzigingen, instellingen voor providers/modellen en lokale Ollama-verbindingen.
+- [AI-ondersteunde bewerking van symbolen, bibliotheken en schakelingen](../AI-Assistant/), waaronder bijgevoegde gegevensbladen/afbeeldingen, meegeleverd en online zoeken naar symbolen, rechtstreekse bewerkingen van het actieve document, ongedaan te maken wijzigingen, instellingen voor provider/model en lokale Ollama-verbindingen.
 
-- [Geïntegreerde simulatie](../Simulation/) met lokale ngspice in de browser en Desktop, met analyses van het werkpunt, transiëntgedrag, AC, DC-sweep, ruis, overdrachtsfunctie en pool-nulpunten. [Gebeurtenisgestuurde XSPICE](../XSPICE/) wordt ondersteund in Desktop.
+- [Geïntegreerde simulatie](../Simulation/) met lokale ngspice in de browser en op desktop, met analyses van werkpunt, transiënt, AC, DC-sweep, ruis, overdrachtsfunctie en pool-nulpunt. [Gebeurtenisgestuurde XSPICE](../XSPICE/) wordt ondersteund op desktop.
 - [Bronnen, probes en virtuele instrumenten](../Simulation-Sources-and-Instruments/), waaronder oscilloscopen, multimeters, functiegeneratoren en laboratoriumvoedingen.
-- [Circuit Explorer](../Simulation-Charts-and-Measurements/) voor afstemming, sweeps, benoemde metingen, eisen, DC-overlays, tolerantieberekeningen, testgevallen en onderzoek naar vermogen/belasting.
-- [Gecomprimeerde `.dzn`-tekeningen](../Simulation/#dzn-simulation-drawings) waarin de schakeling, modellen, simulatie-instellingen en optionele resultaten bij elkaar blijven. Uitvoergeschiedenis en export van resultaten ondersteunen vergelijken en delen; met Opslaan zonder resultaten maakt u een kleinere kopie.
-- [Gebundelde bibliotheken](../Bundled-Libraries/) voor netwerktopologieën, embedded boards en smarthomemodules, audio, laboratoriumapparatuur, motoren/beweging en planning van zonne-energie/accu's, naast gemodelleerde SPICE-, logica-, functionele en sensorcollecties. Kies deze op het tabblad Standaard van de bibliotheekkiezer.
-- [Zeven bewerkbare tekeningvoorbeelden](../Bundled-Examples/), met de oorspronkelijke transistorversterker, een kantoornetwerk, een ESP32-klimaat-/displaystation, een woning met zonne-energie/accu, een podcaststudio, een laboratoriumwerkbank en een motorbesturingswerkbank, met ingebedde symbolen en toelichtingen.
+- [Circuitverkenner](../Simulation-Charts-and-Measurements/) voor afstemming, sweeps, benoemde metingen, vereisten, DC-overlays, tolerantieberekeningen, testgevallen en onderzoek naar vermogen en belasting.
+- [Gecomprimeerde `.dzn`-tekeningen](../Simulation/#dzn-simulation-drawings) waarin de schakeling, modellen, simulatie-instellingen en optionele resultaten bij elkaar blijven. Uitvoergeschiedenis en resultaatexports ondersteunen vergelijking en delen; Opslaan zonder resultaten maakt een kleinere kopie.
+- [Meegeleverde bibliotheken](../Bundled-Libraries/) voor netwerklay-outs, embedded boards en smarthomemodules, audio, laboratoriumapparatuur, motoren/beweging en zonne-energie-/batterijplanning, naast gemodelleerde SPICE-, logica-, functionele en sensorverzamelingen. Kies deze op het tabblad Standaard van de bibliotheekkiezer.
+- [Zeven bewerkbare tekeningvoorbeelden](../Bundled-Examples/) over de oorspronkelijke transistorversterker, het kantoornetwerk, het ESP32-klimaat-/displaystation, het zonne-energie-/batterijhuis, de podcaststudio, de laboratoriumwerkbank en de motorbesturingswerkbank, met ingesloten symbolen en toelichtingen.
 - [SPICE- en XSPICE-zelfstudies](../Simulation-Tutorials/): elf analoge en zes digitale hoofdstukken, met 28 afzonderlijke uitvoerbare tekeningen, modeldefinities, analyse-instellingen en bewaarde referentiemetingen.
-- [Tekening opruimen](../Layout-Tidy-Up/) voor volledige bladen of geselecteerde items, met een sterkte van Laag/Gemiddeld/Hoog, annuleren, verbindingscontroles en één stap Ongedaan maken.
+- [Lay-out opruimen](../Layout-Tidy-Up/) voor volledige bladen of geselecteerde items, met lage/middelmatige/hoge sterkte, annulering, verbindingscontroles en één stap Ongedaan maken.
 
 ### Gewijzigd
 {: #changed}
 
-- Voorbeeld openen en Toelichting openen staan in de titelbalk van de browser. Desktop biedt Bestand → Voorbeeld openen en Beeld → Toelichting weergeven.
-- Het menu Beeld van Desktop bevat Grafieken weergeven; het menu Simulatie op de werkbalk behoudt de schakelaar voor grafieken.
-- Automatische indeling staat op de werkbalk naast Simulatie en is ook beschikbaar in het menu Extra van Desktop.
+- Voorbeeld openen en Uitleg openen staan in de titelbalk van de browser. Op desktop vindt u Bestand → Voorbeeld openen en Beeld → Uitleg weergeven.
+- Het menu Beeld op desktop bevat Grafieken weergeven; het menu Simulatie op de werkbalk behoudt de schakelaar voor grafieken.
+- Automatische lay-out staat naast Simulatie op de werkbalk en is ook beschikbaar via het menu Extra op desktop.
 
 ### Opgelost
 {: #fixed}
@@ -101,10 +133,10 @@ Deze versie voegt opgemaakte Markdown-notities, vector-SVG-uitvoer en instelling
 ### Toegevoegd
 {: #added-1}
 
-- [Aanraakbediening](../Touch-controls/), met directe bewerking, pannen met twee vingers
-  en zoomen met knijpen, en een vergrootglas met de bedieningselementen Klikken, Slepen/neerzetten, Menu en Sluiten
+- [Aanraakbediening](../Touch-controls/), waaronder rechtstreeks bewerken, pannen met twee vingers
+  en zoomen met knijpen, plus een vergrootloep met de bedieningselementen Klikken, Slepen/neerzetten, Menu en Sluiten
   voor nauwkeurige plaatsing.
-- [Formaat van bibliotheekpaneel wijzigen en symbolen sorteren](../Using-Symbol-Libraries/),
+- [Formaat wijzigen van bibliotheekpaneel en symbolen sorteren](../Using-Symbol-Libraries/),
   inclusief alfabetische sortering van zoekresultaten.
 - [Geselecteerde objecten tijdelijk verbergen](../User-guide/#temporarily-hiding-objects)
   en een opdracht om alle verborgen objecten op het huidige blad te herstellen.
@@ -161,9 +193,10 @@ Deze versie bevat de ontwikkelwijzigingen die zijn aangebracht onder versie 4.0.
 {: #added-2}
 
 - Automatische draadroutering.
-- Symbool vervangen om een bestaande component te wijzigen in een ander bibliotheeksymbool.
-- Automatisch scrollen tijdens het slepen nabij de rand van de tekening.
-- Dubbelklikken selecteert een volledige draad en driemaal klikken selecteert voorbij knooppunten en T-aansluitingen.
+- Symbool vervangen om een bestaand component te wijzigen in een ander bibliotheeksymbool.
+- Automatisch scrollen tijdens slepen bij de rand van de tekening.
+- Dubbelklikken om een volledige draad te selecteren en driemaal klikken om ook voorbij
+  knooppunten en T-aftakkingen te selecteren.
 - Een optie om de verbindingsindicator van labels uit te schakelen.
 
 ### Opgelost en verbeterd

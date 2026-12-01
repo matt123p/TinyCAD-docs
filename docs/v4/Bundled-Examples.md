@@ -12,31 +12,31 @@ Bundled examples are editable drawings supplied with TinyCAD. They show how to u
 
 ### Browser
 
-Choose **Open Example** at the right of the dark title bar. After opening an example with instructions, **Explanation** appears beside it. Use that button to show or hide the explanation panel.
+Choose **Open Example** at the right of the dark title bar to open the welcome page. After opening an example with instructions, **Explanation** appears beside it. Use that button to show or hide the explanation panel.
 
 ### Desktop App
 
-Choose **File → Open Example**, below **Open Recent**. Use **View → View Explanation** to show or hide the current example's instructions. The command is unavailable when the drawing has no associated explanation.
+Choose **File → Open Example**, below **Open Recent**, to open the welcome page. Use **View → View Explanation** to show or hide the current example's instructions. The command is unavailable when the drawing has no associated explanation.
 
 </div>
 
-1. Choose a group: **Examples**, **SPICE tutorial**, or **XSPICE and digital tutorial**.
+1. Under **Explore examples**, choose **Electronics**, **Schematics**, **SPICE tutorial**, or **XSPICE and digital tutorial**.
 2. Select a drawing to see its preview and description. This selection does not yet replace your current drawing.
 3. Choose **Open drawing**. If you have unsaved changes, respond to the save prompt before continuing.
 4. Read the explanation, inspect the connections and change the editable copy. Use **Save As** to keep your version.
 
-Use **Search groups and examples** to find a named item. Clear the search and choose **All groups** if a filter hides a group you need.
+To browse another group, use the back button labelled with the current group name, then choose **All groups**.
 
-{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Open the network example and show its explanation beside the drawing." %}
+{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="See how an equipment drawing and its explanation work together. To open this example in v4.1.3, choose Schematics on the welcome page." %}
 
 ## Equipment and layout examples
 
-Choose the **Examples** group for these seven drawings.
+Choose **Electronics** for the transistor amplifier and ESP32 climate station. Choose **Schematics** for the other five drawings.
 
 | Drawing | What it demonstrates | Things to try |
 | --- | --- | --- |
 | **Transistor amplifier** | The original AMP.dsn transistor amplifier schematic | Follow its bias and signal paths. For a modelled, runnable reconstruction, use [SPICE tutorial chapter 7](../SPICE-Tutorial-07/). |
-| **Small office network** | Router, PoE switch, patch panel and blank panel in a rack, with an ISP terminal, access point and desktop switch | Trace the rack uplink and office cable runs; add another matching 1U panel. |
+| **Small office network** | Router, PoE switch, patch panel and blank panel in a rack, with an ISP terminal, access point and desktop switch | Trace the rack uplink and office cable runs, then try adding another matching 1U panel. |
 | **ESP32 climate and display station** | Controller, sensor and display module connections | Follow the labelled power and signal pins, then adapt the chosen modules. |
 | **Home solar and battery plan** | Solar generation, storage and home-energy equipment on an A3 page | Trace power paths separately from monitoring/control links. |
 | **Two-person podcast studio** | Microphones, mixer/interface, recording computer and monitoring | Follow microphone inputs, recording output and headphone feeds. |
@@ -44,6 +44,8 @@ Choose the **Examples** group for these seven drawings.
 | **DC motor and limit-control bench** | A motor driver, geared motor, control connections and limit switches | Trace motor power separately from PWM/direction and limit signals. |
 
 The six equipment layouts include explanations of their connections, assumptions and possible extensions. They are physical/system drawings, without SPICE models. The original amplifier is also a drawing example; opening it does not automatically turn it into a runnable simulation.
+
+The small office network, solar and battery plan, and podcast studio use [Netlist Types](../Netlist-Editor/) to distinguish cable groups by colour and line width. Select a wire and open **Netlist Types** to edit the appearance of its type.
 
 Open sockets can be intentional. Wires touching other endpoints or sockets form real connections, so inspect those carefully when adapting a layout. Embedded graphics and pins make these examples portable, but they do not replace the actual device's wiring documentation.
 

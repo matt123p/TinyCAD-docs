@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Esempi inclusi
 {: #bundled-examples}
 
@@ -14,42 +15,44 @@ Gli esempi inclusi sono disegni modificabili forniti con TinyCAD. Mostrano come 
 ### Browser
 {: #browser}
 
-Scegli **Apri esempio (Open Example)** a destra della barra del titolo scura. Dopo aver aperto un esempio con istruzioni, accanto compare **Spiegazione (Explanation)**. Usa questo pulsante per mostrare o nascondere il pannello della spiegazione.
+Scegliere **Apri esempio** a destra della barra del titolo scura per aprire la pagina di benvenuto. Dopo aver aperto un esempio con istruzioni, accanto ad esso appare **Spiegazione**. Usare questo pulsante per mostrare o nascondere il pannello della spiegazione.
 
 ### App desktop
 {: #desktop-app}
 
-Scegli **File → Apri esempio (Open Example)**, sotto **Apri recenti (Open Recent)**. Usa **Visualizza → Visualizza spiegazione (View → View Explanation)** per mostrare o nascondere le istruzioni dell'esempio corrente. Il comando non è disponibile se al disegno non è associata una spiegazione.
+Scegliere **File → Apri esempio**, sotto **Apri recenti**, per aprire la pagina di benvenuto. Usare **Visualizza → Visualizza spiegazione** per mostrare o nascondere le istruzioni dell'esempio corrente. Il comando non è disponibile se al disegno non è associata una spiegazione.
 
 </div>
 
-1. Scegli un gruppo: **Esempi (Examples)**, **Esercitazione SPICE (SPICE tutorial)** oppure **Esercitazione XSPICE e digitale (XSPICE and digital tutorial)**.
-2. Seleziona un disegno per visualizzarne l'anteprima e la descrizione. Questa selezione non sostituisce ancora il disegno corrente.
-3. Scegli **Apri disegno (Open drawing)**. Se hai modifiche non salvate, rispondi alla richiesta di salvataggio prima di continuare.
-4. Leggi la spiegazione, esamina le connessioni e modifica la copia modificabile. Usa **Salva con nome (Save As)** per conservare la tua versione.
+1. In **Esplora gli esempi**, scegliere **Electronics**, **Schematics**, **SPICE tutorial** oppure **XSPICE and digital tutorial**.
+2. Selezionare un disegno per visualizzarne l'anteprima e la descrizione. Questa selezione non sostituisce ancora il disegno corrente.
+3. Scegliere **Apri disegno**. Se sono presenti modifiche non salvate, rispondere alla richiesta di salvataggio prima di continuare.
+4. Leggere la spiegazione, esaminare le connessioni e modificare la copia modificabile. Usare **Salva con nome** per conservare la propria versione.
 
-Usa **Cerca gruppi ed esempi (Search groups and examples)** per trovare un elemento specifico. Cancella la ricerca e scegli **Tutti i gruppi (All groups)** se un filtro nasconde un gruppo che ti serve.
+Per esplorare un altro gruppo, usare il pulsante Indietro con il nome del gruppo corrente, quindi scegliere **Tutti i gruppi**.
 
-{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Apri l'esempio della rete e mostra la spiegazione accanto al disegno." %}
+{% include video-player.html src="/v4/videos/simulation/examples.mp4" poster="/v4/videos/simulation/examples.jpg" caption="Scoprite come un disegno di apparecchiature e la relativa spiegazione funzionano insieme. Per aprire questo esempio in v4.1.3, scegliere Schematics nella pagina di benvenuto." %}
 
-## Esempi di apparecchiature e disposizione
+## Esempi di apparecchiature e layout
 {: #equipment-and-layout-examples}
 
-Scegli il gruppo **Esempi (Examples)** per questi sette disegni.
+Scegliere **Electronics** per l'amplificatore a transistor e la stazione climatica ESP32. Scegliere **Schematics** per gli altri cinque disegni.
 
-| Disegno | Cosa mostra | Prove da fare |
+| Disegno | Cosa illustra | Cose da provare |
 | --- | --- | --- |
-| **Amplificatore a transistor** | Lo schema dell'amplificatore a transistor originale AMP.dsn | Segui i percorsi di polarizzazione e del segnale. Per una ricostruzione modellata ed eseguibile, usa il [capitolo 7 dell'esercitazione SPICE](../SPICE-Tutorial-07/). |
-| **Rete di un piccolo ufficio** | Router, switch PoE, pannello di permutazione e pannello cieco in un rack, con terminale ISP, punto di accesso e switch desktop | Segui il collegamento in uplink del rack e i cavi dell'ufficio; aggiungi un altro pannello 1U dello stesso tipo. |
-| **Stazione climatica e display ESP32** | Connessioni del controller, del sensore e del modulo display | Segui i pin di alimentazione e di segnale contrassegnati, poi adatta i moduli scelti. |
-| **Progetto domestico con pannelli solari e batteria** | Produzione solare, accumulo e apparecchiature energetiche domestiche su una pagina A3 | Segui separatamente i percorsi di alimentazione e i collegamenti di monitoraggio/controllo. |
-| **Studio podcast per due persone** | Microfoni, mixer/interfaccia, computer di registrazione e monitoraggio | Segui gli ingressi dei microfoni, l'uscita di registrazione e i collegamenti delle cuffie. |
-| **Banco di prova con carico CC e forme d'onda** | Alimentatore, carico, generatore di forme d'onda, oscilloscopio e connessioni del misuratore | Distingui i cavi completi degli strumenti dai singoli conduttori. |
-| **Banco di prova con motore CC e controllo di finecorsa** | Un driver per motore, un motoriduttore, collegamenti di controllo e interruttori di finecorsa | Segui separatamente l'alimentazione del motore e i segnali PWM/direzione e di finecorsa. |
+| **Amplificatore a transistor** | Lo schema originale dell'amplificatore a transistor AMP.dsn | Seguire i percorsi di polarizzazione e del segnale. Per una ricostruzione modellata ed eseguibile, usare il [capitolo 7 del tutorial SPICE](../SPICE-Tutorial-07/). |
+| **Rete di piccolo ufficio** | Router, switch PoE, pannello di permutazione e pannello vuoto in un rack, con terminale ISP, punto di accesso e switch desktop | Seguire il collegamento uplink del rack e i percorsi dei cavi dell'ufficio, quindi provare ad aggiungere un altro pannello 1U dello stesso tipo. |
+| **Stazione climatica e display ESP32** | Collegamenti del controller, del sensore e del modulo display | Seguire i pin di alimentazione e del segnale contrassegnati, quindi adattare i moduli scelti. |
+| **Impianto solare domestico e batterie** | Generazione solare, accumulo e apparecchiature energetiche domestiche su una pagina A3 | Seguire separatamente i percorsi di alimentazione e i collegamenti di monitoraggio/controllo. |
+| **Studio podcast per due persone** | Microfoni, mixer/interfaccia, computer per la registrazione e monitoraggio | Seguire gli ingressi dei microfoni, l'uscita di registrazione e le linee delle cuffie. |
+| **Banco con carico CC e forme d'onda** | Collegamenti di alimentatore fisico, carico, generatore di forme d'onda, oscilloscopio e multimetro | Distinguere i cavi completi degli strumenti dai singoli conduttori. |
+| **Banco con motore CC e controllo dei finecorsa** | Driver del motore, motore con riduttore, collegamenti di controllo e finecorsa | Seguire separatamente l'alimentazione del motore e i segnali PWM/direzione e dei finecorsa. |
 
-I sei layout delle apparecchiature includono spiegazioni delle connessioni, delle ipotesi e delle possibili estensioni. Sono disegni fisici/di sistema, senza modelli SPICE. Anche l'amplificatore originale è un esempio di disegno; aprirlo non lo trasforma automaticamente in una simulazione eseguibile.
+I sei layout delle apparecchiature includono spiegazioni dei collegamenti, delle ipotesi e delle possibili estensioni. Sono disegni fisici/di sistema, senza modelli SPICE. Anche l'amplificatore originale è un esempio di disegno; aprirlo non lo trasforma automaticamente in una simulazione eseguibile.
 
-Le prese aperte possono essere intenzionali. I fili che toccano altri terminali o prese creano connessioni effettive: esaminali quindi attentamente quando adatti un layout. Le grafiche e i pin incorporati rendono portabili questi esempi, ma non sostituiscono la documentazione di cablaggio del dispositivo reale.
+La rete di piccolo ufficio, l'impianto solare e a batterie e lo studio podcast usano i [Tipi di netlist](../Netlist-Editor/) per distinguere i gruppi di cavi in base al colore e allo spessore della linea. Selezionare un filo e aprire **Tipi di netlist (Netlist Types)** per modificarne l'aspetto.
+
+Le prese aperte possono essere intenzionali. I fili che toccano altri terminali o prese formano connessioni effettive: esaminarle quindi con attenzione quando si adatta un layout. Le immagini e i pin incorporati rendono portatili questi esempi, ma non sostituiscono la documentazione di cablaggio del dispositivo reale.
 
 ## Esempi di simulazione
 {: #simulation-examples}

@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # TinyCAD — pierwsze kroki
 {: #tinycad---getting-started}
 
@@ -24,11 +25,21 @@ Możesz preferować wersję online, jeśli nie chcesz lub nie możesz zainstalow
 Przejdź do [szybkiego startu TinyCAD Web (TinyCAD Web quick start)](../TinyCAD-Web-overview-and-quick-start/), aby dowiedzieć się, jak
 zacząć korzystać z TinyCAD bezpośrednio w przeglądarce internetowej, bez konieczności instalacji.
 
-## Poznaj gotowy rysunek
+## Strona powitalna
+{: #welcome-page}
+{: #welcome-page}
+
+Strona powitalna pokazuje wersję TinyCAD i udostępnia opcje **Nowy rysunek (New drawing)**, **Otwórz plik… (Open file…)** w aplikacji desktopowej i trybie lokalnych plików w przeglądarce oraz **Ostatnio otwierane (Open Recent)**, jeśli dostępne są ostatnio używane rysunki. W trybie Google Drive użyj elementów sterujących plikami w edytorze, aby otworzyć istniejący rysunek z Dysku.
+
+Strona powitalna otwiera się domyślnie, gdy TinyCAD uruchamia się z pustym rysunkiem. Odznacz **Pokaż stronę powitalną przy uruchamianiu (Show welcome page on startup)**, aby następnym razem przejść bezpośrednio do edytora. Stronę można ponownie otworzyć za pomocą opcji **Otwórz przykład (Open Example)** na pasku tytułu przeglądarki lub **Plik → Otwórz przykład (File → Open Example)** w aplikacji desktopowej.
+
+Użyj selektora języka na stronie, aby zmienić język interfejsu. Pierwszy rysunek, symulacja i przewodniki Asystenta AI otwierają się w wybranym języku. Użyj strony powitalnej lub menu **Pomoc (Help)** w edytorze, aby poprosić o pomoc na Discordzie albo zgłosić problem w serwisie GitHub.
+
+## Zapoznaj się z gotowym rysunkiem
 {: #explore-a-ready-made-drawing}
 
-Skorzystaj z [dołączonych przykładów](../Bundled-Examples/), aby poznać sieć, stację czujników, układ audio, stanowisko laboratoryjne lub projekt sterowania silnikiem. Polecenie Otwórz przykład (Open Example) znajduje się na pasku tytułu przeglądarki lub w menu Plik w wersji na komputer.
+Użyj [dołączonych przykładów](../Bundled-Examples/), aby zapoznać się z projektem sieci, stacji czujników, zestawu audio, stanowiska laboratoryjnego lub układu sterowania silnikiem. Wybierz kategorię w sekcji **Przeglądaj przykłady (Explore examples)** na stronie powitalnej.
 
-[Dołączone biblioteki](../Bundled-Libraries/) znajdują się po lewej stronie w sekcji **Standardowe**. Wybierz zbiór, wyszukaj element i przeciągnij podgląd na rysunek.
+[Dołączone biblioteki](../Bundled-Libraries/) znajdują się po lewej stronie, pod pozycją **Standard**. Wybierz kolekcję, wyszukaj element i przeciągnij jego podgląd na rysunek.
 
-Aby obliczyć działanie obwodu, zacznij od [symulacji i SPICE’a](../Simulation/) lub skorzystaj z pełnego [samouczka SPICE’A](../SPICE-Tutorial/). Zintegrowany silnik jest dołączony do obu produktów. Z wersji na komputer skorzystaj, aby przejść do osobnego [kursu cyfrowego XSPICE’A](../XSPICE-Tutorial/).
+Aby obliczyć zachowanie układu, zacznij od [Symulacji i SPICE ](../Simulation/) lub przejdź przez cały [samouczek SPICE ](../SPICE-Tutorial/). Zintegrowany silnik jest dostępny w obu produktach. Do osobnego [kursu cyfrowego XSPICE ](../XSPICE-Tutorial/) użyj aplikacji desktopowej.

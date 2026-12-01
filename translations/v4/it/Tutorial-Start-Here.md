@@ -2,6 +2,7 @@
 layout: default
 title: "Start here: how to use these tutorials"
 ---
+
 # Per iniziare: come usare questi tutorial
 {: #start-here-how-to-use-these-tutorials}
 
@@ -18,33 +19,33 @@ e analisi progettuali. Il corso XSPICE separato tratta la logica a eventi
 e la simulazione a segnali misti. Per questo corso usa **TinyCAD Desktop**; il motore
 nel browser non include XSPICE.
 
-## Trovare e aprire gli esempi inclusi
+## Individuare e aprire gli esempi inclusi
 {: #find-and-open-the-bundled-examples}
 
-1. Apri TinyCAD e cerca **Open Example** a destra della barra del titolo del browser, oppure **File → Open Example** in Desktop. Ha l'icona di una cartella aperta. Si apre il browser degli esempi.
-2. Scegli **SPICE tutorial** per le lezioni analogiche oppure **XSPICE and digital
-tutorial** per le lezioni digitali. I gruppi compaiono anche nell'area di
-   navigazione del browser.
-3. Nell'elenco **Drawings** del gruppo, seleziona l'esempio indicato nella lezione.
-   Per il primo esperimento, seleziona **divider** in **SPICE tutorial**.
+1. Apri TinyCAD e cerca **Apri esempio** sulla destra della barra del titolo del browser, oppure **File → Apri esempio** in Desktop. Ha un'icona
+   a forma di cartella aperta. Si apre la pagina di benvenuto.
+2. In **Esplora gli esempi**, scegli **SPICE tutorial** per le lezioni analogiche
+o **XSPICE and digital tutorial** per quelle digitali.
+3. Nell'elenco **Disegni** del gruppo, seleziona l'esempio indicato nella lezione.
+   Per il primo esperimento, seleziona **divider** in **Tutorial SPICE**.
 4. Leggi la descrizione e controlla l'anteprima del circuito. Selezionando l'esempio
-   ne vengono mostrati i dettagli; il disegno corrente non viene ancora sostituito.
-5. Scegli **Open drawing** in fondo al browser. TinyCAD apre una
-   copia modificabile dell'esempio. Se hai modifiche non salvate, gestisci la
-   richiesta di salvataggio prima di continuare.
+   ne vengono mostrati i dettagli; il disegno non viene ancora sostituito.
+5. Scegli **Apri disegno** in fondo al browser. TinyCAD apre una
+   copia modificabile dell'esempio. Se hai modifiche non salvate, gestisci la richiesta di salvataggio
+   prima di continuare.
 
-L'istruzione breve **Open Example → SPICE tutorial → divider → Open drawing**
+La breve istruzione **Apri esempio → Tutorial SPICE → divider → Apri disegno**
 indica questi stessi passaggi. Un nome come **divider**, **rc-ac** o **logic-counter**
-è il nome dell'esempio nel browser, non un nome di file da cercare.
+è il nome dell'esempio in questo browser, non un nome di file da individuare.
 
-Usa **Search groups and examples** per trovare un esempio specifico. Se un filtro nasconde
-ciò che ti serve, cancella la ricerca e usa **All groups** per tornare all'elenco
- dei gruppi. **Open drawing** diventa disponibile dopo aver selezionato un esempio.
-La voce **Start here — using the tutorials** mostra anche questa guida e
+Usa il pulsante Indietro, etichettato con il nome del gruppo corrente, per tornare ai suoi
+disegni. Scegli **Tutti i gruppi** per tornare alla pagina di benvenuto.
+**Apri disegno** diventa disponibile dopo aver selezionato un esempio.
+La voce **Per iniziare — usare i tutorial** mostra anche questa guida e
 apre lo stesso primo circuito divider.
 
-Guarda [aprire, eseguire e modificare un divider](/v4/videos/simulation-tutorials/spice/first-run.mp4) per una panoramica video con didascalie
-di questi passaggi e delle prime due acquisizioni.
+Guarda [aprire, eseguire e modificare un divider](/v4/videos/simulation-tutorials/spice/first-run.mp4) per una dimostrazione
+con sottotitoli di questi passaggi e delle prime due acquisizioni.
 
 ## Seguire una lezione insieme al circuito
 {: #follow-a-lesson-alongside-its-circuit}

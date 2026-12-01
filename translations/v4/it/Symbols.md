@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+
 # Simboli
 {: #symbols}
 
@@ -89,6 +90,28 @@ I simboli inseriti includono in genere questi attributi principali:
 I campi di riferimento devono essere univoci. Se necessario, gli strumenti di TinyCAD possono aiutare a generare automaticamente o riassegnare i riferimenti.
 
 È possibile aggiungere attributi supplementari per i metadati del progetto, il flusso PCB o i metadati di simulazione, secondo necessità.
+
+## Modificare il carattere e la dimensione degli attributi dei simboli
+{: #change-the-font-and-size-of-symbol-attributes}
+
+1. Selezionare un simbolo inserito e aprire **Text Size** nel pannello **Symbol Properties** nella parte inferiore dell'editor.
+2. Per ciascun attributo da formattare, scegliere un **Font** o modificarne la **Size**. La scheda elenca solo gli attributi visualizzati nello schema. Per includere un attributo nascosto, selezionare prima la casella **Show** corrispondente nell'elenco delle proprietà.
+3. Selezionare **Reset** nella riga di un attributo per ripristinare il carattere e la dimensione predefiniti del disegno per quell'attributo.
+
+Le modifiche vengono applicate durante la modifica e mantengono invariati il testo e la posizione dell'attributo. Per formattare più simboli contemporaneamente, selezionarli insieme e aprire **Text Size**. **Mixed** indica impostazioni diverse. Modificando una riga si applica la modifica agli attributi visibili corrispondenti nei simboli selezionati.
+
+![Scheda Text Size di un transistor selezionato, con Ref impostato alla dimensione 18 e Name che eredita il valore predefinito del disegno pari a 12](../Images/symbol-attribute-fonts/symbol-text-size.png)
+
+### Impostare i valori predefiniti del disegno
+{: #set-defaults-for-the-drawing}
+
+1. Selezionare **Defaults** accanto alle schede **Text Size** oppure scegliere **Settings → Default Symbol Attribute Fonts**.
+2. Impostare **Font** e **Size** per ciascun attributo da modificare. La finestra di dialogo elenca gli attributi visibili in almeno un foglio.
+3. Selezionare **OK** per applicare le modifiche a tutti i fogli.
+
+I simboli esistenti e quelli inseriti in seguito ereditano queste impostazioni. Se si sostituisce solo il carattere o solo la dimensione di un simbolo, quest'ultimo continua a ereditare l'altra impostazione. I valori predefiniti e le sostituzioni vengono salvati con il disegno.
+
+![Finestra di dialogo Default Symbol Attribute Fonts con la dimensione 14 per Ref e la dimensione 12 per Name](../Images/symbol-attribute-fonts/symbol-font-defaults.png)
 
 ## Pagine correlate
 {: #related-pages}
