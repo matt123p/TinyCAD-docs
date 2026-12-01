@@ -6,7 +6,7 @@ layout: default
 
 Project mode keeps your drawings, symbol libraries and supporting files in one folder. Use the **Files** panel to browse them, file tabs to switch between open files, and **Hierarchy** to work with linked schematics.
 
-Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux, in **TinyCAD Web with Google Drive, Microsoft OneDrive, Dropbox or GitHub**, and in the filesystem-backed Workspace edition. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
+Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux, in **TinyCAD Web with Google Drive, Microsoft OneDrive or Dropbox**, and in the filesystem-backed Workspace edition. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
 
 ## When to use a project
 
@@ -24,19 +24,15 @@ Create a dedicated folder in your file manager, or choose an existing folder. In
 
 ### Browser cloud storage
 
-Connect a provider from the account menu first; project controls are disabled while disconnected. Choose the provider inside the project dialog. See [Cloud storage](../Cloud-storage/) for account permissions, switching and privacy.
+Choose **File → Open project…** and select a provider in the project picker. If you need to sign in, use the provider’s **Connect to** button in the picker. See [Cloud storage](../Cloud-storage/) for account permissions, switching and privacy.
 
-In the toolbar’s **File** menu, choose **Open project…**. The dialog lists eligible top-level folders in the selected provider’s accessible storage: **My Drive** for Google Drive, or TinyCAD’s app folder for OneDrive and Dropbox. A project can contain subfolders, and you can browse them from **Files** after opening the project.
+The dialog lists eligible top-level folders in the selected provider’s accessible storage: **My Drive** for Google Drive, or TinyCAD’s app folder for OneDrive and Dropbox. A project can contain subfolders, and you can browse them from **Files** after opening the project.
 
 - **Open an existing project.** Select a folder and choose **Open project**, or double-click the folder.
 - **Create a project.** Choose **New project**, enter a name and select **Create and open**. TinyCAD creates the folder directly inside the selected provider’s accessible root.
 - **Delete a project.** Hover over the folder row or focus it with the keyboard, then select the trash icon. The confirmation replaces the folder list. Type the project’s name exactly and choose **Move to Trash** to send the folder and its contents to the provider’s deleted-items area. Use **Back** to return to the list. Close the current project before deleting it.
 
 Drive grants TinyCAD access to individual items. The project picker and file tree show items TinyCAD can access, including the files it creates. To bring an existing set of drawings into a new Drive project, download the files to your computer and drop them into **Files**. See [cloud access limits](../Cloud-storage/#which-files-can-tinycad-access).
-
-### GitHub repositories
-
-Choose **GitHub** in the browser project dialog and select a repository. Files open on demand without cloning. Saved changes remain in the browser until staged and committed through **Git** in the project sidebar. Repository and branch workflows differ from folder storage; see [GitHub repositories](../Cloud-storage/#github-repositories).
 
 ### Workspace edition
 

@@ -26,9 +26,9 @@ Choose **New drawing** or **Open file… → Local file**. Save through the brow
 2. Read the connection dialog’s access explanation and choose **Sign in**.
 3. Complete sign-in and consent with the provider, then return to TinyCAD.
 4. Use **File → Open** to select a local file or a connected provider. Save cloud files back to that provider.
-5. Click the connected account name to disconnect, switch providers or enable Google Drive’s **Open with TinyCAD** integration.
+5. Click the connected account name to disconnect or switch providers. Google Drive sign-in also asks for permission to add **Open with TinyCAD** to Drive.
 
-TinyCAD keeps one cloud provider connected at a time. OneDrive and Dropbox are limited to TinyCAD’s special app folder and subfolders. Google Drive exposes files TinyCAD creates or uploads, plus files you explicitly open with TinyCAD. For the full permission explanation and OneDrive consent-recovery steps, see [Cloud storage](../Cloud-storage/).
+TinyCAD keeps one cloud provider connected at a time. OneDrive and Dropbox are limited to TinyCAD’s special app folder and subfolders. Google Drive exposes files TinyCAD creates or uploads, plus files you explicitly open with TinyCAD. For details about permissions, see [Cloud storage](../Cloud-storage/).
 
 ## Start a project
 

@@ -7,9 +7,7 @@ layout: default
 
 ## Unreleased
 
-- [GitHub cloud projects](../Cloud-storage/#github-repositories) open repositories without cloning and download files on demand. Use Source Control to stage, commit, browse history and manage branches. Unpublished edits are retained in the browser.
-
-- Connect [Google Drive, Microsoft OneDrive or Dropbox](../Cloud-storage/) from the account menu. OneDrive and Dropbox use a dedicated TinyCAD app folder; Google Drive uses per-file access. Only one provider is connected at a time, and cloud project controls are disabled while disconnected. A subtle activity indicator shows pending cloud work.
+- Connect [Google Drive, Microsoft OneDrive or Dropbox](../Cloud-storage/) from the account menu. OneDrive and Dropbox use a dedicated TinyCAD app folder; Google Drive uses per-file access. TinyCAD prompts you to sign in when you open a cloud file from a disconnected provider. You can also sign in directly from the project picker. Only one provider is connected at a time. A subtle activity indicator shows pending cloud work.
 - **File → Open** and **Open Recent** remain available inside a project. Files outside the project open in a separate window or tab in browser, Desktop and Workspace editions.
 - Interface translations cover all nine supported languages, including project Source Control, simulation and AI connection controls.
 

@@ -109,7 +109,7 @@ Your first drawing is complete. To rename it:
 
 Connect Google Drive, Microsoft OneDrive or Dropbox from the account menu, then use the **Save** icon. OneDrive and Dropbox save inside TinyCAD’s app folder. Use **File → Open** or **Open Recent** to reopen a drawing. See [Cloud storage](../Cloud-storage/) for permissions and project folders.
 
-Google Drive also offers its own **Open with TinyCAD** command. Enable it in TinyCAD’s account menu before using the following steps.
+After you sign in to Google Drive in TinyCAD and grant permission for the menu integration, you can use **Open with TinyCAD** directly from Drive.
 
 To load it again from Google Drive:
 
