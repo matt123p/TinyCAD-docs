@@ -4,11 +4,27 @@ layout: default
 
 # AI assistant
 
-TinyCAD's AI assistant turns written instructions, datasheets and circuit images into editable symbols and drawings. It works alongside the normal editor: you can ask it to create a circuit, add parts to the drawing already open, build a symbol library, or explain an existing connection.
+TinyCAD offers two ways to work with AI. Use the TinyCAD plugin in ChatGPT to create files you can open in either TinyCAD Desktop or TinyCAD for the Web. Use the built-in desktop assistant when you want to work directly on a drawing or library you already have open.
 
-**Desktop only:** The AI assistant (chatbot) is only available in the TinyCAD Desktop App. It is not available in the browser build.
+## TinyCAD plugin for ChatGPT
 
-Open **Chat** on the toolbar in the Desktop App to use it. Connect an AI provider before sending your first message; the connection choices are explained below.
+The plugin is a quick way to create editable symbols and schematics in a ChatGPT conversation. Start with a component name and package, describe the circuit you want, or attach a datasheet or circuit diagram. Ask for a TinyCAD symbol library (`.tclib`) or schematic (`.dsn`) you can download and edit.
+
+1. Open the [TinyCAD plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afaa00040cc819194e19167c9b05694) and select **Install plugin** if prompted. The setup happens in ChatGPT.
+2. Start a chat and select or mention TinyCAD. Describe the circuit or component and ask for a downloadable TinyCAD file.
+3. Download the result. In [TinyCAD Desktop](../TinyCAD-Desktop-App/), use **File → Open**. In [TinyCAD for the Web](../TinyCAD-Web-overview-and-quick-start/), choose **Open file… → Local file**.
+
+For example, attach a datasheet and ask:
+
+> Create a TinyCAD symbol library for the part in this datasheet. Use the 8-pin PDIP package, check the pin numbers against the datasheet, and give me a downloadable `.tclib` file.
+
+The same downloads work in both TinyCAD editors. You can find the plugin from ChatGPT in a desktop browser or in the ChatGPT app where the plugin is available for your account. See [OpenAI’s plugin guide](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) for installation and availability.
+
+## Built-in desktop assistant
+
+The built-in assistant works inside the TinyCAD Desktop App. It turns written instructions, datasheets and circuit images into editable symbols and drawings, and can work directly on the drawing or library you have open.
+
+Open **Chat** on the toolbar in the Desktop App to use it. Connect an AI provider before sending your first message.
 
 ## What it can do
 
@@ -205,8 +221,8 @@ Generated parts and circuits still need engineering review. Check exact package 
 
 | Symptom | What to check |
 | --- | --- |
-| **Chat is unavailable or missing** | Use a current TinyCAD v4 build. Open the intended drawing or library and look for Chat on its toolbar. |
-| **ChatGPT account sign-in is unavailable** | Use Desktop, or a locally hosted build with the account runtime. On the public hosted app, choose Use API Key. Allow the external sign-in window and enable ChatGPT plan usage during consent. |
+| **Chat is unavailable or missing** | In a current TinyCAD Desktop build, open the intended drawing or library and look for **Chat** on its toolbar. For the web editor, use the [ChatGPT plugin](#tinycad-plugin-for-chatgpt) and open its downloads in TinyCAD. |
+| **ChatGPT account sign-in is unavailable** | In TinyCAD Desktop, allow the external sign-in window and enable ChatGPT plan usage during consent. If you have an OpenAI API key, you can choose **Use API Key** in the desktop assistant. |
 | **Step 2 will not advance** | Read its connection error. Check the key, model access, API billing/quota, endpoint URL and internet connection. TinyCAD performs this check on Next. |
 | **No models appear** | Check provider access. For endpoints without model discovery, enter the requested Model ID. Install a tool-capable model before connecting Ollama. |
 | **Local Ollama cannot connect** | Start the server, check the local API URL, allow TinyCAD's exact origin through OLLAMA_ORIGINS, restart Ollama and allow browser local-network access if requested. |
