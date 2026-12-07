@@ -80,7 +80,7 @@ Placed symbols usually include these key attributes:
 
 Reference fields must remain unique. TinyCAD tools can help auto-generate or re-annotate references when needed.
 
-You can add extra attributes for project metadata, PCB flow, or simulation metadata as required.
+Use **Add Attribute** in **Symbol Properties** to add purchasing fields such as **Purchasing Notes** and **Manufacturer Part Number**. The [Bill of Materials guide](../Bill-Of-Materials/#add-purchasing-information-to-a-symbol) explains the available fields and how to include them in the output.
 
 ## Change the font and size of symbol attributes
 

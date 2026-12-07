@@ -78,7 +78,7 @@ Expand folders with the arrows beside their names. Click a file to preview it. A
 
 - **New File** creates a schematic, symbol library, text file or another supported type. **New Folder** creates a subfolder.
 - Right-click a file or folder for commands such as **Rename**, **Cut**, **Copy**, **Paste** and **Delete**. In Desktop, use **Reveal in File Explorer**, **Reveal in Finder** or **Reveal in File Manager** to open an item’s location. In browser cloud storage, right-click a file and choose **Download** to save a local copy.
-- Open PDFs and images alongside your drawing for reference. Markdown and CSV files have a **Preview** tab and a **Source** tab for editing the original text.
+- Open PDFs and images alongside your drawing for reference. Markdown files have **Preview** and **Source** tabs. CSV files open in **Table** view and have a **Text** tab for editing.
 - Use **Refresh files** if the tree has not picked up a change made outside TinyCAD.
 
 ### Add files by dragging and dropping
@@ -88,6 +88,10 @@ Expand folders with the arrows beside their names. Click a file to preview it. A
 3. Drop them onto a folder row to copy them into that folder, or onto empty space in the **Files** panel to copy them into the project’s top-level folder. The destination is highlighted as you drag over it.
 
 TinyCAD keeps the original files in place. To copy the contents of a local folder, first create the destination in **Files**, then open the local folder and drag its files over. To **move** a file already in the project, drag its row inside the **Files** panel onto the destination folder.
+
+## Generate a bill of materials
+
+Generate a [Bill of Materials](../Bill-Of-Materials/#project-mode) from the active schematic to open a separate, unsaved CSV tab. A parent schematic’s BOM includes parts from linked drawings. Save the CSV to keep it in the project, and save the schematic to keep its column settings.
 
 ## Project libraries
 
