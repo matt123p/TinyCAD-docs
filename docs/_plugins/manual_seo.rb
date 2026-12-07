@@ -27,7 +27,8 @@ module TinyCAD
         brand = "TinyCAD#{version ? " #{version}" : ''} Manual"
         title = title.sub(/\ATinyCAD(?: v[34])?\s*[-–—]\s*/, '')
         page.data['seo_title'] = title.match?(/\ATinyCAD(?: v[34])? Manual\z/) ? brand : "#{title} – #{brand}"
-        paragraphs = html.scan(/<p\b[^>]*>(.*?)<\/p>/m).flatten.map { |p| plain(p) }.reject(&:empty?)
+        article = html.gsub(%r{<aside class="manual-ai-callout">.*?</aside>}m, '')
+        paragraphs = article.scan(/<p\b[^>]*>(.*?)<\/p>/m).flatten.map { |p| plain(p) }.reject(&:empty?)
         description = page.data['description'] || paragraphs.first || title
         page.data['seo_description'] = description.length > 160 ? description[0, 157].rstrip + '…' : description
         canonical = page.data['manual_fallback'] ? page.data['manual_source_url'] : page.url

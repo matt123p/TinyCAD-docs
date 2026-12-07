@@ -346,6 +346,38 @@ summary:focus-visible,
   margin: 0.5rem 0;
 }
 
+.manual-ai-callout {
+  position: relative;
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  padding-inline-start: 2.75rem;
+  border: 1px solid #dbe7f7;
+  border-radius: 0.5rem;
+  background: #f3f8ff;
+}
+
+.manual-ai-callout::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 0.9rem;
+  inset-inline-start: 0.9rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  background: url("chat-sparkle.svg") center / contain no-repeat;
+}
+
+.manual-ai-callout p {
+  margin: 0;
+}
+
+.manual-ai-callout p + p {
+  margin-top: 0.25rem;
+}
+
+.manual-ai-callout p:first-child a {
+  font-weight: 600;
+}
+
 .manual-media-figure {
   margin: 1rem 0 1.25rem;
 }

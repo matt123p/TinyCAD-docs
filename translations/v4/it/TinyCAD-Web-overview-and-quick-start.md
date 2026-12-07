@@ -4,79 +4,51 @@ layout: default
 # Avvio rapido di TinyCAD Web
 {: #tinycad-web-quick-start}
 
-## TinyCAD per il Web
-{: #tinycad-for-the-web}
-
-TinyCAD per il Web viene eseguito direttamente nel browser, non richiede installazione
-e funziona sui sistemi operativi che supportano un browser compatibile. I formati dei file
-sono compatibili con TinyCAD desktop (disegni `.dsn` e librerie `.tclib`).
+TinyCAD per il Web funziona nel browser senza installazione. Apre disegni `.dsn` e `.dzn` compressi, oltre a librerie `.tclib` compatibili con TinyCAD Desktop.
 
 ## Prima di iniziare
 {: #before-you-start}
 
-Assicurati di avere quanto segue:
+Usa un browser aggiornato. Chrome o Edge consentono l’accesso diretto ai file locali, se supportato dal browser; con altri browser puoi usare la procedura di caricamento e scaricamento dei file locali. Consenti il popup di accesso del provider quando colleghi un servizio di archiviazione cloud. Leggi i [Termini e condizioni](https://www.tinycad.net/TCs) e l’[Informativa sulla privacy](https://www.tinycad.net/Privacy).
 
-- Chrome o Edge (per la modalità file locale)
-- Per la modalità Google Drive, è consigliato Chrome; può funzionare anche Firefox
-- Leggi i Termini e condizioni: [Termini e condizioni](https://www.tinycad.net/TCs)
+## Aprire TinyCAD
+{: #open-tinycad}
 
-È progettato per funzionare con Windows, Mac, Chromebook e Linux.
+Vai a <https://online.tinycad.net/fs>. Puoi lavorare con un disegno locale o collegare Google Drive, Microsoft OneDrive o Dropbox nello stesso editor del browser. Non è necessario usare il vecchio indirizzo `/ga` per scegliere Google Drive.
 
-## Punti di accesso
-{: #entry-points}
+La pagina di benvenuto propone **Nuovo disegno** e **Apri file…**. I controlli dei progetti diventano disponibili dopo aver collegato un provider cloud. Per assistenza, usa [TinyCAD Discord](https://discord.gg/bdXnjhrSYQ).
 
-- Modalità file locale: <https://online.tinycad.net/fs>
-- Modalità Google Drive: <https://online.tinycad.net/ga>
-- Supporto: <https://discord.gg/bdXnjhrSYQ>
+## Salvare un disegno locale
+{: #save-a-local-drawing}
 
-## Per iniziare (salvataggio dei disegni sul computer locale)
-{: #getting-started-saving-drawings-on-local-computer}
+Scegli **Nuovo disegno** oppure **Apri file… → File locale**. Salva tramite la finestra di selezione file del browser, se disponibile; altrimenti, scarica la copia salvata. Per i singoli file locali non è necessario collegare un servizio cloud. L’edizione per browser con file locali non crea un progetto basato sul file system.
 
-Questa modalità si basa su funzionalità del browser disponibili nelle versioni moderne di Chrome o Edge.
-Usa la versione più recente di uno dei due browser, quindi apri:
+## Salvare nell’archiviazione cloud
+{: #save-in-cloud-storage}
 
-- <https://online.tinycad.net/fs>
+1. Apri **Connessioni cloud** nella barra del titolo e scegli un provider.
+2. Leggi la spiegazione sull’accesso nella finestra di dialogo di connessione e scegli **Accedi**.
+3. Completa l’accesso e concedi il consenso al provider, quindi torna a TinyCAD.
+4. Usa **File → Apri** per selezionare un file locale o un provider collegato. Salva i file cloud di nuovo presso quel provider.
+5. Fai clic sul nome dell’account collegato per disconnetterlo o cambiare provider. L’accesso a Google Drive richiede anche l’autorizzazione per aggiungere **Apri con TinyCAD** a Drive.
 
-## Per iniziare (salvataggio dei disegni su Google Drive)
-{: #getting-started-saving-drawings-on-google-drive}
+TinyCAD mantiene collegato un solo provider cloud alla volta. OneDrive e Dropbox sono limitati alla cartella speciale dell’app TinyCAD e alle sue sottocartelle. Google Drive mostra i file creati o caricati da TinyCAD, oltre a quelli che apri esplicitamente con TinyCAD. Per i dettagli sulle autorizzazioni, consulta [Archiviazione cloud](../Cloud-storage/).
 
-Prima di iniziare, devi avere un account Google.
+## Avviare un progetto
+{: #start-a-project}
 
-Configurazione iniziale:
+Dopo aver stabilito la connessione, scegli **File → Apri progetto…**. Seleziona il provider nella finestra di dialogo del progetto, quindi apri una cartella esistente oppure scegli **Nuovo progetto → Crea e apri**. I controlli dei progetti sono disattivati quando il browser è disconnesso. Consulta [Progetti](../Projects/) per le operazioni sulle cartelle, le librerie condivise e gli schemi collegati.
 
-1. Vai a <https://online.tinycad.net/ga>.
-2. Se usi un blocco annunci, disattivalo per questo sito (può interferire con
-   la procedura di accesso di Google).
-3. Se non compare alcuna finestra popup, verifica se il blocco dei popup è attivo e consenti
-   i popup per il sito.
-4. Accedi al tuo account Google nella finestra popup (se richiesto).
-5. Seleziona **tutte** le caselle di consenso per consentire l'integrazione completa con Google Drive.
-6. Se la procedura di accesso a Google non riesce dopo aver accettato i termini, ricarica la pagina e riprova.
+Quando un progetto è aperto, **Apri** e **Apri recenti** mantengono aperti nel progetto i disegni che ne fanno parte. I file esterni si aprono in una finestra o scheda TinyCAD separata, lasciando invariato il progetto corrente.
 
 ## Privacy
 {: #privacy}
 
-### Modalità file locale
-{: #local-file-mode}
+La modifica dei disegni locali non carica il disegno tramite l’integrazione con l’archiviazione cloud. Le operazioni cloud inoltrano temporaneamente i contenuti dei file e i metadati tramite il backend di TinyCAD; TinyCAD non conserva copie dei file cloud sul server né ne esamina manualmente i contenuti. Le password dei provider non vengono mai trasmesse a TinyCAD. I token di autorizzazione e i dati essenziali del profilo vengono memorizzati in un cookie del browser crittografato, non nel database degli account TinyCAD. Leggi [Privacy dell’archiviazione cloud](../Cloud-storage/#privacy-and-connection-cookies) e l’[informativa completa sulla privacy](https://www.tinycad.net/Privacy#cloud-storage).
 
-TinyCAD viene eseguito interamente nel browser e archivia il lavoro localmente nel browser.
-Nessuna parte del tuo lavoro o degli altri file viene inviata ai server di TinyCAD.
-
-### Modalità Google Drive
-{: #google-drive-mode}
-
-I disegni vengono archiviati nel tuo Google Drive. Al primo utilizzo, devi concedere a
-TinyCAD l'accesso ai tuoi file Google per abilitare l'integrazione.
-
-TinyCAD continua a essere eseguito nel browser e scrive i dati nel tuo Google Drive privato; nessuna
-parte del tuo lavoro o degli altri file viene inviata ai server di TinyCAD.
-
-TinyCAD usa Google Analytics per monitorare i volumi di utilizzo del sito.
+Le ricerche online facoltative, le analisi, i caricamenti pubblici e le funzionalità di IA hanno flussi di dati separati. La scelta di un file locale non disattiva automaticamente queste funzionalità.
 
 ## Passaggio successivo
 {: #next-step}
 
-Continua con [Il tuo primo disegno](../Your-first-drawing/).
-
-- Torna a [Per iniziare](../Getting-started/)
-- Torna a [Indice di v4](../CONTENTS/)
+Continua con [Il tuo primo disegno](../Your-first-drawing/) oppure torna a [Introduzione](../Getting-started/).

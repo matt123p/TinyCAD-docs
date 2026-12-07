@@ -4,7 +4,13 @@ layout: default
 
 # Editing a Symbol
 
-To generate a symbol from a datasheet or add several components to an open library, see the [AI assistant](../AI-Assistant/) guide. You can refine its results using the editing tools on this page.
+<aside class="manual-ai-callout" markdown="1">
+
+[Start a symbol with AI](../AI-Assistant/#create-a-symbol-from-a-datasheet)
+
+Ask the TinyCAD assistant to build an editable symbol for your part and package. Attach a datasheet or ask it to find one using a web-enabled ChatGPT connection, then use the tools on this page to refine the symbol.
+
+</aside>
 
 ## How symbols work in TinyCAD
 

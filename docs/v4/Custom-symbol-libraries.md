@@ -4,6 +4,14 @@ layout: default
 
 # Custom Symbol Libraries
 
+<aside class="manual-ai-callout" markdown="1">
+
+[Add library symbols with AI](../AI-Assistant/#build-a-reusable-library)
+
+Open a custom library for editing and tell the TinyCAD assistant which parts and packages to add. Upload their datasheets or ask it to look them up with a web-enabled ChatGPT connection. Review the generated symbols, then save the library.
+
+</aside>
+
 This page covers library-level tasks: adding libraries to TinyCAD, opening them
 for editing, creating new library files, and carrying out simple symbol
 management actions such as add, duplicate, rename, and delete.
@@ -12,8 +20,6 @@ For browsing libraries and placing symbols into a drawing, see [Using Symbol
 Libraries](../Using-Symbol-Libraries/). For drawing or changing the symbol
 itself, including pins and symbol properties, see [Editing a
 Symbol](../Editing-a-Symbol/).
-
-The [AI assistant](../AI-Assistant/) can add components to a library open for editing. Create or open the library first, then describe the required parts and attach their datasheets. Review the generated symbols and save the library normally.
 
 Library files use the `.tclib` extension and can be stored on your computer or,
 with a cloud connection, in Google Drive, Microsoft OneDrive or Dropbox. OneDrive and Dropbox libraries must be inside TinyCAD’s dedicated app folder. They are cross-compatible between the

@@ -4,81 +4,51 @@ layout: default
 # TinyCAD Web クイックスタート
 {: #tinycad-web-quick-start}
 
-## Web 版 TinyCAD
-{: #tinycad-for-the-web}
-
-Web 版 TinyCAD はブラウザー上で直接動作し、インストールは不要です。
-互換性のあるブラウザーをサポートするオペレーティングシステムで利用できます。ファイル
-形式はデスクトップ版 TinyCAD（`.dsn` の図面と `.tclib`
-ライブラリ）と互換性があります。
+TinyCAD for the Web はインストール不要で、ブラウザー上で動作します。TinyCAD Desktop と互換性のある `.dsn`、圧縮された `.dzn` の図面、および `.tclib` ライブラリを開くことができます。
 
 ## 始める前に
 {: #before-you-start}
 
-以下が必要です。
+最新のブラウザーを使用してください。Chrome または Edge では、ブラウザーが対応している場合、ローカルファイルに直接アクセスできます。他のブラウザーでは、ローカルファイルのアップロード／ダウンロードを利用できます。クラウドストレージに接続する際は、プロバイダーのサインインポップアップを許可してください。[利用規約](https://www.tinycad.net/TCs) と [プライバシーポリシー](https://www.tinycad.net/Privacy) をお読みください。
 
-- Chrome または Edge（ローカルファイルモードの場合）
-- Google Drive モードでは Chrome を推奨します。Firefox も利用できる場合があります
-- 利用規約をお読みください：[利用規約](https://www.tinycad.net/TCs)
+## TinyCAD を開く
+{: #open-tinycad}
 
-Windows、Mac、Chromebook、Linux での動作を想定しています。
+<https://online.tinycad.net/fs> にアクセスしてください。同じブラウザーのエディターで、ローカル図面を操作したり、Google Drive、Microsoft OneDrive、Dropbox に接続したりできます。Google Drive を選択するために、以前の `/ga` アドレスを使用する必要はありません。
 
-## 利用開始リンク
-{: #entry-points}
+ウェルカムページには **新規図面 (New drawing)** と **ファイルを開く… (Open file…)** が表示されます。クラウドプロバイダーに接続すると、プロジェクトの操作機能が使えるようになります。サポートについては、[TinyCAD Discord](https://discord.gg/bdXnjhrSYQ) をご利用ください。
 
-- ローカルファイルモード：<https://online.tinycad.net/fs>
-- Google Drive モード：<https://online.tinycad.net/ga>
-- サポート：<https://discord.gg/bdXnjhrSYQ>
+## ローカル図面を保存する
+{: #save-a-local-drawing}
 
-## はじめに（図面をローカルコンピューターに保存）
-{: #getting-started-saving-drawings-on-local-computer}
+**新規図面 (New drawing)** または **ファイルを開く… → ローカルファイル (Open file… → Local file)** を選択します。利用可能な場合はブラウザーのファイル選択ダイアログから保存し、それ以外の場合は保存したコピーをダウンロードしてください。個々のローカルファイルを扱うのに、クラウドへの接続は必要ありません。ローカルファイル対応のブラウザー版では、ファイルシステムに基づくプロジェクトは作成できません。
 
-このモードでは、最新の Chrome または Edge で利用できるブラウザー機能を使用します。
-いずれかのブラウザーを最新バージョンに更新してから、次を開いてください。
+## クラウドストレージに保存する
+{: #save-in-cloud-storage}
 
-- <https://online.tinycad.net/fs>
+1. タイトルバーの **クラウド接続 (Cloud connections)** を開き、プロバイダーを選択します。
+2. 接続ダイアログに記載されたアクセスについての説明を読み、**サインイン (Sign in)** を選択します。
+3. プロバイダーでサインインと同意の手続きを完了し、TinyCAD に戻ります。
+4. **ファイル → 開く (File → Open)** を使用して、ローカルファイルまたは接続済みのプロバイダーを選択します。クラウドファイルは、そのプロバイダーに保存してください。
+5. 接続中のアカウント名をクリックすると、接続を解除したり、プロバイダーを切り替えたりできます。Google Drive へのサインインでは、Drive に **TinyCAD で開く (Open with TinyCAD)** を追加する許可も求められます。
 
-## はじめに（図面を Google Drive に保存）
-{: #getting-started-saving-drawings-on-google-drive}
+TinyCAD で一度に接続できるクラウドプロバイダーは1つです。OneDrive と Dropbox では、TinyCAD 専用のアプリフォルダーとそのサブフォルダーにアクセスが制限されます。Google Drive では、TinyCAD が作成またはアップロードしたファイルと、TinyCAD で開くことを明示的に指定したファイルが表示されます。アクセス許可の詳細については、[クラウドストレージ](../Cloud-storage/) をご覧ください。
 
-始める前に、Google アカウントが必要です。
+## プロジェクトを開始する
+{: #start-a-project}
 
-初回セットアップ：
+接続後、**ファイル → プロジェクトを開く… (File → Open project…)** を選択します。プロジェクトダイアログ内でプロバイダーを選択し、既存のフォルダーを開くか、**新規プロジェクト → 作成して開く (New project → Create and open)** を選択します。ブラウザーが切断されている間は、プロジェクトの操作機能は無効になります。フォルダーの操作、共有ライブラリ、リンクされた回路図については、[プロジェクト](../Projects/) をご覧ください。
 
-1. <https://online.tinycad.net/ga> にアクセスします。
-2. 広告ブロッカーを使用している場合は、このサイトで無効にしてください（Google のログイン処理に
-   干渉することがあります）。
-3. ポップアップが表示されない場合は、ポップアップのブロックが有効になっていないか確認し、このサイトの
-   ポップアップを許可してください。
-4. ポップアップで Google アカウントにログインします（必要な場合）。
-5. Google Drive との完全な連携を許可するため、**すべて**の同意チェックボックスにチェックを入れます。
-6. 利用規約への同意後に Google のログイン処理が失敗した場合は、ページを再読み込みして、もう一度
-   試してください。
+プロジェクトを開いている間は、**開く (Open)** と **最近使ったファイルを開く (Open Recent)** で、そのプロジェクト内の図面が開きます。プロジェクト外のファイルは別の TinyCAD ウィンドウまたはタブで開かれ、現在のプロジェクトはそのまま維持されます。
 
 ## プライバシー
 {: #privacy}
 
-### ローカルファイルモード
-{: #local-file-mode}
+ローカル図面の編集によって、その図面がクラウドストレージ連携を通じてアップロードされることはありません。クラウド操作では、ファイルの内容とメタデータが TinyCAD のバックエンドを経由して一時的に中継されます。TinyCAD はクラウドファイルのコピーをサーバー側に保持せず、その内容を手動で確認することもありません。プロバイダーのパスワードが TinyCAD に送信されることはありません。認証トークンと基本的なプロフィール情報は、TinyCAD のアカウントデータベースではなく、暗号化されたブラウザー Cookie に保存されます。[クラウドストレージのプライバシー](../Cloud-storage/#privacy-and-connection-cookies) と[プライバシーポリシー全文](https://www.tinycad.net/Privacy#cloud-storage) をお読みください。
 
-TinyCAD はすべてブラウザー内で動作し、作業内容をブラウザー内にローカル保存します。
-作業内容やその他のファイルが TinyCAD のサーバーに送信されることはありません。
-
-### Google Drive モード
-{: #google-drive-mode}
-
-図面は Google Drive に保存されます。初めて使用する際は、連携を有効にするため、
-TinyCAD に Google ファイルへのアクセスを許可する必要があります。
-
-TinyCAD は引き続きブラウザー内で動作し、データをユーザー専用の Google Drive に書き込みます。作業内容やその他のファイルが
-TinyCAD のサーバーに送信されることはありません。
-
-TinyCAD は、サイトの利用状況を把握するために Google Analytics を使用しています。
+任意のオンライン検索、分析、公開アップロード、AI 機能では、それぞれ別のデータフローが使用されます。ローカルファイルを選択しても、これらの機能が自動的に無効になるわけではありません。
 
 ## 次のステップ
 {: #next-step}
 
-[最初の図面](../Your-first-drawing/) に進みます。
-
-- [はじめに](../Getting-started/) に戻る
-- [v4 の目次](../CONTENTS/) に戻る
+[最初の図面](../Your-first-drawing/) に進むか、[はじめに](../Getting-started/) に戻ってください。

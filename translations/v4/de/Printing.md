@@ -9,47 +9,45 @@ layout: default
 ### Browser
 {: #browser}
 
-Wählen Sie im Menü **Datei** die Option **Als PDF exportieren**. TinyCAD öffnet die Zeichnung als PDF in einem neuen Tab. Drucken Sie sie über die Druckfunktion des PDF-Viewers.
-
-<img src="/v4/Images/media/image12.png" alt="The File menu"  />
+Wählen Sie im Menü **File** der Symbolleiste unten **Print…** aus, um die Druckvorschau zu öffnen. Um die Zeichnung als PDF in einem neuen Tab zu öffnen, wählen Sie **File → Export → Export to PDF**. Verwenden Sie den PDF-Viewer, um die Datei zu speichern oder zu drucken.
 
 
 ### Desktop-App
 {: #desktop-app}
 
-Wählen Sie **Datei → Drucken**, um die **Druckvorschau** zu öffnen. Links sehen Sie die Zeichnung, rechts die Druckereinstellungen.
+Wählen Sie **File → Print**, um die **Print Preview** zu öffnen. Die Zeichnung wird links angezeigt, die Druckereinstellungen erscheinen rechts.
 
 <img src="/v4/Images/desktop-print-preview.png" alt="TinyCAD Print Preview showing a drawing, printer settings and sheet selection" />
 
 #### Direkt drucken
 {: #print-directly}
 
-1. Bei Zeichnungen mit mehreren Blättern wechseln Sie mit **◀ Zurück** und **Weiter ▶** durch die Vorschau. Anfangs sind alle Blätter ausgewählt. Deaktivieren Sie unter **Zu druckende Seiten** die Kontrollkästchen der Blätter, die Sie auslassen möchten.
-2. Wählen Sie einen **Drucker** oder lassen Sie **Standarddrucker des Systems** ausgewählt. Stellen Sie **Papierformat**, **Ausrichtung**, **Kopien**, **Farbmodus** und **Beidseitiger Druck** ein. Mit **Wie in der Zeichnung** übernehmen Sie die Ausrichtung des ersten ausgewählten Blatts.
-3. Wählen Sie **Drucken**, um die ausgewählten Blätter direkt an den Drucker zu senden. Wenn Sie die Einstellungen beim nächsten Mal wiederverwenden möchten, wählen Sie vorher **Druckereinstellungen speichern**.
+1. Wenn die Zeichnung mehrere Blätter enthält, verwenden Sie **Prev** und **Next**, um eine Vorschau davon anzuzeigen. Anfangs sind alle Blätter ausgewählt. Deaktivieren Sie unter **Sheets to Print** die Kontrollkästchen für alle Blätter, die Sie auslassen möchten.
+2. Wählen Sie einen **Printer** aus oder lassen Sie **System default printer** ausgewählt. Legen Sie **Paper Size**, **Orientation**, **Copies**, **Colour mode** und **Double-sided printing** fest. Wählen Sie **Match drawing**, um die Ausrichtung des ersten ausgewählten Blatts zu verwenden.
+3. Wählen Sie **Print**, um die ausgewählten Blätter direkt an den Drucker zu senden. Wenn Sie Ihre Einstellungen beim nächsten Mal wiederverwenden möchten, aktivieren Sie vor dem Drucken **Save printer settings**.
 
-Das **Papierformat** in der Druckvorschau gilt für den Druckauftrag. Die Blattabmessungen der Zeichnung ändern Sie über [Seitengröße](../Page-Size/) im Menü **Einstellungen**. Sie können die Maße in Millimetern oder Zoll eingeben.
+Die **Paper Size** in der Druckvorschau gilt für den Druckauftrag. Um die Blattabmessungen der Zeichnung zu ändern, öffnen Sie [Seitengröße](../Page-Size/) im Menü **Settings**. Sie können die Abmessungen in Millimetern oder Zoll eingeben.
 
-#### Erweitert drucken
+#### Erweitertes Drucken
 {: #advanced-print}
 
-Wählen Sie **Erweitert drucken…**, um eine PDF-Datei mit den ausgewählten Blättern in ihren ursprünglichen Abmessungen zu erstellen. Unter Windows und macOS öffnet TinyCAD die Datei im Standard-PDF-Viewer. Wählen Sie dort über die Druckfunktion den Drucker und weitere Optionen. Unter Linux öffnet TinyCAD die PDF-Datei und zeigt den Systemdruckdialog an. Wenn Sie diesen Dialog abbrechen, bleibt die PDF-Datei geöffnet.
+Wählen Sie **Advanced Print…**, um eine PDF-Datei der ausgewählten Blätter in den jeweiligen Zeichnungsgrößen zu erstellen. Unter Windows und macOS öffnet TinyCAD die PDF-Datei in Ihrem Standard-PDF-Viewer. Verwenden Sie die Druckfunktionen dieses Viewers, um den Drucker und weitere Optionen auszuwählen. Unter Linux öffnet TinyCAD die PDF-Datei und zeigt den Systemdruckdialog an. Wenn Sie diesen Dialog abbrechen, bleibt die PDF-Datei geöffnet.
 
-**Erweitert drucken…** ist auch verfügbar, wenn TinyCAD keine Drucker findet. Um eine PDF-Datei für später zu speichern, wählen Sie **Datei → Export → Als PDF exportieren**.
+**Advanced Print…** ist auch verfügbar, wenn TinyCAD keine Drucker findet. Um eine PDF-Datei zur späteren Verwendung zu speichern, wählen Sie **File → Export → Export to PDF**.
 
 </div>
 
 ## SVG-Export
 {: #svg-export}
 
-Sie können auch als SVG exportieren. SVG eignet sich zum Einbetten in Dokumente und Webseiten.
+Wählen Sie **File → Export → Export to SVG**, um eine SVG-Datei zur Verwendung in Dokumenten oder auf Webseiten zu erstellen.
 Hinweise:
 
 - Der SVG-Export enthält nur das aktuelle Blatt (einseitiges Format).
 - Kostenlose SVG-zu-DXF-Konverter sind online verfügbar.
-- Siehe [Seitengröße](../Page-Size/), wenn Sie vor dem Drucken oder Exportieren die Blattabmessungen anpassen müssen.
-- Siehe [Feld „Designdetails“](../Design-Details-box/), wenn die Details des Schriftfelds in die Ausgabe aufgenommen werden sollen.
-- Siehe [Zeichnungen mit mehreren Blättern](../Multiple-Sheet-Drawings/), wenn Ihr Design mehr als ein Blatt umfasst.
+- Siehe [Seitengröße](../Page-Size/), wenn Sie die Blattabmessungen vor dem Drucken oder Exportieren anpassen müssen.
+- Siehe [Feld „Konstruktionsdetails“](../Design-Details-box/), wenn die Details des Schriftfelds in die Ausgabe aufgenommen werden sollen.
+- Siehe [Zeichnungen mit mehreren Blättern](../Multiple-Sheet-Drawings/), wenn Ihre Konstruktion mehr als ein Blatt umfasst.
 
 - Zurück zu [Zeichnung](../User-guide/)
 - Zurück zu [Inhalt von v4](../CONTENTS/)

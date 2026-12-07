@@ -9,47 +9,45 @@ layout: default
 ### Navegador
 {: #browser}
 
-En el menú **Archivo**, elige **Exportar a PDF**. TinyCAD abre el dibujo como PDF en una pestaña nueva. Usa los controles de impresión del visor de PDF para imprimirlo.
-
-<img src="/v4/Images/media/image12.png" alt="The File menu"  />
+En el menú **Archivo (File)** de la barra de herramientas, elija **Imprimir… (Print…)** en la parte inferior para abrir la Vista previa de impresión (Print Preview). Para abrir el dibujo como PDF en una pestaña nueva, elija **Archivo (File) → Exportar (Export) → Exportar a PDF (Export to PDF)**. Use el visor de PDF para guardarlo o imprimirlo.
 
 
 ### Aplicación de escritorio
 {: #desktop-app}
 
-Elige **Archivo → Imprimir** para abrir la **Vista previa de impresión**. El dibujo aparece a la izquierda y los ajustes de impresión a la derecha.
+Elija **Archivo (File) → Imprimir (Print)** para abrir la **Vista previa de impresión (Print Preview)**. El dibujo aparece a la izquierda y los ajustes de la impresora, a la derecha.
 
 <img src="/v4/Images/desktop-print-preview.png" alt="TinyCAD Print Preview showing a drawing, printer settings and sheet selection" />
 
 #### Imprimir directamente
 {: #print-directly}
 
-1. Si el dibujo contiene varias hojas, usa **◀ Ant.** y **Sig. ▶** para verlas. Todas las hojas están seleccionadas al principio. En **Páginas a imprimir**, desmarca las casillas de las hojas que quieras omitir.
-2. Elige una **Impresora** o deja seleccionada **Impresora predeterminada del sistema**. Configura **Tamaño de papel**, **Orientación**, **Copias**, **Modo de color** y **Impresión a doble cara**. Elige **Según el dibujo** para usar la orientación de la primera hoja seleccionada.
-3. Elige **Imprimir** para enviar las hojas seleccionadas directamente a la impresora. Si quieres reutilizar los ajustes la próxima vez, elige **Guardar ajustes de impresión** antes de imprimir.
+1. Si el dibujo contiene varias hojas, use **Anterior (Prev)** y **Siguiente (Next)** para obtener una vista previa de cada una. Inicialmente, todas las hojas están seleccionadas. Desmarque las casillas de **Hojas para imprimir (Sheets to Print)** de las hojas que quiera omitir.
+2. Elija una **Impresora (Printer)** o deje seleccionada **Impresora predeterminada del sistema (System default printer)**. Configure **Tamaño del papel (Paper Size)**, **Orientación (Orientation)**, **Copias (Copies)**, **Modo de color (Colour mode)** e **Impresión a doble cara (Double-sided printing)**. Elija **Igualar al dibujo (Match drawing)** para usar la orientación de la primera hoja seleccionada.
+3. Seleccione **Imprimir (Print)** para enviar las hojas seleccionadas directamente a la impresora. Para volver a usar los ajustes la próxima vez, seleccione **Guardar ajustes de impresora (Save printer settings)** antes de imprimir.
 
-El **Tamaño de papel** de la vista previa se aplica al trabajo de impresión. Para cambiar las dimensiones de las hojas del dibujo, abre [Tamaño de página](../Page-Size/) en el menú **Configuración**. Puedes introducir las dimensiones en milímetros o pulgadas.
+El **Tamaño del papel (Paper Size)** de la Vista previa de impresión se aplica al trabajo de impresión. Para cambiar las dimensiones de la hoja del dibujo, abra [Tamaño de página](../Page-Size/) en el menú **Ajustes (Settings)**. Puede introducir las dimensiones en milímetros o pulgadas.
 
 #### Impresión avanzada
 {: #advanced-print}
 
-Elige **Impresión avanzada…** para crear un PDF con las hojas seleccionadas y sus dimensiones originales. En Windows y macOS, TinyCAD abre el PDF en el visor predeterminado. Usa los controles de impresión de ese visor para elegir la impresora y las opciones adicionales. En Linux, TinyCAD abre el PDF y muestra el cuadro de diálogo de impresión del sistema. Si cancelas el cuadro de diálogo, el PDF permanece abierto.
+Seleccione **Impresión avanzada… (Advanced Print…)** para crear un PDF de las hojas seleccionadas con sus tamaños de dibujo. En Windows y macOS, TinyCAD abre el PDF en el visor de PDF predeterminado. Use los controles de impresión de ese visor para elegir la impresora y cualquier opción adicional. En Linux, TinyCAD abre el PDF y muestra el diálogo de impresión del sistema. Si cancela ese diálogo, el PDF permanece abierto.
 
-**Impresión avanzada…** también está disponible si TinyCAD no encuentra impresoras. Para guardar un archivo PDF y usarlo más adelante, elige **Archivo → Export → Exportar a PDF**.
+**Impresión avanzada… (Advanced Print…)** también está disponible cuando TinyCAD no encuentra ninguna impresora. Para guardar un archivo PDF y usarlo más adelante, utilice **Archivo (File) → Exportar (Export) → Exportar a PDF (Export to PDF)**.
 
 </div>
 
-## Exportación a SVG
+## Exportación SVG
 {: #svg-export}
 
-También puedes exportar a SVG. SVG es útil para insertar contenido en documentos o páginas web.
+Elija **Archivo (File) → Exportar (Export) → Exportar a SVG (Export to SVG)** para crear un SVG que pueda usar en documentos o páginas web.
 Notas:
 
-- La exportación a SVG solo contiene la hoja actual (formato de una sola página)
+- La exportación SVG incluye solo la hoja actual (formato de una sola página)
 - Hay convertidores gratuitos de SVG a DXF disponibles en línea
-- Consulta [Tamaño de página](../Page-Size/) si necesitas ajustar las dimensiones de la hoja antes de imprimir o exportar.
-- Consulta [Cuadro de detalles del diseño](../Design-Details-box/) si quieres incluir los detalles del cajetín en la salida.
-- Consulta [Dibujos de varias hojas](../Multiple-Sheet-Drawings/) si tu diseño utiliza más de una hoja.
+- Consulte [Tamaño de página](../Page-Size/) si necesita ajustar las dimensiones de la hoja antes de imprimir o exportar.
+- Consulte [Cuadro de detalles del diseño](../Design-Details-box/) si quiere incluir los detalles del bloque de título en la salida.
+- Consulte [Dibujos con varias hojas](../Multiple-Sheet-Drawings/) si su diseño utiliza más de una hoja.
 
 - Volver a [Dibujo](../User-guide/)
-- Volver a [contenido de v4](../CONTENTS/)
+- Volver a [Contenido de v4](../CONTENTS/)

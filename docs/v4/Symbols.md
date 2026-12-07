@@ -4,11 +4,17 @@ layout: default
 
 # Symbols
 
+<aside class="manual-ai-callout" markdown="1">
+
+[Generate a symbol with AI](../AI-Assistant/#create-a-symbol-from-a-datasheet)
+
+Ask the TinyCAD assistant to create and place an editable symbol for a specific part and package. Upload a datasheet, or use a web-enabled ChatGPT connection to ask it to find the manufacturer’s datasheet. Check the pinout before wiring the symbol.
+
+</aside>
+
 Symbols are the core building blocks of a TinyCAD schematic. You place symbols from libraries, set their attributes, then wire their pins to build an electrically valid design.
 
 The library picker on the left offers three sources: **Standard** for bundled libraries, **Online** for TinyCAD.net search, and **My Libraries** for your own library files.
-
-The [AI assistant](../AI-Assistant/) can also find or create a symbol from a datasheet and place it directly in the drawing. Open a custom library for editing when you want it to build reusable library components.
 
 ## Find a symbol
 

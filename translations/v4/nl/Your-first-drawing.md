@@ -4,15 +4,15 @@ layout: default
 # Je eerste tekening
 {: #your-first-drawing}
 
-Deze pagina leidt je door de stappen voor het tekenen van je eerste schakelschema met TinyCAD.
+Deze pagina begeleidt je stap voor stap bij het tekenen van je eerste schakelschema met TinyCAD.
 
-Op het meest basale niveau is een TinyCAD-tekening een verzameling symbolen die
+Op het eenvoudigste niveau is een TinyCAD-tekening een verzameling symbolen die
 met draden met elkaar zijn verbonden. In dit voorbeeld plaats je enkele symbolen en verbind je ze vervolgens met draden.
 
 ## Voorbeeldschakeling
 {: #example-circuit}
 
-Hier is een eenvoudige schakeling om te tekenen:
+Dit is een eenvoudige schakeling om te tekenen:
 
 <img src="/v4/Images/media/image1.png" alt="Simple battery, resistor, and LED circuit used in the tutorial" style="width: 2.13542in; height: 1.13542in;" />
 
@@ -30,7 +30,7 @@ Hier is een eenvoudige schakeling om te tekenen:
 	src="/v4/Images/video/Video 2.mp4"
 	width=1618
 	height=922
-	caption="Videohandleiding die laat zien hoe je symbolentekst bewerkt en verplaatst."
+	caption="Videohandleiding waarin wordt getoond hoe je symbooltekst bewerkt en verplaatst."
 %}
 
 # Stapsgewijze handleiding
@@ -43,13 +43,13 @@ Hier is een eenvoudige schakeling om te tekenen:
 2. Selecteer **Multi Cell Battery**.
 3. Sleep het symbool vanuit het symbolenpaneel naar de tekening.
 
-Plaats nu een weerstand en een led.
+Plaats nu een weerstand en een LED.
 
-Gebruik de draa-/spiegelknoppen op de werkbalk om symbolen in de juiste stand te zetten:
+Gebruik de draai-/spiegelknoppen op de werkbalk om symbolen te richten:
 
 <img src="/v4/Images/media/image5.png" alt="Rotate and flip controls used to change symbol orientation" />
 
-Als je een fout maakt, gebruik je Ongedaan maken/Opnieuw (Undo/Redo):
+Als je een fout maakt, gebruik je Ongedaan maken/Opnieuw:
 
 <img src="/v4/Images/media/image6.png" alt="Undo and Redo toolbar buttons" />
 
@@ -62,14 +62,14 @@ Je tekening moet er ongeveer zo uitzien:
 
 1. Selecteer het gereedschap **Wire**.
 2. Klik op een batterijaansluiting om een draad te starten.
-3. Ga naar de aansluiting van de weerstand en klik opnieuw om de draad te plaatsen.
+3. Verplaats de aanwijzer naar de aansluiting van de weerstand en klik opnieuw om de draad te plaatsen.
 
-Draden klikken vast aan geldige aansluitpunten van symbolen. Een rode cirkel geeft een
-vastkliklocatie aan.
+Draden klikken vast op geldige aansluitpunten van symbolen. Een rode cirkel geeft een
+vastklikpunt aan.
 
-Tip: druk op `W` op het toetsenbord om snel terug te keren naar de bedradingsmodus.
+Tip: druk op `W` op het toetsenbord om snel terug te keren naar de draadmodus.
 
-Na het bedraden moet het er ongeveer zo uitzien:
+Na het bedraden moet de tekening er ongeveer zo uitzien:
 
 <img src="/v4/Images/media/image8.png" alt="Example circuit after the battery, resistor, and LED have been wired together" style="width: 3.40625in; height: 2.38542in;" />
 
@@ -87,9 +87,9 @@ de velden **Name** en **Ref** van het symbool.
 Herhaal dit voor de andere onderdelen:
 
 - Weerstand: Name `1K`, Ref `R1`
-- Led: Name `Red Led`, Ref `D1`
+- LED: Name `Red Led`, Ref `D1`
 
-Als een naam/referentie verborgen is, gebruik je de selectievakjes om tekst
+Als een naam/referentie verborgen is, gebruik je de selectievakjes om de tekst
 op de tekening weer te geven of te verbergen.
 
 ## Laden en opslaan
@@ -97,26 +97,28 @@ op de tekening weer te geven of te verbergen.
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
-### Browser: lokale bestanden
+### Lokale bestanden in de browser
 {: #browser-local-files}
 
-Gebruik de knoppen "Save As" (Opslaan als) of "Save" (Opslaan) op de werkbalk om je tekening op te slaan:
+Gebruik de knoppen "Save As" of "Save" op de werkbalk om je tekening op te slaan:
 
 <img src="/v4/Images/media/image2.png" alt="The toolbar buttons for Save and Save As"  />
 
 
-### Browser: Google
-{: #browser-google}
+### Cloudopslag in de browser
+{: #browser-cloud-storage}
 
-Je eerste tekening is voltooid. Zo geef je deze een andere naam:
+Je eerste tekening is klaar. Zo wijzig je de naam:
 
 1. Klik bovenaan op de naam van de tekening (bijvoorbeeld `tCad1.dsn`).
-2. Geef de tekening de naam `First Drawing.dsn`.
+2. Wijzig de naam in `First Drawing.dsn`.
 3. Druk op Enter.
 
 <img src="/v4/Images/media/image13.png" alt="Editable drawing title field used to rename the current design" style="width: 4.15625in; height: 0.92708in;" />
 
-Sla de tekening op in Google Drive met het pictogram **Save** (Opslaan).
+Koppel Google Drive, Microsoft OneDrive of Dropbox via het accountmenu en gebruik vervolgens het pictogram **Save**. OneDrive en Dropbox slaan bestanden op in de appmap van TinyCAD. Gebruik **File → Open** of **Open Recent** om een tekening opnieuw te openen. Zie [Cloudopslag](../Cloud-storage/) voor informatie over machtigingen en projectmappen.
+
+Nadat je je bij Google Drive hebt aangemeld in TinyCAD en toestemming hebt gegeven voor de menu-integratie, kun je **Open with TinyCAD** rechtstreeks vanuit Drive gebruiken.
 
 Zo laad je de tekening opnieuw vanuit Google Drive:
 
@@ -131,31 +133,30 @@ Je kunt TinyCAD-ontwerpen ook hernoemen en verwijderen in Google Drive.
 ### Desktop-app
 {: #desktop-app}
 
-Je eerste tekening is voltooid. Zo sla je deze op vanuit de desktop-app:
+Je eerste tekening is klaar. Zo sla je deze op vanuit de desktop-app:
 
-1. Open **File -> Save As** (Bestand -> Opslaan als).
+1. Open **File -> Save As**.
 2. Kies een map op je computer.
 3. Sla de tekening op als `First Drawing.dsn`.
 
-Zo laad je de tekening later opnieuw:
+Zo laad je deze later opnieuw:
 
-1. Open **File -> Open** (Bestand -> Openen).
+1. Open **File -> Open**.
 2. Blader naar `First Drawing.dsn`.
 3. Selecteer het bestand en open het.
 
-TinyCAD voor desktop gebruikt dezelfde indeling `.dsn` als TinyCAD in de browser. Je kunt
+De TinyCAD-desktopapp gebruikt dezelfde indeling `.dsn` als TinyCAD in de browser. Je kunt
 een tekening downloaden vanuit Google Drive en deze openen in de desktop-app.
 
-Je kunt ook tekeningen die je met de desktopversie van TinyCAD hebt gemaakt, gebruiken met
-de browsergebaseerde versie.
+Op dezelfde manier kun je tekeningen die je met de desktopversie van TinyCAD hebt gemaakt,
+gebruiken in de browserversie.
 
 </div>
 
-## Verder lezen
+## Meer informatie
 {: #further-reading}
 
-Ga voor aangepaste symbolen en bibliotheken verder met
-[Aangepaste symboolbibliotheken](../Custom-symbol-libraries/).
+Ga verder met [Aangepaste symboolbibliotheken](../Custom-symbol-libraries/) voor aangepaste symbolen en bibliotheken.
 
 - Terug naar [Tekenen](../User-guide/)
 - Terug naar [inhoud van v4](../CONTENTS/)

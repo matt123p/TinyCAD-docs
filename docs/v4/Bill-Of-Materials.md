@@ -4,6 +4,14 @@ layout: default
 
 # Bill of Materials
 
+<aside class="manual-ai-callout" markdown="1">
+
+[Fill in BOM attributes with AI](../AI-Assistant/#attach-datasheets-and-circuit-images)
+
+With a web-enabled ChatGPT connection, ask the TinyCAD assistant to research parts and update BOM attributes in your open schematic. Name your preferred vendor’s website so it can look up SKUs, unit prices and product links there.
+
+</aside>
+
 The Bill of Materials (BOM) lists the parts in a schematic, groups matching components, and totals the prices you enter. In [Project mode](../Projects/), generating a BOM from a parent schematic also includes components from its linked drawings.
 
 ## Add purchasing information to a symbol
@@ -51,9 +59,7 @@ The BOM opens as a separate, unsaved **CSV** file tab alongside the schematic. T
 
 ### View and resize CSV columns
 
-CSV files open in **Table** view by default, with column headers that stay visible as you scroll. Switch to **Text** to edit the CSV contents. To change how the table reads the file, open **Separator** using the sliders icon at the lower right and choose a separator, or select **Auto** to detect it. This changes the preview.
-
-![The Separator menu opened from the sliders icon at the lower right of Table view](/v4/Images/bom/csv-separator.png)
+CSV files open in **Table** view by default, with column headers that stay visible as you scroll. Switch to **Text** to edit the CSV contents.
 
 Columns start at a content-based width capped at about 250 pixels. Drag the right edge of a column header to resize it, or focus the divider and use the Left and Right arrow keys. For a generated project BOM, resize its columns while the source schematic is open, then save the schematic to reuse those widths the next time you generate a BOM from it.
 

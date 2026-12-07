@@ -4,6 +4,14 @@ layout: default
 # 仿真与 SPICE
 {: #simulation-and-spice}
 
+<aside class="manual-ai-callout" markdown="1">
+
+[借助 AI 为设计做好 SPICE 仿真准备](../AI-Assistant/#find-or-attach-a-spice-model)
+
+请 TinyCAD 助手将当前打开的原理图整理为可进行 SPICE 仿真的设计。助手可以查找并关联模型、检查模型端子与符号引脚的对应关系，并指出缺少的设置，例如接地、信号源或分析参数。运行仿真前，请检查助手所做的更改和提出的建议。
+
+</aside>
+
 TinyCAD 可在不离开绘图的情况下运行电子电路仿真、绘制结果图表并测量电路行为。集成引擎为 **ngspice**。浏览器版和桌面应用都包含仿真引擎；使用集成工作流无需单独安装 ngspice。
 
 刚接触仿真？请从[SPICE 引导课程](../SPICE-Tutorial/)开始。若想快速获得第一个结果，请按照下面的分压器步骤操作。本参考说明各项控件及其结果的解读方法。

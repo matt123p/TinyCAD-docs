@@ -1,19 +1,25 @@
 ---
 layout: default
 ---
-# Bearbeiten eines Symbols
+# Ein Symbol bearbeiten
 {: #editing-a-symbol}
 
-Zum Erzeugen eines Symbols aus einem Datenblatt oder zum Hinzufügen mehrerer Komponenten zu einer geöffneten Bibliothek siehe die Anleitung zum [KI-Assistenten](../AI-Assistant/). Die Ergebnisse können Sie mit den Bearbeitungswerkzeugen auf dieser Seite verfeinern.
+<aside class="manual-ai-callout" markdown="1">
 
-## Funktionsweise von Symbolen in TinyCAD
+[Mit AI ein Symbol beginnen](../AI-Assistant/#create-a-symbol-from-a-datasheet)
+
+Bitten Sie den TinyCAD-Assistenten, ein bearbeitbares Symbol für Ihr Bauteil und Gehäuse zu erstellen. Fügen Sie ein Datenblatt bei oder bitten Sie ihn, über eine webfähige ChatGPT-Verbindung eines zu finden. Verfeinern Sie anschließend das Symbol mit den Werkzeugen auf dieser Seite.
+
+</aside>
+
+## So funktionieren Symbole in TinyCAD
 {: #how-symbols-work-in-tinycad}
 
 Symbole werden aus den normalen Objekten der Werkzeugleiste erstellt. Sie können
-alle diese Objekte außer anderen Symbolen enthalten.
+alle diese Objekte enthalten, außer anderen Symbolen.
 
-Enthält das Symbol Objekte mit Sonderfunktionen (z. B. ein Versorgungselement
-oder eine Leitung), werden diese Objekte wie Annotationen behandelt.
+Enthält ein Symbol Objekte mit Sonderfunktionen (z. B. ein Versorgungselement
+oder eine Leitung), werden diese Objekte wie Anmerkungen behandelt.
 
 Ihre Sonderfunktionen gehen bei der Verwendung in einem Symbol verloren. Nur **Pins** definieren
 elektrische Verbindungspunkte.
@@ -26,11 +32,11 @@ Zusammenfassung:
 ## Bevor Sie beginnen
 {: #before-you-start}
 
-Auf dieser Seite wird vorausgesetzt, dass Sie bereits eine Bibliothek zur Bearbeitung geöffnet haben. Die Schritte
-zum Öffnen oder Erstellen einer Bibliothek unterscheiden sich je nachdem, ob Sie TinyCAD Web oder
-die Desktop-Anwendung verwenden. Beginnen Sie daher mit [Benutzerdefinierte Symbolbibliotheken](../Custom-symbol-libraries/).
+Auf dieser Seite wird vorausgesetzt, dass Sie bereits eine Bibliothek zur Bearbeitung geöffnet haben. Die Schritte zum
+Öffnen oder Erstellen einer Bibliothek hängen davon ab, ob Sie TinyCAD Web oder
+die Desktopanwendung verwenden. Beginnen Sie daher mit [Benutzerdefinierte Symbolbibliotheken](../Custom-symbol-libraries/).
 
-Wenn Sie statt der Bearbeitung nach dem Durchsuchen und Platzieren von Symbolen suchen, siehe [Symbolbibliotheken verwenden](../Using-Symbol-Libraries/).
+Wenn Sie Symbole durchsuchen und platzieren möchten, statt sie zu bearbeiten, lesen Sie [Symbolbibliotheken verwenden](../Using-Symbol-Libraries/).
 
 ## Symbol öffnen oder erstellen
 {: #open-or-create-the-symbol}
@@ -38,7 +44,7 @@ Wenn Sie statt der Bearbeitung nach dem Durchsuchen und Platzieren von Symbolen 
 1. Öffnen Sie die Bibliothek.
 2. Um ein vorhandenes Symbol zu bearbeiten, klicken Sie in der Symbolliste der Bibliothek darauf.
 3. Um ein neues Symbol zu erstellen, klicken Sie in der Symbolliste auf die Schaltfläche `+`.
-4. Das ausgewählte oder neue Symbol wird auf die Editor-Leinwand geladen.
+4. Das ausgewählte oder neue Symbol wird auf die Editor-Arbeitsfläche geladen.
 
 Anschließend können Sie die Grafiken, Pins und Symbolattribute ändern.
 
@@ -50,32 +56,32 @@ Anschließend können Sie die Grafiken, Pins und Symbolattribute ändern.
 %}
 
 
-## Symbolform zeichnen (Grafiken)
+## Symbolumriss zeichnen (Grafiken)
 {: #drawing-the-symbol-shape-graphics}
 
-Verwenden Sie die Standard-Zeichenwerkzeuge, um den Symbolumriss zu erstellen:
+Verwenden Sie die üblichen Zeichenwerkzeuge, um den Symbolumriss zu erstellen:
 
 - Linien/Polylinien für Gehäusekanten,
 - Rechtecke/Ellipsen/Bögen für gängige Gehäuseumrisse,
-- Text für optionale interne Kennzeichnungen.
+- Text für optionale interne Beschriftungen.
 
-Das Symbol sollte bei normaler Schaltplanvergrößerung gut lesbar sein. Einfache Formen sind
-meist besser geeignet als stark verzierte Grafiken.
+Achten Sie darauf, dass das Symbol bei normaler Zoomstufe im Schaltplan gut lesbar ist. Einfache Formen sind meist
+besser als stark dekorative Grafiken.
 
 ## Pins hinzufügen
 {: #adding-pins}
 
-Pins sind der einzige elektrisch aktive Bestandteil eines Symbols.
+Pins sind der einzige elektrisch aktive Teil eines Symbols.
 
 Legen Sie für jeden Pin Folgendes fest:
 
 - **Pinnummer** (erforderlich und innerhalb eines Bauteils eindeutig),
 - **Pinname** (optional, aber dringend empfohlen),
 - **Elektrischer Typ** (für eine genaue DRC erforderlich),
-- **Pin-Stil/-Form** (visuelles Erscheinungsbild),
+- **Pin-Stil/-Form** (visueller Stil),
 - **Sichtbarkeit** des Pinname-/Pinnummer-Texts nach Bedarf.
 
-Platzieren Sie Pins sorgfältig am Raster, damit die Verdrahtung im Schaltplan einfach ist.
+Platzieren Sie Pins sorgfältig am Raster, damit sich Leitungen im Schaltplan einfach anschließen lassen.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 13.mp4"
@@ -88,7 +94,7 @@ Platzieren Sie Pins sorgfältig am Raster, damit die Verdrahtung im Schaltplan e
 ## Pin-Bereich
 {: #pin-panel}
 
-Pins können im Bereich **Pin** im **unteren Bedienfeld** bearbeitet werden.
+Sie können Pins im Bereich **Pin** im **unteren Bedienfeld** bearbeiten.
 
 Änderungen im Pin-Bereich werden **sofort übernommen**: Jede Feldänderung löst unmittelbar
 eine Pin-Aktualisierung aus (kein separater Schritt mit OK/Übernehmen).
@@ -97,28 +103,28 @@ Abschnitte des Pin-Bereichs:
 
 1. **Name**
 	- Kontrollkästchen „Anzeigen“ (`show_name`)
-	- Textfeld für den Namen (`name`)
+	- Texteingabefeld für den Namen (`name`)
 	- Kontrollkästchen „Auf Pin zentrieren“ (`centre_name`)
 2. **Nummer**
 	- Kontrollkästchen „Anzeigen“ (`show_number`)
-	- Textfeld für die Nummer (`number`)
+	- Texteingabefeld für die Nummer (`number`)
 	- Numerisches Feld für den Versatz (`number_pos`)
 3. **Typ**
-	- Dropdown-Menü „Form“ (`which`)
-	- Dropdown-Menü „Elektrisch“ (`elec`)
+	- Dropdown-Menü für die Form (`which`)
+	- Dropdown-Menü für den elektrischen Typ (`elec`)
 	- Numerisches Feld für die Länge (`length`, UI-Bereich 5..50)
 
 Hinweise:
 
-- Die Form steuert das Erscheinungsbild des Symbols und einige spezielle visuelle Verhaltensweisen.
+- Die Form bestimmt das Erscheinungsbild des Symbols und einige besondere visuelle Eigenschaften.
 - Die Form `Cross` und der elektrische Typ `Not Connected` zeichnen beide eine Kreuzmarkierung.
-- Die Formstile `Power` und `Hidden` werden mit der Farbe für ausgeblendete Pins dargestellt.
+- Die Formen `Power` und `Hidden` werden mit der Farbe für ausgeblendete Pins dargestellt.
 
 ## Elektrische Pin-Typen und DRC-Verhalten
 {: #pin-electrical-types-and-drc-behavior}
 
 Die Auswahl des richtigen elektrischen Typs ist entscheidend. DRC verwendet diese Typen, um
-Verdrahtungsfehler zu erkennen.
+Verbindungsfehler zu erkennen.
 
 Aktuelle Werte im TinyCAD-v4-Quellcode (`elec`):
 
@@ -135,59 +141,59 @@ Aktuelle Werte im TinyCAD-v4-Quellcode (`elec`):
 - `10` Versorgungsausgang
 - `11` Open Emitter
 
-Allgemeine Richtlinien:
+Allgemeine Hinweise:
 
-- Kennzeichnen Sie tatsächlich angesteuerte Signale als **Ausgang**.
-- Kennzeichnen Sie ausschließlich empfangende Signale als **Eingang**.
-- Verwenden Sie **Versorgungseingang/Versorgungsausgang**, wenn die Versorgungsansteuerung für DRC relevant ist.
-- Verwenden Sie **Nicht verbunden** nur für Pins, die absichtlich als unverbunden definiert sind.
-- Verwenden Sie **Frei**/**Nicht angegeben** umsichtig und einheitlich in einer Bibliothek.
+- Kennzeichnen Sie tatsächlich getriebene Signale als **Ausgang**.
+- Kennzeichnen Sie Signale, die ausschließlich empfangen, als **Eingang**.
+- Verwenden Sie **Versorgungseingang/Versorgungsausgang**, wenn die Versorgungstreiber-Semantik für DRC relevant ist.
+- Verwenden Sie **Nicht verbunden** nur für Pins, die absichtlich als nicht verbunden gekennzeichnet sind.
+- Verwenden Sie **Frei**/**Nicht angegeben** umsichtig und konsistent innerhalb einer Bibliothek.
 
 Praktische Auswirkungen auf DRC:
 
-- Eine falsche Typzuweisung kann zu falschen DRC-Fehlern führen (oder echte Fehler verbergen).
-- Die Namen von Versorgungspins müssen den vorgesehenen Versorgungsnamen entsprechen, damit das automatische Verhalten funktioniert.
+- Falsche Pin-Typen können zu falschen DRC-Fehlern führen (oder echte Fehler verbergen).
+- Namen von Versorgungspins müssen den vorgesehenen Versorgungsnamen entsprechen, damit das automatische Verhalten funktioniert.
 
-## Versorgungspins und ausgeblendete Pins
+## Versorgungs- und ausgeblendete Pins
 {: #power-and-hidden-pins}
 
-Versorgungs- und ausgeblendete Pins werden beim Bearbeiten des Symbols angezeigt, sind jedoch in der Regel
-beim Platzieren des Symbols in einer Zeichnung ausgeblendet.
+Versorgungs- und ausgeblendete Pins werden beim Bearbeiten des Symbols angezeigt, sind aber normalerweise
+in einer Zeichnung ausgeblendet, wenn das Symbol dort platziert ist.
 
-Speziell für **Versorgungspins** gilt:
+Insbesondere für **Versorgungspins** gilt:
 
 - Der Pinname dient als Name des Versorgungsnetzes.
-- Stimmen die Versorgungsnamen überein, wird die Verbindung automatisch hergestellt.
-- Im platzierten Symbol werden normalerweise keine Leitungen direkt zu diesen ausgeblendeten Versorgungspins gezeichnet.
+- Stimmen die Versorgungsnamen überein, wird automatisch eine Verbindung hergestellt.
+- In der Ansicht des platzierten Symbols werden normalerweise keine Leitungen direkt zu diesen ausgeblendeten Versorgungspins gezeichnet.
 
 Für **ausgeblendete Pins** gilt:
 
-- Sie bleiben elektrisch aktiv.
-- Verwenden Sie sie, wenn Sie Ihre eigene Pinform und Pinbeschriftungen zeichnen möchten.
+- Sie sind weiterhin elektrisch aktiv.
+- Verwenden Sie sie, wenn Sie die Pinform und Pinbeschriftungen selbst zeichnen möchten.
 
-## Mehrteilige Symbole (Bauteile pro Gehäuse)
+## Mehrteilige Symbole (Bauteileinheiten pro Gehäuse)
 {: #multi-part-symbols-parts-per-package}
 
 TinyCAD unterstützt Bauteile mit mehreren logischen Einheiten in einem Gehäuse (zum
 Beispiel Vierfachgatter).
 
-Es gibt zwei Arten von mehrteiligen Symbolen:
+Es gibt zwei Arten mehrteiliger Symbole:
 
 1. **Homogene** mehrteilige Symbole:
 	 - Die Teile haben denselben Umriss.
-	 - Sie unterscheiden sich gewöhnlich nur durch die Pinnummern.
+	 - Sie unterscheiden sich normalerweise nur durch die Pinnummern.
 2. **Heterogene** mehrteilige Symbole:
 	 - Die Teile können unterschiedliche Umrisse haben.
 	 - Die Teile können auch unterschiedliche Pinbelegungen/Funktionen haben.
 
-Verwenden Sie homogene Symbole, wenn die Teile austauschbar sind, und heterogene, wenn jedes Teil
+Verwenden Sie homogene Symbole, wenn die Teile austauschbar sind; verwenden Sie heterogene Symbole, wenn jedes Teil
 eine eigene Funktion hat.
 
 ### Arbeitsablauf für mehrteilige Symbole
 {: #multi-part-workflow}
 
 1. Entscheiden Sie zuerst, ob das Symbol homogen oder heterogen sein soll.
-2. Legen Sie die Anzahl der Bauteile pro Gehäuse fest.
+2. Legen Sie die Anzahl der Teile pro Gehäuse fest.
 
 Für homogene Teile:
 - Das erste Teil definiert die Form des Symbols und die Anordnung der Pins.
@@ -198,32 +204,34 @@ Für heterogene Teile:
 ## Symbolattribute und -eigenschaften
 {: #symbol-attributes-and-properties}
 
-Die Symbolattribute können im **Symbol**-Bereich des **unteren Bedienfelds** bearbeitet werden.
+Sie können die Attribute des Symbols im Bereich **Symbol** im **unteren Bedienfeld** bearbeiten.
 
-Definieren Sie neben Grafiken und Pins auch die Symbolattribute sorgfältig:
+Legen Sie zusätzlich zu Grafiken und Pins die Symbolattribute sorgfältig fest:
 
 - Primärer Symbolname (und gegebenenfalls Aliase),
 - Standardformat für **Ref** (zum Beispiel `U?`, `R?`, `C?`),
 - Standardwert für **Name/Wert**,
-- Zusätzliche Attribute/Parameter (z. B. Gehäuse/Footprint, Simulationsmodellfelder oder projektspezifische Metadaten).
+- Zusätzliche Attribute/Parameter (z. B. Gehäuse/Footprint, Felder für
+	Simulationsmodelle oder projektspezifische Metadaten).
 
 ## SPICE-Modell festlegen
 {: #set-a-spice-model}
 
-Wählen Sie das Symbol in einer bearbeitbaren Bibliothek aus und öffnen Sie die Registerkarte **SPICE**. Wählen Sie **Gebündelt → SPICE-Modell suchen…**, um ein Modell zu verknüpfen und seine Pinzuordnung zu überprüfen, oder **Benutzerdefiniert**, um die Instanzvorlage und den Modelltext zu bearbeiten. Speichern Sie die Bibliothek, damit die Voreinstellung für zukünftige Platzierungen übernommen wird. Unter [Gebündelte SPICE-Modelle](../Bundled-SPICE-Models/#set-a-library-default-or-edit-a-custom-copy) finden Sie Informationen zur Auswahl, Modellauswahl und zu benutzerdefinierten Kopien.
+Wählen Sie das Symbol in einer bearbeitbaren Bibliothek aus und öffnen Sie die Registerkarte **SPICE**. Wählen Sie **Gebündelt → SPICE-Modell suchen… (Bundled → Find SPICE model…)**, um ein Modell zu verknüpfen und dessen Pinzuordnung zu überprüfen, oder **Benutzerdefiniert (Custom)**, um die Instanzvorlage und den Modelltext zu bearbeiten. Speichern Sie die Bibliothek, damit der Standardwert für zukünftige Platzierungen übernommen wird. Siehe [Gebündelte SPICE-Modelle](../Bundled-SPICE-Models/#set-a-library-default-or-edit-a-custom-copy) für die Auswahl, Modellauswahl und benutzerdefinierten Kopien.
 
 ## Speichern, duplizieren, umbenennen, löschen
 {: #save-duplicate-rename-delete}
 
-Häufige Aktionen zur Symbolverwaltung beim Bearbeiten einer Bibliothek:
+Übliche Aktionen zur Symbolverwaltung beim Bearbeiten einer Bibliothek:
 
-- **Speichern/Aktualisieren**, um die Änderungen am aktuellen Symbol zu speichern.
-- **Duplizieren**, um Varianten zu erstellen (empfohlen, statt ein Basissymbol destruktiv zu bearbeiten).
-- **Umbenennen**, um Namen zu vereinheitlichen.
-- **Löschen**, um veraltete Symbole zu entfernen (bei versehentlichem Löschen rückgängig machen).
+- **Speichern/Aktualisieren (Save/update)** des aktuellen Symbols, um Änderungen zu übernehmen.
+- **Duplizieren (Duplicate)**, um Varianten zu erstellen (empfohlen, statt ein Basissymbol
+	direkt zu verändern).
+- **Umbenennen (Rename)**, wenn Sie die Benennung vereinheitlichen.
+- Veraltete Symbole **löschen (Delete)** (machen Sie den Vorgang rückgängig, falls Sie versehentlich ein Symbol gelöscht haben).
 
 Verwenden Sie Duplikate für Gehäuse-/Wertvarianten, die dieselben Grafiken, aber andere
-Voreinstellungen haben.
+Standardwerte haben.
 
 ## Prüfliste vor der Veröffentlichung eines Symbols
 {: #validation-checklist-before-publishing-a-symbol}
@@ -231,22 +239,24 @@ Voreinstellungen haben.
 Prüfen Sie vor der breiten Verwendung eines Symbols Folgendes:
 
 1. Die Pins liegen am Raster und lassen sich einfach verdrahten.
-2. Die Pinnummern sind vollständig und für jedes Bauteil eindeutig.
-3. Für alle Pins sind die elektrischen Typen korrekt festgelegt.
+2. Die Pinnummern sind vollständig und innerhalb jedes Teils eindeutig.
+3. Die elektrischen Typen aller Pins sind korrekt festgelegt.
 4. Das Verhalten der Versorgungs-/ausgeblendeten Pins ist beabsichtigt.
-5. Die Einrichtung mehrteiliger Symbole (falls vorhanden) ist korrekt.
-6. Namens-/Referenzvorgaben sind sinnvoll.
-7. Das Symbol ist bei normaler Zeichnungsvergrößerung gut lesbar.
+5. Die Einrichtung mehrteiliger Symbole ist (falls vorhanden) korrekt.
+6. Standardwerte für Name/Referenz sind sinnvoll.
+7. Das Symbol ist bei normaler Zoomstufe in der Zeichnung gut lesbar.
 
 Platzieren Sie das Symbol anschließend in einem Testschaltplan und führen Sie DRC aus.
 
 ## Tipps zur Fehlerbehebung
 {: #troubleshooting-tips}
 
-- **Leitungen werden nicht mit dem Symbol verbunden:** Prüfen Sie die Position der Pinendpunkte und deren Ausrichtung am Raster.
+- **Leitungen werden nicht mit dem Symbol verbunden:** Prüfen Sie die Platzierung der Pin-Endpunkte und die
+	Ausrichtung am Raster.
 - **Unerwartete DRC-Fehler:** Überprüfen Sie den elektrischen Typ jedes Pins.
-- **Falsches Verhalten eines Bauteils in mehrteiligen Symbolen:** Überprüfen Sie die Teileauswahl und Pinnummerierung für jedes Teil.
-- **Versorgung wird nicht automatisch verbunden:** Vergewissern Sie sich, dass die Namen der Versorgungspins den vorgesehenen Netznamen entsprechen.
+- **Falsches Verhalten von Teilen in mehrteiligen Symbolen:** Überprüfen Sie erneut die Teilauswahl und die Pinnummerierung
+	jedes Teils.
+- **Versorgung wird nicht automatisch verbunden:** Prüfen Sie, ob die Namen der Versorgungspins den vorgesehenen Netznamen entsprechen.
 
 ## Verwandte Seiten
 {: #related-pages}
@@ -254,7 +264,7 @@ Platzieren Sie das Symbol anschließend in einem Testschaltplan und führen Sie 
 - [Benutzerdefinierte Symbolbibliotheken](../Custom-symbol-libraries/)
 - [Symbolbibliotheken verwenden](../Using-Symbol-Libraries/)
 - [Symbole](../Symbols/)
-- [Designregelnprüfung](../Design-Rules-Check/)
+- [Design Rules Check](../Design-Rules-Check/)
 
 - Zurück zu [Symbole und Bibliotheken](../Symbols-and-Libraries/)
 - Zurück zu [Inhaltsverzeichnis v4](../CONTENTS/)

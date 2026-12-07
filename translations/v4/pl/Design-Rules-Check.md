@@ -4,25 +4,28 @@ layout: default
 # Kontrola reguł projektowych
 {: #design-rules-check}
 
-Użyj funkcji Kontrola reguł projektowych, aby wykryć poważne problemy z połączeniami na schemacie przed wygenerowaniem plików wyjściowych, takich jak listy sieci lub VHDL.
+Użyj kontroli reguł projektowych, aby wykryć poważne problemy z połączeniami na schemacie przed
+wygenerowaniem danych wyjściowych, takich jak listy sieci lub VHDL.
 
-Sprawdza ona połączenia przewodami i kombinacje typów wyprowadzeń pod kątem typowych błędów elektrycznych (na przykład połączenia ze sobą wyjść o sprzecznych typach). **Nie** gwarantuje poprawności działania układu.
+Kontrola sprawdza połączenia przewodów i kombinacje typów wyprowadzeń pod kątem typowych błędów elektrycznych (na
+przykład połączenia ze sobą wyjść powodujących konflikt). **Nie** gwarantuje, że
+układ działa poprawnie.
 
-Dąż do uzyskania zera błędów projektowych, aby zwiększyć pewność co do poprawności schematu.
+Aby zwiększyć pewność, że schemat jest poprawny, dąż do wyeliminowania wszystkich błędów projektowych.
 
 ## Uruchamianie kontroli reguł projektowych
 {: #run-design-rules-check}
 
 1. Otwórz projekt.
-2. Z menu Narzędzia specjalne (Special tools) wybierz **Sprawdź reguły projektowe (Check Design Rules)**.
-3. W oknie dialogowym reguł włącz lub wyłącz wybrane kontrole reguł.
+2. W obszarze Desktop wybierz **Tools → Check Design Rules (Narzędzia → Sprawdź reguły projektowe)**.
+3. W oknie dialogowym reguł włącz lub wyłącz wybrane kontrole.
 4. Wybierz **OK**, aby uruchomić kontrolę.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 8.mp4"
 	width=1622
 	height=952
-	caption="Samouczek wideo pokazujący, jak uruchomić i używać narzędzia do kontroli reguł projektowych."
+	caption="Film instruktażowy pokazujący, jak uruchomić kontrolę reguł projektowych i z niej korzystać."
 %}
 
 
@@ -30,14 +33,16 @@ Dąż do uzyskania zera błędów projektowych, aby zwiększyć pewność co do 
 {: #reading-the-results}
 
 - Każdy wykryty błąd jest oznaczony na schemacie czerwonym kółkiem.
-- Obok projektu wyświetlana jest lista błędów.
-- Wybranie błędu na liście powoduje wyśrodkowanie jego lokalizacji na rysunku.
+- Obok projektu pojawi się lista błędów.
+- Wybranie błędu na liście wyśrodkuje to miejsce na rysunku.
+- W [projekcie hierarchicznym](../Hierarchical-Designs/) uruchom kontrolę z nadrzędnego schematu. Kontrola przechodzi przez powiązane rysunki i zgłasza błędy hierarchii, takie jak brakujące pliki lub niedopasowane porty. Kolumna **File / instance** wskazuje źródło. Wybierz wynik, aby otworzyć rysunek, którego dotyczy, i przejść do zgłoszonego miejsca.
 
-## Czyszczenie wyników i ponowne sprawdzanie
+## Czyszczenie i ponowne sprawdzanie
 {: #clear-and-re-check}
 
-- Wybierz **Zamknij (Close)** na liście błędów, aby usunąć wszystkie bieżące znaczniki błędów.
-- Czerwone kółka błędów to tymczasowe znaczniki służące do przeglądu: nie są zapisywane wraz z projektem.
+- Wybierz **Close** na liście błędów, aby usunąć wszystkie bieżące znaczniki błędów.
+- Czerwone kółka błędów to tymczasowe znaczniki przeglądu — nie są zapisywane razem z
+	projektem.
 
-- Wróć do [Zaawansowanej części](../Advanced/)
+- Wróć do [Zaawansowane](../Advanced/)
 - Wróć do [spisu treści v4](../CONTENTS/)

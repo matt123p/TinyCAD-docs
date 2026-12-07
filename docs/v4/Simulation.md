@@ -4,6 +4,14 @@ layout: default
 
 # Simulation and SPICE
 
+<aside class="manual-ai-callout" markdown="1">
+
+[Prepare a design for SPICE with AI](../AI-Assistant/#find-or-attach-a-spice-model)
+
+Ask the TinyCAD assistant to turn your open schematic into a SPICE-ready design. It can find and attach models, check model-to-symbol pin mappings, and identify missing setup such as ground, sources or analysis settings. Review its changes and suggestions before running the simulation.
+
+</aside>
+
 TinyCAD can run electronic circuit simulations, plot the results and measure circuit behaviour without leaving the drawing. The integrated engine is **ngspice**. Both the browser and Desktop App include an engine; you do not need a separate ngspice installation for the integrated workflow.
 
 New to simulation? Start with the [guided SPICE course](../SPICE-Tutorial/). For a quick first result, follow the divider steps below. This reference explains the controls and how to interpret their results.

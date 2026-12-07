@@ -4,6 +4,14 @@ layout: default
 # Symulacja i SPICE
 {: #simulation-and-spice}
 
+<aside class="manual-ai-callout" markdown="1">
+
+[Przygotuj projekt do symulacji SPICE z pomocą AI](../AI-Assistant/#find-or-attach-a-spice-model)
+
+Poproś asystenta TinyCAD o przygotowanie otwartego schematu do symulacji SPICE. Asystent może wyszukać i przypisać modele, sprawdzić przyporządkowanie ich wyprowadzeń do pinów symboli oraz wskazać brakujące elementy konfiguracji, takie jak masa, źródła lub ustawienia analizy. Przed uruchomieniem symulacji przejrzyj wprowadzone zmiany i sugestie.
+
+</aside>
+
 TinyCAD może uruchamiać symulacje obwodów elektronicznych, kreślić wyniki i mierzyć zachowanie obwodu bez opuszczania rysunku. Zintegrowanym silnikiem jest **ngspice**. Zarówno przeglądarka, jak i aplikacja Desktop zawierają własny silnik; w zintegrowanym trybie pracy nie trzeba osobno instalować ngspice.
 
 Dopiero zaczynasz przygodę z symulacją? Zacznij od [kursu SPICE z przewodnikiem](../SPICE-Tutorial/). Aby szybko uzyskać pierwszy wynik, wykonaj poniższe kroki dotyczące dzielnika. Ta dokumentacja wyjaśnia dostępne elementy sterujące i sposób interpretacji wyników.

@@ -1,60 +1,60 @@
 ---
 layout: default
 ---
-# Generowanie listy połączeń
+# Generowanie netlisty
 {: #generate-netlist}
 
-TinyCAD może wygenerować plik listy połączeń do wykorzystania przy projektowaniu PCB i w innych narzędziach dalszego przetwarzania.
+TinyCAD może wygenerować plik netlisty do wykorzystania przy projektowaniu PCB i w innych narzędziach używanych na dalszych etapach.
 
-Lista połączeń to tekstowy opis dwóch głównych elementów:
+Netlista to tekstowy opis dwóch głównych elementów:
 
-- instancji komponentów użytych w projekcie
-- pinów połączonych ze sobą w każdej sieci
+- które instancje komponentów znajdują się w projekcie
+- które wyprowadzenia są połączone ze sobą w poszczególnych sieciach
 
-TinyCAD odczytuje połączenia elektryczne ze schematu i zapisuje te informacje w wybranym formacie wyjściowym.
+TinyCAD odczytuje połączenia na schemacie i zapisuje te informacje w wybranym formacie wyjściowym.
 
-## Do czego służy wygenerowana lista połączeń
+## Do czego służy wygenerowana netlista
 {: #what-a-generated-netlist-is-for}
 
-Wygenerowana lista połączeń służy głównie do przeniesienia ukończonego schematu do innego narzędzia, zwłaszcza programu do projektowania PCB.
+Wygenerowana netlista służy głównie do przeniesienia ukończonego schematu do innego narzędzia, zwłaszcza do programu do projektowania PCB.
 
 Typowe zastosowania obejmują:
 
 - importowanie układu do narzędzia do projektowania PCB
-- sprawdzanie, czy połączenia na PCB są zgodne ze schematem
+- sprawdzanie, czy połączenia na PCB odpowiadają schematowi
 - przeglądanie oznaczeń komponentów i nazw sieci w formacie zwykłego tekstu
 
-TinyCAD nie projektuje PCB. Eksportuje dane o połączeniach, aby mogło z nich skorzystać inne narzędzie.
+TinyCAD nie rozmieszcza za Ciebie elementów na PCB. Eksportuje dane o połączeniach, z których może skorzystać inne narzędzie.
 
-## Przed wygenerowaniem listy połączeń
+## Przed wygenerowaniem netlisty
 {: #before-generating-the-netlist}
 
-Eksport listy połączeń zależy od tego, czy połączenia elektryczne na schemacie zostały wykonane zgodnie z oczekiwaniami TinyCAD. Dobrą praktyką jest najpierw uruchomić [sprawdzanie reguł projektowych (Design Rules Check)](../Design-Rules-Check/).
+Eksport netlisty zależy od tego, czy schemat jest połączony elektrycznie w sposób oczekiwany przez TinyCAD. Dobrą praktyką jest najpierw uruchomić [sprawdzanie reguł projektowych (Design Rules Check)](../Design-Rules-Check/).
 
 ## Atrybut `Package`
 {: #the-package-attribute}
 
-W przypadku eksportu do PCB wiele narzędzi docelowych wymaga, aby każdy komponent miał przypisaną nazwę obudowy lub pakietu.
+W przypadku eksportu do PCB wiele narzędzi docelowych wymaga, aby każdy komponent miał przypisaną nazwę footprintu lub obudowy.
 
-W TinyCAD jest ona zwykle zapisana jako atrybut symbolu o nazwie `Package`.
+W TinyCAD jest ona zazwyczaj zapisywana jako atrybut symbolu o nazwie `Package`.
 
-Podczas eksportu listy połączeń TinyCAD zapisuje ten atrybut w pliku wyjściowym, aby program do projektowania PCB mógł przypisać symbolowi schematowemu właściwą obudowę.
+Podczas eksportowania netlisty TinyCAD zapisuje ten atrybut w pliku wyjściowym, aby program do projektowania PCB mógł przypisać symbolowi schematowemu właściwy footprint.
 
-Ten sam symbol może mieć różne wartości pakietu w różnych częściach projektu, dlatego sprawdź atrybut umieszczonego komponentu, a nie tylko wartość domyślną z biblioteki.
+Ten sam symbol może mieć różne wartości obudowy w różnych częściach projektu, dlatego sprawdź atrybut wstawionego komponentu, a nie tylko jego wartość domyślną w bibliotece.
 
-## Jak wygenerować listę połączeń
+## Jak wygenerować netlistę
 {: #how-to-generate-the-netlist}
 
 1. Otwórz projekt, który chcesz wyeksportować.
-2. Uruchom polecenie eksportu listy połączeń z narzędzi eksportu TinyCAD w interfejsie użytkownika.
+2. Wybierz **Narzędzia → Generuj netlistę (Tools → Generate Netlist)** w wersji Desktop albo **Plik → Generuj → Generuj netlistę (File → Generate → Generate Netlist)** na pasku narzędzi przeglądarki.
 3. Wybierz format wyjściowy wymagany przez narzędzie docelowe.
-4. Wybierz nazwę pliku i zapisz wyeksportowany plik.
+4. Wybierz **Zapisz jako (Save As)**, aby ustawić nazwę i lokalizację pliku w wersji Desktop, Workspace lub podłączonym magazynie w chmurze. W przeglądarce w trybie plików lokalnych wybierz **Pobierz (Download)**.
 
 
-## Formaty w oknie dialogowym Generowanie listy połączeń
+## Formaty w oknie dialogowym Generuj netlistę
 {: #formats-in-the-generate-netlist-dialog}
 
-W oknie dialogowym dostępne są obecnie następujące formaty:
+W oknie dialogowym są obecnie dostępne następujące formaty:
 
 - `PADS-PCB`
 - `PADS-PCB-WITH-VALUE`
@@ -68,12 +68,12 @@ W oknie dialogowym dostępne są obecnie następujące formaty:
 ### PADS-PCB
 {: #pads-pcb}
 
-Tworzy plik listy połączeń w stylu PADS.
+Tworzy plik netlisty w formacie PADS.
 
 ### PADS-PCB-WITH-VALUE
 {: #pads-pcb-with-value}
 
-Tworzy plik listy połączeń w stylu PADS, zawierający również wartość elementu, jeśli jest dostępna.
+Tworzy plik netlisty w formacie PADS i dodatkowo, jeśli jest dostępna, zawiera wartość elementu.
 
 ### Eagle SCR
 {: #eagle-scr}
@@ -83,24 +83,24 @@ Tworzy plik skryptu Eagle.
 ### Protel
 {: #protel}
 
-Tworzy plik listy połączeń w stylu Protel.
+Tworzy plik netlisty w formacie Protel.
 
 ### gEDA PCB
 {: #geda-pcb}
 
-Tworzy plik listy połączeń gEDA PCB.
+Tworzy plik netlisty gEDA PCB.
 
 ## SPICE i VHDL
 {: #spice-and-vhdl}
 
 Eksporty SPICE i VHDL są obsługiwane oddzielnie od głównego okna dialogowego `Generate Netlist`.
 
-Jeśli ich potrzebujesz, użyj:
+Aby z nich skorzystać, użyj poleceń:
 
 - `Generate Spice NetList`
 - `Create VHDL File`
 
-Te polecenia również najpierw generują dane o połączeniach, ale korzystają z własnych, dedykowanych eksporterów.
+Te polecenia również najpierw generują dane sieci, ale korzystają z własnych, dedykowanych eksporterów.
 
 ## Używana nazwa pliku
 {: #what-file-name-is-used}
@@ -118,22 +118,22 @@ Przykłady:
 ## Co sprawdzić po eksporcie
 {: #what-to-check-after-export}
 
-Ponieważ listy połączeń są plikami tekstowymi, można je łatwo sprawdzić w edytorze tekstu.
+Ponieważ netlisty są plikami tekstowymi, można je łatwo sprawdzić w edytorze tekstu.
 
-Sprawdź co najmniej następujące elementy:
+Sprawdź co najmniej następujące kwestie:
 
-- oznaczenia komponentów są obecne i unikatowe
+- oznaczenia komponentów są obecne i niepowtarzalne
 - w pliku występują oczekiwane nazwy sieci
-- tam, gdzie jest to wymagane, podano wartości pakietu lub obudowy
-- nie brakuje żadnych oczywistych komponentów ani połączeń
+- wymagane wartości obudów lub footprintów są obecne
+- nie brakuje żadnych oczywistych elementów ani połączeń
 
-Jeśli wynik wygląda nieprawidłowo, przyczyny należy zwykle szukać w danych schematu, a nie w samym etapie eksportu.
+Jeśli wynik wygląda nieprawidłowo, przyczyny należy zazwyczaj szukać w danych schematu, a nie w samym procesie eksportu.
 
-## Częste przyczyny nieprawidłowych list połączeń
+## Częste przyczyny nieprawidłowych netlist
 {: #common-causes-of-incorrect-netlists}
 
-- użyto linii rysunkowej zamiast przewodu
-- przewód kończy się blisko pinu, ale nie jest do niego faktycznie przyciągnięty
+- zamiast przewodu użyto linii rysunkowej
+- przewód kończy się blisko wyprowadzenia, ale nie jest do niego rzeczywiście przyciągnięty
 - komponent nie ma oznaczenia
 - brakuje wymaganego atrybutu `Package` lub jego wartość jest niespójna
 - etykiety, które miały łączyć sieci, nie są identyczne
@@ -141,7 +141,7 @@ Jeśli wynik wygląda nieprawidłowo, przyczyny należy zwykle szukać w danych 
 ## Powiązane strony
 {: #related-pages}
 
-- [Edytor listy połączeń](../Netlist-Editor/)
+- [Edytor netlist](../Netlist-Editor/)
 - [Sprawdzanie reguł projektowych](../Design-Rules-Check/)
 - [Wyjście SPICE](../SPICE-output/)
 

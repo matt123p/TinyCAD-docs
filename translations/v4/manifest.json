@@ -2,8 +2,8 @@
   "version": 1,
   "entries": {
     "nl/interface.json": {
-      "fingerprint": "f70655b97f95bed0f495cfa5c4d4d8e2cc538d96818fb9da1b010bbe4bbae966",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "85b6ab211649092afc6248902c12c1f7cc3a6d84044e700add0a93781a9a58a2",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -14,8 +14,8 @@
       "promptVersion": 1
     },
     "nl/Bill-Of-Materials.md": {
-      "fingerprint": "b3e5375916fffcd731881da8a1b7e26a658f473fbf4fdb4ede8930644d13eac8",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "88b67aa59b36a8c5d07474dc6d27afcff3f61d230a170d014744ce14e13c6fcc",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -26,8 +26,8 @@
       "promptVersion": 1
     },
     "nl/Changelog.md": {
-      "fingerprint": "9b98b9bd82599392be4fc9b60eda7a8447134ab9ea048180c1d995e78efd7e1f",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "1e1deb4ffe23f64a72ce8bc01dd10df2c0ae72489c81246b9e94b66e6cd3d005",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -38,8 +38,8 @@
       "promptVersion": 1
     },
     "nl/Custom-symbol-libraries.md": {
-      "fingerprint": "7f70325b10afea6f7675f2e50cc69de9274e0e24c9954043b380d94f236dcc0a",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "3c467dfcb24a02a46cde75effc67d6b1f992d2ea22e0163f52d0a76c2af191d7",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -50,32 +50,32 @@
       "promptVersion": 1
     },
     "nl/Design-Rules-Check.md": {
-      "fingerprint": "45bce3342190b0ea5a4fb20b552288853c10c2cf525fb733bec5e8f9b0cadabd",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "4da093db97417150c4a5cf5c5cdbce7a1366888977bfec441f7a8b30018ba502",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Editing-a-Symbol.md": {
-      "fingerprint": "bd3582acbcf342979dc3c45d383b46a04514005c9c6cd7753eab24fb986b9340",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "d08031fcde9d2ab26f4ffc3e79b5d4bb0338aed476634c80c029df7373e765fd",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Feature-Differences.md": {
-      "fingerprint": "0a3c57805a3a0fe4bbbaf75128c09bbb97d02e53e1acbfb2fa2b3ceaaabd2c26",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "82cb9e8835ea98da71bb776a3226ef6b9fcca773206d6d5c09ceb0571fa3fb5d",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Generate-Netlist.md": {
-      "fingerprint": "a1023f794f990ac544c8f22c16d591244aa721f2d8e575d1140ffbfaf0c8ac11",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "6bc10876155b3c06047ec5b30f8ca2b6d4e58b221636435988ef139597ed64ec",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Getting-started.md": {
-      "fingerprint": "7c18bb7d61459ed5bcebd914b347088f920547390536b1a2015af18ad0e9ac2e",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "f214dd5f5344325882391f184a8dfc8a630eb1eb8d8e9850c339e29f8e095f64",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -110,14 +110,14 @@
       "promptVersion": 1
     },
     "nl/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "fc269db59adadf3e6818aa6fc96a63c792f6a07de79e8998929e224c2d9fb0ab",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "3874fd1b7f4693d4fff1087b59601ea09301e72e4642756d36ded31fbefb0188",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Netlist-Editor.md": {
-      "fingerprint": "c14c2f99294622a4e22458668a0f6a36dc50e55ae6e7501a68dac899863b218d",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "59de172b1ab7176a7aaeba3fcd812b14745f581ba3d4b8d5e52ec9fed8513a99",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -140,8 +140,8 @@
       "promptVersion": 1
     },
     "nl/Printing.md": {
-      "fingerprint": "8593b6119335b78b23f1df78c68f562857ecdadfb43eddd5b8b4caac1b1d2b00",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "8a866e6ab07cdc0375428dfbce6fe7237cbad2d261217b3c360cc2a0b8c2cdca",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -188,8 +188,8 @@
       "promptVersion": 1
     },
     "nl/Symbols.md": {
-      "fingerprint": "13df602a15db2b6b71f0da2792f0dc6428661d640fc96897a9ec4657a19a94df",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "2084036487a0ac8b368d15e4c9191ecede4dc82dca57982b124aa6cdb96355f5",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -206,8 +206,8 @@
       "promptVersion": 1
     },
     "nl/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "c951c4aedd9bd43444d60ac9817e927706febcc33dccc8aad357bbb6abeb4563",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "968e95bdc36ace8f47d4412f1b336aa75cbdc0a9ca0e0e429c401c0372ba9b4b",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -230,8 +230,8 @@
       "promptVersion": 1
     },
     "nl/VHDL-output.md": {
-      "fingerprint": "ca3e5bb46608125a2fa26d81787b8c7bbf4ce601b1244a9243335247d29d1ef3",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "3771c915bf33feab10e781577b6173d66b87b6736291c1063c4f0824748eb65d",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -242,20 +242,20 @@
       "promptVersion": 1
     },
     "nl/Your-first-drawing.md": {
-      "fingerprint": "43442d3108911c4b819edd65e572c60b5f137c216954a7e0ec0971ff671781bc",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "0658dd9a18238f82ad28936d46f6d51314246d8afc6b89714cc5d75452a10f21",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/index.md": {
-      "fingerprint": "45bbc0c3f41d302979255a46b32c49be4d9548e2606454cc69964dfaaa973507",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "7c6948454cdb55b64899efa78db9b64365af85bd1923f6afd0cfe7e332aa377b",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/interface.json": {
-      "fingerprint": "845ae8dd7d58930b9e511a4e21ca02d3abf6b36f8613f4f19e3947e770968a67",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "f258a7fbc5b2b763c9c9d49001a30f306af4346e9cc73eb6e5c97d19ef35b735",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -266,8 +266,8 @@
       "promptVersion": 1
     },
     "fr/Bill-Of-Materials.md": {
-      "fingerprint": "c6f7251469d729d9b9403e524faf253e94fad109aeac0c469ccd25e596cc6cef",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "db5f87d924136dfbc12ca91e79aa18f25b69952098ec396709ba64d48b4b5456",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -278,8 +278,8 @@
       "promptVersion": 1
     },
     "fr/Changelog.md": {
-      "fingerprint": "8ff57dea52c5f2ea8d01902132828f6e16b9a699756874a277afb04d8b3f57bc",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "434f8b16cc50b77d56028f50fce8fedc95449e6a1facf13c63c7cc37e6bfa047",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -290,8 +290,8 @@
       "promptVersion": 1
     },
     "fr/Custom-symbol-libraries.md": {
-      "fingerprint": "8d8d070f50820f2121bad126de08bc2bc02f389b0640b93f1f5c9bd7bdcab17a",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "e56182ce5aefe5a04f759392a0695345812d089f079148bef379fa4f9d28d590",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -302,32 +302,32 @@
       "promptVersion": 1
     },
     "fr/Design-Rules-Check.md": {
-      "fingerprint": "9bf53ad1b9a33718c1586bcd9f0279a0c0feed7577f8b0ba3081c0a36816c1e2",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "2dad04d903f907f8472c600d02e2132e9f112abe01828222fb03631559136bc7",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/Editing-a-Symbol.md": {
-      "fingerprint": "6d1b23af3993c544ef2c3d6c6b1ed7454c7431d58bcd4455f87d1a716192b57d",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "e19e6dcff6925c5ae82025c78279c91346081c246c6eefc6ff4290ec8c9d7a08",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/Feature-Differences.md": {
-      "fingerprint": "11ff0ce7a8c6f075834bc8d2919bbea89e243b74490c52ffe25d830be63d1762",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "a3603348e229135d4e15db3e162cd637b3c14859d9bf9ac698df67ee4b040e60",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/Generate-Netlist.md": {
-      "fingerprint": "114ea65ab8fefb741508dafd355ea822078bdde39e0d300bd6bdc8831429dd70",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "b0e6c6ebe1b956831e305f2310ab6ab2c60bfa0e683f183699db772c2cea314e",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/Getting-started.md": {
-      "fingerprint": "59aec8782f7f7366758c8297dc4d8e750d0ace1708d3352e8c333854fa3d2fcf",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "308373cc3585e315203670fc0985caea97a6864e431f0d6bb7dc9ae5597283ac",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -362,14 +362,14 @@
       "promptVersion": 1
     },
     "fr/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "78511f59014da193c9e8507ccfa0eea079aef4cf87d577a1a4b5b3f8e6fb740e",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "82e79a0ef60c7de14e8d91ee2f8892f3b5d2f29ba0c862363ca27aee4f3df379",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/Netlist-Editor.md": {
-      "fingerprint": "1325343b1713f9cdd8b73b0a1de3ae2fc8498522a0836fe088c054dd29cc80be",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "946aeb1f163999913ee2859c5c266cf873dd946e9837fdab5d94129a9eb1a507",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -392,8 +392,8 @@
       "promptVersion": 1
     },
     "fr/Printing.md": {
-      "fingerprint": "adf9a8307dc0dc3f532daa47ab7f2c68918d4fde19bc15b24ddc2092ca0e106a",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "3c734225c32394cccbaf7068869771f5d33408232846c422fc8e7ca2bfb3bbea",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -440,8 +440,8 @@
       "promptVersion": 1
     },
     "fr/Symbols.md": {
-      "fingerprint": "c29fafd2a7223f0146788b50cee3fd69adda05209de2460de41fc55e8cb32851",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "4455e655b0cbc44e1200de0e073cffe4f7e1962d91f9702839024cb73aba044c",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -458,8 +458,8 @@
       "promptVersion": 1
     },
     "fr/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "c4709e80876c704c747ff7373ef213da792cea7267deea7a4f4503226ef36b73",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "5c9ea75b3789f63ac607f7bc8e58d69bb58e70b9fd319313abd5a37c4cf19c51",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -482,8 +482,8 @@
       "promptVersion": 1
     },
     "fr/VHDL-output.md": {
-      "fingerprint": "5dfb71f832e3ccf8e3ea0b4a49768b73dc5fc8784cd5d95edf72e7d9911afea0",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "1201b2c672576f35592178f99c91dfd014969ce3870163db1a9dbd05ca8a031e",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -494,20 +494,20 @@
       "promptVersion": 1
     },
     "fr/Your-first-drawing.md": {
-      "fingerprint": "73ea732446da382abcdb253d4e11e604ab2ecea8be61f9370d894ac2fe047fc3",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "f83f9e18c70a01b28b126991a54ba9784feca0de83cd28137b0974fdfa674ace",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/index.md": {
-      "fingerprint": "9b23b82f504a9494abc329e358fe0aeb1221c06e15cfc7ef8e146a8941ab5c5a",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "698b0b8cc139bf35b57a934753362e24d797f5424d4f3954146d779cd31d0831",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/interface.json": {
-      "fingerprint": "b38ea41a348fbceb5ab08cab22c4a96498bd7d96a6574f083a09cfe887e6a9f4",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "74b06ae5f7a94a927b37231fd56c0eb62b3cc3c89648bcf2b19f40e40eeb8bd8",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -518,8 +518,8 @@
       "promptVersion": 1
     },
     "es/Bill-Of-Materials.md": {
-      "fingerprint": "8183cf8ba930f78bfc8397feaafaff8763699b52dd580148899a86ef1120e1b7",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "74b72b43ae95682ce3610175f4a3de5a8518d776c45f894cee93033771b685d7",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -530,8 +530,8 @@
       "promptVersion": 1
     },
     "es/Changelog.md": {
-      "fingerprint": "5cac300ea724f176d88115741330dd42903133f80160ced6c67cec872002920e",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "0e14712f2b57233cba25ef30edf1df36e55dfff2211cad2d5908e62fddc7afee",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -542,8 +542,8 @@
       "promptVersion": 1
     },
     "es/Custom-symbol-libraries.md": {
-      "fingerprint": "fc6fdf79e2950d442f32784627fec3ea275d0f386de8f7f6ae28b441f14cb188",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "9a3de4eeb3a7cd8487e47d4f992ec4a9f269d991c3449f4924b0b7b242a43999",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -554,26 +554,26 @@
       "promptVersion": 1
     },
     "es/Design-Rules-Check.md": {
-      "fingerprint": "62666d8aff88d6ed09141dfcc3fcf563cc3d64ced69697e3e2a53142e06796d6",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "8e12ca535d056a2856cb2cb92838001a55f465d55ea586fe9a77c6afb2a2846b",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/Editing-a-Symbol.md": {
-      "fingerprint": "019ffdb07ad61bc7323fd7b9446806ba79f8c193861781eb7be18d1862549e19",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "c09d641f208f72342d9bdc90ee8be7452715755003adacc94750280498fa8e97",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/Generate-Netlist.md": {
-      "fingerprint": "d0b81803f62cbed244653822b8fad3299f51ec37b81ed6f84b91262df94500c5",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "1b4bd61d254ac6bf5916e6496ffefc78845e639e9ddc974d23e394dee6596940",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/Getting-started.md": {
-      "fingerprint": "450b3ec0f200696d04d92b1e6fbd2255269f7f059272b28b03315a558779d58d",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "41e7a805e8f3ff8929e320e214e5ecee04638110602c5d0d29ec8d4b13a0b520",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -608,14 +608,14 @@
       "promptVersion": 1
     },
     "es/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "a7e7afb108809e8905fb254a7682d3ef736010b4adcf5aa2d628d71c31b4e22a",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "1bfa4333b75c886c02e5cfe8d625f90e3c97b95cb8822e9ad228be47fb0c91d6",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/Netlist-Editor.md": {
-      "fingerprint": "7d67892ff3715b8dcbd28604277e5e3c18b273bccad9e5903febce52cf04a4c0",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "57b609dd5fc81880f3d1436ed1439cbc5325b23354237ed74b8cfb1d147a8e75",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -638,8 +638,8 @@
       "promptVersion": 1
     },
     "es/Printing.md": {
-      "fingerprint": "96d6527a380ec532412bd4873540fdb6f95de8516cfff1b3d969f6b29ce4f17e",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "f1ef2758e746cd88927a398f0402980250464fc2b1d6d470eca16f15507d79eb",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -686,8 +686,8 @@
       "promptVersion": 1
     },
     "es/Symbols.md": {
-      "fingerprint": "df5eb049b5ff4344619dadc80ef20adbe662a9fd0257bb9544354f8f5ed8054d",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "38dc8772acba372c0abfbced2a4f8b677fd2f3f6bb2e6d553706fd002cb2195e",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -704,8 +704,8 @@
       "promptVersion": 1
     },
     "es/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "78daf2a66afb2a94e1c35e379de9852b17060d7e6a1f086262e0be99c0ae9f06",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "9123711248d4ad219bbf1f0bef9b7006d74d0da4662038fda32953e6b3d0a9d5",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -728,8 +728,8 @@
       "promptVersion": 1
     },
     "es/VHDL-output.md": {
-      "fingerprint": "a4b0a63e736a77cdf95d23a7264a52f94ba9368b6c9d1966c3ccd09bf754dcc2",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "027f7323856f8ea2fafd93d8e276d8acfbc0995159c7b7ba69a48e8cf3c40cfe",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -740,20 +740,20 @@
       "promptVersion": 1
     },
     "es/Your-first-drawing.md": {
-      "fingerprint": "874b7625773d34e0cb285d778f8401de1f6c936a14a84ed917f710086d51a1e8",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "a574c61bb80a9562795ec84297447f6619c1fd2b7f3dea82b0414fe9619e1910",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/index.md": {
-      "fingerprint": "85b51a7b00779b39dca0fb308fde7130e98adc901675d9e88dc75c7eeccbd870",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "3964b38eb8804a53c264c7d58da44cabd6e3ac4a4b50c4a634ed2c0fddc60816",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/interface.json": {
-      "fingerprint": "cfd3082b48e41beb606d79ec13d0d5488ddcac59b709538bf7f805ef8a1cfd63",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "460fd1ed8d2a3cd528a686cf654b00aa589f9bff953820daf10fe1f7eb201e81",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -764,8 +764,8 @@
       "promptVersion": 1
     },
     "de/Bill-Of-Materials.md": {
-      "fingerprint": "ed22729bb0db748eb23aef227956c648da5475d1c3a19829b6c751f7875821c7",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "6f72f5d8ebb6bb7378b1f63177af709e235ce2d4f9d82c898f46fb0970b91714",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -776,8 +776,8 @@
       "promptVersion": 1
     },
     "de/Changelog.md": {
-      "fingerprint": "4398d098affc83a1a55837f6998b8bac3ec544d3dda6fddcfa483df391cd0599",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "064e152aa8f0de0e777a0f6d2fd22402a531800420cc6b4b68a719105a779ef9",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -788,8 +788,8 @@
       "promptVersion": 1
     },
     "de/Custom-symbol-libraries.md": {
-      "fingerprint": "9115ae25ea312fa6b16139349278cb7c17614feb03606cd5772ff577d6e9d721",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "fcb1742f4c3d06eba17aa3abce09d191df62510d2165a9fa6f8321ac070e5bb2",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -800,32 +800,32 @@
       "promptVersion": 1
     },
     "de/Design-Rules-Check.md": {
-      "fingerprint": "5616f02c76f12cee99b2714a5e0aefd80f8777409cb98c5f2d9182a806343e10",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "19bf8eb95343c5a7b968be0b259b4308692cdb7d0a858efd1d75ffd3fdaa59ca",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Editing-a-Symbol.md": {
-      "fingerprint": "2c131c423ab42e234badaf245b6d3ff0dbae5ebf8a251471d1b2a576c807ff11",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "95413f6a38355509cbaafb0a3eedbc5a9b7d234f5a5d9bac1245708f4f7d39d6",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Feature-Differences.md": {
-      "fingerprint": "12a32ce80e67d5539a891969e83738871ed17479ea4d3f11028874b9b17d3271",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "7eea89d67b3200c0466cd50bc51930b6dc9491254a7a2bebfc615efbc9a3cecb",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Generate-Netlist.md": {
-      "fingerprint": "66fd8596f0004f50a6d9d6a93f3d461463dc0e03d4991e720168edd2bef5567d",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "fc3b714db325eedf0698392bdc367b84498ec2bf37503b56341a83e619989cbe",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Getting-started.md": {
-      "fingerprint": "1e5e2f139d0cde78a69ba809f7261a60330cfc07686d2cfc7e33bd9cfdc2d205",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "b0ca0d86da644a5a4f99c140df0c5a4f5681fb846e58b344bd1d289125a97a22",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -860,8 +860,8 @@
       "promptVersion": 1
     },
     "de/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "472d6ff1f025b0dac917e54e475f91ac44f3a6e8a2d014c54743257734b075f1",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "7003661721f778812f3435087b5b0c3360ace9e3b15c401f6c737cf5f6248f97",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -884,8 +884,8 @@
       "promptVersion": 1
     },
     "de/Printing.md": {
-      "fingerprint": "4b539dc8349ad0391f6b182a9e66644917a5948a23b11151242e6e380696866d",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "0d6aeff171e616e2204d7fd7d121e80e53ffd1f2dd69adda75ebab0032e7a4c8",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -932,8 +932,8 @@
       "promptVersion": 1
     },
     "de/Symbols.md": {
-      "fingerprint": "d1da474a82e074d9bea59bce27c8649bcc571a728c157d29c1314e982e88c8ae",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "94df01e14a6ddcf2cbeda096f16069cbfbf22aba9f2894fab6e0347d72b39787",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -950,8 +950,8 @@
       "promptVersion": 1
     },
     "de/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "c83127b32628a7f01444a29c160ea1fa5b55993d994ac8cd9690d160bcb4d9f5",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "6ff3e2b9668d2fab299d6c073a4da7a5c831a7f08bcbda897b0957971c1bf7b2",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -974,8 +974,8 @@
       "promptVersion": 1
     },
     "de/VHDL-output.md": {
-      "fingerprint": "3ccad4c46d74870a0337af4496969dec7cdc35937e6a06df5dfcc65b5f0ac7bc",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "a351079c41007c400b2ffdd99b0b4980afbb5c94cf578f60262363c129a3899b",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -986,20 +986,20 @@
       "promptVersion": 1
     },
     "de/Your-first-drawing.md": {
-      "fingerprint": "cc86e4ba7417cd6418f7ee8a3a4341f3f99da66b7258d0614dc7d78169f44090",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "de7bf8243a193c16a6b22303858d422a51f15b6ec0ce4654edba80ba71d37807",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/index.md": {
-      "fingerprint": "de5f15c2e37377e0d48f9ee77f0ac5b5509cbe680f9eda94480c5e591298378d",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "34466f243231f8c333f28bc47d802d02b5582bac4c0e2684f325f0ee24d89f09",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/interface.json": {
-      "fingerprint": "e3ae0ae86207e09b028a8aedfcdbac729b43d1fd80393d0a631f983ea7d75e3a",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "820b50d10597a04937deede09ceabe16671620e9831434bbd92b0507aa1de99d",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1010,8 +1010,8 @@
       "promptVersion": 1
     },
     "it/Bill-Of-Materials.md": {
-      "fingerprint": "3ef9e1aa8caf975ee6e8fefff2dd25f9f364389590d2ec828afecae8bf1f6041",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "a5ccc56208feea08add551116b29d15aa7741e698857916a476ee190d910d775",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1022,8 +1022,8 @@
       "promptVersion": 1
     },
     "it/Changelog.md": {
-      "fingerprint": "27020d680b07ad8f0fc9579ae5fe2ecf71be219370510376d9958d43f3620a0b",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "68a2c08ffe45c9872b455694d63b1a249560519a80f2cfeecbdb7f2c5bad7b75",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1034,8 +1034,8 @@
       "promptVersion": 1
     },
     "it/Custom-symbol-libraries.md": {
-      "fingerprint": "5ff15c78dfe2fe4c4558385448927e7b60aace4088b10bd634abd85289dfc6ae",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "84879b4e818a179f6a711684f43c88244d7b3f63094435279906a8865fb365cd",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1046,26 +1046,26 @@
       "promptVersion": 1
     },
     "it/Design-Rules-Check.md": {
-      "fingerprint": "c32ff6667466073d7e66dac750c754f98fe1d67bb98ea25ef829980c5615472f",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "28b16b445273c7fed37e977b2b76720cbedae2bdca795f43368ae853ad6149a4",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Editing-a-Symbol.md": {
-      "fingerprint": "aca0130f4b0dd03bdc7ae51bbbd8dffe32735b295a5489f2f7596e6d3613d6f9",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "ff586dc8b8c61c227f17cb5d214f3e86d9403f462451006a9b785675daa036b8",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Generate-Netlist.md": {
-      "fingerprint": "98cf3a51c035788ba6d7596446772666814dd3247a09bc4cd36c90b5ff2313fa",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "d16a411e7762243ea3fdbac8f5a3b56eda0745943e8d3f054f51d12d1d5e7e87",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Getting-started.md": {
-      "fingerprint": "eb1ae127fcfc2d2ad7b7348692d58d43576b1dcf7b88cadc236919c466b45651",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "eed8bc48e735d3980cfa39aa84e44b09e98d85cfc3dd0e3595c80ababad83705",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1100,14 +1100,14 @@
       "promptVersion": 1
     },
     "it/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "5b45df7db6f076206870de30e7fcf4982762cf7998df86b41b7f229b92fe9125",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "468470665241c04ad441aa9119626d3b51082c521fdadfa80f254e03a78e978d",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Netlist-Editor.md": {
-      "fingerprint": "4737ed1063efbb191fc7ddf48909189e9286e5a173e5956abde5018d45cdd5e6",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "3719b2fe40e7b47e5ffe395c325c5df757fc99a48c2129ed579726896760df6b",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1130,8 +1130,8 @@
       "promptVersion": 1
     },
     "it/Printing.md": {
-      "fingerprint": "d0436cc7a8c8849e08acd8e676bc65c1528d2ed1dda187ff82938f135ef86806",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "583739bef3663a61e1b578511f56b79f2e884f484b8aa5e5145fba642eb68ca0",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1178,8 +1178,8 @@
       "promptVersion": 1
     },
     "it/Symbols.md": {
-      "fingerprint": "7dee9ac01e62ad717dcfae74090c4c28ff104c3b276fc13d7b505845eaeb74f3",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "78a7b5f45b7ad719f43b82f1a3ae5677ef1c6c774585be60be836b6d7fd005c3",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1196,8 +1196,8 @@
       "promptVersion": 1
     },
     "it/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "99b7d4a29f4c645ef7857456d50fbd7dc701162a2627df8e496f9c3752f504b9",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "1c21939bab7110621d90d1c016a9e8e942b2ac93b868ebe2920e3e0a1282d145",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1220,8 +1220,8 @@
       "promptVersion": 1
     },
     "it/VHDL-output.md": {
-      "fingerprint": "a79de997ccd3cd9b196f210b18155bc83df70c31b88425c4afc1200125b89d66",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "a08d3ab7473fea608f45a63dcaaf416404755b461d8f62ae20bb9673bdf16689",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1232,20 +1232,20 @@
       "promptVersion": 1
     },
     "it/Your-first-drawing.md": {
-      "fingerprint": "6172be7030b03a6484024bda77d3833a33cdadfa072a2e4c3d0e7dd8d3b002cf",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "06425eba753db80c4a2a2039213f1a82b303bc4be2041ced1cb621748e6ea9e9",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/index.md": {
-      "fingerprint": "0b0dbc60068523b6c1fd2ffa858307ad2f06c80687ff53596e9e81d3c530c750",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "360cb630ccdb043e268e816d7737253a055f1048d14790252490504f53a1d203",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/interface.json": {
-      "fingerprint": "ae926e2acf1c84310c989d068cfbf54a816e83ceb36d657bc1141bd04a9789d5",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "c3566e3180814b371fe45d9f717b548bb00657b1a3312d32221320e820b9388a",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1256,8 +1256,8 @@
       "promptVersion": 1
     },
     "ja/Bill-Of-Materials.md": {
-      "fingerprint": "858753ce5e92e3bcfc000049b596a999f7676672e540ff036456c0742c1bc934",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "d61548769e31aa9f9bd8bf413f1c563eec953be03ea205359617729989e4add6",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1268,8 +1268,8 @@
       "promptVersion": 1
     },
     "ja/Changelog.md": {
-      "fingerprint": "3ed3c4001a92e430b8f7e00ac32084e71c8cda0a2bf6e622d178cb1b89738840",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "45346885685babf663ebcf6437eac6a2c896696b19641a98e15a5a5f4e04c7de",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1280,32 +1280,32 @@
       "promptVersion": 1
     },
     "ja/Design-Rules-Check.md": {
-      "fingerprint": "e6fb04422b9f9c0b99ebeaddc61552232f671b31b9be0dd738c1cf502c8ff1e0",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "f0acdab2889fcda4fda82fdc9cdc0988ec75482367ab811e2af313fbdcbf549f",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Editing-a-Symbol.md": {
-      "fingerprint": "658f20031bd833e784f7f65eb71db7cfbfca8d91943abc676f55cf08530ce946",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "69abaf8df9dd37819c834213d59703d628ac6b3fa68ac5fa504f844051d59684",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Feature-Differences.md": {
-      "fingerprint": "9e256211c21cab74b0622fce1e235e37152540c048c37b3c3fdd34a4e75192f9",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "35846c5c3b36b63bac17fc71622e2989ff3a53acbc82c12d2f60d5e10605b8be",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Generate-Netlist.md": {
-      "fingerprint": "9d3157c0f6c04f514fb4ea8ea461fef9b7bc19b42d719d207d31efe309160a80",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "51c765bd7b9df300aed40fbaf9f844cd49735c8e89f3d9bfafbd0bbbe49b44fe",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Getting-started.md": {
-      "fingerprint": "08498c8e170d70f6bdbf1010492469034f94e49e4c8af411422bc111c67562c0",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "364b57f1dcda70ab00749f972946cf292f9f0b0c520e05aa69f31fb8be79500a",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1334,8 +1334,8 @@
       "promptVersion": 1
     },
     "ja/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "95134cd6838f6b943073b233f19ee1619f60b07e4634e00bf112441e4e4f4e6d",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "69ddc8e13bf6c273fb2afd6ccf5ebb4cc32a454805c3f7c76943cb288e7df507",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1358,8 +1358,8 @@
       "promptVersion": 1
     },
     "ja/Printing.md": {
-      "fingerprint": "14692314401a584fa56b5a5818137ab58c1fcfc6f7adb27b4fd10214c1d3489c",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "6e3faa3bb0961f6713e70386b4b735f40d83a5f5f5178ac96bc80ca1ff3bb7fa",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1406,8 +1406,8 @@
       "promptVersion": 1
     },
     "ja/Symbols.md": {
-      "fingerprint": "cf24f53226d7579d6963d61297de1b660636c6d79db0c3edb9f6574cc6f96da9",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "76f5802457c21de2d5f2cb03b379931e507acbfc39d2c574355ff6b1001f068f",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1424,8 +1424,8 @@
       "promptVersion": 1
     },
     "ja/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "7e5c42f35cc2c197fa8fcfdf9229292f686dd42190d708679fb4e850eec00bfe",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "cd6f63db36f724b86e824eff03b3bc6836505f311a4743b5d8aae246dfed646b",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1442,8 +1442,8 @@
       "promptVersion": 1
     },
     "ja/VHDL-output.md": {
-      "fingerprint": "f1973b97d5de3cad7148d4559a3970f9c9cdb30fe8e0db6bfc8f80b593e35438",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "07792406fa3118d4041e52e87ec5d8354737e03741ac68edc1c339019709066f",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1454,20 +1454,20 @@
       "promptVersion": 1
     },
     "ja/Your-first-drawing.md": {
-      "fingerprint": "248247f8c6c9ec4b62f42c67e3d74bdb75bef804efafb3cdfe82ecd1066e0621",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "32e8fc50c3931715abdfc5c99e4b4b1f191582bc2b40a6b88f1e6737e34df972",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/index.md": {
-      "fingerprint": "e32eeee0294d03cca5ac356110f41e9eeb7d3e2a1526c1802bd2042196b7322d",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "2370dcb5a78c8ed9880d513d587ce1cf8b4274b4e99c367339916dbfa287d58e",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/interface.json": {
-      "fingerprint": "e88249ebc778122de1a3274f984f405223c7b466d8dcaeab51f77ca40ea33bf8",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "9337c2bcf8e9713ebb169cff47f4b69fda716a291c91cf10b33a145a03de3fcc",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1478,8 +1478,8 @@
       "promptVersion": 1
     },
     "pl/Bill-Of-Materials.md": {
-      "fingerprint": "abc983769589ba31a621cac1252ac9ee9b60ffbb96d51c940efe3dc22a38bd31",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "5da16d1201b0288867e3f737f7d0456d9be6fb7d56fea4521232c7db9704818c",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1490,8 +1490,8 @@
       "promptVersion": 1
     },
     "pl/Changelog.md": {
-      "fingerprint": "973c238e39aa28a2e616935c2f307e45e64535e6ef2c3688f8fe20477c17396d",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "e185bee766d86a0333e6104853a23de93fe28693378854305404420dafee0a71",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1502,8 +1502,8 @@
       "promptVersion": 1
     },
     "pl/Custom-symbol-libraries.md": {
-      "fingerprint": "8ff6b66e73a69f6ffab7d8e81ba587a93d3b6457bb186ca57d92d3607f84fc08",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "d15649c41cb717661a6083eedeea71f28efdcb3da311165db23a7fbbc6377e2a",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1514,26 +1514,26 @@
       "promptVersion": 1
     },
     "pl/Design-Rules-Check.md": {
-      "fingerprint": "6377c48fd1f50c96638d59a478dd5b16c7769b009c270799f5ec7f9dcf0f8c6d",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "092c884b9e79e3ed75efe9e7aa645ceca6fa1e3d1a949bc07861e66be691d1b7",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/Editing-a-Symbol.md": {
-      "fingerprint": "5610edd16d66f9c7915c3a84e87f098bdd5abcd982712b4ec0069bacea15a855",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "36e75257489784683f915caac6425f0087a35ad8a5038d0c898c9286d0727a81",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/Generate-Netlist.md": {
-      "fingerprint": "916d41971336be1a6d71256f06041ae0cf57e457de52cae9e04e9c86c28a416e",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "87a73ad3835a7ded3a5ff4f18fb458783bda97728eee59bf57845638852e97b8",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/Getting-started.md": {
-      "fingerprint": "07caf969d7f8ad671caafc527e8e48dd2de61119138042ba3ab50ccad9a786ab",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "5df3d7f6b533a27e0f1fb56798bbdab70baa21ffc5745a72acb4189ee4a6b33b",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1568,14 +1568,14 @@
       "promptVersion": 1
     },
     "pl/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "53538c4f997baf38b8ceaef96de435265563b51d51e8cbd8e9acb1428d1ab6dc",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "112c1e3218fed96858d504d7e7be41c824d4a81abe4d867d694d35d32df32de9",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/Netlist-Editor.md": {
-      "fingerprint": "af04c09f0fc29a86533484b32b69fc6df93b38c18af239b815ef0d4532a4bad1",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "6e64b2bce38449fb0cec5b5911836a5da64e075d521df02c41722f8a5adc2694",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1598,8 +1598,8 @@
       "promptVersion": 1
     },
     "pl/Printing.md": {
-      "fingerprint": "18fbe64e021ada3fc07fec0b478cfcbe57e370a32fe01582e5c0d284c2895ce9",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "79e53b1f4462c9386d67ed0a028cda2915fdde7ed517fe0c1ad2102fd00fac1e",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1646,8 +1646,8 @@
       "promptVersion": 1
     },
     "pl/Symbols.md": {
-      "fingerprint": "151d6678741c048a644e5cf1314e57db3db612f8b5cb84048299b7dac3732157",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "9881b9c341b798232ded3d23d279df3adabe7669592e18bfd08846ee856ce18f",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1664,8 +1664,8 @@
       "promptVersion": 1
     },
     "pl/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "1f329e4a3703ad718d516097ef6a0501a16d1227fee5d8940c6e8a089e15d14d",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "f24280b5d44853c7712dd693a4e9bfa28b3a931aef45d6adf05d5142a8910e7e",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1688,8 +1688,8 @@
       "promptVersion": 1
     },
     "pl/VHDL-output.md": {
-      "fingerprint": "8a6f0f8f1dddae3b80ad0e665a0b5c88f0808664a5670e3e092795f3fa7d9492",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "4c2d17da5c6cc2abdc7179158630c4568569f9b1a2fe46b3b23bfa2da1e6ec4c",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1700,20 +1700,20 @@
       "promptVersion": 1
     },
     "pl/Your-first-drawing.md": {
-      "fingerprint": "1ffc92068795184762bde273587130f0c2b55ac329fa5508adcf3a7a858e1e96",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "343b7ac105482318aebb46b2e0c2a3232ad1335c03d018969c9d45c3ea9e8795",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/index.md": {
-      "fingerprint": "4457accc89ce3809758d8b793feda27f460e066894d98fa05b11e1e02137d91a",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "3a3c79635b008714f3c18edc05828496bd0fe87a141381fe42be57e4398e99ea",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/interface.json": {
-      "fingerprint": "988bca5cf87938fe9d7ac72400cbe79416cf6c598751eeebe9c85bf04200599a",
-      "sourceHash": "70b067160b390242cbcb7e87adb70d322f7e1602b03fc4b0871ab538b0b7cf95",
+      "fingerprint": "b31e4aa56f50f7f2189767f08312b896f313fae1765a012bb1232839b6b660f4",
+      "sourceHash": "6b2c718f8887db82c8ff1567bacfd444ed766aa2b950ca2f5b5ee2db2dedd976",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1724,8 +1724,8 @@
       "promptVersion": 1
     },
     "zh-CN/Bill-Of-Materials.md": {
-      "fingerprint": "f8dd926195bd017298142d2c74092eba6ccdea88a87a7b18f4fe588035b7038c",
-      "sourceHash": "9529f5ca663222cdb965eea05199739e6b39977a8b78ab64117f7ec39b880b81",
+      "fingerprint": "9e62b57702b82e5ed336a3c1bb3571db3ec9b9459faa80f67dd7ff43d22170ce",
+      "sourceHash": "e4ea322b11b60b0bbee56441b7ac9cac122234ee05ddb78840a7f56bc59014fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1736,8 +1736,8 @@
       "promptVersion": 1
     },
     "zh-CN/Changelog.md": {
-      "fingerprint": "7b68479c309fcb88fa59b29e9c54e50cf805724a9d6d2347b9a02a209afd20e3",
-      "sourceHash": "f856c50060e2ba02c7b561e4cc685f605f6a08609e14680d5ccaf6c1edb6856f",
+      "fingerprint": "dfba2628f1851dd9409d5895de70747adb90ae6241bc7b61b929ecfb79809f99",
+      "sourceHash": "9fb328335beb507ac20b8bb657948152a9484d1881a3e80bb4f7ab820ae44113",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1754,26 +1754,26 @@
       "promptVersion": 1
     },
     "zh-CN/Design-Rules-Check.md": {
-      "fingerprint": "49a31da6d98cc5b58afdb9c5e9cf1ab62e30be22398766080267833db73da13a",
-      "sourceHash": "a7c4e146f2781b91f6848f802ef52293a5d8511399cc868dc7861b7888a19920",
+      "fingerprint": "ebee14a452fdfd4506dc8d296dab1343d02ceeb6b1a7841a2e6b440df047c87a",
+      "sourceHash": "df6bf4f5cd482037c4056dea56f8fff1735c475cef4ce0ef6c4e583f1b326016",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Feature-Differences.md": {
-      "fingerprint": "b9e6606fb84e7a2c20e69e3c35509b513696cba7c3499c4902cd3c4e54c21f36",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "c875406e406ac80acfeb86097eee491596c7e25da646dbe420a81db49c10413d",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Generate-Netlist.md": {
-      "fingerprint": "f0f5c69b3e658abff006829f058179a0a1d3bd051028edd9831da2bc5bc0c9d5",
-      "sourceHash": "04f65d6804a25babde00678fe848b3b032385d3ab051e4bf6bf56f7db41a8dee",
+      "fingerprint": "651e98024a141f17fa87519c8b898d1a8fc77bbb5296aa2d5ffb78b0612559a2",
+      "sourceHash": "4e834049b1043a33d014e006eea76d5fa8fa1f692e3feda6713cd0d2647a897a",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Getting-started.md": {
-      "fingerprint": "3ca003f7cb4f7a22a3921b3980c263d055143ce0be6c7092effc8c98e07af0ae",
-      "sourceHash": "72051de820db499437ee42baffe8417390511a000879c7a7b11a50cea10bd6f6",
+      "fingerprint": "39c5e6a8b6e6da4d3584eee703c29c5400bed2c494db84d2559bb07890df2b45",
+      "sourceHash": "043b7034da0edb3c0dea0d77324a188357a16ac8d5fa34feb6a99a8b0ab46fdc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1808,8 +1808,8 @@
       "promptVersion": 1
     },
     "zh-CN/Multiple-Sheet-Drawings.md": {
-      "fingerprint": "6dc2062e192bb68853088fa9c43fcca89767eb19260783ab390630533468c323",
-      "sourceHash": "b6a537b811d7078a08413754aea67c486bb85530000f69679f74674f250c24cb",
+      "fingerprint": "8cd9fb673e747dc60beaeb8fe19c2b02dfa7e6c94ee0c0b71129a261ae19dcac",
+      "sourceHash": "a6685b945293b94e37839ebcfedf77068eca989aba37ef396c22a316e54d4ba7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1832,8 +1832,8 @@
       "promptVersion": 1
     },
     "zh-CN/Printing.md": {
-      "fingerprint": "902b96976e8e26a37f979daa55f238a26a4d520fab05d1c8c812e89e5f6f649e",
-      "sourceHash": "f13e777da73d06480da53060c8a769700a1dc08239b5d36204335735bd0b630f",
+      "fingerprint": "5a997650cbdd77419772c02056e757e1f6aa4a84c7a253ce0b3ba5b4121b76d7",
+      "sourceHash": "2836f877e4620394886475bd9666304a2730feac9b7c09a5c4386372dd2faf67",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1874,8 +1874,8 @@
       "promptVersion": 1
     },
     "zh-CN/Symbols.md": {
-      "fingerprint": "047e9f7e820f8a7d57aa625f5d29fd77f7d4840f1e63dee06c8b1cf72befb6f4",
-      "sourceHash": "fea73e3ca561a715afc19a89b9fdc8e1d874ebd7752bd225b33cdaa45a5ac7f0",
+      "fingerprint": "e78142d16ee4d0f7b0a18497b6cf8eef840bcd5e042c9ae65e7a1549e50850e5",
+      "sourceHash": "7d6dc8e2e6fcae67672b4b8602be8ce5d1455778159513bc4180960a6a5ef7cb",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1892,8 +1892,8 @@
       "promptVersion": 1
     },
     "zh-CN/TinyCAD-Web-overview-and-quick-start.md": {
-      "fingerprint": "cb6394caa7d706d0570b7a1e770c23c962d90517b2098d56d8826da03af0e211",
-      "sourceHash": "818fd0259e6b8c2a7f5ab855c5ae30bd235f73e42f66a2f0ba51466ccaca31a6",
+      "fingerprint": "d9ee8c5118d59b07ceee7117efa046f2e55dea2cc37d8ecf98b01d327841ea21",
+      "sourceHash": "c6b527db9e76f4c43dc027db0e062ddb68c51571f81c1f71eb7090756e7809fe",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1916,8 +1916,8 @@
       "promptVersion": 1
     },
     "zh-CN/VHDL-output.md": {
-      "fingerprint": "1e163cc650fc2960fdf66b3448364c1be6d22076fa9017ea7750110ae5713f73",
-      "sourceHash": "511382c6c04efa4a19eb148b685dc41d32a4f23db41fa40f9bc85cd8c27a218b",
+      "fingerprint": "147f44b6811c04e3b11d7389a7abf2eb4691dd7407aa4f60d829a9dc2aadc875",
+      "sourceHash": "86a09dafaa235fa03ba1fd7cd3e5299dd74ba44e91377fb2a4b1e3feed925c5e",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -1928,14 +1928,14 @@
       "promptVersion": 1
     },
     "zh-CN/Your-first-drawing.md": {
-      "fingerprint": "ea6b8650482d3c36de770b18ce14df8e2c87c3709c33bc13d4e59f8646ea9d17",
-      "sourceHash": "f6e541b83819767c0d33405ec8577a1617b72ba294d9dcc14393a0609a35a2ad",
+      "fingerprint": "2c829f64da254fb4106d0b05e3d8f4ec3d984bd41f892a943eb296b9422410c0",
+      "sourceHash": "880090e61e618c142721df2e1776ed909252889f59994ca7e89b91a4e1edbe33",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/index.md": {
-      "fingerprint": "9ff0709c8247e6070b4e86d7a65003f3f55bb39bb92a9187446118db801b3aaf",
-      "sourceHash": "d2fe011120f60c5687df72be8b79c6ff2fbd643593ab2e99d464a48c247d724a",
+      "fingerprint": "64458a410995106a302fc95ad5f811c51476b83ebe440a902da7ede4214bad6c",
+      "sourceHash": "d14044efa48694319ffab1fb066424677db182fe01ca5ae05095eb2520ecaa95",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2090,26 +2090,26 @@
       "promptVersion": 1
     },
     "es/Feature-Differences.md": {
-      "fingerprint": "89df55c9ff68b43f0485b890541a3a9843a928e879471a413322f565575381c6",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "e9177c270d0d374ad6ea432e28fa584fff1fd78a27107265909c61ffa77ebeb1",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Netlist-Editor.md": {
-      "fingerprint": "85a8ebd5222891393996a5deda7190d744e62d301e0b73919feb21ebd0e83331",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "38bc5b0b91eb7c5f9f6950bc4c3c9b3ca69174826d3e5bdd11464c5341d617d3",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Feature-Differences.md": {
-      "fingerprint": "fe9ebfe97c7b4b8650eee98b33d7a3d8d1cf98fc5b00ec633902fde24be9708e",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "366987d38dd328e7a679fb7bb027438b6a878342309c4049f7edb8ef69429f0d",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Custom-symbol-libraries.md": {
-      "fingerprint": "c0ab05ec73ee03b0abee7a3ffc5fe75bd35e183ded44a5968f78cd9f5f17a870",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "70c5f336fa27d77aa7a4389a35baed7a7b0dd7fd1333b60b172f2596aaee37c9",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2120,8 +2120,8 @@
       "promptVersion": 1
     },
     "pl/Feature-Differences.md": {
-      "fingerprint": "0c576bb593d29b4efb6df7a4979a56f767956d29a99374a3c3cdb78b0bd93b87",
-      "sourceHash": "1f6996682b25765febffcd409295414e354385c753febcf0f77fa13cc121095f",
+      "fingerprint": "c852aa6c33f8c8b043a82bbe487452affa754935a3bac1b04f2ebb5de648fe6d",
+      "sourceHash": "c2b3a75a1171189633f64abe9f3bed63787d097b3f926055794c67a27d08473d",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2132,26 +2132,26 @@
       "promptVersion": 1
     },
     "ja/Netlist-Editor.md": {
-      "fingerprint": "64f29bddd35f52ed9e2be7dba17505ffcd754cc4f59cae9406b6f7ae689ae029",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "a333f7e3c22fa2680216ae95d8cc7a08b571c332919094814823ad892783d868",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Custom-symbol-libraries.md": {
-      "fingerprint": "1776177a2976ff152b2103d650c144411b8b21f8877a80b7a93466b0b1ecadf3",
-      "sourceHash": "59f4be1c3f567534a33fa19494a0f67417309e69b79602f90326116469cbf89e",
+      "fingerprint": "a2466c2159a124efed78401188434f91e1c5aa505636062a1fda21b79aab1f09",
+      "sourceHash": "ae8afa6612a1c01234c2fda26a768005ae898091d1bcf8c1a801d344269372e7",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Editing-a-Symbol.md": {
-      "fingerprint": "3cfa413d286c109d655403b5996aaf82aa8010fe4f4d6860c40045f123202539",
-      "sourceHash": "c6bf2ca50877120f05f0df5863410e3f0c522dfd7c55ab497b82cab23096cf26",
+      "fingerprint": "d50166c5051d10ad7e6f81fbc470761b2235d374790b956e6b9994305fe0b7f8",
+      "sourceHash": "b45d1cd6c992b395e751dd603c052eeebf87f2c2389c4bf53606111fe372a9cc",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Netlist-Editor.md": {
-      "fingerprint": "93b0d10c3023fd4c0b5dc479079b6f161f210892b19d4b83a6fa81b0f7c7c91c",
-      "sourceHash": "020a57b81dd635a7425d964271906e298737b25a2c9e3a9e081ee441f60888ed",
+      "fingerprint": "586a22d437d36d58f8e404a2d63a6d739e23796d326973a02ea68e7221cab9af",
+      "sourceHash": "f50638c8b4e458f67cb689b7ff4e81b93866da0d3e064d4de3c05e12051dfa81",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2162,38 +2162,38 @@
       "promptVersion": 1
     },
     "es/Bundled-Examples.md": {
-      "fingerprint": "ebda5818d880dd9ab9747294233b9a98b727f3c079b1853aa19c043cc37f8538",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "bbb90c2fe504bca61ffc733d1098b3b24dc0f63ca83fe2d506d427e4efb717ba",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Bundled-Examples.md": {
-      "fingerprint": "f20514bd9c6e619edd6cae5161182708d6651e9c290c08e5b96226d321521f91",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "fe24771b54e92c01c62b1d2fd1d05e77733dd158f69e86b6179dfd47cf388420",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Bundled-Examples.md": {
-      "fingerprint": "f5370c03e0914eaf3c42ff55f6f636fbc7a0365d4a58d0ba43bb3c4360dffbfc",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "52864b52eafb2429e0fa70fd1657cf4bee39e74637e4ae2ae09f8ddd8b33a74f",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Bundled-Examples.md": {
-      "fingerprint": "c2e6b62e7dd285c34c50a3a8155e5de2104b30a2847b4247fb7a29c088ae9c92",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "eecaed45f24290662d9eef87611e93bf5f7e41f8dd27387a34b7a4a5e57b0927",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Bundled-Examples.md": {
-      "fingerprint": "401dbb03efc4ede302b0240b1b1bfb54e1fbb366914ad0c86495abce1f286713",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "1a638df9266858792b7f1da3bc75d963a7f9a38dca206f9952798534755d7f49",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "nl/Bundled-Examples.md": {
-      "fingerprint": "1c50e977dbe83a5f5c12150ed5aa92d0d1d3821c844a19a71984b1506961379d",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "e17a30d123527020c3e7bf14763b8310933660460719d0bb843f770acc1652bb",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2204,8 +2204,8 @@
       "promptVersion": 1
     },
     "fr/Bundled-Examples.md": {
-      "fingerprint": "bf57be090b29936b3ca59c652029260d2bf2bcdaf9207ac78990b4debb5b51f2",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "7a22453d14d802dde9a74fa6017ff539031c6b5abe6f7c6e58c0012270784ca3",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2240,8 +2240,8 @@
       "promptVersion": 1
     },
     "pl/Bundled-Examples.md": {
-      "fingerprint": "79502052d978d51fd0d6cdd32950fb76262f03cdbbd5692312ba5086c9f05d6a",
-      "sourceHash": "945c9e4503307ede56a571520bc375b4c463d9c872f4e8b2270bc1225a271701",
+      "fingerprint": "b2787b412c71af01603cb4c6a61d01092cd86f2f763ce0eca6c37481e6907075",
+      "sourceHash": "d6888d8e25525c303bb7c1001bd0f31987cbc60667c0214f4d63c70f49c607f5",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -2816,8 +2816,8 @@
       "promptVersion": 1
     },
     "nl/Simulation.md": {
-      "fingerprint": "6cbc272b6d785a3faced06ca3741902c0863a67fa1c5b3bb6b20de04b5d8378c",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "4e0cc07d369a42ca974f364657952207370fa94d7f0e488f176a61d7944365ad",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3032,8 +3032,8 @@
       "promptVersion": 1
     },
     "es/Simulation.md": {
-      "fingerprint": "cc4376c93d524e1343063f5797495c3e5ffe01940fd588486d50e837590a8c03",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "c40c45125bc4f515ba5fc25d1a8dd97939ea2a37237a049e6aedd858859fc9c3",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3086,8 +3086,8 @@
       "promptVersion": 1
     },
     "fr/Simulation.md": {
-      "fingerprint": "de4cb5a4d833d9b5ae15732c0c75454077967c8729ab3a22a82db7a64d32417b",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "c2282dbeb554e9484792df595b47fc9b0710fbf5b462b59b9805db56f4d4474b",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3104,14 +3104,14 @@
       "promptVersion": 1
     },
     "it/Simulation.md": {
-      "fingerprint": "a28e0185c22712451438aa1ca95707eccfb07d1ca5a1c7688d4bd0674e66c32e",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "5d3469e5014fc072355d8dbd6e80ad3f9f760461e99f3c93ad81b7fb8d69bdd9",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/Simulation.md": {
-      "fingerprint": "0f53f1bb7053fe569658b371f87a1607121cb6f8e591806191a7860fcc1259e3",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "db49bc426919d0ccaeedccbf80189531e0d15c2c9fd048a989158a231cba9a6d",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3170,8 +3170,8 @@
       "promptVersion": 1
     },
     "de/Simulation.md": {
-      "fingerprint": "3aeea61a77ab44eefb00f189f897b0332749ac2cf7f205a39ee0557e59dea762",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "e45d821928e022862ffc697b2b4a559d52af9834b4d02b198e0e72348bdb830f",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3506,8 +3506,8 @@
       "promptVersion": 1
     },
     "ja/Simulation.md": {
-      "fingerprint": "88d3f7aa1e19fabfe685c4cb676a5b0f0f87b8eff0eb850a582300571c214996",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "2e6dc2a6912459d7353bbeb2a1d5b70440f6514956d4255d414b29307524b9ea",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3566,8 +3566,8 @@
       "promptVersion": 1
     },
     "zh-CN/Simulation.md": {
-      "fingerprint": "e03247240d4f1796c84ff282c97c00c783b26d8266de1ca4e6bd897fb3b8d9f1",
-      "sourceHash": "380c6f8c3b0a9a92b592774dc4457e25ffa4700ff7269a1f534985756bb2155f",
+      "fingerprint": "e720d37ae6f5f35212db69f6cd53e80e07a9019ac5ffc5783b0e7c7b98c7631b",
+      "sourceHash": "c978790fb5717254612b3beb71cca2345d5ca311fe59c148ca8fdadbad2e54e8",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
@@ -3698,50 +3698,242 @@
       "promptVersion": 1
     },
     "nl/Bundled-SPICE-Models.md": {
-      "fingerprint": "f1f137c95f348ec979364a2534628ddcf11d65ca57d7e84fe55f84698c342a3d",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "93c4be5e27ee29adece6011c1f835e459126ef07fcc02b1b4510de9daacfbb1c",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "fr/Bundled-SPICE-Models.md": {
-      "fingerprint": "936a996e95f124898677c059d3c1949b42a203d83d84a6baba5b5c4b8035e4ef",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "1afa27e1bc411c6ea83ddbfa277fd66fb547ce50f545e4478a82c4ce3f397701",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "es/Bundled-SPICE-Models.md": {
-      "fingerprint": "76f1606492aa1e0dc9575c9c6432ec56f9043e273f57c1668231297fc745d31a",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "6bd6fa8b313f4e71e6571abe1f9dc5473f20c6697667e8edd948c2080ad32e23",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "de/Bundled-SPICE-Models.md": {
-      "fingerprint": "baa07d6ecde191c01e3a5bbef000f323df561cd025956ca6159157c6509fb62b",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "567b85bb55440e26725a1164d483151e46edea3f31c6041c6601c6ca835146d0",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "it/Bundled-SPICE-Models.md": {
-      "fingerprint": "63874354bc58ed4d76aeaaff18738297b35763fa52b954d2953f4b3e4e4e3c4d",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "7c3d8ea717430ece549df122e90096b17ac3bd6e8e591dd3be1f161900b6a50a",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "ja/Bundled-SPICE-Models.md": {
-      "fingerprint": "bead6d239184db06e62a6a5958488c8186a39766a41be9a0da21d8566fe027a3",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "3dee36506deead69c48a84dc405b7468a400e96fa211ae182be70fc03576405e",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "pl/Bundled-SPICE-Models.md": {
-      "fingerprint": "df101210db88ba5f2120912fb67b341680bde24ed3838b1f4ffe3e357d997025",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "6c6d47b08e2b7ae623c62a725c1bae1aaede9ed022ad299006e26686b999c29a",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
       "model": "gpt-6-luna",
       "promptVersion": 1
     },
     "zh-CN/Bundled-SPICE-Models.md": {
-      "fingerprint": "d98ffa667fb7f70754dd15f96947fab9b8254ff63d96e5c736af560a3a67f823",
-      "sourceHash": "112d02e5991f3b0ab6d3c058758a4ba7f828d9aef59a4bc7d7ef3e6551e31768",
+      "fingerprint": "2222dd954cb53fe286896d30b794c8324da8e17056ca665fef4cdf422e341bf2",
+      "sourceHash": "94a72cd6030b6b77b675640140f184dc763aa8616d6572a12244bf9d7d110143",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "nl/Cloud-storage.md": {
+      "fingerprint": "e1c611ce15ee1c43f92873713b27c45792a6407bad06e90b801f14576d0f891f",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "nl/Hierarchical-Designs.md": {
+      "fingerprint": "cd35ebe0d75aad903fe49551d14d4c25f0e4f911dafb916dd0c30583554a4100",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "nl/Project-Source-Control.md": {
+      "fingerprint": "265a1cfb04d2071b023545469c0edf3e8041dc262606f2b8d352d0256ac6fb16",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "nl/Projects.md": {
+      "fingerprint": "f3414fb8f56ce23341d481e28d46cd4f18db298b646b96228036117b6fb7187c",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "fr/Cloud-storage.md": {
+      "fingerprint": "d3a1ac925c5a1b52ef089f91cf54e4902c3cb504ca928caea7dcdcdab18aaec9",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "fr/Hierarchical-Designs.md": {
+      "fingerprint": "58741bcf5550f6d1d31db1b17c43192964205572883d9345eac89238b42eb1f8",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "fr/Project-Source-Control.md": {
+      "fingerprint": "fdbe39bc846e48e3ab6b77f16796a15da441d1cbeeb06313c1474e0394de8fc1",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "fr/Projects.md": {
+      "fingerprint": "cb292afc9f130fa4e37db98225b8aec2cd1c0decb4ac6a7290469e7fbd4729fb",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "es/Cloud-storage.md": {
+      "fingerprint": "466a0c2dc3a667e0946d991e557b965c89f5e6b86bb2cf876c261604c9b4b8db",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "es/Hierarchical-Designs.md": {
+      "fingerprint": "c44bffca5e12d7d807292516847e72e0d6e81761f99dda17a9e2479698e842fa",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "es/Project-Source-Control.md": {
+      "fingerprint": "0523c56a0dedf8bc8855b3b02be277acf3e912cf06149f1e2e14bf0ca513c774",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "es/Projects.md": {
+      "fingerprint": "3ec254a0815d7600fbf42f233bcdc836d39c6ef38993283bc333fdba9e8314b1",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "de/Cloud-storage.md": {
+      "fingerprint": "eac1ef105dbe08b6d3f014c016ecd5da0bee353d60f80f642dc2b5d7c1c05d4e",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "de/Hierarchical-Designs.md": {
+      "fingerprint": "de59d480b11f67d00b27ee96117b846bcc70d3e481f84c7e41a22abb72cc3fb4",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "de/Project-Source-Control.md": {
+      "fingerprint": "aa798c1c46f9ca08397860bef239d96326551adeb5448fc9e25deb2caaa9cecf",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "de/Projects.md": {
+      "fingerprint": "4edf9c92c48bb1280bd4161cb5d99164fb12da00a0a193b14cc3c3f1a299e7ab",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "it/Cloud-storage.md": {
+      "fingerprint": "661471227090d10c67ebcde46309cc9eb492480338a25932ec79753bdd92d718",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "it/Hierarchical-Designs.md": {
+      "fingerprint": "f01e7f99a7d3f3bbdb612bfc798cd33d1607c70a5fca98e558a29ce9fe1762f3",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "it/Project-Source-Control.md": {
+      "fingerprint": "4ee30d64091ff1824ce7168eec9d68504451df459ad14b73ae5ad1718b3f3ff7",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "it/Projects.md": {
+      "fingerprint": "0bea2065eb25038feb730b0631de891b400a4629b8de50be34c52df065ec30e9",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "ja/Cloud-storage.md": {
+      "fingerprint": "c764fe917e130c077ab2cd59f21d8018abf1fbc967f2c18fb7a810de7c0ac0b0",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "pl/Cloud-storage.md": {
+      "fingerprint": "e53a586ee6a951756313e002c48837a67fc8301dec0c398574772e4618e56024",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "pl/Hierarchical-Designs.md": {
+      "fingerprint": "8a66643af6a81dfad1291bbfb2359c12cb1804a484d814284cdbd8fc80c59fa2",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "zh-CN/Cloud-storage.md": {
+      "fingerprint": "9421fe2c5ee93651ea04f45001bed9fa963f74449e19e3532788ef9cf586319f",
+      "sourceHash": "26203848c177e1d982ece6101c85d8e527653b58d9b00dad92388e455984828e",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "zh-CN/Hierarchical-Designs.md": {
+      "fingerprint": "da48fd7149819b0001ac8a9efef0dd89eaead2fa11ae75393293ed92b277911a",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "zh-CN/Projects.md": {
+      "fingerprint": "dad9989aa2f5e985a1b7a2e25d915c9ef06a4ce2e9afe252719ae91d503e58b5",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "ja/Hierarchical-Designs.md": {
+      "fingerprint": "1a356feabce2bd83dd9c96e27ac2f417506d83b1057a6d871e953f169b818dfa",
+      "sourceHash": "e04282f4ad1e9c6b51a6bb702edd3e1524754c55309718633147d9fa4fb02cf5",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "ja/Project-Source-Control.md": {
+      "fingerprint": "ca8e9ac46213c3b7d5bdd824e588bb3771c4bab710c0a4833a9a39a67a28addc",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "ja/Projects.md": {
+      "fingerprint": "a5ede581bbbc42ab790f7c3e402161e842c6e7be318524bb5983ee773066762b",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "pl/Project-Source-Control.md": {
+      "fingerprint": "807c7276da677250a8b8da04909c988f2b0db901a8e88ddae2617c063166d35a",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "pl/Projects.md": {
+      "fingerprint": "bebfaefb8c04da8d18e194a1c62bc76e2718f80fb30defc773408571509b23f1",
+      "sourceHash": "2944835d38524fd4e77b88b276ef2c2e6100c036bdc8c25b1a22e963d582cca6",
+      "model": "gpt-6-luna",
+      "promptVersion": 1
+    },
+    "zh-CN/Project-Source-Control.md": {
+      "fingerprint": "6202ae0ecc208040261745c2db7c2c72ecd326f1bb60941cf3b90e98f9f954ad",
+      "sourceHash": "742626d3f591614fb000f192d3afac890c1841a8b0cf5222f980186af47ea3ce",
       "model": "gpt-6-luna",
       "promptVersion": 1
     }

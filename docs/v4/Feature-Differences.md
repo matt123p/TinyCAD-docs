@@ -58,17 +58,17 @@ This page summarizes key differences between TinyCAD web and desktop.
 			</tr>
 			<tr>
 				<th scope="row">Project folders, Files panel and file tabs</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Cloud storage</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
-				<td>Open a local folder in Desktop or Workspace, a folder directly in My Drive, or a folder inside TinyCAD’s OneDrive or Dropbox app folder. Drop local files in the Files panel to copy them into the project. See <a href="../Projects/">Projects</a>.</td>
+				<td>In the browser, this requires cloud storage (Google Drive, Microsoft OneDrive or Dropbox). Choose a folder directly in My Drive or inside TinyCAD’s OneDrive or Dropbox app folder. Desktop and Workspace can open a local folder. Drop local files in the Files panel to copy them into the project. See <a href="../Projects/">Projects</a>.</td>
 			</tr>
 			<tr>
 				<th scope="row">Project-specific custom libraries</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Cloud storage</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
-				<td>Project mode remembers a custom library list for each folder. All editions also support ordinary custom libraries.</td>
+				<td>In the browser, this requires cloud storage (Google Drive, Microsoft OneDrive or Dropbox). Project mode remembers a custom library list for each folder. All editions also support ordinary custom libraries.</td>
 			</tr>
 			<tr>
 				<th scope="row">Integrated Git source control</th>
@@ -255,24 +255,24 @@ This page summarizes key differences between TinyCAD web and desktop.
 			</tr>
 			<tr>
 				<th scope="row">Multi-file hierarchical drawings</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Cloud storage</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
-				<td>Use <a href="../Hierarchical-Designs/">Project mode</a> in v4 Desktop or a connected cloud provider. In v3, use the <a href="/v3/Using-multiple-sheet-schematics/#using-hierarchical-designs">legacy hierarchy commands</a>.</td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
+				<td>In the browser, this requires cloud storage (Google Drive, Microsoft OneDrive or Dropbox). Use <a href="../Hierarchical-Designs/">Project mode</a> in v4. In v3, use the <a href="/v3/Using-multiple-sheet-schematics/#using-hierarchical-designs">legacy hierarchy commands</a>.</td>
 			</tr>
 			<tr>
 				<th scope="row">Hierarchy panel and Child Design files picker</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Cloud storage</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
-				<td>Browse, search and place linked drawings in Project mode.</td>
+				<td>In the browser, this requires cloud storage (Google Drive, Microsoft OneDrive or Dropbox). Browse, search and place linked drawings in Project mode.</td>
 			</tr>
 			<tr>
 				<th scope="row">Bundled stereo amplifier project</th>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--partial"><span aria-hidden="true">!</span> Cloud storage</span></td>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
-				<td>The example copies three linked drawings into a new project folder. See <a href="../Bundled-Examples/#stereo-transistor-headphone-amplifier-project">Bundled examples</a>.</td>
+				<td>In the browser, this requires cloud storage (Google Drive, Microsoft OneDrive or Dropbox). The example copies three linked drawings into a new project folder. See <a href="../Bundled-Examples/#stereo-transistor-headphone-amplifier-project">Bundled examples</a>.</td>
 			</tr>
 
 			<tr class="comparison-table-section">

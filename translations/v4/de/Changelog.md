@@ -1,99 +1,127 @@
 ---
 layout: default
 ---
-# TinyCAD-Änderungsprotokoll
+# Änderungsprotokoll von TinyCAD
 {: #tinycad-changelog}
 
 
-## Nicht veröffentlicht
+## Unveröffentlicht
 {: #unreleased}
 
-### Hinzugefügt
-{: #unreleased-added}
+- Verbinden Sie [Google Drive, Microsoft OneDrive oder Dropbox](../Cloud-storage/) über das Kontomenü. OneDrive und Dropbox verwenden einen dedizierten TinyCAD-App-Ordner; Google Drive verwendet dateibezugriff. TinyCAD fordert Sie zur Anmeldung auf, wenn Sie eine Cloud-Datei eines nicht verbundenen Anbieters öffnen. Sie können sich auch direkt über die Projektauswahl anmelden. Es kann jeweils nur ein Anbieter verbunden sein. Eine dezente Aktivitätsanzeige weist auf ausstehende Cloud-Vorgänge hin.
+- **Datei → Öffnen** und **Zuletzt geöffnet** bleiben innerhalb eines Projekts verfügbar. Dateien außerhalb des Projekts werden in einer separaten Fenster- oder Registerkarte in den Editionen Browser, Desktop und Workspace geöffnet.
+- Die Oberflächenübersetzungen umfassen alle neun unterstützten Sprachen, einschließlich Quellcodeverwaltung für Projekte, Simulation und Steuerelemente für KI-Verbindungen.
 
-- [Gebündelte SPICE-Modelle](../SPICE-output/) mit Offline-Suche, Modellbeschreibungen, Quell-Links und Pin-Zuordnung. Alle 29 Symbole der SPICE Essentials haben verknüpfte Standardmodelle, einschließlich einfacher passiver Bauteile und der OpenJellyBean-Pakete für LM358 und LM324.
-- Der [Desktop-KI-Assistent](../AI-Assistant/) kann Modelle prüfen und auf Anfrage für SPICE-Unterstützung eine verknüpfte oder benutzerdefinierte Definition festlegen.
-- Der [KiCad-Symbolimport](../Importing-Symbols-from-KiCAD/) kann unterstützte eingebettete oder begleitende SPICE-Modelle als bearbeitbare benutzerdefinierte Definitionen in TinyCAD übernehmen.
+- [Der Projektmodus](../Projects/) ist in Desktop und Workspace sowie mit Google Drive, Microsoft OneDrive oder Dropbox verfügbar. Ziehen Sie lokale Dateien in den Projekt-Explorer, um sie in das Projekt oder einen Unterordner zu kopieren. Verwenden Sie in browserbasiertem Cloud-Speicher **Projekt öffnen**, um ein Projekt zu öffnen, zu erstellen oder in den Papierkorb zu verschieben.
+- Die [Willkommensseite](../Getting-started/#welcome-page) und die Menüs „Datei“ zeigen aktuelle Projekte getrennt von eigenständigen Zeichnungen an. Die Willkommensseite enthält außerdem Anleitungen und Hilfe aus der Community.
+- [Hierarchische Designs](../Hierarchical-Designs/) können mit Zeichnungen innerhalb eines Projekts verknüpft werden. Durchsuchen Sie den Bereich **Hierarchie** und verwenden Sie die [Entwurfsregelprüfung](../Design-Rules-Check/), um Fehler in verknüpften Dateien zu finden. Erkunden Sie eine funktionierende Hierarchie im [Beispiel eines Stereoverstärkers](../Bundled-Examples/#stereo-transistor-headphone-amplifier-project).
+- Die Desktop-[Quellcodeverwaltung](../Project-Source-Control/) umfasst ein Zweigdiagramm und Steuerelemente zum Erstellen, Wechseln und Zusammenführen von Zweigen.
+- Ändern Sie [Schriftart und Schriftgröße von Symbolattributen](../Symbols/#change-the-font-and-size-of-symbol-attributes) für ausgewählte Symbole oder legen Sie zeichnungsweite Standardeinstellungen fest. Verwenden Sie [Drahteigenschaften](../Netlist-Editor/), um den Typ des verbundenen Netzes zu ändern.
+- Verwenden Sie **Speichern unter**, um auszuwählen, wo [Stücklisten](../Bill-Of-Materials/), [Netzlisten](../Generate-Netlist/) und [VHDL-Dateien](../VHDL-output/) in Desktop, Workspace und verbundenem Cloud-Speicher gespeichert werden. Desktop-Projekte speichern für jedes Schaltbild die Exportziele. In der Browser-Symbolleiste sind SVG und PDF unter **Exportieren** sowie Netzlisten-, SPICE- und VHDL-Ausgabe unter **Generieren** gruppiert.
 
-### Geändert
-{: #unreleased-changed}
+## v4.1.2 — 24. November 2026
+{: #v412--24-november-2026}
+{: #v412}
 
-- Die Standardbauteile in den SPICE- und XSPICE-Tutorials verwenden verknüpfte Modelle und behalten ihre ursprünglichen Simulationsergebnisse bei.
-- Platzierungen aus Standardbibliotheken zeigen das bearbeitbare Feld „Name“ an. Die gebündelten Zeichnungen von Geräten und Netzwerken enthalten in Markdown formatierte Hinweise.
+Diese Version stellt das direkte Drucken unter Windows wieder her, verbessert die Namen der Symbole in der Standardbibliothek und erweitert den mitgelieferten SPICE-Modellkatalog.
+
+### Drucken und Seiteneinrichtung
+{: #printing-and-page-setup}
+
+- Die [Desktop-Druckvorschau](../Printing/) ermöglicht die Auswahl von Blättern und das Speichern von Drucker, Papierformat, Ausrichtung, Kopien, Farbmodus und Einstellungen für beidseitigen Druck. **Drucken** sendet die ausgewählten Blätter direkt an den gewählten Drucker oder den Systemstandarddrucker.
+- **Erweitert drucken…** öffnet eine PDF-Datei der ausgewählten Blätter. Unter Linux öffnet TinyCAD außerdem den Systemdruckdialog und lässt die PDF-Datei geöffnet, wenn Sie abbrechen. Direktes Drucken funktioniert auch, wenn TinyCAD über Werkzeuge wie VS Code Snap unter GNOME Wayland gestartet wird.
+- [Seitengröße](../Page-Size/) akzeptiert Maße in Millimetern oder Zoll.
+
+### Symbole und Beispiele
+{: #symbols-and-examples}
+
+- Neu platzierte Symbole aus der Standardbibliothek zeigen standardmäßig ihr bearbeitbares Feld **Name** an. Doppelte Namensbeschriftungen wurden aus ihren Grafiken entfernt.
+- Mitgelieferte Geräte- und Netzwerkzeichnungen veranschaulichen Markdown-Formatierung in ihren Notizen.
+
+### Simulation
+{: #simulation}
+
+- Durchsuchen Sie [mitgelieferte SPICE-Modelle](../Bundled-SPICE-Models/) offline im Symboleditor oder auf einer platzierten Komponente. Alle 29 Symbole der SPICE Essentials verfügen über verknüpfte Modelle und vordefinierte Pin-Zuordnungen, einschließlich OpenJellyBean-Modellen für den LM358 und LM324.
+- Wenn Sie um SPICE-Unterstützung bitten, kann der Desktop-[KI-Assistent](../AI-Assistant/) den Katalog durchsuchen, Modelltext und Pin-Zuordnungen prüfen und ein Modell anhängen oder festlegen.
+- Der [KiCad-Symbolimport](../Importing-Symbols-from-KiCAD/) erhält unterstützte eingebettete oder mitgelieferte SPICE-Modelle als bearbeitbare benutzerdefinierte Definitionen, einschließlich Pin-Zuordnungen und Parameterüberschreibungen.
+- Bauteile aus den SPICE- und XSPICE-Tutorials verwenden verknüpfte Modelle und behalten ihre ursprünglichen Simulationsergebnisse bei.
+
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.2)
 
 ## v4.1.1 — 20. November 2026
+{: #v411--20-november-2026}
 {: #v411}
 
-- Linux-Snap startet jetzt zuverlässig, da die Electron-Laufzeitbibliotheken mitgeliefert und auf Wayland-Desktops XWayland verwendet wird.
+- Linux-Snap-Startproblem behoben, indem die Electron-Laufzeitbibliotheken mitgeliefert und unter Wayland-Desktops XWayland verwendet wird.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.1)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.1)
 
 ## v4.1.0 — 18. November 2026
+{: #v410--18-november-2026}
 {: #v410}
 
 ### Hinzugefügt
 {: #added}
 
-- [KI-gestützte Bearbeitung von Symbolen, Bibliotheken und Schaltungen](../AI-Assistant/), einschließlich angehängter Datenblätter/Bilder, gebündelter und Online-Symbolsuche, direkter Änderungen am aktiven Dokument, rückgängig machbarer Änderungen, Anbieter-/Modelleinstellungen und Verbindungen zu lokalem Ollama.
+- [KI-gestützte Bearbeitung von Symbolen, Bibliotheken und Schaltungen](../AI-Assistant/), einschließlich angehängter Datenblätter/Bilder, mitgelieferter und Online-Symbolsuche, direkter Änderungen am aktiven Dokument, rückgängig machbarer Änderungen, Anbieter-/Modelleinstellungen und lokaler Ollama-Verbindungen.
 
-- [Integrierte Simulation](../Simulation/) mit lokalem ngspice im Browser und auf dem Desktop, mit Arbeitspunkt-, Transienten-, AC-, DC-Sweep-, Rausch-, Übertragungsfunktions- und Pol-Nullstellen-Analysen. [Ereignisgesteuertes XSPICE](../XSPICE/) wird auf dem Desktop unterstützt.
-- [Quellen, Messsonden und virtuelle Instrumente](../Simulation-Sources-and-Instruments/), einschließlich Oszilloskopen, Multimetern, Funktionsgeneratoren und Laborstromversorgungen.
-- [Circuit Explorer](../Simulation-Charts-and-Measurements/) zum Abstimmen, für Sweeps, benannte Messungen, Anforderungen, DC-Überlagerungen, Toleranzstudien, Testfälle sowie Untersuchungen von Leistung und Belastung.
-- [Komprimierte `.dzn`-Zeichnungen](../Simulation/#dzn-simulation-drawings), die Schaltung, Modelle, Simulationseinstellungen und optionale Ergebnisse zusammenhalten. Ausführungshistorie und Ergebniss-Exporte unterstützen Vergleiche und den Austausch; „Ohne Ergebnisse speichern“ erstellt eine kleinere Kopie.
-- [Gebündelte Bibliotheken](../Bundled-Libraries/) für Netzwerktopologien, eingebettete Platinen und Smart-Home-Module, Audio, Laborgeräte, Motoren/Bewegungssteuerung und Solar-/Batterieplanung sowie modellierte SPICE-, Logik-, Funktions- und Sensorkollektionen. Wählen Sie diese im Bibliotheksauswahldialog auf der Registerkarte „Standard“ aus.
-- [Sieben bearbeitbare Zeichnungsbeispiele](../Bundled-Examples/) zu Transistorverstärkern, Büronetzwerken, ESP32-Klima-/Anzeigestationen, Solar-/Batteriehäusern, Podcast-Studios, Laborarbeitsplätzen und Motorsteuerungs-Arbeitsplätzen, mit eingebetteten Symbolen und Erläuterungen.
-- [SPICE- und XSPICE-Lernprogramme](../Simulation-Tutorials/): elf analoge und sechs digitale Kapitel mit 28 unterschiedlichen ausführbaren Zeichnungen, Modelldefinitionen, Analyseeinstellungen und gespeicherten Referenzmessungen.
-- [Aufräumen des Layouts](../Layout-Tidy-Up/) für ganze Blätter oder ausgewählte Elemente, mit geringer/mittlerer/hoher Stärke, Abbrechen, Verbindungsprüfungen und einstufigem Rückgängigmachen.
+- [Integrierte Simulation](../Simulation/) mit lokalem ngspice im Browser und unter Desktop, mit Arbeitspunkt-, Transienten-, AC-, DC-Sweep-, Rausch-, Übertragungsfunktions- und Pol-Nullstellen-Analysen. [Ereignisgesteuertes XSPICE](../XSPICE/) wird unter Desktop unterstützt.
+- [Quellen, Tastköpfe und virtuelle Messgeräte](../Simulation-Sources-and-Instruments/), darunter Oszilloskope, Multimeter, Funktionsgeneratoren und Labornetzgeräte.
+- [Circuit Explorer](../Simulation-Charts-and-Measurements/) zum Abstimmen, für Sweeps, benannte Messungen, Anforderungen, DC-Überlagerungen, Toleranzstudien, Testfälle und Untersuchungen von Leistung und Belastung.
+- [Komprimierte `.dzn` Zeichnungen](../Simulation/#dzn-simulation-drawings), in denen Schaltung, Modelle, Simulationseinstellungen und optionale Ergebnisse zusammenbleiben. Ausführungshistorie und Ergebnisausgaben unterstützen Vergleiche und den Austausch; mit „Ohne Ergebnisse speichern“ wird eine kleinere Kopie erstellt.
+- [Mitgelieferte Bibliotheken](../Bundled-Libraries/) für Netzwerklayouts, Embedded-Boards und Smart-Home-Module, Audio, Laborgeräte, Motoren/Bewegungssteuerung und Solar-/Batterieplanung sowie modellierte SPICE-, Logik-, Funktions- und Sensorkollektionen. Wählen Sie sie im Register „Standard“ der Bibliotheksauswahl aus.
+- [Sieben bearbeitbare Zeichnungsbeispiele](../Bundled-Examples/) zu den Themen ursprünglicher Transistorverstärker, Büronetzwerk, ESP32-Klima-/Anzeigestation, Solar-/Batteriehaus, Podcaststudio, Laborarbeitsplatz und Motorsteuerungsarbeitsplatz, mit eingebetteten Symbolen und Erläuterungen.
+- [SPICE- und XSPICE-Tutorials](../Simulation-Tutorials/): elf analoge und sechs digitale Kapitel mit 28 verschiedenen ausführbaren Zeichnungen, Modelldefinitionen, Analyseeinstellungen und beibehaltenen Referenzaufzeichnungen.
+- [Aufräumen des Layouts](../Layout-Tidy-Up/) für ganze Blätter oder ausgewählte Elemente, mit geringer/mittlerer/hoher Stärke, Abbrechen, Verbindungsprüfung und einstufigem Rückgängigmachen.
 
 ### Geändert
 {: #changed}
 
-- „Beispiel öffnen“ und „Erklärung“ befinden sich in der Browser-Titelleiste. Auf dem Desktop gibt es „Datei → Beispiel öffnen“ und „Ansicht → Erklärung anzeigen“.
-- Das Menü „Ansicht“ auf dem Desktop enthält „Diagramme anzeigen“; der Simulationsmenüpunkt in der Symbolleiste behält seinen Diagramm-Umschalter.
-- „Automatisches Layout“ befindet sich in der Symbolleiste neben „Simulation“ und ist außerdem im Menü „Werkzeuge“ auf dem Desktop verfügbar.
+- „Beispiel öffnen“ und „Erläuterung“ befinden sich in der Browser-Titelleiste. Desktop bietet „Datei → Beispiel öffnen“ und „Ansicht → Erläuterung anzeigen“.
+- Das Menü „Ansicht“ von Desktop enthält „Diagramme anzeigen“; das Menü „Simulation“ der Symbolleiste behält seinen Diagrammschalter.
+- „Automatisches Layout“ befindet sich neben „Simulation“ in der Symbolleiste und ist auch im Menü „Werkzeuge“ von Desktop verfügbar.
 
 ### Behoben
 {: #fixed}
 
-- Ziehbare Vorschauen der Komponentengrafiken in den Ergebnissen der Auswahldialoge „Standard“, „Meine Bibliotheken“ und „Online“ wiederhergestellt.
-- Grafiken eingebetteter Controller, Sensoren und Displays auf praxisgerechte Größen für das Seitenlayout verkleinert, wobei Pin-Identitäten und Verdrahtungspositionen erhalten bleiben.
+- Ziehbare Vorschauen der Komponentengrafiken in den Ergebnissen der Auswahlbereiche „Standard“, „Meine Bibliotheken“ und „Online“ wiederhergestellt.
+- Grafiken von Embedded-Controllern, Sensoren und Displays auf praxisgerechte Seitengrößen verkleinert, wobei Pin-Identitäten und Verdrahtungspositionen erhalten bleiben.
 - Verhindert, dass Layoutänderungen unerwünschte Verbindungen an Drahtenden, Knicken oder Buchsen erzeugen; Pin-Ausgänge verbessert und unnötige Umwege entfernt.
-- Kleine Kästchen für Anschlussbeschriftungen entfernt, die Text in Labor- und Bewegungssteuerungssymbolen überlagern, und die betroffenen Beispiele aktualisiert.
-- Fehlerberichte und Diagnosemeldungen der Simulation, Verstärkerläufe im Browser, ausgekoppelte Diagramme und unabhängige Beispielerklärungsfenster verbessert.
-
-- Die Seitenhintergrundfarbe wird auch bei ausgeblendeten Linealen angewendet; außerdem wurde ein Absturz bei der Auswahl ausgeblendeter Pins behoben.
+- Kleine Anschlussbeschriftungsfelder entfernt, die Text in Labor- und Bewegungssteuerungssymbolen überlagern, und die betroffenen Beispiele aktualisiert.
+- Simulationsfehlermeldungen und Diagnosen, Verstärkerläufe im Browser, herausgelöste Diagramme und unabhängige Beispiel-Erläuterungsfenster verbessert.
+- Seitenhintergrundfarbe angewendet, wenn Lineale ausgeblendet sind, und Absturz bei Auswahl eines verborgenen Pins behoben.
 
 ### Handbuch
 {: #manual}
 
-- Einen [Leitfaden zu Bildern](../Images/) hinzugefügt, der Kopieren und Einfügen, Dateiimport und Formatkonvertierung, festes Seitenverhältnis, Pixelbeschneidung und das Speichern von Bildern zusammen mit der Zeichnung behandelt.
+- Einen [Leitfaden zu Bildern](../Images/) hinzufügen, der Kopieren und Einfügen, Dateiimport und Formatkonvertierung, festes Seitenverhältnis, Pixelbeschneidung und das Speichern von Bildern mit der Zeichnung behandelt.
 
-- Einen vollständigen [Leitfaden zum KI-Assistenten](../AI-Assistant/) hinzugefügt, der die Erstellung von Symbolen/Bibliotheken und Schaltungen, die Anbietereinrichtung mit Screenshots, lokales Ollama, Dokumentanhänge, Beispiel-Prompts und die Überprüfung generierter Ergebnisse behandelt.
+- Einen vollständigen [Leitfaden zum KI-Assistenten](../AI-Assistant/) hinzufügen, der Symbol-/Bibliotheks- und Schaltungserstellung, Anbietereinrichtung mit Screenshots, lokales Ollama, Dokumentanhänge, Beispielaufforderungen und die Überprüfung generierter Ergebnisse behandelt.
 
-- Leitfäden zum Auffinden und Verwenden gebündelter Bibliotheken und Beispiele hinzugefügt und die ausschließlich den Export beschreibende SPICE-Darstellung durch den integrierten Simulationsablauf ersetzt.
-- Referenzen zu Analysen, Modellen, Instrumenten, Diagrammen, Messungen und Fehlerbehebung hinzugefügt, mit Links zur offiziellen ngspice- und XSPICE-Dokumentation.
-- Die vollständigen vorhandenen Kurse, herunterladbare Zeichnungen/Netzlisten und zehn Videoanleitungen zu Bibliotheken, Beispielen, Layout-Aufräumen, blattübergreifenden Verbindungen und SPICE aufgenommen.
-- [Funktionsunterschiede](../Feature-Differences/) verdeutlicht, einschließlich `.dzn` und der Kompatibilität von Markdown-Textfeldern sowie der XSPICE-Unterstützung im Browser.
-- Das Handbuch in allen acht unterstützten Sprachen aktualisiert, einschließlich Navigation, neuen Referenzseiten, Tutorialtext und Videountertiteln.
+- Anleitungen zum Finden und Verwenden mitgelieferter Bibliotheken und Beispiele hinzufügen und die ausschließlich auf den Export bezogene SPICE-Beschreibung durch den Ablauf der integrierten Simulation ersetzen.
+- Referenzen zu Analysen, Modellen, Messgeräten, Diagrammen, Messungen und Fehlerbehebung mit Links zur offiziellen ngspice- und XSPICE-Dokumentation hinzufügen.
+- Die vollständigen vorhandenen Kurse, herunterladbare Zeichnungen/Netzlisten und zehn Videoanleitungen zu Bibliotheken, Beispielen, Layout-Aufräumen, Mehrblattverbindungen und SPICE aufnehmen.
+- [Funktionsunterschiede](../Feature-Differences/) erläutern, darunter `.dzn` die Kompatibilität von Markdown-Textfeldern und die XSPICE-Unterstützung im Browser.
+- Das Handbuch in allen acht unterstützten Sprachen aktualisieren, einschließlich Navigation, neuer Referenzseiten, Tutorialtexten und Videountertiteln.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.0)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.1.0)
 
 ## v4.0.11
 {: #v4011}
 {: #v4011}
 
-Diese Version ergänzt formatierte Markdown-Notizen, vektorielle SVG-Ausgabe und Steuerelemente für die Drahtführung.
+Diese Version ergänzt formatierte Markdown-Notizen, eine vektorbasierte SVG-Ausgabe und Steuerelemente für die Drahtführung.
 
 - [Markdown-Textfelder](../Text/#markdown-text-boxes): formatierte Notizen mit Listen, Aufgabenlisten und Codeblöcken; derselbe Vektorrenderer für die Zeichnung, den SVG-Export und PDF.
-- Live-Quelltextformatierung lässt bearbeitbare Markierungen sichtbar und richtet sich nach der gewählten Grundschrift, mit entsprechender Cursorposition, Auswahl und Zeilenumbruch.
-- [Drahtführungsmodi](../Wires/#wire-routing-modes): kompakte Auswahl für 90°-, 45°- und freie Führung, wobei eine aktive Vorschau erhalten bleibt.
-- Die Lupenschaltfläche wird erst nach Touch-Eingabe auf der Zeichenfläche angezeigt.
+- Live-Quelltextformatierung lässt bearbeitbare Markierungen sichtbar und berücksichtigt die gewählte Grundschrift, mit entsprechender Positionierung des Textcursors, Auswahl und Zeilenumbruch.
+- [Drahtführungsmodi](../Wires/#wire-routing-modes): kompakte Auswahl für 90°, 45° und freie Führung, die eine aktive Vorschau beibehält.
+- Die Lupenschaltfläche wird erst nach einer Touch-Eingabe auf der Zeichenfläche angezeigt.
 
 ## v4.0.10 — 6. November 2026
 {: #v4010--6-november-2026}
 {: #v4010}
 
-- Die Editor-Symbolleiste bleibt sichtbar, wenn Bibliotheks- oder Schaltplanbereiche mehr vertikalen Platz benötigen.
+- Die Editor-Symbolleiste bleibt sichtbar, wenn Bibliotheks- oder Schaltbildbereiche mehr vertikalen Platz benötigen.
 
 ## v4.0.9 — 4. November 2026
 {: #v409--4-november-2026}
@@ -101,90 +129,92 @@ Diese Version ergänzt formatierte Markdown-Notizen, vektorielle SVG-Ausgabe und
 ### Hinzugefügt
 {: #added-1}
 
-- [Touch-Steuerung](../Touch-controls/), einschließlich direkter Bearbeitung, Verschieben mit zwei Fingern
-  und Pinch-Zoom sowie einer vergrößernden Lupe mit den Steuerelementen „Klicken“, „Ziehen/Ablegen“, „Menü“ und „Schließen“ für präzises Platzieren.
+- [Touch-Steuerelemente](../Touch-controls/), einschließlich direkter Bearbeitung, Verschieben mit zwei Fingern
+  und Zoom per Pinch-Geste sowie einer Lupenfunktion mit den Steuerelementen „Klicken“, „Ziehen/Ablegen“, „Menü“ und „Schließen“ zur präzisen Platzierung.
 - [Größenveränderbarer Bibliotheksbereich und Symbolsortierung](../Using-Symbol-Libraries/),
   einschließlich alphabetischer Sortierung der Suchergebnisse.
 - [Vorübergehendes Ausblenden ausgewählter Objekte](../User-guide/#temporarily-hiding-objects)
   und ein Befehl zum Wiederherstellen aller ausgeblendeten Objekte auf dem aktuellen Blatt.
-- Polnische Benutzeroberflächenübersetzung und übersetzter Text im Dialog „Symbol ersetzen“.
+- Polnische Oberflächenübersetzung und übersetzter Text im Dialogfeld „Symbol ersetzen“.
 
 ### Behoben
 {: #fixed-1}
 
 - [Rasteranzeige und Einrasten](../Snap-to-Grid/) funktionieren unabhängig voneinander, und
-  die Bewegung per Tastatur berücksichtigt deaktiviertes Einrasten.
-- Bitmap-Bilder werden in platzierten Bibliothekssymbolen dargestellt.
-- [Escape bricht Zeichnungs- und Platzierungsvorgänge ab](../Shortcuts/), auch wenn
+  Tastaturbewegungen berücksichtigen die deaktivierte Einrastfunktion.
+- Bitmap-Bilder werden in platzierten Bibliothekssymbolen gerendert.
+- [Esc bricht Zeichen- und Platzierungsaktionen ab](../Shortcuts/), auch wenn
   Steuerelemente der Symbolleiste den Fokus haben.
-- Beim Abbrechen der Desktop-Abfrage zu nicht gespeicherten Änderungen wird das ausstehende Beenden aufgehoben.
-- Pinch-Zoom auf der Zeichenfläche wird nicht mehr mit dem Browser-Seitenzoom kombiniert.
-- Positionierung der Touch-Lupe, Zeigerrückmeldung, Gestenverarbeitung und Ziehen verbessert.
-- Verhalten des Info-Dialogs auf Desktop und macOS verbessert.
+- Beim Abbrechen der Abfrage zu nicht gespeicherten Änderungen in Desktop wird die ausstehende Beendigung aufgehoben.
+- Pinch-Zoom auf der Zeichenfläche verstärkt den Browser-Seitenzoom nicht mehr.
+- Positionierung der Touch-Lupe, Zeigerrückmeldung, Gestensteuerung und Ziehen verbessert.
+- Verhalten des Info-Dialogs unter Desktop und macOS verbessert.
 
 ### Paketierung und Wartung
 {: #packaging-and-maintenance}
 
-- Abhängigkeiten aktualisiert, um Sicherheitslücken zu beheben.
-- Linux-ARMv7-Pakete entfernt, da die Electron-Laufzeit Linux x64 und ARM64 unterstützt. Snap-Pakete richten sich an x64; Debian-Pakete an x64 und ARM64.
+- Abhängigkeiten aktualisiert, um Sicherheitslücken zu schließen.
+- Linux-ARMv7-Pakete entfernt, da die Electron-Laufzeit Linux x64 und ARM64 unterstützt. Snap-Pakete sind für x64 vorgesehen; Debian-Pakete für x64 und ARM64.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.0.9)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.0.9)
 · [Quellcodeänderungen](https://github.com/matt123p/TinyCADv4/compare/v4.0.8...v4.0.9)
 
 ## v4.0.8 — 3. Mai 2026
 {: #v408--3-may-2026}
 
 - Drehung von Stromversorgungssymbolen beim Speichern und erneuten Öffnen einer Zeichnung behoben.
-- Netztypen von Drähten beim Speichern und Laden beibehalten, sodass die Drahtfarben konsistent bleiben.
+- Netztypen von Drähten beim Speichern und Laden erhalten, sodass Drahtfarben konsistent bleiben.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.0.8)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.0.8)
 · [Quellcodeänderungen](https://github.com/matt123p/TinyCADv4/compare/v4.0.7...v4.0.8)
 
 ## v4.0.7 — 13. April 2026
 {: #v407--13-april-2026}
 
 - Drucken in der Desktop-Anwendung behoben.
-- Pinch-Zoom-Verhalten verbessert, um unkontrolliertes Zoomen zu verhindern.
+- Verhalten des Pinch-Zooms verbessert, um unkontrolliertes Zoomen zu verhindern.
 - Serverseitiges Rendern von Bibliothekssymbolen hinzugefügt.
-- Automatisierte Kennzeichnung von Produktions-Builds und Erstellung von GitHub-Releases.
+- Automatisches Markieren von Produktions-Builds und Erstellen von GitHub-Releases eingerichtet.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.0.7)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/v4.0.7)
 · [Quellcodeänderungen](https://github.com/matt123p/TinyCADv4/compare/4.0.6...v4.0.7)
 
 ## v4.0.6 — 29. März 2026
 {: #v406--29-march-2026}
 
-Diese Version umfasst die unter Version 4.0.5 vorgenommenen Entwicklungsänderungen; es gibt kein separates Tag 4.0.5 und kein veröffentlichtes GitHub-Release.
+Diese Version enthält die Entwicklungsänderungen unter Version 4.0.5; es gibt
+kein separates 4.0.5-Tag und kein veröffentlichtes GitHub-Release.
 
 ### Hinzugefügt
 {: #added-2}
 
 - Automatische Drahtführung.
 - „Symbol ersetzen“ zum Ändern einer vorhandenen Komponente in ein anderes Bibliothekssymbol.
-- Automatisches Scrollen beim Ziehen nahe am Rand der Zeichnung.
-- Doppelklick zum Auswählen eines vollständigen Drahts und Dreifachklick zum Auswählen über Knoten und T-Stücke hinweg.
-- Eine Option zum Deaktivieren der Verbindungsanzeige für Beschriftungen.
+- Automatisches Scrollen beim Ziehen in der Nähe des Zeichenflächenrands.
+- Doppelklick wählt einen vollständigen Draht aus, Dreifachklick wählt über
+  Knoten und T-Stellen hinaus aus.
+- Eine Option zum Deaktivieren der Beschriftungs-Verbindungsanzeige.
 
 ### Behoben und verbessert
 {: #fixed-and-improved}
 
-- Bibliotheksordner sind standardmäßig geöffnet und werden bei der Suche aufgeklappt.
-- Textbearbeitung, Zwischenablage-Tastenkürzel, Navigationstasten und Tastaturbeschleuniger verbessert, wenn die Zeichnung den Fokus hat.
+- Bibliotheksordner sind standardmäßig geöffnet und werden bei einer Suche aufgeklappt.
+- Textbearbeitung, Zwischenablage-Tastenkombinationen, Navigationstasten und Tastaturbefehle verbessert, wenn die Zeichnung den Fokus hat.
 - Auswahl mit Strg-Klick, Ziehen mehrerer ausgewählter Objekte und Drehregler behoben.
 - Zeichnungs- und Auswahlrechtecke können in beide Richtungen gezogen werden.
 - Beenden unter macOS behoben und mehrfaches Laden von Bibliotheken unter macOS reduziert.
-- Positionierung von Beschriftungen, Übersetzung der Farbauswahl und Hintergrundverarbeitung der Netzliste behoben.
-- Bezeichnungen von Windows-Installationsprogrammen und AppX-Builds korrigiert.
+- Beschriftungspositionierung, Übersetzung der Farbauswahl und Hintergrundverarbeitung von Netzlisten behoben.
+- Namen der Windows-Installer- und AppX-Builds korrigiert.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/4.0.6)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/4.0.6)
 · [Quellcodeänderungen](https://github.com/matt123p/TinyCADv4/compare/4.0.4...4.0.6)
 
 ## v4.0.4 — Quellcode-Tag, 19. März 2026
 {: #v404--source-tag-19-march-2026}
 
 - [Bibliotheksordner](../Library-Folders/) zum Organisieren von Symbolbibliotheken hinzugefügt.
-- Niederländische Benutzeroberflächenübersetzung hinzugefügt.
-- Build-Artefakte für den Browser und Bereitstellung auf GitHub Pages hinzugefügt.
+- Niederländische Oberflächenübersetzung hinzugefügt.
+- Browser-Build-Artefakte und Bereitstellung auf GitHub Pages hinzugefügt.
 - Snap-Paketierung behoben.
 
 [Quellcodeänderungen](https://github.com/matt123p/TinyCADv4/compare/4.0.3...4.0.4)
@@ -192,7 +222,7 @@ Diese Version umfasst die unter Version 4.0.5 vorgenommenen Entwicklungsänderun
 ## v4.0.3 — Quellcode-Tag, 15. März 2026
 {: #v403--source-tag-15-march-2026}
 
-- Handhabung des macOS-Starts angepasst, um ein Startproblem zu beheben.
+- Startverarbeitung unter macOS angepasst, um ein Startproblem zu beheben.
 
 Das Quellcode-Tag lautet 4.0.3, obwohl die Paketmetadaten weiterhin 4.0.2 angeben.
 
@@ -201,18 +231,21 @@ Das Quellcode-Tag lautet 4.0.3, obwohl die Paketmetadaten weiterhin 4.0.2 angebe
 ## v4.0.2 — 14. März 2026
 {: #v402--14-march-2026}
 
-- Dialog zum Schließen bei nicht gespeicherten Änderungen unter Linux behoben.
-- Zusätzlich zu den vorhandenen ARM-Builds x64-Debian-Pakete hinzugefügt.
+- Dialogfeld zu nicht gespeicherten Änderungen beim Schließen unter Linux behoben.
+- x64-Debian-Pakete zusätzlich zu den vorhandenen ARM-Builds hinzugefügt.
 - Build-Werkzeuge und Paketierungskonfiguration aktualisiert.
 
-[Release-Downloads](https://github.com/matt123p/TinyCADv4/releases/tag/4.0.2)
+[Versionsdownloads](https://github.com/matt123p/TinyCADv4/releases/tag/4.0.2)
 · [Quellcodeänderungen](https://github.com/matt123p/TinyCADv4/compare/4.0.1...4.0.2)
 
 ## v4.0.1 — erstes Quellcode-Tag, 13. März 2026
 {: #v401--initial-source-tag-13-march-2026}
 
-Der erste Quellcode-Snapshot enthält bereits die TinyCAD-Neuentwicklung für Browser und Desktop, mit Schaltplanbearbeitung, Symbolbibliotheken, Unterstützung für vorhandene `.dsn`- und `.tclib`-Dateien sowie Exportabläufen. Frühere Entwicklungsarbeiten sind in diesem Repository nicht dokumentiert.
+Der erste Quellcode-Snapshot enthält bereits die Neufassung von TinyCAD für Browser- und
+Desktop-Nutzung mit Schaltplanbearbeitung, Symbolbibliotheken, Unterstützung vorhandener
+`.dsn` und `.tclib` Dateien sowie Exportabläufen. Frühere Entwicklungsarbeiten sind in diesem Repository nicht
+verzeichnet.
 
 [Erster Quellcode-Snapshot](https://github.com/matt123p/TinyCADv4/tree/4.0.1)
 
-- Zurück zu den [Inhalten von v4](../CONTENTS/)
+- Zurück zu [Inhalt von v4](../CONTENTS/)

@@ -1,83 +1,54 @@
 ---
 layout: default
 ---
-# Snel aan de slag met TinyCAD Web
+# TinyCAD Web: snel aan de slag
 {: #tinycad-web-quick-start}
 
-## TinyCAD voor het web
-{: #tinycad-for-the-web}
-
-TinyCAD voor het web werkt rechtstreeks in uw browser, hoeft niet te worden geïnstalleerd
-en werkt op besturingssystemen die een compatibele browser ondersteunen. De bestandsindelingen
-zijn compatibel met TinyCAD voor desktop (tekeningen met de extensie `.dsn` en bibliotheken met de extensie `.tclib`).
+TinyCAD voor het web werkt in uw browser zonder installatie. Het opent `.dsn`- en gecomprimeerde `.dzn`-tekeningen en `.tclib`-bibliotheken die compatibel zijn met TinyCAD Desktop.
 
 ## Voordat u begint
 {: #before-you-start}
 
-Zorg dat u het volgende hebt:
+Gebruik een actuele browser. Chrome of Edge biedt directe toegang tot lokale bestanden als de browser dit ondersteunt; in andere browsers kunt u bestanden uploaden en downloaden via de workflow voor lokale bestanden. Sta de pop-up voor aanmelden bij de provider toe wanneer u cloudopslag koppelt. Lees de [Algemene voorwaarden](https://www.tinycad.net/TCs) en het [Privacybeleid](https://www.tinycad.net/Privacy).
 
-- Chrome of Edge (voor de modus voor lokale bestanden)
-- Voor de Google Drive-modus wordt Chrome aanbevolen; Firefox kan ook werken
-- Lees de voorwaarden: [Voorwaarden](https://www.tinycad.net/TCs)
+## TinyCAD openen
+{: #open-tinycad}
 
-Het programma is bedoeld voor gebruik met Windows, Mac, Chromebooks en Linux.
+Ga naar <https://online.tinycad.net/fs>. U kunt in dezelfde browsereditor met een lokale tekening werken of Google Drive, Microsoft OneDrive of Dropbox koppelen. U hoeft het oudere adres `/ga` niet te gebruiken om Google Drive te kiezen.
 
-## Toegangspunten
-{: #entry-points}
+Op de welkomstpagina staan **Nieuwe tekening** en **Bestand openen…**. Projectbedieningselementen worden beschikbaar nadat een cloudprovider is gekoppeld. Ga voor ondersteuning naar [TinyCAD Discord](https://discord.gg/bdXnjhrSYQ).
 
-- Modus voor lokale bestanden: <https://online.tinycad.net/fs>
-- Google Drive-modus: <https://online.tinycad.net/ga>
-- Ondersteuning: <https://discord.gg/bdXnjhrSYQ>
+## Een lokale tekening opslaan
+{: #save-a-local-drawing}
 
-## Aan de slag (tekeningen opslaan op de lokale computer)
-{: #getting-started-saving-drawings-on-local-computer}
+Kies **Nieuwe tekening** of **Bestand openen… → Lokaal bestand**. Sla het bestand op via de bestandskiezer van de browser als die beschikbaar is; anders downloadt u de opgeslagen kopie. Voor afzonderlijke lokale bestanden is geen cloudverbinding nodig. De browsereditie voor lokale bestanden maakt geen project aan dat op het bestandssysteem is gebaseerd.
 
-Deze modus maakt gebruik van browserfuncties die beschikbaar zijn in recente versies van Chrome of Edge.
-Gebruik de nieuwste versie van een van beide browsers en open vervolgens:
+## Opslaan in cloudopslag
+{: #save-in-cloud-storage}
 
-- <https://online.tinycad.net/fs>
+1. Open **Cloudverbindingen** in de titelbalk en kies een provider.
+2. Lees de uitleg over toegang in het verbindingsvenster en kies **Aanmelden**.
+3. Meld u aan en geef toestemming bij de provider; keer daarna terug naar TinyCAD.
+4. Gebruik **Bestand → Openen** om een lokaal bestand of een gekoppelde provider te selecteren. Sla cloudbestanden weer op bij die provider.
+5. Klik op de naam van de gekoppelde account om de verbinding te verbreken of van provider te wisselen. Bij aanmelden bij Google Drive wordt ook toestemming gevraagd om **Openen met TinyCAD** aan Drive toe te voegen.
 
-## Aan de slag (tekeningen opslaan op Google Drive)
-{: #getting-started-saving-drawings-on-google-drive}
+TinyCAD houdt telkens één cloudprovider tegelijk gekoppeld. OneDrive en Dropbox zijn beperkt tot de speciale appmap van TinyCAD en de submappen daarvan. In Google Drive zijn bestanden zichtbaar die TinyCAD maakt of uploadt, plus bestanden die u expliciet met TinyCAD opent. Zie [Cloudopslag](../Cloud-storage/) voor meer informatie over machtigingen.
 
-Voordat u begint, moet u een Google-account hebben.
+## Een project starten
+{: #start-a-project}
 
-Eerste configuratie:
+Kies na het koppelen **Bestand → Project openen…**. Selecteer de provider in het projectvenster, open vervolgens een bestaande map of kies **Nieuw project → Maken en openen**. Projectbedieningselementen zijn uitgeschakeld wanneer de browser geen verbinding heeft. Zie [Projecten](../Projects/) voor mapbewerkingen, gedeelde bibliotheken en gekoppelde schema's.
 
-1. Ga naar <https://online.tinycad.net/ga>.
-2. Schakel eventuele advertentieblokkers voor deze site uit (deze kunnen het
-   aanmeldproces van Google verstoren).
-3. Als er geen pop-up verschijnt, controleer dan of pop-upblokkering is ingeschakeld en sta
-   pop-ups voor de site toe.
-4. Meld u aan bij uw Google-account in de pop-up (indien vereist).
-5. Vink **alle** toestemmingsvakjes aan om volledige integratie met Google Drive toe te staan.
-6. Als de aanmeldprocedure bij Google mislukt nadat u de voorwaarden hebt geaccepteerd, laad de pagina dan opnieuw en probeer
-   het nogmaals.
+Zolang een project geopend is, openen **Openen** en **Recent geopend** tekeningen binnen dat project. Bestanden daarbuiten worden in een afzonderlijk TinyCAD-venster of -tabblad geopend, zodat het huidige project behouden blijft.
 
 ## Privacy
 {: #privacy}
 
-### Modus voor lokale bestanden
-{: #local-file-mode}
+Bij het bewerken van lokale tekeningen wordt de tekening niet geüpload via de integratie met cloudopslag. Cloudbewerkingen sturen bestandsinhoud en metagegevens tijdelijk via de backend van TinyCAD; TinyCAD bewaart geen serverkopieën van cloudbestanden en controleert de inhoud daarvan niet handmatig. Wachtwoorden van providers worden nooit naar TinyCAD gestuurd. Autorisatietokens en basisprofielgegevens worden opgeslagen in een versleutelde browsercookie, niet in de accountdatabase van TinyCAD. Lees [Privacy van cloudopslag](../Cloud-storage/#privacy-and-connection-cookies) en het [volledige privacybeleid](https://www.tinycad.net/Privacy#cloud-storage).
 
-TinyCAD werkt volledig in uw browser en slaat uw werk lokaal op in de browser.
-Er worden geen onderdelen van uw werk of andere bestanden naar de servers van TinyCAD verzonden.
-
-### Google Drive-modus
-{: #google-drive-mode}
-
-Tekeningen worden opgeslagen in uw Google Drive. Bij het eerste gebruik moet u TinyCAD toegang verlenen
-tot uw Google-bestanden om integratie mogelijk te maken.
-
-TinyCAD werkt nog steeds in de browser en schrijft gegevens naar uw privé-Google Drive; er
-worden geen onderdelen van uw werk of andere bestanden naar de servers van TinyCAD verzonden.
-
-TinyCAD gebruikt Google Analytics om het gebruik van de site bij te houden.
+Optionele online zoekopdrachten, analyses, openbare uploads en AI-functies verwerken gegevens op afzonderlijke manieren. Als u een lokaal bestand kiest, worden deze functies niet automatisch uitgeschakeld.
 
 ## Volgende stap
 {: #next-step}
 
-Ga verder met [Uw eerste tekening](../Your-first-drawing/).
-
-- Terug naar [Aan de slag](../Getting-started/)
-- Terug naar [Inhoudsopgave v4](../CONTENTS/)
+Ga verder met [Uw eerste tekening](../Your-first-drawing/) of keer terug naar [Aan de slag](../Getting-started/).

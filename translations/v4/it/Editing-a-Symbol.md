@@ -4,32 +4,39 @@ layout: default
 # Modificare un simbolo
 {: #editing-a-symbol}
 
-Per generare un simbolo da una scheda tecnica o aggiungere più componenti a una libreria aperta, consulta la [guida dell'assistente AI ](../AI-Assistant/). Puoi perfezionarne i risultati usando gli strumenti di modifica descritti in questa pagina.
+<aside class="manual-ai-callout" markdown="1">
+
+[Inizia un simbolo con AI](../AI-Assistant/#create-a-symbol-from-a-datasheet)
+
+Chiedi all'assistente TinyCAD di creare un simbolo modificabile per il tuo componente e il relativo package. Allega una scheda tecnica oppure chiedigli di trovarne una tramite una connessione ChatGPT abilitata al web, quindi usa gli strumenti di questa pagina per perfezionare il simbolo.
+
+</aside>
 
 ## Come funzionano i simboli in TinyCAD
 {: #how-symbols-work-in-tinycad}
 
-I simboli vengono creati a partire dai normali oggetti disponibili nella barra degli strumenti. Possono contenere
-qualsiasi oggetto, tranne altri simboli.
+I simboli vengono creati con oggetti standard disponibili nella barra degli strumenti. Possono contenere
+qualsiasi oggetto di questo tipo, tranne altri simboli.
 
 Se il simbolo contiene oggetti con funzioni speciali (come un elemento di alimentazione
-o un filo), questi oggetti verranno trattati come annotazioni.
+o un filo), tali oggetti verranno trattati come annotazioni.
 
-Tutte le loro funzioni speciali vengono perse quando sono usati in un simbolo. Solo i **pin** definiscono
+Tutte le loro funzioni speciali vengono perse quando vengono usati in un simbolo. Solo i **pin** definiscono
 i punti di connessione elettrica.
 
 Riepilogo:
 - un simbolo è un elemento grafico riutilizzabile con attributi
 - la connettività elettrica è definita dai **pin**
-- e i simboli sono archiviati nelle **librerie** (`.tclib`)
+- e i simboli sono memorizzati nelle **librerie** (`.tclib`)
 
 ## Prima di iniziare
 {: #before-you-start}
 
 Questa pagina presuppone che tu abbia già aperto una libreria da modificare. I passaggi per
-aprire o creare una libreria dipendono dall'uso di TinyCAD Web o dell'applicazione desktop, quindi inizia da [Librerie di simboli personalizzate](../Custom-symbol-libraries/).
+aprire o creare una libreria dipendono dall'uso di TinyCAD Web o
+dell'applicazione desktop; inizia quindi da [Librerie di simboli personalizzate](../Custom-symbol-libraries/).
 
-Se cerchi informazioni su come sfogliare e posizionare i simboli anziché modificarli, consulta [Uso delle librerie di simboli](../Using-Symbol-Libraries/).
+Se ti interessa consultare e posizionare simboli, anziché modificarli, vedi [Usare le librerie di simboli](../Using-Symbol-Libraries/).
 
 ## Aprire o creare il simbolo
 {: #open-or-create-the-symbol}
@@ -37,60 +44,60 @@ Se cerchi informazioni su come sfogliare e posizionare i simboli anziché modifi
 1. Apri la libreria.
 2. Per modificare un simbolo esistente, fai clic su di esso nell'elenco dei simboli della libreria.
 3. Per creare un nuovo simbolo, fai clic sul pulsante `+` nell'elenco dei simboli.
-4. Il simbolo selezionato o nuovo viene caricato nell'area di disegno dell'editor.
+4. Il simbolo selezionato o appena creato viene caricato nell'area di disegno dell'editor.
 
-Puoi quindi modificare la grafica, i pin e gli attributi del simbolo.
+A questo punto puoi modificare la grafica, i pin e gli attributi del simbolo.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 12.mp4"
 	width=1532
 	height=978
-	caption="Video dimostrativo su come modificare una libreria."
+	caption="Video dimostrativo che mostra come modificare una libreria."
 %}
 
 
-## Disegnare la forma del simbolo (grafica)
+## Disegnare la forma del simbolo (elementi grafici)
 {: #drawing-the-symbol-shape-graphics}
 
 Usa gli strumenti di disegno standard per creare il contorno del simbolo:
 
 - linee/polilinee per i bordi del corpo,
-- rettangoli/ellissi/archi per i contorni più comuni dei package,
+- rettangoli/ellissi/archi per i contorni comuni dei package,
 - testo per eventuali marcature interne.
 
-Mantieni il simbolo leggibile allo zoom normale dello schema. Le forme semplici di solito funzionano
+Mantieni il simbolo leggibile al normale livello di zoom dello schema. Le forme semplici di solito funzionano
 meglio delle illustrazioni molto decorative.
 
 ## Aggiungere pin
 {: #adding-pins}
 
-I pin sono l'unica parte elettricamente attiva di un simbolo.
+I pin sono l'unica parte di un simbolo con funzione elettrica.
 
 Per ogni pin, imposta:
 
-- **Numero pin** (obbligatorio e univoco all'interno di una parte),
-- **Nome pin** (facoltativo ma fortemente consigliato),
+- **Numero pin** (obbligatorio e univoco all'interno di un componente),
+- **Nome pin** (facoltativo ma vivamente consigliato),
 - **Tipo elettrico** (obbligatorio per un DRC accurato),
 - **Stile/forma del pin** (aspetto visivo),
 - **Visibilità** del testo del nome/numero del pin, secondo necessità.
 
-Posiziona con cura i pin sulla griglia, in modo che il cablaggio nello schema sia semplice.
+Posiziona con cura i pin sulla griglia, così sarà facile collegarli nello schema.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 13.mp4"
 	width=1532
 	height=978
-	caption="Video dimostrativo su come aggiungere pin."
+	caption="Video dimostrativo che mostra come aggiungere pin."
 %}
 
 
 ## Pannello Pin
 {: #pin-panel}
 
-Puoi modificare i pin nel pannello **Pin**, nell'area del **pannello inferiore**.
+Puoi modificare i pin nel pannello **Pin** nell'area del **pannello inferiore**.
 
-Le modifiche nel pannello Pin sono **immediate**: ogni modifica a un campo invia un'azione di aggiornamento
-immediata del pin (non è necessario un passaggio separato con OK/Applica).
+Le modifiche nel pannello Pin sono **immediate**: ogni modifica a un campo esegue subito
+un'azione di aggiornamento del pin (non è necessario un passaggio separato con OK/Applica).
 
 Sezioni del pannello Pin:
 
@@ -103,23 +110,23 @@ Sezioni del pannello Pin:
 	- Campo di testo Numero (`number`)
 	- Campo numerico Offset (`number_pos`)
 3. **Tipo**
-	- Menu a discesa Forma (`which`)
-	- Menu a discesa Elettrico (`elec`)
+	- Elenco a discesa Forma (`which`)
+	- Elenco a discesa Elettrico (`elec`)
 	- Campo numerico Lunghezza (`length`, intervallo UI 5..50)
 
 Note:
 
 - La forma controlla l'aspetto del simbolo e alcuni comportamenti visivi speciali.
-- La forma `Cross` e il tipo elettrico `Not Connected` disegnano entrambi un indicatore a croce.
+- La forma `Cross` e il tipo elettrico `Not Connected` disegnano entrambi un marcatore a croce.
 - Gli stili di forma `Power` e `Hidden` vengono visualizzati usando il colore dei pin nascosti.
 
 ## Tipi elettrici dei pin e comportamento del DRC
 {: #pin-electrical-types-and-drc-behavior}
 
-Selezionare il tipo elettrico corretto è essenziale. Il DRC usa questi tipi per rilevare
-errori di connessione.
+La selezione del tipo elettrico corretto è essenziale. Il DRC usa questi tipi per rilevare
+gli errori di connessione.
 
-Valori attualmente presenti nel codice sorgente di TinyCAD v4 (`elec`):
+Valori correnti nel codice sorgente di TinyCAD v4 (`elec`):
 
 - `0` Ingresso
 - `1` Uscita
@@ -136,56 +143,56 @@ Valori attualmente presenti nel codice sorgente di TinyCAD v4 (`elec`):
 
 Indicazioni generali:
 
-- Contrassegna i segnali effettivamente pilotati come **Uscita**.
-- Contrassegna i segnali destinati solo alla ricezione come **Ingresso**.
-- Usa **Ingresso di alimentazione/Uscita di alimentazione** quando la semantica del pilotaggio dell'alimentazione è rilevante per il DRC.
-- Usa **Non connesso** solo per i pin che devono intenzionalmente risultare non connessi.
-- Usa **Libero**/**Non specificato** con cautela e in modo coerente in tutta la libreria.
+- Imposta i segnali effettivamente pilotati come **Uscita**.
+- Imposta i segnali destinati solo alla ricezione come **Ingresso**.
+- Usa **Ingresso/Uscita di alimentazione** quando la semantica di pilotaggio dell'alimentazione è rilevante per il DRC.
+- Usa **Non connesso** solo per pin intenzionalmente non connessi.
+- Usa **Libero**/**Non specificato** con cautela e in modo coerente all'interno di una libreria.
 
-Conseguenze pratiche per il DRC:
+Implicazioni pratiche per il DRC:
 
 - Un tipo di pin errato può causare falsi errori DRC (o nascondere errori reali).
-- I nomi dei pin di alimentazione devono corrispondere ai nomi di alimentazione previsti per consentire il comportamento automatico.
+- Per il comportamento automatico, i nomi dei pin di alimentazione devono corrispondere ai nomi di alimentazione previsti.
 
 ## Pin di alimentazione e pin nascosti
 {: #power-and-hidden-pins}
 
-I pin di alimentazione e quelli nascosti sono visualizzati durante la modifica del simbolo, ma di norma
-sono nascosti quando il simbolo viene posizionato in un disegno.
+I pin di alimentazione e i pin nascosti sono visibili durante la modifica del simbolo, ma in genere
+sono nascosti quando il simbolo viene inserito in un disegno.
 
 In particolare, per i **pin di alimentazione**:
 
 - Il nome del pin funge da nome della rete di alimentazione.
 - La connettività è automatica quando i nomi di alimentazione corrispondono.
-- Nella vista del simbolo posizionato, normalmente non si disegnano fili direttamente verso questi pin di alimentazione nascosti.
+- Nella vista del simbolo inserito, normalmente non si disegnano fili direttamente fino a questi pin di alimentazione nascosti.
 
 Per i **pin nascosti**:
 
-- Sono comunque elettricamente attivi.
-- Usali quando vuoi disegnare la forma del pin e le relative etichette.
+- Mantengono la loro funzione elettrica.
+- Usali quando desideri disegnare tu stesso la forma del pin e le relative etichette.
 
-## Simboli multiparte (parti per package)
+## Simboli multipart (parti per package)
 {: #multi-part-symbols-parts-per-package}
 
 TinyCAD supporta dispositivi con più unità logiche in un unico package (per
-esempio, porte quadruple).
+esempio, porte quad).
 
-Si usano due stili multiparte:
+Si usano due tipi di simboli multipart:
 
-1. Simboli multiparte **omogenei**:
+1. Simboli multipart **omogenei**:
 	 - le parti condividono lo stesso contorno,
 	 - di solito differiscono solo per i numeri dei pin.
-2. Simboli multiparte **eterogenei**:
+2. Simboli multipart **eterogenei**:
 	 - le parti possono avere contorni diversi,
-	 - le parti possono anche avere insiemi/funzioni di pin diversi.
+	 - le parti possono anche avere insiemi/funzioni dei pin differenti.
 
-Usa la configurazione omogenea quando le parti sono intercambiabili; usa quella eterogenea quando ogni parte
+Usa la modalità omogenea quando le parti sono intercambiabili; usa quella eterogenea quando ogni parte
 ha una funzione distinta.
 
-### Flusso di lavoro multiparte
+### Flusso di lavoro multipart
 {: #multi-part-workflow}
 
-1. Decidi prima se usare una configurazione omogenea o eterogenea.
+1. Decidi prima se usare la modalità omogenea o eterogenea.
 2. Imposta il numero di parti per package.
 
 Per le parti omogenee:
@@ -197,67 +204,68 @@ Per le parti eterogenee:
 ## Attributi e proprietà del simbolo
 {: #symbol-attributes-and-properties}
 
-Puoi modificare gli attributi del simbolo nel pannello **Simbolo**, nel **pannello inferiore**.
+Puoi modificare gli attributi del simbolo nel pannello **Simbolo** del **pannello inferiore**.
 
 Oltre alla grafica e ai pin, definisci con cura gli attributi del simbolo:
 
-- Nome principale del simbolo (e alias, se utilizzati),
-- Formato predefinito di **Ref** (per esempio `U?`, `R?`, `C?`),
+- Nome principale del simbolo (ed eventuali alias),
+- Formato predefinito di **Rif** (per esempio `U?`, `R?`, `C?`),
 - **Nome/Valore** predefinito,
-- Attributi/parametri aggiuntivi (per esempio package/footprint, campi del modello di simulazione
-o metadati specifici del progetto).
+- Attributi/parametri aggiuntivi (per esempio package/impronta, campi del modello di
+	simulazione o metadati specifici del progetto).
 
 ## Impostare un modello SPICE
 {: #set-a-spice-model}
 
-Seleziona il simbolo in una libreria modificabile e apri la scheda **SPICE**. Scegli **Incluso → Trova modello SPICE…** per collegare un modello e verificarne la mappatura dei pin, oppure **Personalizzato** per modificare il modello di istanza e il testo del modello. Salva la libreria per applicare l'impostazione predefinita ai posizionamenti futuri. Consulta [Modelli SPICE inclusi](../Bundled-SPICE-Models/#set-a-library-default-or-edit-a-custom-copy) per informazioni sul selettore, sulla selezione dei modelli e sulle copie personalizzate.
+Seleziona il simbolo in una libreria modificabile e apri la scheda **SPICE**. Scegli **Incluso → Trova modello SPICE…** per collegare un modello e verificarne la corrispondenza dei pin, oppure **Personalizzato** per modificare il modello di istanza e il testo del modello. Salva la libreria per applicare l'impostazione predefinita ai posizionamenti futuri. Vedi [Modelli SPICE inclusi](../Bundled-SPICE-Models/#set-a-library-default-or-edit-a-custom-copy) per informazioni sulla finestra di selezione, sulla scelta del modello e sulle copie personalizzate.
 
 ## Salvare, duplicare, rinominare, eliminare
 {: #save-duplicate-rename-delete}
 
-Azioni comuni di gestione dei simboli durante la modifica di una libreria:
+Azioni comuni per la gestione dei simboli durante la modifica di una libreria:
 
 - **Salva/aggiorna** il simbolo corrente per registrare le modifiche.
-- **Duplica** per creare varianti (consigliato rispetto alla modifica distruttiva di un simbolo di base).
-- **Rinomina** per uniformare i nomi.
-- **Elimina** i simboli obsoleti (annulla l'operazione se un simbolo è stato eliminato per errore).
+- **Duplica** per creare varianti (consigliato invece di modificare in modo
+	distruttivo un simbolo di base).
+- **Rinomina** per uniformare la denominazione.
+- **Elimina** i simboli obsoleti (annulla l'operazione se li elimini per errore).
 
 Usa la duplicazione per le varianti di package/valore che condividono la grafica ma differiscono nelle
 impostazioni predefinite.
 
-## Lista di controllo per la convalida prima di pubblicare un simbolo
+## Elenco di controllo per la convalida prima della pubblicazione di un simbolo
 {: #validation-checklist-before-publishing-a-symbol}
 
 Prima di usare ampiamente un simbolo, verifica che:
 
-1. I pin siano sulla griglia e facili da cablare.
+1. I pin siano sulla griglia e facili da collegare.
 2. I numeri dei pin siano completi e univoci per ogni parte.
 3. I tipi elettrici siano impostati correttamente per tutti i pin.
 4. Il comportamento dei pin di alimentazione/nascosti sia intenzionale.
-5. La configurazione multiparte (se presente) sia corretta.
+5. La configurazione multipart (se presente) sia corretta.
 6. Le impostazioni predefinite di nome/riferimento siano appropriate.
-7. Il simbolo sia leggibile allo zoom normale del disegno.
+7. Il simbolo sia leggibile al normale livello di zoom del disegno.
 
-Quindi posiziona il simbolo in uno schema di prova ed esegui il DRC.
+Poi inserisci il simbolo in uno schema di prova ed esegui il DRC.
 
 ## Suggerimenti per la risoluzione dei problemi
 {: #troubleshooting-tips}
 
-- **I fili non si connettono al simbolo:** controlla la posizione delle estremità dei pin e
+- **I fili non si collegano al simbolo:** controlla il posizionamento delle estremità dei pin e
 	l'allineamento alla griglia.
 - **Errori DRC imprevisti:** verifica il tipo elettrico di ogni pin.
-- **Comportamento errato delle parti nei simboli multiparte:** ricontrolla la selezione delle parti e la numerazione dei pin
+- **Comportamento errato delle parti nei simboli multipart:** ricontrolla la selezione delle parti e la numerazione dei pin
 	per ogni parte.
-- **L'alimentazione non si connette automaticamente:** verifica che i nomi dei pin di alimentazione corrispondano ai nomi
-	delle reti previsti.
+- **L'alimentazione non si collega automaticamente:** verifica che i nomi dei pin di alimentazione corrispondano ai nomi di rete
+	previsti.
 
 ## Pagine correlate
 {: #related-pages}
 
 - [Librerie di simboli personalizzate](../Custom-symbol-libraries/)
-- [Uso delle librerie di simboli](../Using-Symbol-Libraries/)
+- [Usare le librerie di simboli](../Using-Symbol-Libraries/)
 - [Simboli](../Symbols/)
-- [Verifica delle regole di progettazione](../Design-Rules-Check/)
+- [Controllo delle regole di progettazione](../Design-Rules-Check/)
 
 - Torna a [Simboli e librerie](../Symbols-and-Libraries/)
-- Torna all'[indice dei contenuti v4](../CONTENTS/)
+- Torna a [Indice v4](../CONTENTS/)

@@ -4,24 +4,24 @@ layout: default
 # Podręcznik TinyCAD
 {: #tinycad-manual}
 
-TinyCAD v4 jest dostępny zarówno jako aplikacja komputerowa, jak i aplikacja internetowa działająca w przeglądarce. Różnice
-funkcjonalne między tymi wersjami są nieliczne.
+TinyCAD v4 jest dostępny zarówno jako aplikacja komputerowa, jak i aplikacja internetowa działająca w przeglądarce. Różnice w funkcjach między tymi dwiema wersjami są
+nieliczne.
 
-Przejdź do strony [Różnice funkcjonalne](Feature-Differences/), jeśli chcesz poznać dokładne różnice między wersjami TinyCAD.
+Odwiedź stronę [Różnice w funkcjach](Feature-Differences/), jeśli chcesz poznać dokładne różnice między wersjami TinyCAD.
 
 ## Ostrzeżenie
 {: #warning}
 
-**TinyCAD** jest tworzony i udostępniany bezpłatnie jako projekt open source, rozwijany przez społeczność. Jest dostarczany „w takim stanie, w jakim się znajduje” i może zawierać błędy lub niekompletne funkcje.  
+**TinyCAD** jest tworzony i udostępniany bezpłatnie jako projekt open source rozwijany przez społeczność. Jest dostarczany „w stanie takim, w jakim jest” i może zawierać błędy lub niekompletne funkcje.  
 
-Twoim obowiązkiem jest tworzenie kopii zapasowych swojej pracy i zapobieganie utracie danych. Twoim obowiązkiem jest również dokładne sprawdzenie projektu przed budową układów lub drukowaniem PCB.
+Twoim obowiązkiem jest tworzenie kopii zapasowych swojej pracy i zapobieganie utracie danych. Przed budową obwodów lub drukowaniem PCB należy dokładnie wszystko sprawdzić.
 
 ## Współtworzenie tego podręcznika
 {: #contribute-to-this-manual}
 
-Podręcznik TinyCAD jest projektem open source i jest utrzymywany na GitHub Pages.
-Zapraszamy do współpracy, w tym do poprawiania literówek, jaśniejszego formułowania treści,
-dodawania nowych zrzutów ekranu i rozszerzania przykładów.
+Podręcznik TinyCAD jest projektem open source i jest utrzymywany w GitHub Pages.
+Zapraszamy do współtworzenia, w tym poprawiania literówek, doprecyzowywania sformułowań,
+dodawania zrzutów ekranu i rozszerzania przykładów.
 
 - [Jak współtworzyć podręcznik](Contributing-to-the-Manual/)
 
@@ -29,16 +29,17 @@ dodawania nowych zrzutów ekranu i rozszerzania przykładów.
 {: #core-links}
 
 - [Pierwsze kroki](Getting-started/)
-- [Asystent AI](AI-Assistant/)
+- [Asystent AI ](AI-Assistant/)
 - [Rysowanie](User-guide/)
+- [Projekty](Projects/)
 - [Symbole i biblioteki](Symbols-and-Libraries/)
 - [Dołączone biblioteki](Bundled-Libraries/)
 - [Dołączone przykłady](Bundled-Examples/)
 - [Symulacja i SPICE](Simulation/)
 - [Samouczek SPICE](SPICE-Tutorial/)
 - [Samouczek XSPICE i układów cyfrowych](XSPICE-Tutorial/)
-- [Zaawansowane zagadnienia](Advanced/)
-- [Dokumentacja referencyjna](Reference/)
+- [Zaawansowane](Advanced/)
+- [Informacje referencyjne](Reference/)
 - [Historia zmian](Changelog/)
 - [Licencja](Licence/)
 - [Współtworzenie podręcznika](Contributing-to-the-Manual/)
