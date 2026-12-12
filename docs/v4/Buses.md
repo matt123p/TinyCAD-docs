@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Buses
+# Group signals with buses
 
 A bus is a schematic drawing aid for showing groups of related signals. Buses
 improve readability, especially when many similar wires run together.
@@ -19,7 +19,6 @@ labels**. A bus by itself does not electrically connect signals.
 		<i class="bi bi-download me-1" aria-hidden="true"></i>&nbsp;Download
 	</a>
 </p>
-
 
 ## Bus workflow
 
@@ -56,5 +55,4 @@ Across sheets, reuse the same signal labels to connect corresponding nets.
 Bus graphics and names help readability, while label names define connectivity
 for netlisting/DRC.
 
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+[Check the signal labels](../Labels/) on each [sheet](../Multiple-Sheet-Drawings/), then [highlight each net](../Netlist-Editor/) to verify the endpoints.

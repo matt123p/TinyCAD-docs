@@ -1,36 +1,17 @@
 ---
 layout: default
-title: "Simulation tutorials for TinyCAD"
+title: "Simulation tutorial downloads and resources"
 ---
 
-# Simulation tutorials
+# Tutorial downloads and resources
 
-Start with [How to use these tutorials and open the bundled examples](/v4/Tutorial-Start-Here/),
-then continue to [SPICE: overview and your first simulation](/v4/SPICE-Tutorial-01/).
-For event-driven logic, start with the separate [XSPICE and digital course](/v4/XSPICE-Tutorial-01/).
+Use this page to find a recording or a specific drawing and its SPICE text. For lessons in order, [choose a course](../Tutorial-Start-Here/) and follow the [SPICE](../SPICE-Tutorial/) or [XSPICE](../XSPICE-Tutorial/) chapter list.
 
-There is a shared introductory chapter, eleven SPICE chapters and six XSPICE
-chapters. The complete courses, runnable drawings, images and recordings are included in this manual. All tutorial examples are bundled with TinyCAD; no
-tutorial download is needed. Choose **Open Example** in the browser title bar, or **File → Open Example** in Desktop, select
-**SPICE tutorial** or **XSPICE and digital tutorial**, select the example named
-in the chapter, then choose **Open Drawing**. This opens an editable copy;
-use **Save As** to keep your experiments and open the embedded example again
-to start afresh. Drawings include embedded symbols, model definitions,
-analysis settings and a retained reference acquisition.
+All these examples are bundled. Use **Open Example** in the browser or **File → Open Example** in Desktop, choose the course and drawing, then select **Open Drawing**. Use **Save As** to keep your changes.
 
-## SPICE
-
-1. [Overview and first run](/v4/SPICE-Tutorial-01/)
-2. [DC voltage, current and power](/v4/SPICE-Tutorial-02/)
-3. [Signal generators and stimuli](/v4/SPICE-Tutorial-03/)
-4. [Transient analysis and RC charging](/v4/SPICE-Tutorial-04/)
-5. [Frequency response and filters](/v4/SPICE-Tutorial-05/)
-6. [Diodes, rectification and ripple](/v4/SPICE-Tutorial-06/)
-7. [Rebuilding AMP.DSN](/v4/SPICE-Tutorial-07/)
-8. [Amplifier gain and bandwidth](/v4/SPICE-Tutorial-08/)
-9. [Amplifier output, clipping and power](/v4/SPICE-Tutorial-09/)
-10. [Sweeps, noise and design investigations](/v4/SPICE-Tutorial-10/)
-11. [How TinyCAD implements SPICE: engines, symbols and workflow](/v4/SPICE-Tutorial-11/)
+- [Video walkthroughs](#video-walkthroughs)
+- [Analogue drawings and netlists](#analogue-drawing-downloads)
+- [Digital drawings and netlists](#xspice-drawing-downloads)
 
 ## Video walkthroughs
 
@@ -49,14 +30,8 @@ lesson's embedded player, or use these links in a Markdown viewer:
 The videos supplement the written instructions and figures. Use the chapter
 text for equations, assumptions and expected values. Desktop menus differ from the browser; use File → Open Example there.
 
-## XSPICE and digital simulation
-
-1. [Models, bridges and first run](/v4/XSPICE-Tutorial-01/)
-2. [Gates and truth tables](/v4/XSPICE-Tutorial-02/)
-3. [Propagation delay and hazards](/v4/XSPICE-Tutorial-03/)
-4. [Flip-flops, clocks and reset](/v4/XSPICE-Tutorial-04/)
-5. [Counters and divided clocks](/v4/XSPICE-Tutorial-05/)
-6. [Mixed-signal filtering and unknown states](/v4/XSPICE-Tutorial-06/)
+## Digital examples
+{: #xspice-and-digital-simulation}
 
 XSPICE examples require TinyCAD Desktop's native engine. The ordinary SPICE
 examples use analogue models, but numerical qualification of this bundle was
@@ -68,7 +43,6 @@ are plots of actual solver data, not hand-drawn expected waveforms. Captions
 identify application screenshots separately. Small numerical differences from
 the printed values are normal when model, temperature, timestep or engine
 version changes.
-
 
 ## Manual reference
 

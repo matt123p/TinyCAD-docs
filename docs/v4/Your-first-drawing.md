@@ -2,12 +2,9 @@
 layout: default
 ---
 
-# Your first drawing
+# Draw your first circuit
 
-This page will take you through the steps of drawing your first circuit diagram with TinyCAD.
-
-At its simplest level, a TinyCAD drawing is a collection of symbols linked
-using wires.  In this example, you will place some symbols and then join them up with wires.
+Choose **New drawing** on the welcome page. You will place three components, connect them in a loop, check each connection and save an editable drawing and a PDF.
 
 ## Example circuit
 
@@ -21,8 +18,7 @@ Here is a simple circuit to draw:
 	</a>
 </p>
 
-
-## Video Walkthrough
+## Video walkthrough
 
 {% include video-player.html
 	src="/v4/Images/video/Video 2.mp4"
@@ -31,15 +27,14 @@ Here is a simple circuit to draw:
 	caption="Video walkthrough showing how to edit and reposition symbol text."
 %}
 
-# Step by step guide
-
-## Symbol libraries
+## Place the components
+{: #symbol-libraries}
 
 1. Type `battery` in the search box.
 2. Select **Multi Cell Battery**.
 3. Drag the symbol from the symbol panel onto the drawing.
 
-Now place a resistor and an LED.
+Repeat the search for `resistor` and `LED`. Drag one of each onto the sheet. Press **Esc** to finish placing copies. See [finding components](../Symbols/) if a part is missing.
 
 Use the toolbar rotate/flip controls to orient symbols:
 
@@ -58,6 +53,8 @@ Your drawing should look similar to:
 1. Select the **Wire** tool.
 2. Click a battery terminal to start a wire.
 3. Move to the resistor terminal and click again to place the wire.
+4. Connect the other resistor terminal to one LED pin. Connect the remaining LED pin to the free battery terminal. Follow the orientation in the example.
+5. Press **Esc** to finish wiring.
 
 Wires snap to valid symbol connection points. A red circle indicates a snap
 location.
@@ -86,16 +83,27 @@ Repeat for the other parts:
 If a name/reference is hidden, use the checkbox controls to show or hide text
 on the drawing.
 
+## Check the three connections
+
+Clear the selection. In the lower panel, switch **Symbols** to [Netlist](../Netlist-Editor/). Look for three separate connections. Hover over each row and follow the highlight.
+
+| Connection | Expected components |
+| --- | --- |
+| Battery to resistor | B1 and R1 |
+| Resistor to LED | R1 and D1 |
+| LED back to battery | D1 and B1 |
+
+If a pair is missing or all three parts share one wire, [check the wire endpoints](../Connection-problems/). In Desktop you can also [run Design Rules Check](../Design-Rules-Check/).
+
 ## Loading and saving
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
 ### Browser Local Files
 
-To save your drawing use the "Save As" or "Save" buttons on the toolbar:
+Choose **Save As** or **Save** on the toolbar. Name the file **First Drawing.dsn**. If your browser downloads a copy, check its location before reopening it.
 
 <img src="/v4/Images/media/image2.png" alt="The toolbar buttons for Save and Save As"  />
-
 
 ### Browser cloud storage
 
@@ -115,7 +123,7 @@ To load it again from Google Drive:
 
 1. Open <https://drive.google.com/drive/>.
 2. Find the drawing.
-3. Right-click and choose **Open with -> TinyCAD**.
+3. Right-click and choose **Open with → TinyCAD**.
 
 <img src="/v4/Images/media/image14.png" alt="Google Drive context menu showing Open with TinyCAD for a drawing file" style="width: 5.09138in; height: 3.90625in;" />
 
@@ -125,28 +133,24 @@ You can also rename and delete TinyCAD designs in Google Drive.
 
 Your first drawing is complete. To save it from the desktop app:
 
-1. Open **File -> Save As**.
+1. Open **File → Save As**.
 2. Choose a folder on your computer.
 3. Save the drawing as `First Drawing.dsn`.
 
 To load it again later:
 
-1. Open **File -> Open**.
+1. Open **File → Open**.
 2. Browse to `First Drawing.dsn`.
 3. Select the file and open it.
 
-TinyCAD desktop uses the same `.dsn` format as TinyCAD in the browser. You can
-download a drawing from Google Drive and open it in the desktop app.
-
-Likewise, you can use drawings you have done on the Desktop version of TinyCAD with
-the Browser based version.
+TinyCAD Desktop and TinyCAD Web both open the same .dsn file. You can download a copy from cloud storage and open it on your computer.
 
 </div>
 
-## Further reading
+## Reopen the drawing and make a PDF
 
-For custom symbols and libraries, continue with
-[Custom symbol libraries](../Custom-symbol-libraries/).
+1. [Reopen the saved copy](../Save-and-share/) and check that B1, R1 and D1 still have the values you set.
+2. Choose **File → Export → Export to PDF**. In the browser, use the PDF viewer to save a copy.
+3. Open the PDF. Check that all three values are readable and the circuit fits on the page. [Adjust the page size](../Page-Size/) and export again if needed.
 
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+Keep the drawing for editing. Next, [draw a larger circuit](../User-guide/), [explore a project](../Organising-designs/) or [run a simulation with a prepared divider](../First-simulation/).

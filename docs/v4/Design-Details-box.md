@@ -2,23 +2,23 @@
 layout: default
 ---
 
-# Design Details box
+# Add a title block and guides
 
 Each design stores document metadata such as title, author, and related
 details. You edit these values from the **Design Details** command.
 
-The Design Details box can appear at the bottom-left of the drawing:
+The Design Details box can appear at the bottom-right of the drawing:
 
 <img src="/v4/Images/media/image15.png" alt="Design details box displayed on the schematic page with title and document metadata fields" style="width: 4.65625in; height: 2.20833in;" />
 
 ## Edit design details
 
 1. Open your schematic.
-2. Open **Design Details** from the File menu/tools.
+2. Choose **Settings → Design Details**.
 3. Update the fields you want (for example title and author).
 4. Save the design.
 
-Edit it from the settings menu using **Design Details**:
+The **Settings** menu contains the command shown below.
 
 <img src="/v4/Images/media/image16.png" alt="Menu showing the Design Details command used to edit document metadata" />
 
@@ -51,6 +51,3 @@ Design details are per sheet - in multi-sheet drawings, each sheet can have its 
 - See [Multiple Sheet Drawings](../Multiple-Sheet-Drawings/) if your design spans several pages.
 - See [Page Size](../Page-Size/) to control the sheet layout around the details box.
 - See [Printing](../Printing/) for how the details box appears in printed or PDF output.
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

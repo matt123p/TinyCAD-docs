@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Simulation analyses and settings
+# Choose an analysis
 
 Choose an analysis in the **Setup** tab of a [Simulation sheet](../Simulation/). Select it according to the question you want to answer. A time-domain sine wave and an AC frequency sweep are different experiments, even when they use the same source symbol.
 

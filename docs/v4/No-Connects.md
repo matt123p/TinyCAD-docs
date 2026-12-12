@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# No Connects
+# Mark unused pins
 
 No-connect markers indicate that a pin is intentionally left unconnected.
 
@@ -31,7 +31,4 @@ but are not otherwise edited.
 
 - Use no-connects consistently on all intentionally open pins.
 - Do not place no-connects on pins that should be wired later.
-- Run DRC after major edits to catch newly unconnected pins.
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+- [Check connections](../Checking/) after major edits. In Desktop, [run Design Rules Check](../Design-Rules-Check/) to catch newly unconnected pins.

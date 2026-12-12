@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Importing Symbols from KiCAD
+# Import symbols from KiCad
 
 Importing Symbols from a KiCAD symbol library is a new feature for TinyCAD v4.
 
@@ -174,6 +174,3 @@ For anything more advanced, expect a short manual tidy-up pass after import.
 
 - [Editing a Symbol](../Editing-a-Symbol/)
 - [Using Symbol Libraries](../Using-Symbol-Libraries/)
-
-- Back to [Symbols & Libraries](../Symbols-and-Libraries/)
-- Back to [v4 contents](../CONTENTS/)

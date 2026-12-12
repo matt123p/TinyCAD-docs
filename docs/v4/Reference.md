@@ -2,22 +2,21 @@
 layout: default
 ---
 
-# TinyCAD - Reference
+# Reference
 
-## Pages
+## While drawing
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+- [Keyboard shortcuts](../Shortcuts/) and [touch gestures](../Touch-controls/)
+- [File extensions and what they contain](../File-formats/)
+- [Glossary of schematic and simulation terms](../Glossary/)
 
-- Back to [v4 contents](../CONTENTS/)
+## Supplied with TinyCAD
+
+- [Symbol library catalogue](../Bundled-Libraries/)
+- [Example drawings and projects](../Bundled-Examples/)
+- [SPICE model catalogue and sources](../Bundled-SPICE-Models/#catalog-contents-and-sources)
+- [Tutorial drawings, recordings and netlists](../Simulation-Tutorials/)
+
+## Editions and languages
+
+[Compare browser, Desktop and v3 features](../Feature-Differences/) or [check language support](../Language-translation/).

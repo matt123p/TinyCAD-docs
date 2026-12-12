@@ -2,16 +2,13 @@
 layout: default
 ---
 
-# Netlist Editor
+# Inspect connections with the Netlist Editor
 
-The `Netlist Editor` is a new feature for TinyCAD v4.
+Use the **Netlist Editor** to check which pins share a connection while you draw. To create a file for PCB software, [export a PCB netlist](../Generate-Netlist/).
 
-Use this feature when you want to:
-
-- see how TinyCAD has grouped your wires and labels into nets
-- find where a net is used in the drawing
-- give a net a type
-- change how a group of nets looks on the schematic
+- [Find a signal and highlight its wires](#find-a-net).
+- [Change wire colour and thickness](#how-to-assign-a-type-to-a-net) for all nets of a type.
+- [Store attributes on a net type](#how-to-add-attributes).
 
 ## What the Netlist view is
 
@@ -73,7 +70,10 @@ Click a row.
 
 TinyCAD jumps to the related item in the correct sheet.
 
-## How to assign a type to a net
+If a pin is missing or an unrelated wire lights up, [trace the problem](../Connection-problems/) before changing the style.
+
+## Change the appearance of connected wires
+{: #how-to-assign-a-type-to-a-net}
 
 Select a wire on the schematic and use **Wire Properties → Netlist type** to change the type of its connected net. You can also open the **Netlist** view and use the **Type** list on the highlighted row. To create a type with its own wire style, open **Netlist Types** and define the style first.
 
@@ -161,14 +161,10 @@ These example entries describe the type's purpose and add a wiring note. They be
 
 At the moment, these attributes are mainly stored with the drawing. They are useful for keeping extra type information, even if they are not yet used by every output format.
 
-
 ## Related pages
 
 - [Generate Netlist](../Generate-Netlist/)
-- [Bill Of Materials](../Bill-Of-Materials/)
+- [Bill of materials](../Bill-Of-Materials/)
 - [Design Rules Check](../Design-Rules-Check/)
 - [SPICE output](../SPICE-output/)
 - [VHDL output](../VHDL-output/)
-
-- Back to [Advanced](../Advanced/)
-- Back to [v4 contents](../)

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Shapes
+# Draw shapes and annotations
 
 TinyCAD supports common shape tools for drawing non-electrical graphic elements,
 including:
@@ -14,6 +14,12 @@ including:
 
 Use these to group blocks, highlight areas, and add explanatory notes without
 changing circuit connectivity.
+
+## Mark a functional block
+
+1. Open the shape menu and choose a rectangle or ellipse. Draw it around the group you want to identify.
+2. Select the shape and adjust its outline and fill so the wires remain visible.
+3. [Add a text box](../Text/) with a name such as **Input stage**. Use [Wire](../Wires/) for any electrical connections.
 
 ## Drawing lines & polygons
 
@@ -30,5 +36,3 @@ menu. Once converted to a polygon you can change the fill.
 %}
 
 - See also: [Text](../Text/)
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

@@ -2,32 +2,26 @@
 layout: default
 ---
 
-# Editing a Symbol
-
-<aside class="manual-ai-callout" markdown="1">
-
-[Start a symbol with AI](../AI-Assistant/#create-a-symbol-from-a-datasheet)
-
-Ask the TinyCAD assistant to build an editable symbol for your part and package. Attach a datasheet or ask it to find one using a web-enabled ChatGPT connection, then use the tools on this page to refine the symbol.
-
-</aside>
+# Create or edit a symbol
 
 ## How symbols work in TinyCAD
 
-Symbols are created from normal objects found on the Toolbar. They may contain
-any of these objects except other symbols.
+Draw the outline with the usual graphic tools and add **pins** where wires should connect. A wire or power item used as artwork inside a symbol has no electrical function. A symbol cannot contain another symbol.
 
-If the symbol does contain any objects with special functions (such as a power
-item or a wire) then those objects will be treated as though they were
-annotation.
+Save the definition in a **.tclib** library for reuse. To change a value on a single drawing, [edit the placed component](../Component-properties/).
 
-All their special functions are lost when used in a symbol. Only **pins** define
-electrical connection points.
+<aside class="manual-ai-callout" markdown="1">
 
-Summary:
-- a symbol is a reusable graphic plus attributes
-- electrical connectivity is defined by **pins**
-- and symbols are stored in **libraries** (`.tclib`)
+**AI assistant · TinyCAD Desktop**
+
+**Generate a component symbol**
+
+Attach the datasheet and name the exact package. Ask the assistant to draw the symbol and label its pins, then check the pinout before wiring it.
+
+[Connect the AI assistant](../AI-Setup/)
+[Create a symbol from a datasheet](../AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</aside>
 
 ## Before you start
 
@@ -53,7 +47,6 @@ You can then modify the graphics, pins, and symbol attributes.
 	caption="Video walkthrough showing how to edit a library."
 %}
 
-
 ## Drawing the symbol shape (graphics)
 
 Use standard drawing tools to create the symbol outline:
@@ -67,131 +60,11 @@ better than highly decorative artwork.
 
 ## Adding pins
 
-Pins are the only electrically active part of a symbol.
-
-For each pin, set:
-
-- **Pin number** (required and unique within a part),
-- **Pin name** (optional but strongly recommended),
-- **Electrical type** (required for accurate DRC),
-- **Pin style/shape** (visual style),
-- **Visibility** for pin name/number text as needed.
-
-Place pins carefully on-grid so wiring in the schematic is straightforward.
-
-{% include video-player.html
-	src="/v4/Images/video/Video 13.mp4"
-	width=1532
-	height=978
-	caption="Video walkthrough showing how to add pins."
-%}
-
-
-## Pin panel
-
-You can edit pins in the **Pin** panel in the **bottom panel** area.
-
-The Pin panel edits are **live**: every field change dispatches an immediate
-pin update action (no separate OK/Apply step).
-
-Pin panel sections:
-
-1. **Name**
-	- Show checkbox (`show_name`)
-	- Name text field (`name`)
-	- Centre on pin checkbox (`centre_name`)
-2. **Number**
-	- Show checkbox (`show_number`)
-	- Number text field (`number`)
-	- Offset numeric field (`number_pos`)
-3. **Type**
-	- Shape dropdown (`which`)
-	- Electrical dropdown (`elec`)
-	- Length numeric field (`length`, UI range 5..50)
-
-Notes:
-
-- Shape controls symbol appearance and some special visual behaviors.
-- `Cross` shape and `Not Connected` electrical type both draw a cross marker.
-- `Power` and `Hidden` shape styles are rendered using hidden-pin coloring.
-
-## Pin electrical types and DRC behavior
-
-Selecting correct electrical type is essential. DRC uses these types to detect
-connection mistakes.
-
-Current values in TinyCAD v4 source (`elec`):
-
-- `0` Input
-- `1` Output
-- `2` Tristate
-- `3` Open Collector
-- `4` Passive
-- `5` Input/Output
-- `6` Not Connected
-- `7` Free
-- `8` Unspecified
-- `9` Power Input
-- `10` Power Output
-- `11` Open Emitter
-
-General guidance:
-
-- Mark real driven signals as **Output**.
-- Mark receiver-only signals as **Input**.
-- Use **Power Input/Power Output** where power-drive semantics matter for DRC.
-- Use **Not Connected** only for intentionally unconnected pin semantics.
-- Use **Free**/**Unspecified** cautiously and consistently across a library.
-
-Practical DRC implications:
-
-- Incorrect pin typing can cause false DRC errors (or hide real ones).
-- Power pin names must match intended supply names for automatic behavior.
-
-## Power and hidden pins
-
-Power and hidden pins are shown while editing the symbol, but are typically
-hidden when the symbol is placed in a drawing.
-
-For **power pins** specifically:
-
-- The pin name acts as the supply net name.
-- Connectivity is automatic when supply names match.
-- Wires are normally not drawn directly to these hidden power pins in the
-	placed symbol view.
-
-For **hidden pins**:
-
-- They are still electrically active.
-- Use them where you wish to draw your own pin shape and pin labels.
+[Add pins and set their electrical types](../Symbol-pins/). For example, when creating a two-pin connector from a datasheet, draw its outline, add two passive pins on the grid and match their numbers to the connector drawing. Label pin 1 clearly so the orientation can be checked after placement.
 
 ## Multi-part symbols (parts per package)
 
-TinyCAD supports devices with multiple logical units in one package (for
-example, quad gates).
-
-Two multi-part styles are used:
-
-1. **Homogeneous** multi-part symbols:
-	 - parts share the same outline,
-	 - usually differ by pin numbers only.
-2. **Heterogeneous** multi-part symbols:
-	 - parts can have different outlines,
-	 - parts can also have different pin sets/functions.
-
-Use homogeneous when parts are interchangeable; use heterogeneous when each part
-has a distinct function.
-
-### Multi-part workflow
-
-1. Decide homogeneous vs heterogeneous first.
-2. Set the number of parts per package.
-
-For homogeneous parts:
-- The first part defines the shape of the symbol and the layout of the pins
-
-For heterogeneous parts:
-- You can draw a different shape per part
+For gates or amplifiers sharing one package, [define the parts and check their numbering](../Multi-part-symbols/).
 
 ## Symbol attributes and properties
 
@@ -234,7 +107,7 @@ Before using a symbol broadly, check:
 6. Name/reference defaults are sensible.
 7. Symbol appearance is readable at normal drawing zoom.
 
-Then place the symbol in a test schematic and run DRC.
+Place the symbol in a test schematic. In Desktop, [run Design Rules Check](../Design-Rules-Check/).
 
 ## Troubleshooting tips
 
@@ -253,5 +126,4 @@ Then place the symbol in a test schematic and run DRC.
 - [Symbols](../Symbols/)
 - [Design Rules Check](../Design-Rules-Check/)
 
-- Back to [Symbols & Libraries](../Symbols-and-Libraries/)
-- Back to [v4 contents](../CONTENTS/)
+[Place a test copy](../Symbols/) in a new drawing. Compare the pins in the [Netlist view](../Netlist-Editor/) with the datasheet before sharing the library.

@@ -2,17 +2,25 @@
 layout: default
 ---
 
-# Bundled SPICE models
+# Find and attach SPICE models
+
+TinyCAD includes an offline catalog of SPICE models. Use a bundled model to simulate a component with ngspice, compare candidate devices, or start a Custom model from a known working definition. Models are available in both TinyCAD Web and the Desktop App. The picker runs locally after the application has loaded.
 
 <aside class="manual-ai-callout" markdown="1">
 
-[Find and attach SPICE models with AI](../AI-Assistant/#find-or-attach-a-spice-model)
+**AI assistant · TinyCAD Desktop**
 
-When preparing a circuit for simulation, ask the TinyCAD assistant to match the parts in your design to bundled SPICE models. It can check the terminal mapping and attach the models to your symbols. Ask it to flag parts that still need a model.
+**Compare SPICE models with AI**
+
+Give the assistant a component reference and part number. Ask for the model source, terminal order and limitations. Compare the proposed mapping with the exact package datasheet.
+
+**AI can be wrong. Do not rely on AI for critical circuit design.**
+{: .manual-ai-warning}
+
+[Connect the AI assistant](../AI-Setup/)
+[Find and check a SPICE model](../AI-Tasks/#find-or-attach-a-spice-model)
 
 </aside>
-
-TinyCAD includes an offline catalog of SPICE models. Use a bundled model to simulate a component with ngspice, compare candidate devices, or start a Custom model from a known working definition. Models are available in both TinyCAD Web and the Desktop App. The picker runs locally after the application has loaded.
 
 ## Start with a modelled symbol
 

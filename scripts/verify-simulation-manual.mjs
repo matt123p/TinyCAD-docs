@@ -32,7 +32,7 @@ try{
  const context=await browser.newContext({viewport:{width:1500,height:1000}});
  const page=await context.newPage();const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- const names=(await fs.readdir(path.join(root,'docs/v4'))).filter(n=>/^(?:AI-Assistant|Bundled-|Labels|Library-Folders|Layout-Tidy-Up|Multiple-Sheet-Drawings|Netlist-Editor|Simulation|SPICE-|XSPICE|Tutorial-).*\.md$/.test(n)).sort();
+ const names=(await fs.readdir(path.join(root,'docs/v4'))).filter(n=>/^(?:AI-|First-simulation|Prepare-simulation|Bundled-|Labels|Library-Folders|Layout-Tidy-Up|Multiple-Sheet-Drawings|Netlist-Editor|Simulation|SPICE-|XSPICE|Tutorial-).*\.md$/.test(n)).sort();
  const links=new Set();
  for(const name of names){
   const url=`${base}/v4/${name.slice(0,-3)}/`;
@@ -82,10 +82,10 @@ try{
  // Exercise an English search using the actual browser search assets.
  await page.getByRole('searchbox',{name:'Search this manual',exact:true}).fill('bundled libraries');
  await page.getByRole('searchbox',{name:'Search this manual',exact:true}).press('Enter');
- await expect(page.locator('#manual-search-results')).toContainText('Bundled libraries');
+ await expect(page.locator('#manual-search-results a[href*="/v4/Bundled-Libraries/"]').first()).toBeVisible();
  report.checks.push('English search finds the new bundled library guide');
  // Check that all embedded recordings decode and really play.
- const videoPages=['Multiple-Sheet-Drawings','Layout-Tidy-Up','Bundled-Libraries','Bundled-Examples','Simulation','SPICE-Tutorial-01','SPICE-Tutorial-03','SPICE-Tutorial-04','SPICE-Tutorial-05','SPICE-Tutorial-06'];
+ const videoPages=['Multiple-Sheet-Drawings','Layout-Tidy-Up','Bundled-Libraries','Bundled-Examples','First-simulation','SPICE-Tutorial-01','SPICE-Tutorial-03','SPICE-Tutorial-04','SPICE-Tutorial-05','SPICE-Tutorial-06'];
  for(const name of videoPages){
   await page.goto(`${base}/v4/${name}/`);
   const video=page.locator('main video').first();await video.scrollIntoViewIfNeeded();

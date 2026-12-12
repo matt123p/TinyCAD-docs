@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Power Symbols
+# Add power and ground
 
 Power symbols indicate connection to named power nets such as `GND`, `+5V`,
 `VCC`, or `+3V3`.
@@ -57,5 +57,4 @@ the toolbar.
 Power net names are global within the design context used for netlisting.
 Consistent naming across sheets ensures the intended power connectivity.
 
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+[Check hidden supply pins](../Symbol-pins/#power-and-hidden-pins) when creating a library symbol. For simulation, [connect SPICE node 0](../Simulation/#ground-connections-and-models). A net named GND alone does not establish that reference.

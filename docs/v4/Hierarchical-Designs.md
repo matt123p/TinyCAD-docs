@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Hierarchical designs
+# Reuse circuits and repair links
 
 A hierarchical schematic lets you draw a circuit once, save it in its own file, and use it as a block in another schematic. The **parent** is the drawing that shows the block and the wires around it. The **child** is the linked file containing the components and wires inside that block. The pins on the block define which child connections the parent can wire to.
 
@@ -15,7 +15,6 @@ In the stereo amplifier example, the parent shows the two audio paths. Each path
 ![Stereo schematic with two MONO AMP blocks and the Hierarchy panel listing Mono amplifier.dsn twice as U1 and U2](/v4/Images/projects/hierarchy.png)
 
 *The parent shows the whole system. The hierarchy tree identifies each linked drawing. The **+** in the **Child Design files** header adds a symbol sheet to the active drawing.*
-
 
 When TinyCAD generates a netlist from the parent, it follows the links and includes the child components for each placement. A pin named `IN` on the child symbol connects the parent wire on that pin to the child net labelled `IN`. A child can link to another child in the same way when you need another level of detail.
 
@@ -30,6 +29,19 @@ When TinyCAD generates a netlist from the parent, it follows the links and inclu
 Hierarchy works well for repeated amplifier, sensor or driver channels. It also helps with one-off subsystems, such as a power supply, when a top-level drawing is easier to read with the circuit details on a separate drawing. You can combine multi-sheet drawings with a multi-file hierarchy. Both parent and child drawings can have several schematic sheets. For example, a parent can place linked sensor circuits on an Inputs sheet and a linked power supply on a Power sheet. Each child can use several sheets for its own circuit.
 
 ## Create a child drawing
+
+<aside class="manual-ai-callout" markdown="1">
+
+**AI assistant · TinyCAD Desktop**
+
+**Generate a reusable sub-block**
+
+Ask the assistant to draw the circuit in a child schematic and label its connections. Match those labels to the pins you add on the hierarchical symbol.
+
+[Connect the AI assistant](../AI-Setup/)
+[Build and reuse a sub-block](../AI-Tasks/#create-a-reusable-sub-block)
+
+</aside>
 
 1. Open or create the child's schematic inside the project folder. Draw the circuit on its ordinary schematic sheets.
 2. Open the **Hierarchy** panel and select **+** in the **Child Design files** header. Its tooltip is **Add Hierarchical Symbol**. The button appears only when the active drawing has no symbol sheet. TinyCAD adds a **Hierarchical Symbol** sheet at the start of the drawing.
@@ -76,3 +88,5 @@ Open [Bundled examples](../Bundled-Examples/#stereo-transistor-headphone-amplifi
 In **Hierarchy**, expand **Stereo amplifier.dsn**. References **U1** and **U2** both open **Mono amplifier.dsn**, while **U3** opens **Power supply.dsn**. Compare the left and right wiring in the parent to see how one child design serves two independent channels.
 
 {% include video-player.html src="/v4/videos/projects/project-hierarchy.mp4" poster="/v4/Images/projects/hierarchy.png" caption="Double-click a mono amplifier block to open its circuit, search for U2 in the tree, then use the plus button in Child Design files to add a symbol sheet to a new drawing." %}
+
+Before sending the design, [test a copy of the whole project](../Share-projects/).

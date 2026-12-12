@@ -133,6 +133,9 @@
               <p class="manual-translation-notice" role="status" lang="{{ manual_language }}">{% if page.manual_stale %}{{ page.manual_ui.stale | escape }}{% else %}{{ page.manual_ui.fallback | escape }}{% endif %}</p>
             {% endif %}
             {{ content }}
+            {% if current_version == 'v4' and show_sidebar %}
+              {% include chapter-links.html %}
+            {% endif %}
             {% if page.seo_alternates.size > 1 %}
               <nav class="manual-edit-link" aria-label="{{ page.manual_ui.language | default: 'Language' | escape }}">
                 {% for alternate in page.seo_alternates %}
@@ -192,156 +195,181 @@
             .replace(/^-+|-+$/g, '') || 'tab';
         }
 
-        function setupTabsets() {
-          var tabsets = document.querySelectorAll('.manual-tabset');
+        function setupTabset(tabset, tabsetIndex) {
+          var children = Array.prototype.slice.call(tabset.children);
+          var headings = [];
 
-          for (var tabsetIndex = 0; tabsetIndex < tabsets.length; tabsetIndex++) {
-            var tabset = tabsets[tabsetIndex];
-            var children = Array.prototype.slice.call(tabset.children);
-            var headings = [];
-
-            for (var childIndex = 0; childIndex < children.length; childIndex++) {
-              if (/^H[1-6]$/.test(children[childIndex].tagName)) {
-                headings.push(children[childIndex]);
-              }
+          for (var childIndex = 0; childIndex < children.length; childIndex++) {
+            if (/^H[1-6]$/.test(children[childIndex].tagName)) {
+              headings.push(children[childIndex]);
             }
-
-            if (headings.length < 2) continue;
-
-            var headingTag = headings[0].tagName;
-            var sectionHeadings = [];
-            for (var headingIndex = 0; headingIndex < headings.length; headingIndex++) {
-              if (headings[headingIndex].tagName === headingTag) {
-                sectionHeadings.push(headings[headingIndex]);
-              }
-            }
-
-            if (sectionHeadings.length < 2) continue;
-
-            var groupName = tabset.getAttribute('data-tabset') || ('tabset-' + tabsetIndex);
-            var storageKey = 'manual-tabset:' + location.pathname + ':' + groupName;
-            var nav = document.createElement('div');
-            var tabs = [];
-            var panels = [];
-            var defaultLabel = tabset.getAttribute('data-default-tab');
-            var selectedLabel = null;
-
-            nav.className = 'manual-tabset-nav';
-            nav.setAttribute('role', 'tablist');
-            nav.setAttribute('aria-label', tabset.getAttribute('data-tabset-label') || 'Choose view');
-
-            try {
-              selectedLabel = window.localStorage.getItem(storageKey);
-            } catch (e) {}
-
-            for (var sectionIndex = 0; sectionIndex < sectionHeadings.length; sectionIndex++) {
-              var heading = sectionHeadings[sectionIndex];
-              var label = heading.textContent.trim();
-              var slug = slugify(label);
-              var tabId = groupName + '-tab-' + slug + '-' + sectionIndex;
-              var panelId = groupName + '-panel-' + slug + '-' + sectionIndex;
-              var panel = document.createElement('section');
-              var button = document.createElement('button');
-              var node = heading.nextSibling;
-
-              panel.className = 'manual-tabset-panel';
-              panel.id = panelId;
-              panel.setAttribute('role', 'tabpanel');
-              panel.setAttribute('aria-labelledby', tabId);
-
-              button.type = 'button';
-              button.className = 'manual-tabset-tab';
-              button.id = tabId;
-              button.setAttribute('role', 'tab');
-              button.setAttribute('aria-controls', panelId);
-              button.setAttribute('aria-selected', 'false');
-              button.setAttribute('tabindex', '-1');
-              button.textContent = label;
-
-              while (node && !(node.nodeType === 1 && node.tagName === headingTag)) {
-                var nextNode = node.nextSibling;
-                panel.appendChild(node);
-                node = nextNode;
-              }
-
-              heading.remove();
-              tabset.insertBefore(panel, node);
-              nav.appendChild(button);
-
-              tabs.push(button);
-              panels.push(panel);
-            }
-
-            tabset.insertBefore(nav, tabset.firstChild);
-
-            var activeIndex = 0;
-            for (var tabIndex = 0; tabIndex < tabs.length; tabIndex++) {
-              var tabLabel = tabs[tabIndex].textContent.trim();
-              if ((selectedLabel && tabLabel === selectedLabel) || (!selectedLabel && defaultLabel && tabLabel === defaultLabel)) {
-                activeIndex = tabIndex;
-              }
-            }
-
-            var setActiveTab = function (nextIndex, shouldFocus) {
-              for (var i = 0; i < tabs.length; i++) {
-                var isActive = i === nextIndex;
-                tabs[i].setAttribute('aria-selected', isActive ? 'true' : 'false');
-                tabs[i].setAttribute('tabindex', isActive ? '0' : '-1');
-                panels[i].hidden = !isActive;
-              }
-
-              try {
-                window.localStorage.setItem(storageKey, tabs[nextIndex].textContent.trim());
-              } catch (e) {}
-
-              if (shouldFocus) tabs[nextIndex].focus();
-
-              var syncEvent;
-              if (typeof window.CustomEvent === 'function') {
-                syncEvent = new CustomEvent('manual-tabset-change', {
-                  detail: { groupName: groupName, label: tabs[nextIndex].textContent.trim(), source: tabset }
-                });
-                window.dispatchEvent(syncEvent);
-              }
-            };
-
-            for (var bindIndex = 0; bindIndex < tabs.length; bindIndex++) {
-              (function (currentIndex) {
-                tabs[currentIndex].addEventListener('click', function () {
-                  setActiveTab(currentIndex, false);
-                });
-
-                tabs[currentIndex].addEventListener('keydown', function (event) {
-                  var nextIndex = currentIndex;
-
-                  if (event.key === 'ArrowRight' || event.key === 'ArrowDown') nextIndex = (currentIndex + 1) % tabs.length;
-                  else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') nextIndex = (currentIndex + tabs.length - 1) % tabs.length;
-                  else if (event.key === 'Home') nextIndex = 0;
-                  else if (event.key === 'End') nextIndex = tabs.length - 1;
-                  else return;
-
-                  event.preventDefault();
-                  setActiveTab(nextIndex, true);
-                });
-              })(bindIndex);
-            }
-
-            window.addEventListener('manual-tabset-change', function (event) {
-              if (!event.detail || event.detail.source === tabset || event.detail.groupName !== groupName) return;
-
-              for (var syncIndex = 0; syncIndex < tabs.length; syncIndex++) {
-                if (tabs[syncIndex].textContent.trim() === event.detail.label) {
-                  setActiveTab(syncIndex, false);
-                  break;
-                }
-              }
-            });
-
-            setActiveTab(activeIndex, false);
           }
+
+          if (headings.length < 2) return;
+
+          var headingTag = headings[0].tagName;
+          var sectionHeadings = [];
+          for (var headingIndex = 0; headingIndex < headings.length; headingIndex++) {
+            if (headings[headingIndex].tagName === headingTag) {
+              sectionHeadings.push(headings[headingIndex]);
+            }
+          }
+
+          if (sectionHeadings.length < 2) return;
+
+          var groupName = tabset.getAttribute('data-tabset') || ('tabset-' + tabsetIndex);
+          var product = groupName === 'product-mode';
+          var storageKey = product ? 'manual-tabset:product-mode' : 'manual-tabset:' + location.pathname + ':' + groupName;
+          var values = [];
+          var nav = document.createElement('div');
+          var tabs = [];
+          var panels = [];
+          var defaultLabel = tabset.getAttribute('data-default-tab');
+
+          nav.className = 'manual-tabset-nav';
+          nav.setAttribute('role', 'tablist');
+          nav.setAttribute('aria-label', tabset.getAttribute('data-tabset-label') || 'Choose view');
+
+          function readPreference() {
+            try { return window.localStorage.getItem(storageKey); } catch (e) { return null; }
+          }
+
+          function addProductNotice(panel, mode) {
+            var notice = document.createElement('p');
+            notice.className = 'manual-tabset-notice';
+            notice.setAttribute('role', 'note');
+            var title = document.createElement('strong');
+            var desktop = mode === 'desktop';
+            title.textContent = desktop
+              ? manualText('desktopNotice', 'These instructions are for TinyCAD Desktop.')
+              : manualText('browserNotice', 'These instructions are for TinyCAD in the browser.');
+            notice.appendChild(title);
+            var hint = desktop
+              ? (values.length === 3
+                ? manualText('chooseBrowserStorage', 'Using the browser? Choose the Browser tab above for local files or cloud storage.')
+                : manualText('chooseBrowser', 'Using the browser? Select the Browser tab above.'))
+              : manualText('chooseDesktop', 'Using the desktop app? Select the Desktop App tab above.');
+            notice.appendChild(document.createTextNode(' ' + hint));
+            panel.insertBefore(notice, panel.firstChild);
+          }
+
+          for (var sectionIndex = 0; sectionIndex < sectionHeadings.length; sectionIndex++) {
+            var heading = sectionHeadings[sectionIndex];
+            var label = heading.textContent.trim();
+            var slug = tabsetIndex + '-' + slugify(label);
+            // Product tabs use stable identifiers even when the displayed headings differ.
+            var value = label;
+            if (product) {
+              value = sectionIndex === sectionHeadings.length - 1 ? 'desktop' : 'browser';
+              if (sectionHeadings.length === 3 && sectionIndex === 1) value = 'browser-cloud';
+            }
+            values.push(value);
+            var tabId = groupName + '-tab-' + slug + '-' + sectionIndex;
+            var panelId = groupName + '-panel-' + slug + '-' + sectionIndex;
+            var panel = document.createElement('section');
+            var button = document.createElement('button');
+            var node = heading.nextSibling;
+
+            panel.className = 'manual-tabset-panel';
+            panel.id = panelId;
+            panel.setAttribute('role', 'tabpanel');
+            panel.setAttribute('aria-labelledby', tabId);
+
+            button.type = 'button';
+            button.className = 'manual-tabset-tab';
+            button.id = tabId;
+            button.setAttribute('role', 'tab');
+            button.setAttribute('aria-controls', panelId);
+            button.setAttribute('aria-selected', 'false');
+            button.setAttribute('tabindex', '-1');
+            button.textContent = label;
+
+            while (node && !(node.nodeType === 1 && node.tagName === headingTag)) {
+              var nextNode = node.nextSibling;
+              panel.appendChild(node);
+              node = nextNode;
+            }
+
+            heading.remove();
+            tabset.insertBefore(panel, node);
+            nav.appendChild(button);
+
+            tabs.push(button);
+            panels.push(panel);
+          }
+
+          tabset.insertBefore(nav, tabset.firstChild);
+
+          if (product) panels.forEach(function (panel, index) {
+            addProductNotice(panel, values[index]);
+          });
+
+          function selectPreference(preference) {
+            var index = values.indexOf(preference);
+            if (product && preference === 'browser-cloud' && index < 0) index = values.indexOf('browser');
+            if (index < 0) index = sectionHeadings.findIndex(function (heading) {
+              return heading.textContent.trim() === defaultLabel;
+            });
+            setActiveTab(index < 0 ? 0 : index);
+          }
+
+          function setActiveTab(nextIndex) {
+            for (var i = 0; i < tabs.length; i++) {
+              var isActive = i === nextIndex;
+              tabs[i].setAttribute('aria-selected', isActive ? 'true' : 'false');
+              tabs[i].setAttribute('tabindex', isActive ? '0' : '-1');
+              panels[i].hidden = !isActive;
+            }
+          }
+
+          // Only an explicit choice may overwrite the preference or notify other tabsets.
+          function chooseTab(index) {
+            setActiveTab(index);
+            var value = values[index];
+            try { window.localStorage.setItem(storageKey, value); } catch (e) {}
+            window.dispatchEvent(new CustomEvent('manual-tabset-change', {
+              detail: { groupName: groupName, value: value, source: tabset }
+            }));
+          }
+
+          for (var bindIndex = 0; bindIndex < tabs.length; bindIndex++) {
+            (function (currentIndex) {
+              tabs[currentIndex].addEventListener('click', function () {
+                chooseTab(currentIndex);
+              });
+
+              tabs[currentIndex].addEventListener('keydown', function (event) {
+                var nextIndex = currentIndex;
+
+                if (event.key === 'ArrowRight' || event.key === 'ArrowDown') nextIndex = (currentIndex + 1) % tabs.length;
+                else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') nextIndex = (currentIndex + tabs.length - 1) % tabs.length;
+                else if (event.key === 'Home') nextIndex = 0;
+                else if (event.key === 'End') nextIndex = tabs.length - 1;
+                else return;
+
+                event.preventDefault();
+                chooseTab(nextIndex);
+                tabs[nextIndex].focus();
+              });
+            })(bindIndex);
+          }
+
+          window.addEventListener('manual-tabset-change', function (event) {
+            if (!event.detail || event.detail.source === tabset || event.detail.groupName !== groupName) return;
+
+            selectPreference(event.detail.value);
+          });
+
+          window.addEventListener('pageshow', function (event) {
+            if (event.persisted) selectPreference(readPreference());
+          });
+          window.addEventListener('storage', function (event) {
+            if (event.key === storageKey) selectPreference(event.newValue);
+          });
+          selectPreference(readPreference());
         }
 
-        setupTabsets();
+        document.querySelectorAll('.manual-tabset').forEach(setupTabset);
 
         function formatVideoTime(seconds) {
           var safeSeconds = Math.max(0, Math.floor(seconds || 0));
@@ -449,12 +477,10 @@
         setupVideoPlayers();
 
         var sidebar = document.querySelector('.manual-sidebar');
-        var mainScroll = document.querySelector('.manual-main');
         var contentsMenu = document.querySelector('.manual-contents');
         if (!contentsMenu || !sidebar) return;
 
         var sidebarScrollKey = 'manual-sidebar-scroll-{{ current_version | default: "default" }}{% if current_version == "v4" %}-{{ manual_language }}{% endif %}';
-        var mainScrollKey = 'manual-main-scroll-{{ current_version | default: "default" }}{% if current_version == "v4" %}-{{ manual_language }}{% endif %}';
 
         function save(el, key) {
           try { sessionStorage.setItem(key, String(el.scrollTop)); } catch (e) {}
@@ -467,19 +493,16 @@
         }
 
         sidebar.addEventListener('scroll', function () { save(sidebar, sidebarScrollKey); }, { passive: true });
-        if (mainScroll) mainScroll.addEventListener('scroll', function () { save(mainScroll, mainScrollKey); }, { passive: true });
 
         var navLinks = sidebar.querySelectorAll('a');
         for (var i = 0; i < navLinks.length; i++) {
           navLinks[i].addEventListener('click', function () {
             save(sidebar, sidebarScrollKey);
-            if (mainScroll) save(mainScroll, mainScrollKey);
           });
         }
 
         window.addEventListener('beforeunload', function () {
           save(sidebar, sidebarScrollKey);
-          if (mainScroll) save(mainScroll, mainScrollKey);
         });
 
         var mq = window.matchMedia('(max-width: 900px)');
@@ -489,18 +512,17 @@
         }
         syncMenu();
 
-        function restoreAll() {
+        function restoreSidebar() {
           restore(sidebar, sidebarScrollKey);
-          if (mainScroll) restore(mainScroll, mainScrollKey);
         }
-        restoreAll();
-        requestAnimationFrame(restoreAll);
-        setTimeout(restoreAll, 0);
+        restoreSidebar();
+        requestAnimationFrame(restoreSidebar);
+        setTimeout(restoreSidebar, 0);
 
         if (typeof mq.addEventListener === 'function') mq.addEventListener('change', syncMenu);
         else if (typeof mq.addListener === 'function') mq.addListener(syncMenu);
 
-        window.addEventListener('pageshow', restoreAll);
+        window.addEventListener('pageshow', restoreSidebar);
       })();
     </script>
   </body>

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Project Source Control
+# Track changes with Git
 
 Select **Git** on the left toolbar in [Project mode](../Projects/) to open **Source Control**. The panel uses Git to track changes to the actual files in your project folder. Install Git and make it available on your system path to use these controls.
 
@@ -11,7 +11,6 @@ Select **Git** on the left toolbar in [Project mode](../Projects/) to open **Sou
 ![Source Control panel beside an amplifier schematic with the current branch, saved changes and commit controls](/v4/Images/projects/source-control.png)
 
 *The panel shows saved files under Changes, staged files under Staged Changes, and the current branch above both.*
-
 
 ## Start with an existing repository or create one
 
@@ -30,7 +29,6 @@ Staging and committing use the saved versions of files. If a tab has further edi
 ### Video walkthrough
 
 {% include video-player.html src="/v4/videos/projects/project-source-control.mp4" poster="/v4/Images/projects/source-control.png" caption="Stage a saved README change, review the list of staged files and create a local commit." %}
-
 
 ## Branches, history and remotes
 

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Layout tidy-up
+# Tidy up a circuit automatically
 
 **Auto-layout** tidies an existing schematic by adjusting component positions, wires and labels. Use it to make a crowded circuit easier to read, reduce unnecessary bends, or improve the spacing of references and values.
 

@@ -2,12 +2,9 @@
 layout: default
 ---
 
-# Library Folders
+# Organise libraries into folders
 
-## Overview
-
-The My Libraries panel supports folders so you can organise installed libraries into groups.
-
+In **TinyCAD Desktop**, group libraries in **My Libraries** to make them easier to find. These groups organise the picker. To move library files with a design, see [project libraries](../Projects/#project-libraries).
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
@@ -118,6 +115,4 @@ When no custom folders exist, TinyCAD simply shows the library list without an U
 
 </div>
 
-
-- Back to [Symbols & Libraries](../Symbols-and-Libraries/)
-- Back to [v4 contents](../)
+To include the actual files with a drawing, use [project libraries](../Projects/#project-libraries).

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Labels
+# Connect signals with labels
 
 Labels are electrically active net names. Any wires with the same label name are
 treated as connected, even when no physical wire is drawn between them.
@@ -54,7 +54,6 @@ can quickly scan the diagram.
 4. Place the label on the target wire.
 5. Repeat for every location that should connect to that net.
 
-
 ## Labels with multi-sheet drawings
 
 In a multi-sheet drawing file, labels are the normal way to connect nets between
@@ -69,7 +68,4 @@ Recommended workflow:
 
 1. Define common net names up front.
 2. Reuse those exact names on each sheet.
-3. Run DRC/netlist checks to catch naming mistakes early.
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../)
+3. [Inspect the net](../Netlist-Editor/) and compare the pin list with the intended connections.

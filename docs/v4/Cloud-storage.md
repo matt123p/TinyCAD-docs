@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Cloud storage
+# Connect cloud storage
 
 The browser editor can save drawings and projects to **Google Drive**, **Microsoft OneDrive** or **Dropbox**. You can also open and save individual local files without connecting a cloud account. Desktop and Workspace editions use their filesystem storage; they do not offer these cloud connections.
 

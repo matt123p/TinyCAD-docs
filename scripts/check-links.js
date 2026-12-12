@@ -158,20 +158,6 @@ function resolveTarget(target, baseUrl) {
   return normalizeUrlPath(safeDecode(url.pathname));
 }
 
-function getContentsAlias(resolvedPath) {
-  const trimmedPath = resolvedPath.endsWith('/') && resolvedPath !== '/'
-    ? resolvedPath.slice(0, -1)
-    : resolvedPath;
-  const baseName = path.posix.basename(trimmedPath);
-
-  if (baseName.toLowerCase() !== 'contents') {
-    return null;
-  }
-
-  const parentDirectory = path.posix.dirname(trimmedPath);
-  return normalizeUrlPath(parentDirectory === '/' ? '/' : `${parentDirectory}/`);
-}
-
 function collectReferences(content) {
   const references = [];
   const patterns = [
@@ -295,7 +281,6 @@ for (const relativeFile of files) {
   for (const reference of references) {
     const resolvedPath = resolveTarget(reference.target, baseUrl);
     const candidates = [];
-    const contentsAlias = getContentsAlias(resolvedPath);
 
     candidates.push({ value: resolvedPath, lookup: routeLookup, type: 'page' });
     candidates.push({ value: resolvedPath, lookup: fileLookup, type: 'file' });
@@ -306,15 +291,6 @@ for (const relativeFile of files) {
     } else {
       candidates.push({ value: resolvedPath.slice(0, -1) || '/', lookup: routeLookup, type: 'page' });
       candidates.push({ value: resolvedPath, lookup: directoryLookup, type: 'directory' });
-    }
-
-    if (contentsAlias) {
-      candidates.push({ value: contentsAlias, lookup: routeLookup, type: 'page' });
-      candidates.push({ value: contentsAlias, lookup: directoryLookup, type: 'directory' });
-
-      if (contentsAlias !== '/') {
-        candidates.push({ value: contentsAlias.slice(0, -1), lookup: routeLookup, type: 'page' });
-      }
     }
 
     let matched = false;

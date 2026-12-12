@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Wires
+# Connect components with wires
 
 Wires are the electrically active connections in a TinyCAD schematic.
 
@@ -42,7 +42,6 @@ Choosing a mode activates Wire and keeps any active wire preview. You can change
 4. End on another valid connection point OR
 5. Right-click to finish wiring mode.
 
-
 {% include video-player.html
 	src="/v4/Images/video/Video 4.mp4"
 	width=1602
@@ -55,7 +54,6 @@ Choosing a mode activates Wire and keeps any active wire preview. You can change
 		<i class="bi bi-download me-1" aria-hidden="true"></i>&nbsp;Download
 	</a>
 </p>
-
 
 ## Auto-routing with Point-to-Point Wire
 {: #auto-routing}
@@ -111,5 +109,4 @@ Use [Layout tidy-up (Auto-layout)](../Layout-Tidy-Up/) to rearrange existing com
 
 To edit a wire, simply click on it.  Now you can either drag the entire wire segment by dragging the wire itself or you can move the ends of the wire by dragging the move boxes.
 
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+[Check the connected pins](../Netlist-Editor/) or [fix a missing connection](../Connection-problems/). To highlight supplies, [change the net colour and thickness](../Netlist-Editor/#how-to-assign-a-type-to-a-net).

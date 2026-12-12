@@ -4,7 +4,6 @@ layout: default
 
 # TinyCAD Changelog
 
-
 ## Unreleased
 
 - Connect [Google Drive, Microsoft OneDrive or Dropbox](../Cloud-storage/) from the account menu. OneDrive and Dropbox use a dedicated TinyCAD app folder; Google Drive uses per-file access. TinyCAD prompts you to sign in when you open a cloud file from a disconnected provider. You can also sign in directly from the project picker. Only one provider is connected at a time. A subtle activity indicator shows pending cloud work.
@@ -15,7 +14,7 @@ layout: default
 - The [welcome page](../Getting-started/#welcome-page) and File menus show recent projects separately from standalone drawings. The welcome page also includes guides and community help.
 - [Hierarchical designs](../Hierarchical-Designs/) can link to drawings inside a project. Browse the **Hierarchy** panel and use [Design Rules Check](../Design-Rules-Check/) to locate errors in linked files. Explore a working hierarchy in the [stereo amplifier example](../Bundled-Examples/#stereo-transistor-headphone-amplifier-project).
 - Desktop [Source Control](../Project-Source-Control/) includes a branch graph and controls for creating, switching and merging branches.
-- Change the [font and size of symbol attributes](../Symbols/#change-the-font-and-size-of-symbol-attributes) for selected symbols or set drawing-wide defaults. Use [Wire Properties](../Netlist-Editor/) to change the connected net’s type.
+- Change the [font and size of symbol attributes](../Component-properties/#change-the-font-and-size-of-symbol-attributes) for selected symbols or set drawing-wide defaults. Use [Wire Properties](../Netlist-Editor/) to change the connected net’s type.
 - Use **Save As** to choose where to save [bills of materials](../Bill-Of-Materials/), [netlists](../Generate-Netlist/) and [VHDL files](../VHDL-output/) in Desktop, Workspace and connected cloud storage. Desktop projects remember export destinations for each schematic. The browser toolbar groups SVG and PDF under **Export** and netlist, SPICE and VHDL output under **Generate**.
 
 ## v4.1.2 — 24 November 2026
@@ -119,7 +118,7 @@ This release adds formatted Markdown notes, vector SVG output and wire routing c
   controls for precise placement.
 - [Resizable library panel and symbol sorting](../Using-Symbol-Libraries/),
   including alphabetical ordering of search results.
-- [Temporary hiding of selected objects](../User-guide/#temporarily-hiding-objects)
+- [Temporary hiding of selected objects](../Searching-your-Drawing/#temporarily-hiding-objects)
   and a command to restore all hidden objects on the current sheet.
 - Polish interface translation and translated text in the Replace Symbol dialog.
 
@@ -224,5 +223,3 @@ desktop use, with schematic editing, symbol libraries, support for existing
 recorded in this repository.
 
 [Initial source snapshot](https://github.com/matt123p/TinyCADv4/tree/4.0.1)
-
-- Back to [v4 contents](../CONTENTS/)

@@ -58,7 +58,6 @@ Use this method for typo fixes, short clarifications, or link updates.
 3. Fill in the PR title and description (template below).
 4. Submit the PR.
 
-
 ## Option B: Local edit + preview (recommended for bigger changes)
 
 Use this method when you need to edit multiple files, check links, or preview formatting.
@@ -173,9 +172,12 @@ Desktop-specific content.
 
 Notes:
 
-- `data-tabset` is the sync/storage key. Reuse the same value to keep multiple
-  tabsets on the same page in sync.
-- `data-default-tab` sets the tab selected on first visit.
+- Use `product-mode` for Browser and Desktop App instructions. Put Browser first
+  and Desktop App last. For separate browser storage instructions, use Browser
+  Local Files, Browser cloud storage and Desktop App, in that order.
+- The layout adds a version notice and remembers the reader's choice across
+  pages. A single Browser tab also covers readers who chose cloud storage.
+- `data-default-tab` applies when the reader has no saved choice.
 - Keep each tab heading at the same level (`###` in the example above).
 
 ## Suggested PR template
@@ -234,5 +236,3 @@ the PR updates automatically. Once approved and merged, your changes will appear
 on the published manual after GitHub Pages rebuilds.
 
 Thanks for improving the TinyCAD documentation.
-
-- Back to [v4 contents](../CONTENTS/)

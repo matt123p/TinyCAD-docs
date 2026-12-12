@@ -29,6 +29,3 @@ These translations are maintained by AI.
 If you notice awkward wording, incorrect technical terms, or untranslated text,
 user feedback is very welcome. Suggestions for additional translation languages
 are also welcome.
-
-- Back to [Reference](../Reference/)
-- Back to [v4 contents](../CONTENTS/)

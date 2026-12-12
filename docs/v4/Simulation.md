@@ -2,19 +2,33 @@
 layout: default
 ---
 
-# Simulation and SPICE
-
-<aside class="manual-ai-callout" markdown="1">
-
-[Prepare a design for SPICE with AI](../AI-Assistant/#find-or-attach-a-spice-model)
-
-Ask the TinyCAD assistant to turn your open schematic into a SPICE-ready design. It can find and attach models, check model-to-symbol pin mappings, and identify missing setup such as ground, sources or analysis settings. Review its changes and suggestions before running the simulation.
-
-</aside>
+# Simulating a circuit
 
 TinyCAD can run electronic circuit simulations, plot the results and measure circuit behaviour without leaving the drawing. The integrated engine is **ngspice**. Both the browser and Desktop App include an engine; you do not need a separate ngspice installation for the integrated workflow.
 
-New to simulation? Start with the [guided SPICE course](../SPICE-Tutorial/). For a quick first result, follow the divider steps below. This reference explains the controls and how to interpret their results.
+## Choose a starting point
+
+- **Try a working example.** [Run the divider](../First-simulation/) and check for 2.5 V at its midpoint.
+- **Test your own design.** [Prepare an existing schematic](../Prepare-simulation/) or [build a new simulation](#build-a-new-simulation).
+- **Learn step by step.** Follow the [analogue SPICE course](../SPICE-Tutorial/) or [digital XSPICE course](../XSPICE-Tutorial/).
+
+For an existing experiment, [choose an analysis](../Simulation-Analyses/), [compare measurements](../Simulation-Charts-and-Measurements/) or [save and share results](#save-and-share-results).
+
+<aside class="manual-ai-callout" markdown="1">
+
+**AI assistant · TinyCAD Desktop**
+
+**Find SPICE models for your circuit**
+
+Ask the assistant to search the bundled catalogue, check pin mappings and flag missing models. If it suggests a substitute, ask which behaviours it approximates and what remains unknown.
+
+**AI can be wrong. Do not rely on AI for critical circuit design.**
+{: .manual-ai-warning}
+
+[Connect the AI assistant](../AI-Setup/)
+[Find and check a SPICE model](../AI-Tasks/#find-or-attach-a-spice-model)
+
+</aside>
 
 ## What a circuit simulator calculates
 
@@ -40,17 +54,7 @@ Calculation runs locally in the browser or Desktop engine. Online library search
 
 ## Run your first simulation
 
-1. Open **Open Example** in the browser title bar, or **File → Open Example** in Desktop.
-2. Select **SPICE tutorial → divider → Open drawing**.
-3. Inspect the circuit: a 5 V source supplies two 1 kΩ resistors in series. **OUT** is their midpoint, and the bottom wire is ground **0**.
-4. Select the **divider Simulation sheet** in the sheet strip. Its clock-like icon distinguishes it from a schematic sheet. Open **Setup** and leave **Operating Point** selected.
-5. Choose **Run**. When it finishes, open **History** and select the new completed acquisition.
-6. Open **Data**. The midpoint is **2.5 V**. The source current is **−2.5 mA** because ngspice's voltage-source current reference points into its positive terminal; a supplying source has negative current in this circuit.
-7. Change a resistor, then run again. Compare the new result with the original acquisition.
-
-{% include video-player.html src="/v4/videos/simulation/first-simulation.mp4" poster="/v4/videos/simulation/first-simulation.jpg" caption="Open the bundled divider, inspect its setup and run a fresh browser ngspice acquisition. The Data table confirms 2.5 V at OUT and −2.5 mA through the source." %}
-
-The example includes a retained reference acquisition. Seeing a result immediately after opening it does not mean a new calculation has run. **History** separates that saved evidence from the acquisition you create with Run.
+[Open the divider and measure OUT](../First-simulation/) for a worked example with a video.
 
 ## Build a new simulation
 

@@ -2,15 +2,7 @@
 layout: default
 ---
 
-# Custom Symbol Libraries
-
-<aside class="manual-ai-callout" markdown="1">
-
-[Add library symbols with AI](../AI-Assistant/#build-a-reusable-library)
-
-Open a custom library for editing and tell the TinyCAD assistant which parts and packages to add. Upload their datasheets or ask it to look them up with a web-enabled ChatGPT connection. Review the generated symbols, then save the library.
-
-</aside>
+# Add and create custom libraries
 
 This page covers library-level tasks: adding libraries to TinyCAD, opening them
 for editing, creating new library files, and carrying out simple symbol
@@ -26,6 +18,19 @@ with a cloud connection, in Google Drive, Microsoft OneDrive or Dropbox. OneDriv
 desktop version of TinyCAD and the browser version.
 
 You can also load libraries that were written by the legacy v3 version of TinyCAD.
+
+<aside class="manual-ai-callout" markdown="1">
+
+**AI assistant · TinyCAD Desktop**
+
+**Generate symbols for your library**
+
+Open a custom library and attach the component datasheets. Ask the assistant to add editable symbols in small batches so you can check each package and pin number.
+
+[Connect the AI assistant](../AI-Setup/)
+[Add symbols to a library](../AI-Tasks/#build-a-reusable-library)
+
+</aside>
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
@@ -133,5 +138,4 @@ empty library.
 
 </div>
 
-- Back to [Symbols & Libraries](../Symbols-and-Libraries/)
-- Back to [v4 contents](../CONTENTS/)
+[Add the library to a project](../Projects/#project-libraries) to share it with the drawing. On Desktop, [organise the library list into folders](../Library-Folders/).

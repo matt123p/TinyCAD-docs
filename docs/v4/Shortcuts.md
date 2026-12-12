@@ -36,6 +36,3 @@ text field or using a menu or dialog, finish or dismiss that control first.
 
 Some shortcuts can be intercepted by the browser and trigger browser actions
 instead.
-
-- Back to [Reference](../Reference/)
-- Back to [v4 contents](../CONTENTS/)

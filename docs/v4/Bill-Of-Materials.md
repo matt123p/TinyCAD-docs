@@ -2,17 +2,24 @@
 layout: default
 ---
 
-# Bill of Materials
+# Generate and cost a bill of materials
+
+The Bill of Materials (BOM) lists the parts in a schematic, groups matching components, and totals the prices you enter. In [Project mode](../Projects/), generating a BOM from a parent schematic also includes components from its linked drawings.
+
+[Check component numbering](../Annotate-Symbols/) first. After export, compare the quantities with the physical parts and check for missing prices before using the total.
 
 <aside class="manual-ai-callout" markdown="1">
 
-[Fill in BOM attributes with AI](../AI-Assistant/#attach-datasheets-and-circuit-images)
+**AI assistant · TinyCAD Desktop**
 
-With a web-enabled ChatGPT connection, ask the TinyCAD assistant to research parts and update BOM attributes in your open schematic. Name your preferred vendor’s website so it can look up SKUs, unit prices and product links there.
+**Look up parts and prices for your BOM**
+
+With web search enabled, ask the assistant to find supplier codes and unit prices. Review the matches before it fills in the purchasing fields.
+
+[Connect the AI assistant](../AI-Setup/)
+[Price parts and generate a BOM](../AI-Tasks/#research-parts-for-a-bill-of-materials)
 
 </aside>
-
-The Bill of Materials (BOM) lists the parts in a schematic, groups matching components, and totals the prices you enter. In [Project mode](../Projects/), generating a BOM from a parent schematic also includes components from its linked drawings.
 
 ## Add purchasing information to a symbol
 
@@ -62,6 +69,3 @@ The BOM opens as a separate, unsaved **CSV** file tab alongside the schematic. T
 CSV files open in **Table** view by default, with column headers that stay visible as you scroll. Switch to **Text** to edit the CSV contents.
 
 Columns start at a content-based width capped at about 250 pixels. Drag the right edge of a column header to resize it, or focus the divider and use the Left and Right arrow keys. For a generated project BOM, resize its columns while the source schematic is open, then save the schematic to reuse those widths the next time you generate a BOM from it.
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

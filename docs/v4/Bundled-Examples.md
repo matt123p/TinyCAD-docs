@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Bundled examples
+# Explore example drawings
 
 Bundled examples are editable drawings supplied with TinyCAD. They show how to use the libraries, explain connection choices and provide circuits for the [simulation tutorials](../Simulation-Tutorials/). You do not need to download their symbols separately.
 

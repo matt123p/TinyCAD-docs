@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Simulation troubleshooting
+# Troubleshoot simulations
 
 Read the acquisition status and diagnostic output before changing settings. Distinguish **a run that failed**, **a valid run with unexpected behaviour**, and **a measurement unavailable from the selected result**. They call for different checks.
 

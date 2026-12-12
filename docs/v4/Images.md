@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Images
+# Add logos and images
 
 Add images to a drawing for logos, reference pictures or scanned diagrams. You can paste an image from the clipboard or select a file using **File → Import → Image…** in both TinyCAD Desktop and the browser app.
 
@@ -52,6 +52,3 @@ Use **Left clipping (px)**, **Right clipping (px)**, **Top clipping (px)** and *
 Images are embedded in the drawing file, so the original file does not need to remain at its import location. Save the drawing normally to keep its images, fixed-aspect settings and clipping. These settings survive reopening and are also retained in compressed `.dzn` drawings.
 
 Clipping belongs to each placed image, so separate copies can show different parts of the same picture. The visible image is included in printing, PDF and SVG output.
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

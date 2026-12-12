@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# TinyCAD Web quick start
+# Start TinyCAD Web
 
 TinyCAD for the Web runs in your browser without installation. It opens `.dsn` and compressed `.dzn` drawings and `.tclib` libraries that are compatible with TinyCAD Desktop.
 

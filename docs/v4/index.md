@@ -2,41 +2,29 @@
 layout: default
 ---
 
-# TinyCAD Manual
+# TinyCAD v4 manual
 
-TinyCAD v4 is available both as a desktop app and as a browser-based online app.  There are only
-a small number of feature differences between the two versions.
+## Draw your first circuit
 
-Go to the [Feature Differences](Feature-Differences/) page if you want to know the exact differences between versions of TinyCAD.
+[Start in your browser](TinyCAD-Web-overview-and-quick-start/) or [install TinyCAD Desktop](TinyCAD-Desktop-App/). Then [draw a battery, resistor and LED](Your-first-drawing/), check the wiring and save a PDF. You can also [open a working example](Bundled-Examples/) and change it.
 
-## Warning
+## What would you like to do?
 
-**TinyCAD** is written and supplied free-of-charge as an open source, community driven project.  It is supplied "as-is" and may have bugs or incomplete features.  
+| I want to… | Start here |
+| --- | --- |
+| Choose an edition or find a saved file | [Getting started](Getting-started/) · [Open and save drawings](Save-and-share/) |
+| Draw a schematic | [Place components](Symbols/) · [Wire a circuit](Wires/) · [More drawing tasks](User-guide/) |
+| Check a circuit | [Number components](Annotate-Symbols/) · [Inspect connections](Checking/) · [Fix a wiring problem](Connection-problems/) |
+| Manage a larger design | [Choose sheets or a project](Organising-designs/) · [Reuse a circuit](Hierarchical-Designs/) · [Share a project](Share-projects/) |
+| Use a part I can't find | [Create or import a symbol](Symbols-and-Libraries/) |
+| Present a drawing | [Add notes and a title block](Presentation/) · [Print or export PDF and SVG](Printing/) |
+| Produce design files | [Cost a parts list](Bill-Of-Materials/) · [Prepare for PCB layout](PCB-Preparation/) · [Choose an export](Advanced/) |
+| Test a circuit | [Run an example](First-simulation/) · [Simulate my own drawing](Prepare-simulation/) · [Compare results](Simulation/) |
+| Learn simulation | [SPICE course](SPICE-Tutorial/) · [Digital XSPICE course](XSPICE-Tutorial/) |
+| Work with AI in Desktop | [Connect the assistant](AI-Assistant/) · [Use a datasheet](AI-Tasks/#create-a-symbol-from-a-datasheet) |
 
-It is your responsibility to backup your work and prevent data loss. It is your responsibility to check carefully before building circuits or printing PCBs.
+Find [shortcuts, file formats and terminology](Reference/), [compare editions](Feature-Differences/) or [read about the manual and releases](About/).
 
-## Contribute to this manual
+## Before you build
 
-The TinyCAD manual is open source and maintained on GitHub Pages.
-Community contributions are welcome, including typo fixes, clearer wording,
-new screenshots, and expanded examples.
-
-- [How to contribute to the manual](Contributing-to-the-Manual/)
-
-## Core links
-
-- [Getting started](Getting-started/)
-- [AI assistant](AI-Assistant/)
-- [Drawing](User-guide/)
-- [Projects](Projects/)
-- [Symbols & Libraries](Symbols-and-Libraries/)
-- [Bundled libraries](Bundled-Libraries/)
-- [Bundled examples](Bundled-Examples/)
-- [Simulation and SPICE](Simulation/)
-- [SPICE tutorial](SPICE-Tutorial/)
-- [XSPICE and digital tutorial](XSPICE-Tutorial/)
-- [Advanced](Advanced/)
-- [Reference](Reference/)
-- [Changelog](Changelog/)
-- [Licence](Licence/)
-- [Contributing to the manual](Contributing-to-the-Manual/)
+TinyCAD is a free, open-source community project supplied as-is. Keep backups of your work. Check the circuit, component pinouts and PCB data carefully before building or ordering boards.

@@ -113,7 +113,7 @@ This page summarizes key differences between TinyCAD web and desktop.
 				<td></td>
 			</tr>
 			<tr>
-				<th scope="row">Import symbols from KiCAD</th>
+				<th scope="row">Import symbols from KiCad</th>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
@@ -156,10 +156,10 @@ This page summarizes key differences between TinyCAD web and desktop.
 			</tr>
 			<tr>
 				<th scope="row">Design Rules Check</th>
+				<td class="feature-status-cell"><span class="feature-pill feature-pill--no"><span aria-hidden="true">&#10005;</span> No</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
 				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
-				<td class="feature-status-cell"><span class="feature-pill feature-pill--yes"><span aria-hidden="true">&#10003;</span> Yes</span></td>
-				<td></td>
+				<td>Use <a href="../Design-Rules-Check/">Tools → Check Design Rules</a> in Desktop. In TinyCAD Web, <a href="../Netlist-Editor/">inspect the netlist</a>.</td>
 			</tr>
 			<tr>
 				<th scope="row">Generate netlist</th>
@@ -325,6 +325,3 @@ This page summarizes key differences between TinyCAD web and desktop.
 </div>
 
 <p id="xspice-browser-note"><sup>1</sup> Browser builds can open drawings containing previously saved XSPICE results for viewing. Running XSPICE requires TinyCAD Desktop.</p>
-
-- Back to [Reference](../Reference/)
-- Back to [v4 contents](../CONTENTS/)

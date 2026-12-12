@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Text
+# Add notes and formatted text
 
 Text is for documentation and visual clarity.
 
@@ -17,7 +17,7 @@ checks.
 ## Text vs labels
 
 - Use Text for notes, callouts, titles, and manufacturing instructions.
-- Use Labels for electrically active net names.
+- Use [labels](../Labels/) for electrically active net names.
 
 If you use text where a label is required, the net will not connect.
 
@@ -94,5 +94,3 @@ tau = 10_000 * 100e-9
 ````
 
 - See also: [Shapes](../Shapes/)
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

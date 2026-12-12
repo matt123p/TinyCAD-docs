@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# XSPICE and digital simulation
+# Simulate digital and mixed-signal circuits
 
 XSPICE extends ngspice with code models and an event-driven simulation system coordinated with the analogue solver. It is useful for gates, clocks, storage and mixed analogue/digital systems. See the official [XSPICE overview](https://ngspice.sourceforge.io/xspice.html) for the upstream architecture.
 
@@ -18,6 +18,22 @@ XSPICE extends ngspice with code models and an event-driven simulation system co
 | XSPICE tutorial symbols/models | Event-driven logic, delays, storage and explicit analogue/digital bridges | Desktop native mixed-signal simulation |
 
 A visually similar gate can therefore have a different modelling contract. Do not substitute one for the other solely by appearance. Neither approach makes an ESP32, Raspberry Pi or Arduino board picture execute firmware. The TinyCAD integration is not a general HDL or embedded-software execution environment.
+
+<aside class="manual-ai-callout" markdown="1">
+
+**AI assistant · TinyCAD Desktop**
+
+**Check the assumptions behind a digital model**
+
+Ask the assistant to identify the gate delays and bridge thresholds in your model. If data is missing, ask for clearly labelled estimates and rerun the circuit with different values.
+
+**AI can be wrong. Do not rely on AI for critical circuit design.**
+{: .manual-ai-warning}
+
+[Connect the AI assistant](../AI-Setup/)
+[Check XSPICE assumptions](../AI-Tasks/#check-xspice-assumptions)
+
+</aside>
 
 ## Analogue and digital nodes
 

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Snap to Grid
+# Use the grid and snapping
 
 Snap to Grid makes the mouse position snap to the nearest grid point while you
 draw or place items. This keeps symbols and wires aligned, and helps ensure
@@ -46,5 +46,4 @@ TinyCAD supports 3 grid spacing modes:
 
 It is recommend that you stick to **Fine grid** for all drawings.
 
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+Try [connecting two pins](../Wires/). If a wire only looks connected, [inspect its endpoints](../Connection-problems/).

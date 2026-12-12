@@ -2,11 +2,27 @@
 layout: default
 ---
 
-# SPICE models and netlist output
+# Export SPICE and customise models
 
 TinyCAD supports both [integrated ngspice simulation](../Simulation/) and SPICE netlist export for an external simulator. Both depend on the component's SPICE templates and pin mapping. A symbol's appearance alone does not describe its electrical behaviour.
 
 For choosing a model already included in TinyCAD, start with [Bundled SPICE models](../Bundled-SPICE-Models/).
+
+<aside class="manual-ai-callout" markdown="1">
+
+**AI assistant · TinyCAD Desktop**
+
+**Check a model before export**
+
+Ask the assistant to find a suitable SPICE model and compare its terminal order with the symbol pins. Verify every proposed mapping and flag any assumptions before exporting.
+
+**AI can be wrong. Do not rely on AI for critical circuit design.**
+{: .manual-ai-warning}
+
+[Connect the AI assistant](../AI-Setup/)
+[Find and check a SPICE model](../AI-Tasks/#find-or-attach-a-spice-model)
+
+</aside>
 
 ## Models, templates and pin order
 
@@ -87,3 +103,5 @@ Conditionals can be nested. Inspect the expanded deck rather than judging a comp
 In SPICE text **`M` is milli**, just like `m`; use **`Meg`** for mega. `1k`, `100n` and `10u` are common values. Use explicit model parameters and references instead of relying on a simulator's unspecified defaults.
 
 External ngspice command-line documentation covers a broader environment than TinyCAD's integrated engine. For complete element syntax, models, analyses and compatibility notes, see the official [ngspice documentation](https://ngspice.sourceforge.io/docs.html) and [user manual](https://ngspice.sourceforge.io/docs/ngspice-manual.pdf). Continue with [how TinyCAD implements SPICE](../SPICE-Tutorial-11/) for a worked explanation of engines, symbols and netlists.
+
+For integrated simulation, [prepare a drawing](../Prepare-simulation/). To send a simulation to another TinyCAD user, [save the .dzn file](../Simulation/#save-and-share-results).

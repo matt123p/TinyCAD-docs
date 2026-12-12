@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Bundled libraries
+# Explore the supplied libraries
 
 Bundled libraries are collections of ready-to-place symbols supplied with TinyCAD in both the browser and Desktop App. They cover equipment layouts as well as electronic circuits. You can use them without signing in, downloading a library file or setting up a library folder.
 

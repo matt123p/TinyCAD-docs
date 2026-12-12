@@ -2,16 +2,19 @@
 layout: default
 ---
 
-# Projects
+# Open a project and manage files
 
 Project mode keeps your drawings, symbol libraries and supporting files in one folder. Use the **Files** panel to browse them, file tabs to switch between open files, and **Hierarchy** to work with linked schematics.
 
 Project mode is available in **TinyCAD v4 Desktop** for Windows, macOS and Linux, in **TinyCAD Web with Google Drive, Microsoft OneDrive or Dropbox**, and in the filesystem-backed Workspace edition. Desktop also includes [Git source control](../Project-Source-Control/). The browser’s local-file edition opens individual drawings. See [Feature Differences](../Feature-Differences/).
 
+[Compare single drawings, sheets and projects](../Organising-designs/) if you are deciding how to divide a circuit.
+
 ## When to use a project
 
 - **Keep a design and its references together.** Put schematics, datasheets, wiring tables, notes and exports in one folder. Open them alongside the drawing while you work.
 - **Reuse a circuit in more than one place.** Put a circuit such as a power supply or an amplifier channel in its own drawing, then place it as a block in a parent schematic. See [Hierarchical designs](../Hierarchical-Designs/).
+- **Move an existing design or send a copy.** [Collect the drawings and libraries and test the copy](../Share-projects/).
 - **Track changes with Git.** Review changed files, commit revisions and work with branches from the [Source Control panel](../Project-Source-Control/). Git is optional.
 
 For an individual drawing, you can use **File → Open**. If you only need more room within that drawing, add [more sheets](../Multiple-Sheet-Drawings/) to the same file.
@@ -54,7 +57,6 @@ Use **Close project** on the left toolbar to return to the single-drawing editor
 
 {% include video-player.html src="/v4/videos/projects/project-workspace.mp4" poster="/v4/Images/projects/workspace.png" caption="Open the bundled amplifier as a project, switch between its schematic and README, then close the project." %}
 
-
 ## The project workspace
 
 ![TinyCAD Desktop with the project file tree at left and the amplifier and README file tabs above the editor](/v4/Images/projects/workspace.png)
@@ -92,6 +94,19 @@ TinyCAD keeps the original files in place. To copy the contents of a local folde
 ## Generate a bill of materials
 
 Generate a [Bill of Materials](../Bill-Of-Materials/#project-mode) from the active schematic to open a separate, unsaved CSV tab. A parent schematic’s BOM includes parts from linked drawings. Save the CSV to keep it in the project, and save the schematic to keep its column settings.
+
+<aside class="manual-ai-callout" markdown="1">
+
+**AI assistant · TinyCAD Desktop**
+
+**Look up parts and prices for your BOM**
+
+Open the schematic that contains the parts and ask the assistant to research prices there. Save each edited drawing, then generate the combined BOM from the parent.
+
+[Connect the AI assistant](../AI-Setup/)
+[Price parts and generate a BOM](../AI-Tasks/#research-parts-for-a-bill-of-materials)
+
+</aside>
 
 ## Project libraries
 

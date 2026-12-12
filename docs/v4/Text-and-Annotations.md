@@ -12,5 +12,5 @@ This content has been split into separate pages:
 The old combined page is kept for compatibility, but new documentation should use
 those dedicated pages.
 
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+- Back to [Presenting a drawing](../Presentation/)
+- Back to [v4 contents](../)

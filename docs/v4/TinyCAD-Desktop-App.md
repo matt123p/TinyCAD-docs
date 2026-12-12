@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Installation Instructions
+# Install TinyCAD Desktop
 
 This page covers the installation of TinyCAD.
 
@@ -49,11 +49,8 @@ Electron runtime does not support that architecture.
 On ChromeOS use [TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/)
 instead of installing the desktop application.
 
+## Start drawing
 
-## Related pages
+Launch TinyCAD and choose **New drawing**. [Draw your first circuit](../Your-first-drawing/) or [open a supplied example](../Bundled-Examples/).
 
-- [Feature Differences](../Feature-Differences/)
-- [Getting started](../Getting-started/)
-
-- Back to [Getting started](../Getting-started/)
-- Back to [v4 contents](../CONTENTS/)
+See also [TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/) and [feature differences](../Feature-Differences/).

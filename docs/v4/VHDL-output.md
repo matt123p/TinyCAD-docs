@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# VHDL output
+# Generate VHDL
 
 TinyCAD uses your schematic connectivity, symbol pin definitions, and VHDL-oriented symbols to generate a VHDL description of the design.
 
@@ -92,6 +92,3 @@ If the generated VHDL is not what you expected, the cause is usually an incorrec
 The TinyCAD source tree includes a small VHDL example based on a 4-bit processor design. Reviewing those files is a useful way to understand the expected symbol naming and project structure.
 
 The example is available in the [TinyCAD VHDL examples repository folder](https://github.com/matt123p/TinyCAD/tree/master/examples/vhdl).
-
-- Back to [Advanced](../Advanced/)
-- Back to [v4 contents](../CONTENTS/)

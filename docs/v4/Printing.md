@@ -2,14 +2,15 @@
 layout: default
 ---
 
-# Printing and exporting
+# Print or export PDF and SVG
+
+For paper or PDF, [check sheet dimensions](../Page-Size/) and [title details](../Design-Details-box/) before choosing the output. To put the current sheet in a document, [export SVG](#svg-export).
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
 ### Browser
 
 In the toolbar’s **File** menu, choose **Print…** at the bottom to open Print Preview. To open the drawing as a PDF in a new tab, choose **File → Export → Export to PDF**. Use the PDF viewer to save or print it.
-
 
 ### Desktop App
 
@@ -43,6 +44,3 @@ Notes:
 - See [Page Size](../Page-Size/) if you need to adjust the sheet dimensions before printing or exporting.
 - See [Design Details box](../Design-Details-box/) if you want title block details included in the output.
 - See [Multiple Sheet Drawings](../Multiple-Sheet-Drawings/) if your design uses more than one sheet.
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

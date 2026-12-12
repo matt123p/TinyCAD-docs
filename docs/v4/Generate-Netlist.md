@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Generate Netlist
+# Export a PCB netlist
 
 TinyCAD can generate a netlist file for use in PCB layout and other downstream tools.
 
@@ -27,6 +27,8 @@ TinyCAD does not place the PCB for you. It exports the connectivity data so anot
 
 ## Before generating the netlist
 
+[Check component references, footprints and pin mappings](../PCB-Preparation/) against the destination PCB tool.
+
 Netlist export depends on the schematic being electrically connected in the way TinyCAD expects.  It is good practice to run [Design Rules Check](../Design-Rules-Check/) first.
 
 ## The `Package` attribute
@@ -45,7 +47,6 @@ The same symbol may use different package values in different parts of a design,
 2. Choose **Tools → Generate Netlist** in Desktop or **File → Generate → Generate Netlist** on the browser toolbar.
 3. Choose the output format required by your destination tool.
 4. Use **Save As** to choose the filename and destination in Desktop, Workspace or connected cloud storage. In the browser’s local-file mode, choose **Download**.
-
 
 ## Formats in the Generate Netlist dialog
 
@@ -85,8 +86,8 @@ SPICE and VHDL exports are handled separately from the main `Generate Netlist` d
 
 If you need those, use:
 
-- `Generate Spice NetList`
-- `Create VHDL File`
+- [Generate Spice NetList](../SPICE-output/#inspect-and-export-a-spice-netlist)
+- [Create VHDL File](../VHDL-output/)
 
 These commands still generate the net data first, but they use their own dedicated exporters.
 
@@ -100,7 +101,6 @@ Examples:
 - `.scr`
 - `.cir`
 - `.vhdl`
-
 
 ## What to check after export
 
@@ -128,6 +128,3 @@ If the result looks wrong, the cause is usually in the schematic data rather tha
 - [Netlist Editor](../Netlist-Editor/)
 - [Design Rules Check](../Design-Rules-Check/)
 - [SPICE output](../SPICE-output/)
-
-- Back to [Advanced](../Advanced/)
-- Back to [v4 contents](../CONTENTS/)

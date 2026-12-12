@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Charts, measurements and Circuit Explorer
+# Plot, measure and compare results
 
 After a [simulation run](../Simulation/), use charts to explore the waveform and named measurements to record repeatable quantities. Circuit Explorer adds temporary tuning, repeated runs, requirements and study reports.
 

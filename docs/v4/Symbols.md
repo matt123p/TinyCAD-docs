@@ -2,15 +2,7 @@
 layout: default
 ---
 
-# Symbols
-
-<aside class="manual-ai-callout" markdown="1">
-
-[Generate a symbol with AI](../AI-Assistant/#create-a-symbol-from-a-datasheet)
-
-Ask the TinyCAD assistant to create and place an editable symbol for a specific part and package. Upload a datasheet, or use a web-enabled ChatGPT connection to ask it to find the manufacturer’s datasheet. Check the pinout before wiring the symbol.
-
-</aside>
+# Find and place components
 
 Symbols are the core building blocks of a TinyCAD schematic. You place symbols from libraries, set their attributes, then wire their pins to build an electrically valid design.
 
@@ -32,6 +24,19 @@ Select a result to inspect its preview and description, then drag its artwork in
 
 ### If you cannot find the symbol you want
 
+<aside class="manual-ai-callout" markdown="1">
+
+**AI assistant · TinyCAD Desktop**
+
+**Generate a component symbol**
+
+Attach the datasheet and name the exact package. Ask the assistant to draw the symbol and label its pins, then check the pinout before wiring it.
+
+[Connect the AI assistant](../AI-Setup/)
+[Create a symbol from a datasheet](../AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</aside>
+
 Use [Custom Symbol Libraries](../Custom-symbol-libraries/) to create a `.tclib` library or open one you already have. Your libraries are available through **My Libraries** in the picker.
 
 You can draw a new symbol or adapt a copy of a suitable existing one; see [Editing a Symbol](../Editing-a-Symbol/) for its graphics, pins and properties. You can also [import symbols from KiCad](../Importing-Symbols-from-KiCAD/) into a custom library. Bundled libraries are read-only, so keep your own definitions in a custom library.
@@ -52,47 +57,23 @@ The video below demonstrates finding and placing a symbol. For more on browsing 
 	caption="Video walkthrough showing how to find and place a symbol."
 %}
 
-
-
 ## Orientation while placing
 
 When placing a symbol, set orientation by using the rotate and flip buttons on the toolbar.
 
 <img src="/v4/Images/media/image5.png" alt="Rotate and flip controls used to change symbol orientation" />
 
-
 ## Editing and moving symbol text
 
-After placement, you can move the entire symbol by dragging it.
-
-You can also move symbol text fields (for example value/name/reference) independently by selecting the symbol and dragging each field to a better location.
-
-You can edit the text by clicking on it.
-
-{% include video-player.html
-	src="/v4/Images/video/Video 1.mp4"
-	width=284
-	height=248
-	caption="Video walkthrough showing how to edit and reposition symbol text."
-%}
+[Edit a placed component](../Component-properties/) to move fields independently.
 
 ## Symbol attributes in a schematic
 
-Placed symbols usually include these key attributes:
-
-- **Name/Value**: what the part is (for example `10k`, `100nF`, device type)
-- **Reference**: unique designator in the sheet/project (for example `R1`, `U3`)
-- **Package** (optional): footprint/package identifier used in downstream export flows
-
-Reference fields must remain unique. TinyCAD tools can help auto-generate or re-annotate references when needed.
-
-Use **Add Attribute** in **Symbol Properties** to add purchasing fields such as **Purchasing Notes** and **Manufacturer Part Number**. The [Bill of Materials guide](../Bill-Of-Materials/#add-purchasing-information-to-a-symbol) explains the available fields and how to include them in the output.
+[Set values, references and package information](../Component-properties/#symbol-attributes-in-a-schematic) before generating a parts list.
 
 ## Change the font and size of symbol attributes
 
-Select one or more symbols and open **Text Size** in **Symbol Properties**. Set the font or size for a visible attribute such as **Ref**, **Name** or a custom attribute. **Reset** returns the attribute to the drawing default. Changing the font or size keeps the text value and position.
-
-Choose **Defaults** in the same tab to set font and size defaults for all sheets in the drawing. Existing and newly placed symbols inherit these settings unless they have an individual override.
+[Change individual text sizes or defaults](../Component-properties/#change-the-font-and-size-of-symbol-attributes).
 
 ## Related pages
 
@@ -100,6 +81,3 @@ Choose **Defaults** in the same tab to set font and size defaults for all sheets
 - [Labels](../Labels/)
 - [No Connects](../No-Connects/)
 - [Editing a Symbol](../Editing-a-Symbol/)
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

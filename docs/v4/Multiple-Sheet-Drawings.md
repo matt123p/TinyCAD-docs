@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Multiple Sheet Drawings
+# Use multiple sheets in one file
 
 A TinyCAD drawing can contain several schematic sheets in **one file**. Each sheet has its own drawing area and a tab below the canvas. Use the tabs to work on one sheet at a time; together, the schematic sheets describe one circuit.
 
@@ -102,5 +102,3 @@ See [Netlist Editor](../Netlist-Editor/) and [Labels](../Labels/) for more detai
 ## Save the complete drawing
 
 **Save** saves all sheets together. Ordinary drawings use `.dsn`; drawings containing simulation content use [`.dzn`](../Simulation/#dzn-simulation-drawings). You do not need to save each sheet separately.
-
-- Back to [Drawing](../User-guide/)

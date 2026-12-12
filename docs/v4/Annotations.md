@@ -2,14 +2,9 @@
 layout: default
 ---
 
----
-layout: default
----
-
 # Annotations
 
-This page has been renamed to [Shapes](../Shapes/).
+- To number components such as R1 and R2, [annotate symbols](../Annotate-Symbols/).
+- To explain part of a drawing, [add text](../Text/) or [draw shapes](../Shapes/).
 
-- See also: [Text](../Text/)
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)
+[Back to the task directory](../)

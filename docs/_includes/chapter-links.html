@@ -1,0 +1,24 @@
+{% comment %}Use the same localised order as the sidebar. Course lessons have their own navigation.{% endcomment %}
+{% unless page.url contains 'SPICE-Tutorial-' %}
+  {% for chapter in nav_items %}
+    {% if chapter.children %}
+      {% assign ordered = '' | split: ',' | push: chapter | concat: chapter.children %}
+      {% for item in ordered %}
+        {% if page.url == item.url %}
+          {% assign previous_index = forloop.index0 | minus: 1 %}
+          {% assign following_index = forloop.index %}
+          <nav class="chapter-links" aria-label="{{ chapter.title | escape }}">
+            {% unless forloop.first %}
+              <a rel="prev" href="{{ ordered[previous_index].url | relative_url }}">← {{ ordered[previous_index].title | escape }}</a>
+            {% endunless %}
+            <a href="{{ nav_items.first.url | relative_url }}">{{ nav_items.first.title | escape }}</a>
+            {% unless forloop.last %}
+              <a rel="next" href="{{ ordered[following_index].url | relative_url }}">{{ ordered[following_index].title | escape }} →</a>
+            {% endunless %}
+          </nav>
+          {% break %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+  {% endfor %}
+{% endunless %}

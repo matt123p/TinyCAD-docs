@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Using Symbol Libraries
+# Choose a symbol library
 
 ## What is a symbol library?
 
@@ -25,40 +25,19 @@ Symbol libraries serve several key purposes in schematic capture:
 TinyCAD ships with [bundled libraries](../Bundled-Libraries/) for equipment layouts and modelled electronic circuits. Select **Standard** in the left-hand picker, then choose a collection from **Choose a standard library**. No separate library import is needed. For parts not included, you can:
 
 - Create your own [custom symbol libraries](../Custom-symbol-libraries/)
-- [Import symbols from KiCAD](../Importing-Symbols-from-KiCAD/) libraries
+- [Import symbols from KiCad](../Importing-Symbols-from-KiCAD/) libraries
 - Download additional libraries from the TinyCAD.net website
 
-## Typical workflow
+## Choose a source
 
-In practice, working with symbol libraries usually follows this sequence:
+| If you have… | Where to look |
+| --- | --- |
+| A common part or device family | Choose **Standard** and [select a supplied collection](../Bundled-Libraries/). |
+| A specific part number | Choose **Online** and search TinyCAD.net. Check the preview and package before placing it. |
+| Your own .tclib file | [Add the library](../Custom-symbol-libraries/), then select **My Libraries**. |
+| A KiCad library | [Import its symbols](../Importing-Symbols-from-KiCAD/). |
 
-1. Load or add the libraries you want available in the current TinyCAD session.
-2. Browse, search, and preview symbols from those libraries.
-3. Place symbols into the drawing.
-4. If a symbol definition needs to change, edit the library rather than editing the placed instance.
-
-This page covers steps 1 to 3. For library-file management, see [Custom Symbol Libraries](../Custom-symbol-libraries/). For changing the symbol definition itself, see [Editing a Symbol](../Editing-a-Symbol/).
-
-## Loading libraries
-
-Before you can place a symbol, its library must be available in TinyCAD.
-
-- Built-in libraries are available as part of TinyCAD.
-- Custom libraries must be added or opened before they can be browsed.
-- The exact steps differ between TinyCAD Web and the desktop application.
-
-Use [Custom Symbol Libraries](../Custom-symbol-libraries/) for the product-specific steps to add, open, refresh, create, and edit library files.
-
-## Browsing, searching, and previewing
-
-To use symbols from a library, the library must first be loaded in your TinyCAD session. Once loaded:
-
-1. Open the symbol picker on the left and choose **Standard**, **Online** or **My Libraries**.
-2. In Standard, choose one bundled library; in My Libraries, open or expand your own libraries. Use **Search libraries...** to find a symbol by name or description.
-3. Inspect the artwork in the result list, then select a symbol for its larger preview and description.
-4. Drag its preview into the drawing and position it on the grid. Press Escape or right-click to finish placing copies.
-
-For more on placing and configuring symbols once selected, see [Symbols](../Symbols/).
+[Search, preview and place a component](../Symbols/) when you have chosen a source. Placing it leaves the library definition unchanged.
 
 ## Resizing the library panel
 
@@ -76,34 +55,4 @@ remembers the sort mode on this device when local storage is available.
 
 The browser and Desktop picker provide **Standard**, **Online** and **My Libraries** tabs. The source and standard-library choice are remembered on this device.
 
-## Placing symbols in a drawing
-
-Once a symbol is selected from the library browser, it becomes the active placement tool.
-
-For the actual placement workflow, including how symbols behave once selected, see [Symbols](../Symbols/).
-
-Remember that placing a symbol in a drawing does **not** edit the library definition. If you need to change the graphics, pins, or attributes for future use, edit the symbol in its library instead. See [Editing a Symbol](../Editing-a-Symbol/).
-
-## Related tasks
-
-- Use [Custom Symbol Libraries](../Custom-symbol-libraries/) to add, open, create, and manage `.tclib` files.
-- Use [Editing a Symbol](../Editing-a-Symbol/) to change a symbol's graphics, pins, and attributes.
-- Use [Symbols](../Symbols/) for placement details once a symbol has been chosen.
-
-## Pages
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-    {% if entry.url == page.url -%}
-        {% assign section = entry -%}
-        {% break -%}
-    {% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Back to [v4 contents](../)
+To manage larger collections in Desktop, [group libraries into folders](../Library-Folders/). To change a definition for reuse, [edit the symbol](../Editing-a-Symbol/).

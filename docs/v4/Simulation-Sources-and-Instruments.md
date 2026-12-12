@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Sources, probes and virtual instruments
+# Add sources, probes and instruments
 
 The toolbar's **Simulation** menu contains **SPICE** insertion tools and **Lab Equipment**. Choose a tool and place it on a schematic. Right-click or press Escape to cancel placement. Tools selected from a Simulation sheet switch to a schematic for placement; their definitions are embedded in the drawing.
 

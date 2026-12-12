@@ -2,27 +2,23 @@
 layout: default
 ---
 
-# TinyCAD - Getting Started
+# Getting started
 
-For help creating symbols, libraries or circuits from written instructions and datasheets, see the [AI assistant](../AI-Assistant/) guide, including provider setup and example prompts.
+Choose where to work, then [draw your first circuit](../Your-first-drawing/) or [open an example](../Bundled-Examples/). Both routes let you start with a single drawing.
 
-TinyCAD v4 is available for use in two different ways:
+## TinyCAD Desktop
+{: #desktop-app}
 
-## Desktop app
+[Install TinyCAD Desktop](../TinyCAD-Desktop-App/) to work offline, open local project folders or use Desktop features such as Git, Design Rules Check and event-driven XSPICE.
 
-You may prefer an installed version of TinyCAD when you want to work offline or if you want to ensure
-that you will always have access to TinyCAD.
+## TinyCAD Web
+{: #online-app}
 
-Go to the [Installation Instructions](../TinyCAD-Desktop-App/) for instructions on how to download, install and run this version of TinyCAD.
+[Open TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/) to work without installing software. Save individual drawings locally or [connect Google Drive, OneDrive or Dropbox](../Cloud-storage/) to use cloud projects.
 
-## Online app
+## Workspace
 
-You may prefer the online version when you do not wish to or cannot install TinyCAD - for example in an education or work setting where you are not allowed to install applications.
-
-Go to [TinyCAD Web quick start](../TinyCAD-Web-overview-and-quick-start/) for instructions on how to
-start using TinyCAD directly in your web browser without requiring an installation.
-
-The browser editor supports local files and optional [Google Drive, OneDrive and Dropbox connections](../Cloud-storage/). The Desktop and Workspace editions use filesystem storage.
+If your organisation provides TinyCAD Workspace, use its server filesystem for drawings and projects. [Compare features](../Feature-Differences/) before choosing an edition for a particular task.
 
 ## Welcome page
 
@@ -37,3 +33,7 @@ Use [bundled examples](../Bundled-Examples/) to explore a network, sensor statio
 The [bundled libraries](../Bundled-Libraries/) are on the left under **Standard**. Choose a collection, search and drag a preview onto your drawing.
 
 To calculate circuit behaviour, start with [Simulation and SPICE](../Simulation/) or follow the complete [SPICE tutorial](../SPICE-Tutorial/). The integrated engine is included in both products. Use Desktop for the separate [XSPICE digital course](../XSPICE-Tutorial/).
+
+## Keep your work
+
+[Save and reopen the drawing](../Save-and-share/) or [start a project](../Projects/) to keep related files together. If you use a tablet, see [touch controls](../Touch-controls/). For optional help in Desktop, [set up the AI assistant](../AI-Setup/).

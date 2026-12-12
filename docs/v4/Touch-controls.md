@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Touch Controls
+# Draw on a touchscreen
 
 On a touchscreen, you can edit the drawing directly or use the loupe for more
 precise placement. These controls work in the browser and desktop editor.
@@ -59,6 +59,3 @@ Use **Menu** for the tool's context commands when you want to finish or cancel.
 
 Two-finger pan and pinch zoom also work with the loupe open. Finish an active
 drag with **Drop** before changing the view.
-
-- Back to [Drawing](../User-guide/)
-- Back to [v4 contents](../CONTENTS/)

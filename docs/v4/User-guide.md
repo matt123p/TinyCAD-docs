@@ -2,48 +2,36 @@
 layout: default
 ---
 
-# TinyCAD - Drawing
+# Drawing a circuit
 
-The [AI assistant](../AI-Assistant/) can create a circuit or add parts to the open drawing from written instructions. Its edits remain editable and support Undo.
+New to TinyCAD? [Draw your first circuit](../Your-first-drawing/) with a battery, a resistor and an LED.
 
-This section covers the core drawing workflow, including first-drawing setup,
-labels, buses, no-connects, annotations, and printing.
+<aside class="manual-ai-callout" markdown="1">
 
-For rearranging an existing circuit, see [Layout tidy-up](../Layout-Tidy-Up/). It covers Auto-layout scopes, strength settings and reverting a result with Undo.
+**AI assistant · TinyCAD Desktop**
 
-For logos, reference pictures and scanned diagrams, see [Images](../Images/). It covers copy and paste, file import, resizing, fixed aspect ratio and pixel clipping.
+**Generate a circuit block**
+
+Describe the inputs, outputs and component values. Ask the assistant to draw and wire the block on your sheet while leaving the rest of the circuit alone.
+
+[Connect the AI assistant](../AI-Setup/)
+[Draw a circuit block](../AI-Tasks/#generate-a-circuit-block)
+
+</aside>
+
+## Build the circuit
+
+1. [Find and place the parts](../Symbols/), then [set values and references](../Component-properties/).
+2. [Connect pins with wires](../Wires/). If the wire misses a pin, [check snapping](../Snap-to-Grid/).
+3. [Name signals](../Labels/) to connect distant points. Use [power symbols](../Power-symbols/) for shared supplies and [buses](../Buses/) for groups of signals.
+4. [Mark intentionally unused pins](../No-Connects/) and [check the circuit](../Checking/).
+
+## Improve an existing drawing
+
+[Find a component](../Searching-your-Drawing/), [change wire colours and thickness](../Netlist-Editor/#how-to-assign-a-type-to-a-net) or [tidy up the layout](../Layout-Tidy-Up/). If the drawing has grown beyond one sheet, [choose how to organise it](../Organising-designs/).
 
 ## Temporarily hiding objects
 
-To reach objects underneath a crowded part of a drawing:
+[Hide selected objects and restore them](../Searching-your-Drawing/#temporarily-hiding-objects) to work on a crowded area. Hidden objects still appear in printed output.
 
-1. Select the objects you want to put out of the way.
-2. Open the drawing context menu (right-click, or long-press on a touchscreen)
-   and choose **Hide selected**.
-3. When finished, open the context menu and choose **Show all hidden objects**
-   to restore every hidden object on the current sheet.
-
-Hidden objects cannot be selected on the canvas while hidden. Hiding is a
-temporary view setting: it does not delete objects or save a hidden flag in the
-drawing file. Hidden objects still participate in electrical connectivity and
-netlists, and still appear in printed and PDF output.
-
-For touchscreen gestures and precise placement, see [Touch controls](../Touch-controls/).
-
-## Pages
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Back to [v4 contents](../CONTENTS/)
+For notes, images and output, [prepare a drawing for presentation](../Presentation/).

@@ -32,5 +32,3 @@ The licensor cannot revoke these freedoms as long as you follow the licence term
 - [TinyCAD main website](https://www.tinycad.net/)
 - [CC BY-NC 4.0 Deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
 - [CC BY-NC 4.0 Legal Code](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en)
-
-- Back to [v4 contents](../CONTENTS/)

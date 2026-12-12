@@ -31,112 +31,143 @@ v3:
 v4:
   - title: Contents
     url: /v4/
-  - title: Changelog
-    url: /v4/Changelog/
-  - title: Licence
-    url: /v4/Licence/
-  - title: Contributing to the Manual
-    url: /v4/Contributing-to-the-Manual/
-  - title: Getting Started
+  - title: Getting started
     url: /v4/Getting-started/
     children:
-      - title: TinyCAD Web Quick Start
+      - title: Start TinyCAD Web
         url: /v4/TinyCAD-Web-overview-and-quick-start/
-      - title: Cloud Storage
-        url: /v4/Cloud-storage/
-      - title: Installation Instructions
+      - title: Install TinyCAD Desktop
         url: /v4/TinyCAD-Desktop-App/
-      - title: Bundled Examples
+      - title: Explore example drawings
         url: /v4/Bundled-Examples/
-  - title: AI Assistant
-    url: /v4/AI-Assistant/
-  - title: Drawing
+      - title: Draw your first circuit
+        url: /v4/Your-first-drawing/
+      - title: Open, save and share drawings
+        url: /v4/Save-and-share/
+      - title: Connect cloud storage
+        url: /v4/Cloud-storage/
+      - title: Draw on a touchscreen
+        url: /v4/Touch-controls/
+  - title: Drawing a circuit
     url: /v4/User-guide/
     children:
-      - title: Your First Drawing
-        url: /v4/Your-first-drawing/
-      - title: Touch Controls
-        url: /v4/Touch-controls/
-      - title: Symbols
+      - title: Find and place components
         url: /v4/Symbols/
-      - title: Snap to Grid
-        url: /v4/Snap-to-Grid/
-      - title: Wires
+      - title: Change values, references and attributes
+        url: /v4/Component-properties/
+      - title: Connect components with wires
         url: /v4/Wires/
-      - title: Layout Tidy-up
-        url: /v4/Layout-Tidy-Up/
-      - title: Power Symbols
-        url: /v4/Power-symbols/
-      - title: Labels
+      - title: Use the grid and snapping
+        url: /v4/Snap-to-Grid/
+      - title: Connect signals with labels
         url: /v4/Labels/
-      - title: Buses
+      - title: Add power and ground
+        url: /v4/Power-symbols/
+      - title: Group signals with buses
         url: /v4/Buses/
-      - title: No Connects
+      - title: Mark unused pins
         url: /v4/No-Connects/
-      - title: Text
-        url: /v4/Text/
-      - title: Shapes
-        url: /v4/Shapes/
-      - title: Images
-        url: /v4/Images/
-      - title: Rulers
-        url: /v4/Rulers/
-      - title: Printing
-        url: /v4/Printing/
-      - title: Multiple Sheet Drawings
-        url: /v4/Multiple-Sheet-Drawings/
-      - title: Searching your Drawing
+      - title: Find and edit objects
         url: /v4/Searching-your-Drawing/
-      - title: Design Details box
-        url: /v4/Design-Details-box/
-      - title: Page Size
-        url: /v4/Page-Size/
-      - title: Bill Of Materials
-        url: /v4/Bill-Of-Materials/
-  - title: Projects
-    url: /v4/Projects/
+      - title: Tidy up a circuit automatically
+        url: /v4/Layout-Tidy-Up/
+  - title: Checking your circuit
+    url: /v4/Checking/
     children:
-      - title: Project Source Control
-        url: /v4/Project-Source-Control/
-      - title: Hierarchical Designs
+      - title: Number components automatically
+        url: /v4/Annotate-Symbols/
+      - title: Inspect connections and highlight nets
+        url: /v4/Netlist-Editor/
+      - title: Run a design rules check
+        url: /v4/Design-Rules-Check/
+      - title: Fix missing or unexpected connections
+        url: /v4/Connection-problems/
+  - title: Organising larger designs
+    url: /v4/Organising-designs/
+    children:
+      - title: Use multiple sheets in one file
+        url: /v4/Multiple-Sheet-Drawings/
+      - title: Open a project and manage files
+        url: /v4/Projects/
+      - title: Reuse circuits and repair links
         url: /v4/Hierarchical-Designs/
-  - title: Symbols & Libraries
+      - title: Move and share projects
+        url: /v4/Share-projects/
+      - title: Track changes with Git
+        url: /v4/Project-Source-Control/
+  - title: Creating and managing symbols
     url: /v4/Symbols-and-Libraries/
     children:
-      - title: Using Symbol Libraries
+      - title: Choose a symbol library
         url: /v4/Using-Symbol-Libraries/
-      - title: Bundled Libraries
+      - title: Explore the supplied libraries
         url: /v4/Bundled-Libraries/
-      - title: Custom Libraries
+      - title: Add and create custom libraries
         url: /v4/Custom-symbol-libraries/
-      - title: Library Folders
+      - title: Organise libraries into folders
         url: /v4/Library-Folders/
-      - title: Importing Symbols from KiCAD
-        url: /v4/Importing-Symbols-from-KiCAD/
-      - title: Editing a Symbol
+      - title: Create or edit a symbol
         url: /v4/Editing-a-Symbol/
-  - title: Simulation
+      - title: Define pins and electrical properties
+        url: /v4/Symbol-pins/
+      - title: Create multi-part components
+        url: /v4/Multi-part-symbols/
+      - title: Import symbols from KiCad
+        url: /v4/Importing-Symbols-from-KiCAD/
+  - title: Presenting and printing a drawing
+    url: /v4/Presentation/
+    children:
+      - title: Add notes and formatted text
+        url: /v4/Text/
+      - title: Draw shapes and annotations
+        url: /v4/Shapes/
+      - title: Add logos and images
+        url: /v4/Images/
+      - title: Align objects using rulers
+        url: /v4/Rulers/
+      - title: Set sheet size and orientation
+        url: /v4/Page-Size/
+      - title: Add a title block and guides
+        url: /v4/Design-Details-box/
+      - title: Print or export PDF and SVG
+        url: /v4/Printing/
+  - title: Generating parts lists and design files
+    url: /v4/Advanced/
+    children:
+      - title: Generate and cost a bill of materials
+        url: /v4/Bill-Of-Materials/
+      - title: Prepare a drawing for PCB layout
+        url: /v4/PCB-Preparation/
+      - title: Export a PCB netlist
+        url: /v4/Generate-Netlist/
+      - title: Export SPICE and customise models
+        url: /v4/SPICE-output/
+      - title: Generate VHDL
+        url: /v4/VHDL-output/
+  - title: Simulating a circuit
     url: /v4/Simulation/
     children:
-      - title: "Analyses and Settings"
+      - title: Run your first simulation
+        url: /v4/First-simulation/
+      - title: Simulate an existing circuit
+        url: /v4/Prepare-simulation/
+      - title: Choose an analysis
         url: /v4/Simulation-Analyses/
-      - title: "Sources, Probes and Virtual Instruments"
+      - title: Add sources, probes and instruments
         url: /v4/Simulation-Sources-and-Instruments/
-      - title: "Charts, Measurements and Circuit Explorer"
+      - title: Plot, measure and compare results
         url: /v4/Simulation-Charts-and-Measurements/
-      - title: "Bundled SPICE Models"
+      - title: Find and attach SPICE models
         url: /v4/Bundled-SPICE-Models/
-      - title: "SPICE Models and Netlist Output"
-        url: /v4/SPICE-output/
-      - title: "XSPICE and Digital Simulation"
+      - title: Simulate digital and mixed-signal circuits
         url: /v4/XSPICE/
-      - title: "Troubleshooting"
+      - title: Troubleshoot simulations
         url: /v4/Simulation-Troubleshooting/
-      - title: "Tutorial Start Guide"
+      - title: Choose a simulation course
         url: /v4/Tutorial-Start-Here/
-      - title: "All Simulation Tutorials"
+      - title: Tutorial downloads and resources
         url: /v4/Simulation-Tutorials/
-  - title: SPICE Tutorial
+  - title: Learning SPICE
     url: /v4/SPICE-Tutorial/
     children:
       - title: "1. SPICE: overview and your first simulation"
@@ -161,7 +192,7 @@ v4:
         url: /v4/SPICE-Tutorial-10/
       - title: "11. How TinyCAD implements SPICE"
         url: /v4/SPICE-Tutorial-11/
-  - title: XSPICE and Digital Tutorial
+  - title: Learning digital simulation with XSPICE
     url: /v4/XSPICE-Tutorial/
     children:
       - title: "1. XSPICE and digital simulation"
@@ -176,23 +207,32 @@ v4:
         url: /v4/XSPICE-Tutorial-05/
       - title: "6. Mixed-signal filtering and unknown states"
         url: /v4/XSPICE-Tutorial-06/
-  - title: Advanced
-    url: /v4/Advanced/
+  - title: Working with the AI assistant
+    url: /v4/AI-Assistant/
     children:
-      - title: Design Rules Check
-        url: /v4/Design-Rules-Check/
-      - title: Generate Netlist
-        url: /v4/Generate-Netlist/
-      - title: Netlist Editor
-        url: /v4/Netlist-Editor/
-      - title: VHDL output
-        url: /v4/VHDL-output/
+      - title: Connect a provider and manage privacy
+        url: /v4/AI-Setup/
+      - title: Create and inspect designs with AI
+        url: /v4/AI-Tasks/
   - title: Reference
     url: /v4/Reference/
     children:
-      - title: Feature Differences
-        url: /v4/Feature-Differences/
-      - title: Language Translation
-        url: /v4/Language-translation/
-      - title: Shortcuts
+      - title: Keyboard shortcuts
         url: /v4/Shortcuts/
+      - title: File formats
+        url: /v4/File-formats/
+      - title: Glossary
+        url: /v4/Glossary/
+      - title: Compare editions and versions
+        url: /v4/Feature-Differences/
+      - title: Language support
+        url: /v4/Language-translation/
+  - title: About TinyCAD and this manual
+    url: /v4/About/
+    children:
+      - title: Changelog
+        url: /v4/Changelog/
+      - title: Licence
+        url: /v4/Licence/
+      - title: Contribute to the manual
+        url: /v4/Contributing-to-the-Manual/
