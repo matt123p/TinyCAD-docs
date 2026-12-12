@@ -1,40 +1,37 @@
 ---
 layout: default
 ---
-# Geen verbindingen
-{: #no-connects}
+# Ongebruikte pinnen markeren
+{: #mark-unused-pins}
 
-Markeringen voor geen verbinding geven aan dat een pin bewust niet is aangesloten.
+Geen-verbindingsmarkeringen geven aan dat een pin opzettelijk niet is aangesloten.
 
 Gebruik ze wanneer een symboolpin niet in uw ontwerp wordt gebruikt, maar u dit
 expliciet wilt maken voor iedereen die het schema leest en voor de controle van de ontwerpregels.
 
-## Waarvoor markeringen voor geen verbinding dienen
+## Waar geen-verbindingsmarkeringen voor dienen
 {: #what-no-connects-are-for}
 
-- bewust ongebruikte pinnen documenteren,
-- onduidelijkheid tijdens de beoordeling verminderen,
-- DRC-waarschuwingen en -fouten voorkomen voor pinnen die bewust open blijven.
+- opzettelijk ongebruikte pinnen documenteren,
+- dubbelzinnigheid tijdens de beoordeling verminderen,
+- DRC-waarschuwingen/-fouten voorkomen voor pinnen die volgens het ontwerp open blijven.
 
-Typische voorbeelden zijn ongebruikte logische ingangen, ongebruikte op-amp-kanalen of ongebruikte
+Typische voorbeelden zijn ongebruikte logica-ingangen, ongebruikte opampkanalen of ongebruikte
 connectorpinnen.
 
-## Markeringen voor geen verbinding plaatsen
+## Geen-verbindingsmarkeringen plaatsen
 {: #how-to-place-no-connects}
 
 1. Selecteer het gereedschap Geen verbinding (No Connect).
-2. Plaats de markering rechtstreeks op de ongebruikte pin (of het bedoelde open aansluitpunt).
-3. Herhaal dit voor elke bewust niet-aangesloten pin.
+2. Plaats de markering direct op de ongebruikte pin (of het bedoelde open aansluitpunt).
+3. Herhaal dit voor elke pin die opzettelijk niet is aangesloten.
 
-Markeringen voor geen verbinding zijn eenvoudige markeringen: na plaatsing kunnen ze worden verplaatst of verwijderd,
-maar verder kunnen ze niet worden bewerkt.
+Geen-verbindingsmarkeringen zijn eenvoudige markeringen: na het plaatsen kunt u ze verplaatsen of verwijderen,
+maar verder kunt u ze niet bewerken.
 
 ## Aanbevolen werkwijzen
 {: #best-practices}
 
-- Gebruik markeringen voor geen verbinding consequent voor alle pinnen die bewust open blijven.
-- Plaats geen markeringen voor geen verbinding op pinnen die later moeten worden bedraad.
-- Voer na grote wijzigingen DRC uit om nieuw niet-aangesloten pinnen op te sporen.
-
-- Terug naar [Tekenen](../User-guide/)
-- Terug naar [v4-inhoud](../CONTENTS/)
+- Gebruik geen-verbindingsmarkeringen consequent voor alle pinnen die opzettelijk open blijven.
+- Plaats geen-verbindingsmarkeringen op pinnen die later bedraad moeten worden.
+- [Controleer de verbindingen](../Checking/) na grote wijzigingen. Voer in Desktop de [controle van de ontwerpregels (Design Rules Check)](../Design-Rules-Check/) uit om nieuw ontstane niet-aangesloten pinnen op te sporen.

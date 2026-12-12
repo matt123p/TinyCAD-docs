@@ -1,52 +1,40 @@
 ---
 layout: default
 ---
-# TinyCAD - Dibujo
-{: #tinycad---drawing}
+# Dibujar un circuito
+{: #drawing-a-circuit}
 
-El [asistente de IA](../AI-Assistant/) puede crear un circuito o añadir componentes al dibujo abierto a partir de instrucciones escritas. Sus ediciones siguen siendo editables y admiten Deshacer.
+¿Es nuevo en TinyCAD? [Dibuje su primer circuito](../Your-first-drawing/) con una batería, una resistencia y un LED.
 
-En esta sección se describe el flujo de trabajo básico de dibujo, incluida la
-configuración del primer dibujo,
-las etiquetas, los buses, las conexiones sin conectar, las anotaciones y la impresión.
+<aside class="manual-ai-callout" markdown="1">
 
-Para reorganizar un circuito existente, consulta [Ajuste de la distribución](../Layout-Tidy-Up/). Se describen los ámbitos de Auto-layout, los ajustes de intensidad y cómo revertir un resultado con Deshacer.
+**Asistente de IA · TinyCAD Desktop**
 
-Para logotipos, imágenes de referencia y diagramas escaneados, consulta [Imágenes](../Images/). Se describen copiar y pegar, importar archivos, cambiar el tamaño, mantener la relación de aspecto y recortar píxeles.
+**Generar un bloque de circuito**
+
+Describa las entradas, las salidas y los valores de los componentes. Pida al asistente que dibuje y conecte el bloque en su hoja, sin modificar el resto del circuito.
+
+[Conectar el asistente de IA](../AI-Setup/)
+[Dibujar un bloque de circuito](../AI-Tasks/#generate-a-circuit-block)
+
+</aside>
+
+## Construir el circuito
+{: #build-the-circuit}
+
+1. [Buscar y colocar los componentes](../Symbols/); después, [definir valores y referencias](../Component-properties/).
+2. [Conectar los pines con cables](../Wires/). Si el cable no llega a un pin, [comprobar el ajuste a la cuadrícula](../Snap-to-Grid/).
+3. [Asignar nombres a las señales](../Labels/) para conectar puntos alejados. Use [símbolos de alimentación](../Power-symbols/) para las alimentaciones compartidas y [buses](../Buses/) para grupos de señales.
+4. [Marcar los pines que se dejan sin conectar intencionadamente](../No-Connects/) y [comprobar el circuito](../Checking/).
+
+## Mejorar un dibujo existente
+{: #improve-an-existing-drawing}
+
+[Buscar un componente](../Searching-your-Drawing/), [cambiar los colores y el grosor de los cables](../Netlist-Editor/#how-to-assign-a-type-to-a-net) o [ordenar el diseño](../Layout-Tidy-Up/). Si el dibujo ocupa más de una hoja, [elegir cómo organizarlo](../Organising-designs/).
 
 ## Ocultar objetos temporalmente
 {: #temporarily-hiding-objects}
 
-Para acceder a objetos que están debajo de una zona abarrotada del dibujo:
+[Ocultar los objetos seleccionados y restaurarlos](../Searching-your-Drawing/#temporarily-hiding-objects) para trabajar en una zona abarrotada. Los objetos ocultos siguen apareciendo en la salida impresa.
 
-1. Selecciona los objetos que quieras apartar.
-2. Abre el menú contextual del dibujo (haz clic con el botón derecho o mantén pulsado en una pantalla táctil)
-   y elige **Ocultar seleccionados (Hide selected)**.
-3. Cuando termines, abre el menú contextual y elige **Mostrar todos los objetos ocultos (Show all hidden objects)**
-   para restaurar todos los objetos ocultos de la hoja actual.
-
-Los objetos ocultos no se pueden seleccionar en el lienzo mientras estén ocultos. Ocultarlos es una
-configuración temporal de visualización: no elimina objetos ni guarda una marca de ocultación en el
-archivo de dibujo. Los objetos ocultos siguen participando en la conectividad eléctrica y en las
-listas de redes, y también aparecen en la impresión y en la salida PDF.
-
-Para ver los gestos de la pantalla táctil y la colocación precisa, consulta [Controles táctiles](../Touch-controls/).
-
-## Páginas
-{: #pages}
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Volver al [contenido de v4](../CONTENTS/)
+Para añadir notas e imágenes y generar la salida, [preparar un dibujo para su presentación](../Presentation/).

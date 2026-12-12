@@ -97,6 +97,7 @@ test('dry runs do not create files or request translations; inputs reject unknow
 });
 test('partial and stale previews use current English, localized routes and shared assets', async (t) => {
   const root = fixture(t);
+  fs.appendFileSync(path.join(root, 'docs/v4/User-guide.md'), '\n[Touch controls](../Touch-controls/)\n\n{% assign navigation = page.manual_navigation %}\n');
   await run(root, ['--languages', 'fr', '--page', 'User-guide.md'], { translate: identity });
   const p = createProject(root);
   const before = p.pages.map((file) => p.source(file));
@@ -232,10 +233,11 @@ test('validation retries a page with feedback and caches only the accepted respo
 });
 test('a repeatedly rejected page does not stop later pages or languages', async (t) => {
   const root = fixture(t);
+  const guide = protectPage(createProject(root).source('User-guide.md')).strings[0];
   let rejected = 0;
   const result = await run(root, ['--languages', 'fr,de'], {
     translate: async (strings, language) => {
-      if (language === 'fr' && strings[0].includes('# TinyCAD - Drawing')) {
+      if (language === 'fr' && strings[0] === guide) {
         rejected++;
         return [strings[0] + '\n# Unexpected heading', ...strings.slice(1)];
       }

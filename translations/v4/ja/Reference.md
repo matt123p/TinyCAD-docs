@@ -1,24 +1,25 @@
 ---
 layout: default
 ---
-# TinyCAD - 参考資料
-{: #tinycad---reference}
+# 参考資料
+{: #reference}
 
-## ページ
-{: #pages}
+## 作図中
+{: #while-drawing}
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+- [キーボードショートカット](../Shortcuts/) と [タッチジェスチャー](../Touch-controls/)
+- [ファイル拡張子とその内容](../File-formats/)
+- [回路図とシミュレーション用語集](../Glossary/)
 
-- [v4 の目次に戻る](../CONTENTS/)
+## TinyCAD に付属
+{: #supplied-with-tinycad}
+
+- [シンボルライブラリカタログ](../Bundled-Libraries/)
+- [サンプルの図面とプロジェクト](../Bundled-Examples/)
+- [SPICEモデルのカタログとソース](../Bundled-SPICE-Models/#catalog-contents-and-sources)
+- [チュートリアル用の図面、録画、ネットリスト](../Simulation-Tutorials/)
+
+## エディションと言語
+{: #editions-and-languages}
+
+[ブラウザー版、デスクトップ版、v3の機能を比較](../Feature-Differences/) するか、[言語サポートを確認](../Language-translation/)してください。

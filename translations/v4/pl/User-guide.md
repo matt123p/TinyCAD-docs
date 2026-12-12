@@ -1,51 +1,40 @@
 ---
 layout: default
 ---
-# TinyCAD — Rysowanie
-{: #tinycad---drawing}
+# Rysowanie obwodu
+{: #drawing-a-circuit}
 
-Asystent [AI assistant](../AI-Assistant/) może utworzyć obwód lub dodać elementy do otwartego rysunku na podstawie instrukcji tekstowych. Wprowadzone zmiany pozostają edytowalne i można je cofnąć.
+Dopiero zaczynasz korzystać z TinyCAD? [Narysuj swój pierwszy obwód](../Your-first-drawing/) z baterią, rezystorem i diodą LED.
 
-Ta sekcja opisuje podstawowy tok pracy podczas rysowania, w tym konfigurację
-pierwszego rysunku, etykiety, szyny, oznaczenia braku połączenia, adnotacje i drukowanie.
+<aside class="manual-ai-callout" markdown="1">
 
-Informacje o przestawianiu istniejącego obwodu znajdziesz w sekcji [Porządkowanie układu](../Layout-Tidy-Up/). Opisano w niej zakresy automatycznego rozmieszczania, ustawienia siły działania oraz cofanie wyniku za pomocą polecenia Cofnij.
+**Asystent AI · TinyCAD Desktop**
 
-Informacje o logotypach, obrazach referencyjnych i zeskanowanych schematach znajdziesz w sekcji [Obrazy](../Images/). Opisano w niej kopiowanie i wklejanie, importowanie plików, zmianę rozmiaru, stałe proporcje obrazu oraz przycinanie pikseli.
+**Wygeneruj blok obwodu**
+
+Opisz wejścia, wyjścia i wartości komponentów. Poproś asystenta o narysowanie bloku i połączenie go przewodami na arkuszu, bez zmieniania pozostałej części obwodu.
+
+[Połącz asystenta AI z obwodem](../AI-Setup/)
+[Narysuj blok obwodu](../AI-Tasks/#generate-a-circuit-block)
+
+</aside>
+
+## Zbuduj obwód
+{: #build-the-circuit}
+
+1. [Znajdź i umieść elementy](../Symbols/), a następnie [ustaw wartości i oznaczenia](../Component-properties/).
+2. [Połącz wyprowadzenia przewodami](../Wires/). Jeśli przewód nie trafia w wyprowadzenie, [sprawdź przyciąganie](../Snap-to-Grid/).
+3. [Nazwij sygnały](../Labels/), aby połączyć odległe punkty. Użyj [symboli zasilania](../Power-symbols/) dla wspólnych zasilaczy i [magistral](../Buses/) dla grup sygnałów.
+4. [Oznacz celowo nieużywane wyprowadzenia](../No-Connects/) i [sprawdź obwód](../Checking/).
+
+## Ulepsz istniejący rysunek
+{: #improve-an-existing-drawing}
+
+[Znajdź komponent](../Searching-your-Drawing/), [zmień kolory i grubość przewodów](../Netlist-Editor/#how-to-assign-a-type-to-a-net) lub [uporządkuj układ](../Layout-Tidy-Up/). Jeśli rysunek rozrósł się i nie mieści się już na jednym arkuszu, [wybierz sposób jego organizacji](../Organising-designs/).
 
 ## Tymczasowe ukrywanie obiektów
 {: #temporarily-hiding-objects}
 
-Aby uzyskać dostęp do obiektów znajdujących się pod zatłoczoną częścią rysunku:
+[Ukryj zaznaczone obiekty i przywróć ich widoczność](../Searching-your-Drawing/#temporarily-hiding-objects), aby pracować w zatłoczonym obszarze. Ukryte obiekty nadal pojawiają się na wydruku.
 
-1. Zaznacz obiekty, które chcesz odsunąć.
-2. Otwórz menu kontekstowe rysunku (kliknij prawym przyciskiem myszy lub naciśnij i przytrzymaj na ekranie dotykowym)
-   i wybierz **Ukryj zaznaczone (Hide selected)**.
-3. Po zakończeniu otwórz menu kontekstowe i wybierz **Pokaż wszystkie ukryte obiekty (Show all hidden objects)**,
-   aby przywrócić wszystkie ukryte obiekty na bieżącym arkuszu.
-
-Ukrytych obiektów nie można zaznaczać na obszarze roboczym, gdy są ukryte. Ukrywanie to
-tymczasowe ustawienie widoku: nie powoduje usunięcia obiektów ani zapisania flagi ukrycia w pliku
-rysunku. Ukryte obiekty nadal uczestniczą w połączeniach elektrycznych i tworzeniu list sieci,
-a także pojawiają się na wydrukach i w plikach PDF.
-
-Informacje o gestach na ekranie dotykowym i precyzyjnym rozmieszczaniu znajdziesz w sekcji [Sterowanie dotykowe](../Touch-controls/).
-
-## Strony
-{: #pages}
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Wróć do [spisu treści v4](../CONTENTS/)
+Aby dodać notatki, obrazy i przygotować wydruk, [przygotuj rysunek do prezentacji](../Presentation/).

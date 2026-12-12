@@ -1,45 +1,133 @@
 ---
 layout: default
 ---
+<div class="manual-welcome" markdown="1">
+
+<div markdown="1">
+
 # TinyCAD-handleiding
 {: #tinycad-manual}
+{: #tinycad-v4-manual}
 
-TinyCAD v4 is beschikbaar als desktopapp en als browsergebaseerde onlineapp. Er zijn slechts
-een klein aantal functieverschillen tussen de twee versies.
+Teken een schema, controleer de verbindingen en zet je ontwerp om in een onderdelenlijst of simulatie.
 
-Ga naar de pagina [Functieverschillen](Feature-Differences/) als je de exacte verschillen tussen de versies van TinyCAD wilt weten.
+[Je eerste schakeling tekenen →](Your-first-drawing/)
+{: #draw-your-first-circuit}
 
-## Waarschuwing
-{: #warning}
+</div>
 
-**TinyCAD** wordt geschreven en gratis beschikbaar gesteld als een open-sourceproject dat door de gemeenschap wordt gedragen. Het wordt geleverd in de huidige staat en kan bugs of onvolledige functies bevatten.  
+<img src="/v4/Images/media/image1.png" alt="Battery, resistor and LED in the first circuit exercise" />
+</div>
 
-Het is jouw verantwoordelijkheid om back-ups van je werk te maken en gegevensverlies te voorkomen. Het is jouw verantwoordelijkheid om alles zorgvuldig te controleren voordat je schakelingen bouwt of PCB's afdrukt.
+## Wat wil je doen?
+{: #what-would-you-like-to-do}
 
-## Bijdragen aan deze handleiding
-{: #contribute-to-this-manual}
+<div class="task-directory" markdown="1">
 
-De TinyCAD-handleiding is open source en wordt onderhouden op GitHub Pages.
-Bijdragen vanuit de gemeenschap zijn welkom, zoals het corrigeren van typefouten, duidelijkere formuleringen,
-nieuwe schermafbeeldingen en uitgebreidere voorbeelden.
+<section markdown="1">
 
-- [Bijdragen aan de handleiding](Contributing-to-the-Manual/)
+### <i class="bi bi-cursor" aria-hidden="true"></i> Begin met tekenen
+{: #start-drawing}
 
-## Kernlinks
-{: #core-links}
+- [TinyCAD Web openen](TinyCAD-Web-overview-and-quick-start/)
+- [TinyCAD Desktop installeren](TinyCAD-Desktop-App/)
+- [Voorbeeldtekeningen verkennen](Bundled-Examples/)
 
-- [Aan de slag](Getting-started/)
-- [AI-assistent](AI-Assistant/)
-- [Tekenen](User-guide/)
-- [Projecten](Projects/)
-- [Symbolen en bibliotheken](Symbols-and-Libraries/)
-- [Meegeleverde bibliotheken](Bundled-Libraries/)
-- [Meegeleverde voorbeelden](Bundled-Examples/)
-- [Simulatie en SPICE](Simulation/)
-- [SPICE-zelfstudie](SPICE-Tutorial/)
-- [XSPICE- en digitale zelfstudie](XSPICE-Tutorial/)
-- [Geavanceerd](Advanced/)
-- [Referentie](Reference/)
-- [Wijzigingslog](Changelog/)
-- [Licentie](Licence/)
-- [Bijdragen aan de handleiding](Contributing-to-the-Manual/)
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-bezier2" aria-hidden="true"></i> Een schakeling bouwen
+{: #build-a-circuit}
+
+- [Onderdelen zoeken en plaatsen](Symbols/)
+- [Draden verbinden en labelen](Wires/)
+- [Je schakeling controleren](Checking/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-folder2-open" aria-hidden="true"></i> Een ontwerp organiseren
+{: #organise-a-design}
+
+- [Een blad toevoegen](Multiple-Sheet-Drawings/)
+- [Een projectmap openen](Projects/)
+- [Een schakelingblok opnieuw gebruiken](Hierarchical-Designs/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-collection" aria-hidden="true"></i> Symbolen maken
+{: #create-symbols}
+
+- [Een componentsymbool maken](Editing-a-Symbol/)
+- [Importeren uit KiCad](Importing-Symbols-from-KiCAD/)
+- [Een bibliotheek delen](Projects/#project-libraries)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Afdrukken en exporteren
+{: #print-and-export}
+
+- [Een PDF afdrukken of opslaan](Printing/)
+- [Een stuklijst genereren](Bill-Of-Materials/)
+- [Voorbereiden op PCB-layout](PCB-Preparation/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-activity" aria-hidden="true"></i> Een schakeling simuleren
+{: #simulate-a-circuit}
+
+- [Een eerste simulatie uitvoeren](First-simulation/)
+- [SPICE leren](SPICE-Tutorial/)
+- [Digitale logica verkennen](XSPICE-Tutorial/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-cloud" aria-hidden="true"></i> Opslaan en delen
+{: #save-and-share}
+
+- [Tekeningen openen en opslaan](Save-and-share/)
+- [Cloudopslag koppelen](Cloud-storage/)
+- [Een project delen](Share-projects/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-stars" aria-hidden="true"></i> De AI-assistent gebruiken
+{: #use-the-ai-assistant}
+
+- [Een provider koppelen](AI-Setup/)
+- [Een schakelingblok maken](AI-Tasks/#generate-a-circuit-block)
+- [Werken met een datasheet](AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-book" aria-hidden="true"></i> Snel naslaan
+{: #quick-reference}
+
+- [Sneltoetsen](Shortcuts/)
+- [Edities vergelijken](Feature-Differences/)
+- [Bestandsindelingen](File-formats/)
+
+</section>
+
+</div>
+
+## Voordat je begint
+{: #before-you-build}
+
+TinyCAD is een gratis, open-source communityproject dat wordt geleverd zoals het is. Maak back-ups van je werk. Controleer de schakeling, de pinaansluitingen van onderdelen en de PCB-gegevens zorgvuldig voordat je printplaten laat maken of bestellen.
+
+[Over TinyCAD en deze handleiding](About/) · [Taalondersteuning](Language-translation/)

@@ -1,16 +1,16 @@
 ---
 layout: default
 ---
-# Beiträge zum TinyCAD-Handbuch
+# Zum TinyCAD-Handbuch beitragen
 {: #contributing-to-the-tinycad-manual}
 
-Dieses Handbuch wird mit GitHub Pages veröffentlicht. Wenn Sie einen Fehler, einen fehlenden Schritt, einen unklaren
-Screenshot oder veraltete Informationen finden, können Sie eine Korrektur mit einem Pull Request (PR) vorschlagen.
+Dieses Handbuch wird mit GitHub Pages veröffentlicht. Wenn Ihnen ein Fehler, ein fehlender Schritt, ein unklarer
+Screenshot oder veraltete Informationen auffallen, können Sie eine Korrektur per Pull Request (PR) vorschlagen.
 
-Diese Anleitung beschreibt zwei Arbeitsabläufe:
+Diese Anleitung beschreibt zwei Vorgehensweisen:
 
-- **Schnelle Änderungen im Browser** (am besten für kleinere Textkorrekturen)
-- **Lokales Bearbeiten und Vorschau** (am besten für größere Änderungen)
+- **Schnelle Bearbeitung im Browser** (am besten für kleine Textkorrekturen)
+- **Lokale Bearbeitung und Vorschau** (am besten für größere Änderungen)
 
 ## Bevor Sie beginnen
 {: #before-you-start}
@@ -20,31 +20,31 @@ Sie benötigen:
 - Ein GitHub-Konto
 - Für die lokale Bearbeitung: Git, Node.js, Ruby und Bundler
 
-Details zum Repository:
+Repository-Details:
 
 - **Quell-Repository:** `https://github.com/matt123p/TinyCAD-docs`
 - **Veröffentlichte Website:** GitHub-Pages-Ausgabe dieses Repositorys
 - **Quellordner der Dokumentation:** `docs/`
 - **v4-Seiten:** `docs/v4/`
 
-## Option A: Schnelle Bearbeitung in GitHub (ohne lokale Einrichtung)
+## Option A: Schnelle Bearbeitung auf GitHub (ohne lokale Einrichtung)
 {: #option-a-quick-edit-in-github-no-local-setup}
 
-Verwenden Sie diese Methode für Tippfehlerkorrekturen, kurze Erläuterungen oder Linkänderungen.
+Verwenden Sie diese Methode für Tippfehlerkorrekturen, kurze Erläuterungen oder Linkaktualisierungen.
 
-### 1) Seitenquelle auf GitHub öffnen
+### 1) Quellseite auf GitHub öffnen
 {: #open-the-page-source-on-github}
 
-1. Rufen Sie das TinyCAD-Dokumentations-Repository auf:
+1. Öffnen Sie das TinyCAD-Dokumentations-Repository:
    `https://github.com/matt123p/TinyCAD-docs`
-2. Navigieren Sie in `docs/v4/` zu der Seite, die Sie bearbeiten möchten.
+2. Navigieren Sie zu der Seite, die Sie in `docs/v4/` bearbeiten möchten.
 3. Öffnen Sie die Markdown-Datei (zum Beispiel `Rulers.md`).
 
 ### 2) Bearbeitung beginnen
 {: #start-editing}
 
 1. Klicken Sie auf das Stiftsymbol (**Diese Datei bearbeiten**).
-2. Wenn Sie dazu aufgefordert werden, hilft GitHub Ihnen dabei, automatisch einen Fork zu erstellen.
+2. Falls Sie dazu aufgefordert werden, hilft Ihnen GitHub automatisch beim Erstellen eines Forks.
 3. Nehmen Sie Ihre Änderungen in Markdown vor.
 
 ### 3) Änderung committen
@@ -64,11 +64,10 @@ Verwenden Sie diese Methode für Tippfehlerkorrekturen, kurze Erläuterungen ode
 3. Geben Sie den Titel und die Beschreibung des PR ein (Vorlage unten).
 4. Senden Sie den PR ab.
 
-
-## Option B: Lokal bearbeiten und Vorschau anzeigen (empfohlen für größere Änderungen)
+## Option B: Lokale Bearbeitung und Vorschau (für größere Änderungen empfohlen)
 {: #option-b-local-edit--preview-recommended-for-bigger-changes}
 
-Verwenden Sie diese Methode, wenn Sie mehrere Dateien bearbeiten, Links überprüfen oder die Formatierung in einer Vorschau ansehen müssen.
+Verwenden Sie diese Methode, wenn Sie mehrere Dateien bearbeiten, Links prüfen oder die Formatierung in der Vorschau kontrollieren müssen.
 
 ### 1) Fork erstellen und klonen
 {: #fork-and-clone}
@@ -97,14 +96,14 @@ npm install
 npm run bundle:install
 ```
 
-### 3) Einen Branch für Ihre Änderung erstellen
+### 3) Branch für Ihre Änderung erstellen
 {: #create-a-branch-for-your-change}
 
 ```bash
 git checkout -b docs/v4-fix-rulers
 ```
 
-Ideen für Branch-Namen:
+Vorschläge für Branch-Namen:
 
 - `docs/fix-typo-...`
 - `docs/v4-update-...`
@@ -115,8 +114,8 @@ Ideen für Branch-Namen:
 
 Die meisten Seiten für Benutzer befinden sich unter:
 
-- `docs/v4/*.md` (v4-Handbuchseiten)
-- `docs/v3/*.md` (v3-Handbuchseiten)
+- `docs/v4/*.md` (Handbuchseiten für v4)
+- `docs/v3/*.md` (Handbuchseiten für v3)
 - `docs/_data/navigation.yml` (linke Navigation)
 
 Wenn Sie eine neue Seite hinzufügen, aktualisieren Sie auch die Navigation, damit Benutzer sie finden können.
@@ -128,16 +127,16 @@ Wenn Sie eine neue Seite hinzufügen, aktualisieren Sie auch die Navigation, dam
 npm run serve
 ```
 
-Öffnen Sie anschließend die im Terminal angezeigte lokale URL (in der Regel `http://127.0.0.1:4000`).
+Öffnen Sie anschließend die im Terminal angezeigte lokale URL (üblicherweise `http://127.0.0.1:4000`).
 
 Prüfen Sie Folgendes:
 
-- Die Überschriftenstruktur ist gut lesbar.
-- Interne Links funktionieren.
-- Die Navigation enthält die neue oder umbenannte Seite.
-- Bilder werden korrekt geladen.
+- Die Überschriftenstruktur ist gut lesbar
+- Interne Links funktionieren
+- Die Navigation enthält Ihre neue oder umbenannte Seite
+- Bilder werden korrekt geladen
 
-### 6) Committen und Pushen
+### 6) Committen und pushen
 {: #commit-and-push}
 
 ```bash
@@ -151,27 +150,27 @@ git push -u origin docs/v4-fix-rulers
 
 1. Öffnen Sie Ihren Fork auf GitHub.
 2. Klicken Sie für Ihren Branch auf **Vergleichen und Pull Request erstellen**.
-3. Legen Sie `matt123p/TinyCAD-docs:main` als Ziel fest.
+3. Wählen Sie `matt123p/TinyCAD-docs:main` als Ziel.
 4. Vervollständigen Sie Titel und Beschreibung des PR und senden Sie ihn ab.
 
-## Checkliste für die Schreibqualität
+## Checkliste für die Qualität der Texte
 {: #writing-quality-checklist}
 
 Prüfen Sie vor dem Öffnen eines PR kurz Folgendes:
 
-- Der Umfang ist klar abgegrenzt (ein Thema/ein Problem pro PR).
-- Die Anweisungen entsprechen dem aktuellen Verhalten von TinyCAD.
-- Die Sprache ist klar und prägnant.
-- Linkziele sind erreichbar.
-- Die Seite ist bei Bedarf in der Navigation verlinkt.
-- Der vorhandene Stil und die Terminologie bleiben erhalten.
+- Der Umfang ist klar eingegrenzt (ein Thema/ein Problem pro PR)
+- Die Anweisungen entsprechen dem aktuellen Verhalten von TinyCAD
+- Die Sprache ist klar und prägnant
+- Linkziele sind erreichbar
+- Die Seite ist bei Bedarf in der Navigation verlinkt
+- Vorhandener Stil und bestehende Terminologie bleiben erhalten
 
-## Wiederverwendbare Tabsets für Browser/Desktop
+## Wiederverwendbare Tabsets für Browser und Desktop
 {: #reusable-browserdesktop-tabsets}
 
 Wenn eine Seite unterschiedliche Anweisungen für TinyCAD im Browser und in der
-Desktop-App benötigt, verwenden Sie statt eigens für die Seite erstellter
-Markup-Strukturen die gemeinsam genutzte Tabset-Komponente.
+Desktop-App benötigt, verwenden Sie statt eigens für die Seite erstelltem Markup
+die gemeinsame Tabset-Komponente.
 
 ```md
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
@@ -189,15 +188,18 @@ Desktop-specific content.
 
 Hinweise:
 
-- `data-tabset` ist der Synchronisierungs-/Speicherschlüssel. Verwenden Sie denselben Wert wieder, damit mehrere
-  Tabsets auf derselben Seite synchronisiert bleiben.
-- `data-default-tab` legt fest, welcher Tab beim ersten Besuch ausgewählt ist.
-- Behalten Sie für jede Tab-Überschrift dieselbe Ebene bei (`###` im obigen Beispiel).
+- Verwenden Sie `product-mode` für Anweisungen für Browser und Desktop-App. Setzen Sie Browser an die erste
+  und Desktop-App an die letzte Stelle. Für separate Anweisungen zur Speicherung im Browser verwenden Sie in dieser
+  Reihenfolge Browser Local Files, Browser cloud storage und Desktop App.
+- Das Layout fügt einen Versionshinweis hinzu und merkt sich die Auswahl des Lesers über
+  mehrere Seiten hinweg. Ein einzelner Browser-Tab deckt auch Leser ab, die Cloud-Speicherung gewählt haben.
+- `data-default-tab` gilt, wenn der Leser keine gespeicherte Auswahl hat.
+- Verwenden Sie für alle Tab-Überschriften dieselbe Ebene (im obigen Beispiel `###`).
 
-## Vorschlag für eine PR-Vorlage
+## Vorgeschlagene PR-Vorlage
 {: #suggested-pr-template}
 
-Kopieren Sie dies in die Beschreibung Ihres PR:
+Kopieren Sie diese Vorlage in die Beschreibung Ihres PR:
 
 ```md
 ## Summary
@@ -218,10 +220,10 @@ Kopieren Sie dies in die Beschreibung Ihres PR:
 -
 ```
 
-## Ihren Fork auf dem neuesten Stand halten
+## Ihren Fork aktuell halten
 {: #keeping-your-fork-up-to-date}
 
-Wenn Ihr PR längere Zeit offen ist, synchronisieren Sie Ihren Branch mit dem aktuellen `main`:
+Wenn Ihr PR eine Weile offen bleibt, gleichen Sie Ihren Branch mit dem aktuellen `main` ab:
 
 ```bash
 git fetch upstream
@@ -237,22 +239,20 @@ git push
 ## Häufige Probleme und Lösungen
 {: #common-issues-and-fixes}
 
-- **PR zeigt nicht zusammenhängende Dateiänderungen an**
-  - Erstellen Sie einen neuen Branch vom aktualisierten `main` und übernehmen Sie mit Cherry-Pick nur Ihre Commits.
+- **Der PR zeigt nicht zugehörige Dateiänderungen an**
+  - Erstellen Sie einen neuen Branch aus dem aktualisierten `main` und übernehmen Sie ausschließlich Ihre Commits per Cherry-Pick.
 - **Navigationseintrag fehlt**
   - Aktualisieren Sie `docs/_data/navigation.yml` und stellen Sie sicher, dass die URL mit dem Permalink-Pfad der Seite übereinstimmt.
 - **Seite wird fehlerhaft dargestellt**
-  - Prüfen Sie Überschriftenebenen, Listeneinzüge und die Markierungen für Codeblöcke.
+  - Prüfen Sie Überschriftenebenen, Listeneinrückungen und Markierungen für Codeblöcke.
 - **Link funktioniert lokal, aber nicht auf Pages**
-  - Bevorzugen Sie relative Links, wie sie an anderer Stelle in diesem Repository verwendet werden, und halten Sie die Seitennamen konsistent.
+  - Bevorzugen Sie relative Links, wie sie an anderer Stelle in diesem Repository verwendet werden, und achten Sie auf einheitliche Seitennamen.
 
 ## Nach dem Einreichen
 {: #after-submission}
 
-Die Maintainer können um Änderungen bitten. Fügen Sie weitere Commits zum selben Branch/PR hinzu;
-der PR wird automatisch aktualisiert. Sobald Ihre Änderungen genehmigt und zusammengeführt wurden, erscheinen sie
-im veröffentlichten Handbuch, nachdem GitHub Pages die Website neu erstellt hat.
+Die Betreuer bitten Sie möglicherweise um Änderungen. Fügen Sie weitere Commits zum selben Branch/PR hinzu;
+der PR wird automatisch aktualisiert. Sobald die Änderungen genehmigt und zusammengeführt wurden, erscheinen sie
+im veröffentlichten Handbuch, sobald GitHub Pages neu erstellt wurde.
 
 Vielen Dank, dass Sie die TinyCAD-Dokumentation verbessern.
-
-- Zurück zu [Inhalt von v4](../CONTENTS/)

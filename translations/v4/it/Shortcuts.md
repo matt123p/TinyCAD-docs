@@ -8,20 +8,20 @@ Usare le scorciatoie da tastiera invece di fare clic sulla barra degli strumenti
 
 | Tasto | Azione |
 |---|---|
-| `Esc` | Annulla il posizionamento o l’azione di disegno in corso; altrimenti deseleziona |
-| `W` | Strumento Filo |
+| `Esc` | Annulla l'azione di posizionamento o disegno corrente; altrimenti deseleziona la selezione |
+| `W` | Strumento Filo (Wire) |
 | `N` | Nessuna connessione (No Connect) |
-| `P` | Alimentazione |
-| `L` | Etichetta |
-| `T` | Testo |
+| `P` | Alimentazione (Power) |
+| `L` | Etichetta (Label) |
+| `T` | Testo (Text) |
 | `B` | Bus |
 | `S` | Forma (rettangolo/ellisse/linea) |
-| `+` | Zoom avanti |
-| `=` | Zoom avanti |
-| `-` | Zoom indietro |
-| `_` | Zoom indietro |
-| Tasti freccia | Sposta gli elementi selezionati dell’intervallo della griglia quando lo snap è attivo, oppure a piccoli passi quando è disattivato; esegue una panoramica se non è selezionato nulla |
-| `Ctrl` + tasti freccia | Sposta gli elementi selezionati a piccoli passi, oppure esegue una panoramica a passi più piccoli |
+| `+` | Ingrandisci |
+| `=` | Ingrandisci |
+| `-` | Riduci |
+| `_` | Riduci |
+| Arrow Keys | Sposta gli elementi selezionati dell'intervallo della griglia quando l'aggancio è abilitato, oppure a piccoli passi quando è disabilitato; sposta la vista quando non è selezionato nulla |
+| `Ctrl` + Arrow Keys | Sposta gli elementi selezionati a piccoli passi, oppure sposta la vista a passi più piccoli |
 | `Ctrl-F` | Trova |
 | `Ctrl-P` | Stampa |
 | `Ctrl-C` | Copia |
@@ -31,9 +31,8 @@ Usare le scorciatoie da tastiera invece di fare clic sulla barra degli strumenti
 | `Ctrl-Z` | Annulla |
 | `Ctrl-Y` | Ripeti |
 
-Il tasto Esc annulla anche la creazione quando un pulsante della barra degli strumenti è attivo. Quando si digita in un campo di testo o si usa un menu o una finestra di dialogo, completare o chiudere prima il controllo.
+Escape annulla anche la creazione quando un pulsante della barra degli strumenti ha lo stato attivo. Quando si digita in un
+campo di testo o si usa un menu o una finestra di dialogo, completare o chiudere prima quel controllo.
 
-Alcune scorciatoie possono essere intercettate dal browser e attivare invece azioni del browser.
-
-- Torna a [Riferimento](../Reference/)
-- Torna a [contenuti v4](../CONTENTS/)
+Alcune scorciatoie possono essere intercettate dal browser e attivare azioni
+del browser.

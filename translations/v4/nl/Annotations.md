@@ -1,15 +1,10 @@
 ---
 layout: default
 ---
----
-layout: default
----
-
 # Annotaties
 {: #annotations}
 
-Deze pagina heeft een nieuwe naam gekregen: [Vormen](../Shapes/).
+- Om componenten zoals R1 en R2 te nummeren, [annotate symbols](../Annotate-Symbols/).
+- Om een deel van een tekening toe te lichten, [add text](../Text/) of [draw shapes](../Shapes/).
 
-- Zie ook: [Tekst](../Text/)
-- Terug naar [Tekenen](../User-guide/)
-- Terug naar [Inhoud van v4](../CONTENTS/)
+[Back to the task directory](../)

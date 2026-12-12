@@ -4,20 +4,36 @@ layout: default
 # Samouczek SPICE
 {: #spice-tutorial}
 
-Jedenaście rozdziałów prowadzi od pierwszego wyniku analizy DC przez źródła, filtry, prostowniki i wzmacniacze aż po badania projektowe. Schematy znajdują się w **Open Example → SPICE tutorial**; zarówno wersja przeglądarkowa, jak i Desktop mogą uruchamiać przykłady analogowe.
+Jedenaście rozdziałów prowadzi od pierwszego wyniku analizy DC do źródeł sygnału, filtrów, prostowników, wzmacniaczy i badań projektowych. Obwody znajdziesz w **Otwórz przykład → Samouczek SPICE**; zarówno przeglądarka, jak i wersja Desktop mogą uruchamiać przykłady analogowe.
 
-Najpierw przeczytaj [Od tego zacznij: jak korzystać z samouczków](../Tutorial-Start-Here/). Każdy rozdział zawiera objaśnienia, rysunki obwodów, rzeczywiste wyniki solvera oraz rysunki i listy sieci do pobrania. Oryginalny kurs jest dołączony w całości.
+Najpierw przeczytaj [Zacznij tutaj: jak korzystać z samouczków](../Tutorial-Start-Here/). Każdy rozdział zawiera objaśnienia, schematy obwodów, rzeczywiste wyniki symulacji oraz rysunki i netlisty do pobrania. Oryginalny kurs został dołączony w całości.
 
-- [1. SPICE: omówienie i pierwsza symulacja](../SPICE-Tutorial-01/)
-- [2. Pomiar napięcia stałego, prądu i mocy](../SPICE-Tutorial-02/)
-- [3. Wybór i konfiguracja generatorów sygnału](../SPICE-Tutorial-03/)
-- [4. Analiza stanów nieustalonych: ładowanie kondensatora](../SPICE-Tutorial-04/)
-- [5. Analiza AC: wzmocnienie, faza i filtr RC](../SPICE-Tutorial-05/)
+<aside class="manual-ai-callout" markdown="1">
+
+**Asystent AI · TinyCAD Desktop**
+
+**Sprawdź inny komponent**
+
+Pracując na kopii lekcji, poproś asystenta o znalezienie modelu SPICE innego elementu. Sprawdź przyporządkowanie wyprowadzeń i porównaj wyniki nowej symulacji z oryginalnymi, zanim wyciągniesz wnioski.
+
+**AI może się mylić. Nie polegaj na AI przy projektowaniu krytycznych układów.**
+{: .manual-ai-warning}
+
+[Połącz asystenta AI](../AI-Setup/)
+[Znajdź i sprawdź model SPICE](../AI-Tasks/#find-or-attach-a-spice-model)
+
+</aside>
+
+- [1. SPICE: przegląd i pierwsza symulacja](../SPICE-Tutorial-01/)
+- [2. Pomiar napięcia, prądu i mocy DC ](../SPICE-Tutorial-02/)
+- [3. Wybór i konfiguracja generatorów sygnałów](../SPICE-Tutorial-03/)
+- [4. Analiza stanów przejściowych: ładowanie kondensatora](../SPICE-Tutorial-04/)
+- [5. Analiza AC: wzmocnienie, faza i filtr RC ](../SPICE-Tutorial-05/)
 - [6. Diody, prostowanie i tętnienia](../SPICE-Tutorial-06/)
-- [7. Odtworzenie AMP.DSN i sprawdzenie polaryzacji](../SPICE-Tutorial-07/)
-- [8. Pomiar wzmocnienia i pasma przenoszenia wzmacniacza](../SPICE-Tutorial-08/)
+- [7. Odtworzenie AMP.DSN i sprawdzenie punktu pracy](../SPICE-Tutorial-07/)
+- [8. Pomiar wzmocnienia i pasma wzmacniacza](../SPICE-Tutorial-08/)
 - [9. Przebieg sygnału wzmacniacza, obcinanie i pobór mocy](../SPICE-Tutorial-09/)
-- [10. Badania projektowe: przemiatania, tolerancje, szumy i diagnostyka](../SPICE-Tutorial-10/)
-- [11. Jak TinyCAD implementuje SPICE](../SPICE-Tutorial-11/)
+- [10. Badania projektowe: przemiatania, tolerancje, szum i diagnostyka](../SPICE-Tutorial-10/)
+- [11. Informacje dodatkowe — jak TinyCAD implementuje SPICE](../SPICE-Tutorial-11/)
 
-Zobacz [Dokumentację symulacji](../Simulation/), aby poznać bieżące elementy sterujące, oraz [wszystkie materiały samouczka](../Simulation-Tutorials/), aby uzyskać dostęp do nagrań kursu.
+Informacje o bieżących ustawieniach sterowania znajdziesz w [Dokumentacji symulacji](../Simulation/), a nagrania kursu w [wszystkich materiałach do samouczków](../Simulation-Tutorials/).

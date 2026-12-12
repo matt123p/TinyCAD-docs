@@ -1,11 +1,10 @@
 ---
 layout: default
 ---
-# Forme
-{: #shapes}
+# Disegnare forme e annotazioni
+{: #draw-shapes-and-annotations}
 
-TinyCAD supporta gli strumenti di forma più comuni per disegnare elementi grafici
-non elettrici, tra cui:
+TinyCAD supporta gli strumenti per le forme più comuni, utili per disegnare elementi grafici non elettrici, tra cui:
 
 - rettangoli,
 - cerchi ed ellissi,
@@ -15,12 +14,19 @@ non elettrici, tra cui:
 Usali per raggruppare blocchi, evidenziare aree e aggiungere note esplicative senza
 modificare la connettività del circuito.
 
+## Contrassegnare un blocco funzionale
+{: #mark-a-functional-block}
+
+1. Apri il menu delle forme e scegli un rettangolo o un'ellisse. Disegnalo intorno al gruppo che vuoi identificare.
+2. Seleziona la forma e regola il contorno e il riempimento in modo che i fili rimangano visibili.
+3. [Aggiungi una casella di testo](../Text/) con un nome come **Stadio di ingresso**. Usa [Wire](../Wires/) per le connessioni elettriche.
+
 ## Disegnare linee e poligoni
 {: #drawing-lines--polygons}
 
-È possibile disegnare una serie di linee. Per terminare il disegno, fai clic con il pulsante destro del mouse.
+Puoi disegnare una serie di linee. Per terminare il disegno, fai clic con il tasto destro.
 
-Puoi convertire queste linee in un poligono selezionando «Chiudi poligono (Close Polygon)» nel menu
+Puoi convertirla in un poligono selezionando «Chiudi poligono (Close Polygon)» nel menu
 contestuale. Una volta convertito in poligono, puoi modificarne il riempimento.
 
 {% include video-player.html
@@ -31,5 +37,3 @@ contestuale. Una volta convertito in poligono, puoi modificarne il riempimento.
 %}
 
 - Vedi anche: [Testo](../Text/)
-- Torna a [Disegno](../User-guide/)
-- Torna a [Sommario di v4](../CONTENTS/)

@@ -1,42 +1,45 @@
 ---
 layout: default
 ---
-# TinyCAD – Erste Schritte
-{: #tinycad---getting-started}
+# Erste Schritte
+{: #getting-started}
 
-Hilfe beim Erstellen von Symbolen, Bibliotheken oder Schaltungen anhand schriftlicher Anweisungen und Datenblätter finden Sie im [Leitfaden zum KI-Assistenten](../AI-Assistant/), einschließlich der Einrichtung des Anbieters und Beispiel-Prompts.
+Wählen Sie aus, wo Sie arbeiten möchten, und [zeichnen Sie Ihre erste Schaltung](../Your-first-drawing/) oder [öffnen Sie ein Beispiel](../Bundled-Examples/). Bei beiden Möglichkeiten beginnen Sie mit einer einzelnen Zeichnung.
 
-TinyCAD v4 ist auf zwei verschiedene Arten verfügbar:
-
-## Desktop-App
+## TinyCAD Desktop
+{: #tinycad-desktop}
 {: #desktop-app}
 
-Eine installierte Version von TinyCAD ist möglicherweise die richtige Wahl, wenn Sie offline arbeiten möchten oder sicherstellen wollen,
-dass Sie jederzeit Zugriff auf TinyCAD haben.
+[Installieren Sie TinyCAD Desktop](../TinyCAD-Desktop-App/), um offline zu arbeiten, lokale Projektordner zu öffnen oder Desktop-Funktionen wie Git, die Design Rules Check und ereignisgesteuertes XSPICE zu nutzen.
 
-Anweisungen zum Herunterladen, Installieren und Ausführen dieser TinyCAD-Version finden Sie unter [Installationsanleitung](../TinyCAD-Desktop-App/).
-
-## Online-App
+## TinyCAD Web
+{: #tinycad-web}
 {: #online-app}
 
-Die Online-Version ist möglicherweise die richtige Wahl, wenn Sie TinyCAD nicht installieren möchten oder können – zum Beispiel in einer Bildungseinrichtung oder am Arbeitsplatz, wo Sie keine Anwendungen installieren dürfen.
+[Öffnen Sie TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/), um ohne Softwareinstallation zu arbeiten. Speichern Sie einzelne Zeichnungen lokal oder [verbinden Sie Google Drive, OneDrive oder Dropbox](../Cloud-storage/), um Cloud-Projekte zu nutzen.
 
-Anweisungen zur direkten Verwendung von TinyCAD in Ihrem Webbrowser ohne Installation finden Sie unter [Schnellstart für TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/).
+## Workspace
+{: #workspace}
 
-Der Browser-Editor unterstützt lokale Dateien sowie optionale [Verbindungen zu Google Drive, OneDrive und Dropbox](../Cloud-storage/). Die Desktop- und Workspace-Editionen verwenden Dateisystemspeicher.
+Wenn Ihre Organisation TinyCAD Workspace bereitstellt, verwenden Sie dessen Server-Dateisystem für Zeichnungen und Projekte. [Vergleichen Sie die Funktionen](../Feature-Differences/), bevor Sie für eine bestimmte Aufgabe eine Edition auswählen.
 
 ## Willkommensseite
 {: #welcome-page}
 
-Auf der Willkommensseite werden Ihre TinyCAD-Version angezeigt und Verknüpfungen zum Starten einer Zeichnung, Öffnen einer gespeicherten Zeichnung und Fortsetzen der letzten Arbeit bereitgestellt. Wählen Sie in Desktop, Workspace oder im Browser mit verbundenem Cloud-Anbieter ein zuletzt verwendetes Projekt aus, um es samt zugehörigen Dateien erneut zu öffnen. Legen Sie mit **Willkommensseite beim Start anzeigen** Ihre Starteinstellung fest.
+Die Willkommensseite zeigt Ihre TinyCAD-Version und bietet Verknüpfungen zum Erstellen einer Zeichnung, zum Öffnen einer gespeicherten Zeichnung und zur Rückkehr zu zuletzt bearbeiteten Dateien. Wählen Sie in Desktop, Workspace oder im Browser mit einem verbundenen Cloud-Anbieter ein zuletzt verwendetes Projekt aus, um es samt seinen Dateien erneut zu öffnen. Legen Sie mit **Willkommensseite beim Start anzeigen** fest, was beim Start angezeigt wird.
 
-Der Abschnitt **Hilfe** enthält Links zu Anleitungen für Ihre erste Zeichnung, Simulation und den KI-Assistenten in der ausgewählten Sprache, sofern verfügbar. Außerdem finden Sie dort Links zu Discord für Fragen und zu GitHub zum Melden von Problemen.
+Der Abschnitt **Hilfe** enthält Links zu Anleitungen für Ihre erste Zeichnung, Simulationen und den KI-Assistenten in der jeweils verfügbaren Sprache. Außerdem finden Sie dort Links zu Discord für Fragen und zu GitHub für Fehlermeldungen.
 
 ## Eine fertige Zeichnung erkunden
 {: #explore-a-ready-made-drawing}
 
-Mit den [mitgelieferten Beispielen](../Bundled-Examples/) können Sie ein Netzwerk, eine Sensorstation, eine Audioanlage, einen Laborarbeitsplatz oder ein Motorsteuerungsprojekt erkunden. „Beispiel öffnen“ befindet sich in der Browser-Titelleiste oder in der Desktop-Version unter „Datei“.
+Nutzen Sie die [mitgelieferten Beispiele](../Bundled-Examples/), um ein Netzwerk, eine Sensorstation, eine Audioanlage, einen Laborarbeitsplatz oder ein Motorsteuerungsprojekt zu erkunden. „Beispiel öffnen“ (Open Example) finden Sie in der Titelleiste des Browsers oder in Desktop unter File.
 
 Die [mitgelieferten Bibliotheken](../Bundled-Libraries/) befinden sich links unter **Standard**. Wählen Sie eine Sammlung aus, suchen Sie nach einem Eintrag und ziehen Sie eine Vorschau auf Ihre Zeichnung.
 
-Um das Verhalten einer Schaltung zu berechnen, beginnen Sie mit [Simulation und SPICE](../Simulation/) oder absolvieren Sie das vollständige [SPICE-Tutorial](../SPICE-Tutorial/). Die integrierte Engine ist in beiden Produkten enthalten. Verwenden Sie Desktop für den separaten [XSPICE-Digitalkurs](../XSPICE-Tutorial/).
+Um das Verhalten einer Schaltung zu berechnen, beginnen Sie mit [Simulation und SPICE](../Simulation/) oder folgen Sie der vollständigen [SPICE-Anleitung](../SPICE-Tutorial/). Die integrierte Engine ist in beiden Produkten enthalten. Verwenden Sie Desktop für den separaten [XSPICE-Digitalkurs](../XSPICE-Tutorial/).
+
+## Ihre Arbeit sichern
+{: #keep-your-work}
+
+[Speichern Sie die Zeichnung und öffnen Sie sie erneut](../Save-and-share/) oder [legen Sie ein Projekt an](../Projects/), um zusammengehörige Dateien gemeinsam aufzubewahren. Wenn Sie ein Tablet verwenden, lesen Sie den Abschnitt zu den [Touch-Steuerungen](../Touch-controls/). Wenn Sie in Desktop zusätzliche Hilfe wünschen, [richten Sie den KI-Assistenten ein](../AI-Setup/).

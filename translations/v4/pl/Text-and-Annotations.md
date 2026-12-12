@@ -9,8 +9,8 @@ Ta zawartość została podzielona na osobne strony:
 - [Tekst](../Text/)
 - [Kształty](../Shapes/)
 
-Stara połączona strona jest zachowana ze względu na zgodność, ale w nowej dokumentacji należy korzystać
-z tych dedykowanych stron.
+Stara, połączona strona jest zachowana ze względu na zgodność, ale w nowej dokumentacji należy korzystać
+z tych osobnych stron.
 
-- Wróć do [Rysowanie](../User-guide/)
-- Wróć do [Spis treści v4](../CONTENTS/)
+- Wstecz do [Prezentowanie rysunku](../Presentation/)
+- Wstecz do [Spis treści v4](../)

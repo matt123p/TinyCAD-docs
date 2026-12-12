@@ -1,79 +1,74 @@
 ---
 layout: default
 ---
-# Etichette
-{: #labels}
+# Collegare i segnali con le etichette
+{: #connect-signals-with-labels}
 
-Le etichette sono nomi di net elettricamente attivi. Tutti i fili con lo stesso nome di etichetta
+Le etichette sono nomi di rete elettricamente attivi. Tutti i fili con lo stesso nome di etichetta
 sono considerati collegati, anche quando non è disegnato alcun filo fisico tra loro.
 
-Usa le etichette per:
+Usare le etichette per:
 
 - collegare punti molto distanti sullo stesso foglio,
 - ridurre il disordine visivo negli schemi densi,
-- collegare net tra fogli dello stesso disegno,
-- collegare i pin dei simboli gerarchici alle net interne.
+- collegare reti tra fogli dello stesso disegno,
+- collegare i pin dei simboli gerarchici alle reti interne.
 
-## Come funzionano le etichette
+## Funzionamento delle etichette
 {: #how-labels-work}
 
 - Un'etichetta si collega al filo sottostante.
 - La connettività si basa sul **testo dell'etichetta**, non sulla posizione.
 - La **forma** dell'etichetta è solo uno stile visivo e non modifica la connettività,
 	la generazione della netlist o il comportamento del DRC.
-- Usa lo stesso nome ovunque intendi indicare un'unica net elettrica.
+- Usare lo stesso nome ovunque si intenda rappresentare un'unica rete elettrica.
 
-## Linee guida per assegnare i nomi alle etichette
+## Linee guida per i nomi delle etichette
 {: #label-naming-guidelines}
 
-- Usa nomi di net chiari, come `RESET`, `SCL`, `+5V`, `ADC_IN0`.
-- Mantieni una denominazione coerente in tutto il progetto.
-- Evita variazioni accidentali (`GND` vs `GN D`, `CLK` vs `Clk`), perché creano net diverse.
-- Se i nomi includono numeri, il posizionamento ripetuto può incrementare/decrementare
-	i suffissi numerici usando le opzioni di denominazione della direzione di ripetizione (Repeat Direction).
+- Usare nomi di rete chiari, ad esempio `RESET`, `SCL`, `+5V`, `ADC_IN0`.
+- Mantenere una nomenclatura coerente in tutto il progetto.
+- Evitare variazioni involontarie (`GND` rispetto a `GN D`, `CLK` rispetto a `Clk`), perché creano reti diverse.
+- Se i nomi includono numeri, il posizionamento ripetuto può incrementare/decrementare i suffissi numerici usando le opzioni del nome Repeat Direction.
 
-## Forme delle etichette e perché usarle
+## Forme delle etichette e relativi usi
 {: #label-shapes-and-why-to-use-them}
 
-TinyCAD offre diverse forme di etichetta nelle opzioni dello strumento Etichetta. Scegli la forma
-per migliorare la leggibilità e adattarla allo stile di disegno; tutte le forme sono elettricamente equivalenti.
+TinyCAD offre diverse forme di etichetta nelle opzioni dello strumento Etichetta (Label). Scegliere la forma
+in base alla leggibilità e allo stile di disegno; tutte le forme sono elettricamente equivalenti.
 
 Motivi tipici per usare forme diverse:
 
-- distinguere le net riutilizzate frequentemente dalle net locali usate una sola volta,
-- evidenziare visivamente i collegamenti fuori foglio o tra blocchi,
-- indicare la direzione o la funzione del segnale per chi legge,
-- adeguarsi allo stile degli schemi del team o dell'azienda.
+- distinguere le reti riutilizzate frequentemente dalle reti locali usate una sola volta,
+- mettere in evidenza visivamente i collegamenti fuori foglio o tra blocchi,
+- indicare la direzione o lo scopo del segnale ai lettori,
+- rispettare lo stile degli schemi del proprio team o della propria azienda.
 
-Regola pratica: scegli un numero limitato di forme e usale in modo coerente, così chi legge
-può esaminare rapidamente il diagramma.
+Regola pratica: scegliere un numero ridotto di forme e usarle in modo coerente, così che i lettori
+possano esaminare rapidamente il diagramma.
 
-## Posizionamento e modifica delle etichette
+## Posizionare e modificare le etichette
 {: #placing-and-editing-labels}
 
-1. Seleziona lo strumento Etichetta.
-2. Inserisci il nome della net.
-3. Scegli l'orientamento/la forma secondo necessità.
-4. Posiziona l'etichetta sul filo interessato.
-5. Ripeti per ogni punto che deve essere collegato a quella net.
+1. Selezionare lo strumento Etichetta (Label).
+2. Immettere il nome della rete.
+3. Scegliere l'orientamento/la forma secondo necessità.
+4. Posizionare l'etichetta sul filo desiderato.
+5. Ripetere l'operazione per ogni posizione che deve essere collegata a quella rete.
 
-
-## Etichette nei disegni con più fogli
+## Etichette nei disegni a più fogli
 {: #labels-with-multi-sheet-drawings}
 
-In un file di disegno con più fogli, le etichette sono il metodo standard per collegare le net tra
-fogli. Vedi [Disegni con più fogli](../Multiple-Sheet-Drawings/) per un esempio pratico e un video sulla gestione dei fogli e sulle etichette tra fogli.
+In un file di disegno a più fogli, le etichette sono il metodo standard per collegare le reti tra
+fogli. Vedere [Disegni a più fogli](../Multiple-Sheet-Drawings/) per un esempio pratico e un video sulla gestione dei fogli e sulle etichette tra fogli.
 
-- Lo stesso nome di etichetta su fogli diversi indica la stessa net elettrica.
+- Lo stesso nome di etichetta su fogli diversi indica la stessa rete elettrica.
 - Questo collegamento tra fogli viene usato durante la generazione delle netlist.
-- Usa nomi stabili e non ambigui per le net condivise (`+3V3`, `GND`, `I2C_SDA`,
+- Usare nomi stabili e non ambigui per le reti condivise (`+3V3`, `GND`, `I2C_SDA`,
 	`I2C_SCL`, ecc.).
 
 Flusso di lavoro consigliato:
 
-1. Definisci in anticipo i nomi delle net comuni.
-2. Riutilizza esattamente gli stessi nomi su ogni foglio.
-3. Esegui i controlli DRC/netlist per individuare tempestivamente gli errori di denominazione.
-
-- Torna a [Disegno](../User-guide/)
-- Torna a [Indice v4](../)
+1. Definire in anticipo i nomi delle reti comuni.
+2. Riutilizzare gli stessi nomi esatti su ciascun foglio.
+3. [Esaminare la rete](../Netlist-Editor/) e confrontare l'elenco dei pin con i collegamenti previsti.

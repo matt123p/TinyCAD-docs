@@ -1,28 +1,32 @@
 ---
 layout: default
 ---
-# TinyCAD — zaawansowane
-{: #tinycad---advanced}
+# Generowanie wykazów części i plików projektowych
+{: #generating-parts-lists-and-design-files}
 
-Ta sekcja opisuje zaawansowane przepływy pracy związane z edycją, walidacją i generowaniem danych wyjściowych.
+[Najpierw sprawdź układ](../Checking/). Wybierz format wyjściowy odpowiedni do potrzeb odbiorcy.
 
-Zobacz także [Symulacja i SPICE](../Simulation/) — informacje o analizie układów scalonych — oraz [Modele SPICE i generowanie netlist](../SPICE-output/) — informacje o szablonach modeli i eksporcie do zewnętrznego symulatora.
+| Odbiorca lub zadanie | Co przygotować |
+| --- | --- |
+| Zamówienie części lub szacowanie kosztów | [Wygeneruj wykaz materiałów](../Bill-Of-Materials/). Dodaj pola dostawcy, numeru katalogowego i ceny, a następnie zapisz plik CSV. |
+| Przeniesienie połączeń do programu do projektowania PCB | [Przygotuj oznaczenia referencyjne i obudowy](../PCB-Preparation/), a następnie [wyeksportuj netlistę](../Generate-Netlist/) w formacie obsługiwanym przez program docelowy. |
+| Uruchomienie zewnętrznego symulatora | [Wyeksportuj netlistę SPICEч](../SPICE-output/#inspect-and-export-a-spice-netlist) i sprawdź zależności modeli. |
+| Opis sprzętu cyfrowego | [Przygotuj symbole i wygeneruj VHDL](../VHDL-output/). |
+| Umieszczenie układu w raporcie | [Wydrukuj lub wyeksportuj plik PDF albo SVG](../Printing/). |
 
-## Strony
-{: #pages}
+<aside class="manual-ai-callout" markdown="1">
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+**Asystent AI · TinyCAD Desktop**
 
-- Wróć do [spisu treści v4](../CONTENTS/)
+**Wyszukuj części i ceny na potrzeby BOM**
+
+Po włączeniu wyszukiwania w internecie poproś asystenta o znalezienie kodów dostawców i cen jednostkowych. Sprawdź dopasowania, zanim asystent wypełni pola zakupowe.
+
+[Połącz z asystentem AI](../AI-Setup/)
+[Sprawdź ceny części i wygeneruj BOM](../AI-Tasks/#research-parts-for-a-bill-of-materials)
+
+</aside>
+
+Aby podczas edycji sprawdzić, które wyprowadzenia są połączone, użyj [widoku netlisty na żywo](../Netlist-Editor/). Możesz też [uruchomić symulację w TinyCAD](../Simulation/) bez eksportowania pliku.
+
+Zachowaj również oryginalny rysunek. Wykaz części ani wyeksportowana netlista nie pozwalają odtworzyć układu schematu.

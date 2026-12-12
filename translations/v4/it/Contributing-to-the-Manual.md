@@ -6,7 +6,7 @@ layout: default
 
 Questo manuale è pubblicato con GitHub Pages. Se trovi un errore, un passaggio mancante, uno screenshot poco chiaro o informazioni non aggiornate, puoi proporre una correzione con una Pull Request (PR).
 
-Questa guida illustra due modalità di lavoro:
+Questa guida descrive due procedure:
 
 - **Modifiche rapide nel browser** (ideali per piccole correzioni testuali)
 - **Modifica e anteprima in locale** (ideali per modifiche più ampie)
@@ -17,59 +17,58 @@ Questa guida illustra due modalità di lavoro:
 Ti serviranno:
 
 - Un account GitHub
-- Per le modifiche in locale: Git, Node.js, Ruby e Bundler
+- Per la modifica in locale: Git, Node.js, Ruby e Bundler
 
 Dettagli del repository:
 
 - **Repository sorgente:** `https://github.com/matt123p/TinyCAD-docs`
-- **Sito pubblicato:** output GitHub Pages di questo repository
+- **Sito pubblicato:** output di GitHub Pages da questo repository
 - **Cartella sorgente della documentazione:** `docs/`
 - **Pagine v4:** `docs/v4/`
 
-## Opzione A: modifica rapida su GitHub (senza configurazione locale)
+## Opzione A: modifica rapida in GitHub (senza configurazione locale)
 {: #option-a-quick-edit-in-github-no-local-setup}
 
 Usa questo metodo per correggere refusi, aggiungere brevi chiarimenti o aggiornare link.
 
-### 1) Aprire il sorgente della pagina su GitHub
+### 1) Apri il sorgente della pagina su GitHub
 {: #open-the-page-source-on-github}
 
 1. Vai al repository della documentazione di TinyCAD:
    `https://github.com/matt123p/TinyCAD-docs`
-2. Cerca la pagina che vuoi modificare in `docs/v4/`.
+2. Individua la pagina che vuoi modificare in `docs/v4/`.
 3. Apri il file Markdown (ad esempio `Rulers.md`).
 
-### 2) Iniziare a modificare
+### 2) Inizia a modificare
 {: #start-editing}
 
-1. Fai clic sull'icona della matita (**Modifica questo file (Edit this file)**).
+1. Fai clic sull'icona della matita (**Modifica questo file**).
 2. Se richiesto, GitHub ti aiuterà a creare automaticamente un fork.
 3. Apporta le modifiche in Markdown.
 
-### 3) Eseguire il commit della modifica
+### 3) Esegui il commit della modifica
 {: #commit-your-change}
 
-1. Scorri fino a **Esegui il commit delle modifiche (Commit changes)**.
+1. Scorri fino a **Esegui il commit delle modifiche**.
 2. Usa un messaggio di commit chiaro, ad esempio:
   `docs(v4): clarify ruler units in Rulers`
-3. Scegli **Crea un nuovo branch per questo commit (Create a new branch for this commit)**.
-4. Fai clic su **Proponi modifiche (Propose changes)**.
+3. Scegli **Crea un nuovo branch per questo commit**.
+4. Fai clic su **Proponi modifiche**.
 
-### 4) Aprire una Pull Request
+### 4) Apri una Pull Request
 {: #open-a-pull-request}
 
-1. Fai clic su **Confronta e crea una pull request (Compare & pull request)**.
+1. Fai clic su **Confronta e crea una pull request**.
 2. Imposta il repository di base su `matt123p/TinyCAD-docs` e il branch di base su `main`.
-3. Compila il titolo e la descrizione della PR (modello qui sotto).
+3. Compila il titolo e la descrizione della PR (modello riportato sotto).
 4. Invia la PR.
 
-
-## Opzione B: modifica e anteprima in locale (consigliata per le modifiche più ampie)
+## Opzione B: modifica e anteprima in locale (consigliata per modifiche più ampie)
 {: #option-b-local-edit--preview-recommended-for-bigger-changes}
 
 Usa questo metodo quando devi modificare più file, controllare i link o visualizzare un'anteprima della formattazione.
 
-### 1) Creare un fork e clonarlo
+### 1) Crea un fork e clonalo
 {: #fork-and-clone}
 
 1. Crea un fork di `matt123p/TinyCAD-docs` su GitHub.
@@ -86,57 +85,57 @@ cd TinyCAD-docs
 git remote add upstream https://github.com/matt123p/TinyCAD-docs.git
 ```
 
-### 2) Installare le dipendenze
+### 2) Installa le dipendenze
 {: #install-dependencies}
 
-Questo repository fornisce script npm che eseguono Bundler + Jekyll per te:
+Questo repository fornisce script npm che eseguono Bundler e Jekyll al posto tuo:
 
 ```bash
 npm install
 npm run bundle:install
 ```
 
-### 3) Creare un branch per la modifica
+### 3) Crea un branch per la modifica
 {: #create-a-branch-for-your-change}
 
 ```bash
 git checkout -b docs/v4-fix-rulers
 ```
 
-Idee per i nomi dei branch:
+Idee per assegnare un nome al branch:
 
 - `docs/fix-typo-...`
 - `docs/v4-update-...`
 - `docs/add-...`
 
-### 4) Apportare le modifiche
+### 4) Apporta le modifiche
 {: #make-your-edits}
 
-La maggior parte delle pagine rivolte agli utenti si trova in:
+La maggior parte delle pagine visibili agli utenti si trova in:
 
 - `docs/v4/*.md` (pagine del manuale v4)
 - `docs/v3/*.md` (pagine del manuale v3)
-- `docs/_data/navigation.yml` (navigazione a sinistra)
+- `docs/_data/navigation.yml` (navigazione laterale)
 
-Se aggiungi una nuova pagina, aggiorna anche la navigazione, così gli utenti potranno trovarla.
+Se aggiungi una nuova pagina, aggiorna anche la navigazione affinché gli utenti possano trovarla.
 
-### 5) Visualizzare l'anteprima del sito in locale
+### 5) Visualizza l'anteprima del sito in locale
 {: #preview-site-locally}
 
 ```bash
 npm run serve
 ```
 
-Poi apri l'URL locale mostrato nel terminale (in genere `http://127.0.0.1:4000`).
+Poi apri l'URL locale indicato nel terminale (in genere `http://127.0.0.1:4000`).
 
 Controlla che:
 
 - La struttura dei titoli sia leggibile
 - I link interni funzionino
-- La navigazione includa la pagina nuova o rinominata
+- La navigazione includa la pagina nuova/rinominata
 - Le immagini vengano caricate correttamente
 
-### 6) Eseguire il commit e il push
+### 6) Esegui il commit e il push
 {: #commit-and-push}
 
 ```bash
@@ -145,15 +144,15 @@ git commit -m "docs(v4): improve Rulers instructions"
 git push -u origin docs/v4-fix-rulers
 ```
 
-### 7) Creare la PR
+### 7) Crea la PR
 {: #create-the-pr}
 
 1. Apri il tuo fork su GitHub.
-2. Fai clic su **Confronta e crea una pull request (Compare & pull request)** per il tuo branch.
-3. Scegli come destinazione `matt123p/TinyCAD-docs:main`.
-4. Completa il titolo e la descrizione della PR e inviala.
+2. Fai clic su **Confronta e crea una pull request** per il tuo branch.
+3. Seleziona come destinazione `matt123p/TinyCAD-docs:main`.
+4. Completa il titolo e la descrizione della PR, quindi inviala.
 
-## Checklist per la qualità della scrittura
+## Lista di controllo della qualità della scrittura
 {: #writing-quality-checklist}
 
 Prima di aprire una PR, verifica rapidamente che:
@@ -161,16 +160,14 @@ Prima di aprire una PR, verifica rapidamente che:
 - L'ambito sia circoscritto (un argomento/problema per PR)
 - Le istruzioni siano corrette rispetto al comportamento attuale di TinyCAD
 - Il linguaggio sia chiaro e conciso
-- I link di destinazione funzionino
-- Quando necessario, la pagina sia collegata dalla navigazione
-- Siano mantenuti lo stile e la terminologia esistenti
+- I link rimandino a destinazioni valide
+- La pagina sia collegata dalla navigazione, se necessario
+- Lo stile e la terminologia esistenti siano mantenuti
 
-## Set di schede riutilizzabili per browser/app desktop
+## Set di schede riutilizzabile per browser/app desktop
 {: #reusable-browserdesktop-tabsets}
 
-Quando una pagina richiede istruzioni diverse per TinyCAD nel browser e nell'app
-per desktop, usa il componente condiviso per i set di schede invece di creare
-markup specifico per la pagina.
+Quando una pagina deve fornire istruzioni diverse per TinyCAD nel browser e nell'app desktop, usa il componente condiviso per i set di schede anziché creare un markup specifico per la pagina.
 
 ```md
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
@@ -188,9 +185,10 @@ Desktop-specific content.
 
 Note:
 
-- `data-tabset` è la chiave di sincronizzazione/archiviazione. Riutilizza lo stesso valore per mantenere sincronizzati più set di schede nella stessa pagina.
-- `data-default-tab` imposta la scheda selezionata alla prima visita.
-- Mantieni tutti i titoli delle schede allo stesso livello (`###` nell'esempio qui sopra).
+- Usa `product-mode` per le istruzioni del browser e dell'app desktop. Metti Browser per primo e Desktop App per ultimo. Per istruzioni distinte sull'archiviazione nel browser, usa Browser Local Files, Browser cloud storage e Desktop App, in quest'ordine.
+- Il layout aggiunge un avviso sulla versione e ricorda la scelta del lettore nelle varie pagine. Una singola scheda Browser è adatta anche ai lettori che hanno scelto l'archiviazione cloud.
+- `data-default-tab` si applica quando il lettore non ha una scelta salvata.
+- Mantieni tutti i titoli delle schede allo stesso livello (`###` nell'esempio precedente).
 
 ## Modello di PR suggerito
 {: #suggested-pr-template}
@@ -216,10 +214,10 @@ Copia e incolla questo testo nella descrizione della PR:
 -
 ```
 
-## Mantenere aggiornato il fork
+## Mantieni aggiornato il tuo fork
 {: #keeping-your-fork-up-to-date}
 
-Se la tua PR rimane aperta a lungo, sincronizza il branch con l'ultima versione di `main`:
+Se la tua PR rimane aperta a lungo, sincronizza il tuo branch con l'ultimo `main`:
 
 ```bash
 git fetch upstream
@@ -235,10 +233,10 @@ git push
 ## Problemi comuni e soluzioni
 {: #common-issues-and-fixes}
 
-- **La PR mostra modifiche a file non correlate**
+- **La PR mostra modifiche a file non correlati**
   - Crea un nuovo branch a partire da `main` aggiornato e applica con cherry-pick solo i tuoi commit.
-- **Elemento di navigazione mancante**
-  - Aggiorna `docs/_data/navigation.yml` e verifica che l'URL corrisponda al percorso del permalink della pagina.
+- **Voce di navigazione mancante**
+  - Aggiorna `docs/_data/navigation.yml` e assicurati che l'URL corrisponda al percorso permalink della pagina.
 - **La pagina viene visualizzata in modo anomalo**
   - Controlla i livelli dei titoli, il rientro degli elenchi e i delimitatori dei blocchi di codice.
 - **Il link funziona in locale ma non su Pages**
@@ -247,10 +245,6 @@ git push
 ## Dopo l'invio
 {: #after-submission}
 
-I responsabili della manutenzione potrebbero chiederti di apportare aggiornamenti. Aggiungi i commit successivi allo stesso branch/PR;
-la PR si aggiornerà automaticamente. Una volta approvate e unite, le modifiche appariranno
-nel manuale pubblicato dopo la ricostruzione di GitHub Pages.
+I responsabili della manutenzione potrebbero chiedere modifiche. Aggiungi i commit successivi allo stesso branch/PR; la PR si aggiornerà automaticamente. Una volta approvate e unite, le modifiche appariranno nel manuale pubblicato dopo la ricostruzione di GitHub Pages.
 
 Grazie per aver migliorato la documentazione di TinyCAD.
-
-- Torna all'[indice v4](../CONTENTS/)

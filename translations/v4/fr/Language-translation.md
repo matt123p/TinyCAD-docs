@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-# Traduction de l’interface
+# Traduction de la langue
 {: #language-translation}
 
 TinyCAD peut être utilisé dans plusieurs langues d’interface.
@@ -23,13 +23,10 @@ Les langues actuellement disponibles sont :
 | `pl` | Polonais |
 | `zh-CN` | Chinois (simplifié) |
 
-## Qualité des traductions et retours
+## Qualité des traductions et commentaires
 {: #translation-quality-and-feedback}
 
-Ces traductions sont maintenues par l’IA.
+Ces traductions sont réalisées par une IA.
 
-Vos retours sont les bienvenus si vous remarquez des formulations maladroites, des termes techniques incorrects ou du texte non traduit.
-Les suggestions d’ajout de langues de traduction sont également les bienvenues.
-
-- Retour à la [référence](../Reference/)
-- Retour au [sommaire de la v4](../CONTENTS/)
+Vos commentaires sont les bienvenus si vous remarquez une formulation maladroite, des termes techniques incorrects ou du texte non traduit.
+Les suggestions d’ajout d’autres langues de traduction sont également les bienvenues.

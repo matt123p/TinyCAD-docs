@@ -9,7 +9,7 @@ TinyCAD kann zwischen mehreren Oberflächensprachen umgeschaltet werden.
 ## Verfügbare Sprachen
 {: #available-languages}
 
-Die derzeit verfügbaren Sprachen sind:
+Die aktuellen Sprachoptionen sind:
 
 | Code | Sprache |
 |---|---|
@@ -28,9 +28,6 @@ Die derzeit verfügbaren Sprachen sind:
 
 Diese Übersetzungen werden mithilfe von KI gepflegt.
 
-Wenn Ihnen eine ungelenke Formulierung, falsche Fachbegriffe oder nicht übersetzter Text auffallen,
-freuen wir uns über Ihr Feedback. Auch Vorschläge für zusätzliche Übersetzungssprachen
-sind willkommen.
-
-- Zurück zur [Referenz](../Reference/)
-- Zurück zum [Inhalt von v4](../CONTENTS/)
+Wenn Ihnen eine unbeholfene Formulierung, falsche Fachbegriffe oder nicht übersetzter Text auffallen,
+freuen wir uns über Ihr Feedback. Vorschläge für weitere Übersetzungssprachen
+sind ebenfalls willkommen.

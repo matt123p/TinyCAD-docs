@@ -1,27 +1,34 @@
 ---
 layout: default
 ---
-# TinyCAD - Símbolos y bibliotecas
-{: #tinycad---symbols--libraries}
+# Creación y gestión de símbolos
+{: #creating-and-managing-symbols}
 
-Esta sección abarca el uso de símbolos y los flujos de trabajo con bibliotecas, incluida la importación,
-la edición y la gestión de bibliotecas personalizadas.
+Para cambiar el valor de una sola resistencia, [edite el componente colocado](../Component-properties/). Para reutilizar gráficos, pines o atributos predeterminados diferentes en dibujos posteriores, edite una biblioteca.
 
-## Páginas
-{: #pages}
+## ¿Dónde puedo conseguir un símbolo?
+{: #where-can-i-get-a-symbol}
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+- [Elija una biblioteca](../Using-Symbol-Libraries/) o [explore las colecciones incluidas](../Bundled-Libraries/). Si encuentra el componente, [colóquelo en su dibujo](../Symbols/).
+- ¿Ya tiene un archivo? [Abra una biblioteca de TinyCAD](../Custom-symbol-libraries/) o [importe un símbolo de KiCad](../Importing-Symbols-from-KiCAD/). Elija una biblioteca como destino de importación para poder reutilizarlo.
+- ¿Está trabajando a partir de una hoja de datos? [Cree un símbolo](../Editing-a-Symbol/), [defina sus pines](../Symbol-pins/) y, si varias puertas comparten un encapsulado, [defina las partes](../Multi-part-symbols/).
 
-- Volver a [contenido de v4](../CONTENTS/)
+<aside class="manual-ai-callout" markdown="1">
+
+**Asistente de IA · TinyCAD Desktop**
+
+**Generar un símbolo de componente**
+
+Adjunte la hoja de datos e indique el número de modelo exacto del encapsulado. Pida al asistente que dibuje el símbolo y etiquete sus pines; después, compruebe la disposición de los pines antes de conectarlo.
+
+[Conectar el asistente de IA](../AI-Setup/)
+[Crear un símbolo a partir de una hoja de datos](../AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</aside>
+
+## Mantenga su biblioteca disponible
+{: #keep-your-library-available}
+
+[Cree una biblioteca personalizada](../Custom-symbol-libraries/) y guarde su trabajo. Coloque una copia de prueba en un dibujo y compare sus números de pin con el diagrama del encapsulado del fabricante. Para la simulación, [compruebe la correspondencia del modelo](../Bundled-SPICE-Models/).
+
+En Desktop, [organice la lista de bibliotecas en carpetas](../Library-Folders/). Para distribuir la biblioteca propiamente dicha junto con un diseño, [añada su archivo al proyecto](../Projects/#project-libraries) y [comparta la carpeta](../Share-projects/).

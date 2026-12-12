@@ -4,14 +4,14 @@ layout: default
 # Sneltoetsen
 {: #shortcuts}
 
-Tekenen gaat sneller met sneltoetsen dan met klikken op de werkbalk.
+Tekenen gaat sneller met sneltoetsen dan door op werkbalkknoppen te klikken.
 
 | Toets | Actie |
 |---|---|
-| `Esc` | Annuleert de huidige plaatsings- of tekenactie; maakt anders de selectie ongedaan |
-| `W` | Draadgereedschap |
+| `Esc` | Annuleer de huidige plaatsings- of tekenactie; hef anders de selectie op |
+| `W` | Gereedschap Draad |
 | `N` | Geen verbinding (No Connect) |
-| `P` | Voeding |
+| `P` | Voeding (Power) |
 | `L` | Label |
 | `T` | Tekst |
 | `B` | Bus |
@@ -20,8 +20,8 @@ Tekenen gaat sneller met sneltoetsen dan met klikken op de werkbalk.
 | `=` | Inzoomen |
 | `-` | Uitzoomen |
 | `_` | Uitzoomen |
-| Pijltoetsen | Verplaatst geselecteerde items met de rasterafstand wanneer uitlijnen op raster is ingeschakeld, of in kleine stappen wanneer dit is uitgeschakeld; verschuift het beeld wanneer niets is geselecteerd |
-| `Ctrl` + pijltoetsen | Verplaatst geselecteerde items in kleine stappen, of verschuift het beeld in kleinere stappen |
+| Pijltoetsen | Verplaats geselecteerde items met de rasterafstand wanneer uitlijnen op het raster is ingeschakeld, of met kleine stappen wanneer dit is uitgeschakeld; verschuif het beeld wanneer niets is geselecteerd |
+| `Ctrl` + pijltoetsen | Verplaats geselecteerde items met kleine stappen, of verschuif het beeld met kleinere stappen |
 | `Ctrl-F` | Zoeken |
 | `Ctrl-P` | Afdrukken |
 | `Ctrl-C` | Kopiëren |
@@ -31,9 +31,8 @@ Tekenen gaat sneller met sneltoetsen dan met klikken op de werkbalk.
 | `Ctrl-Z` | Ongedaan maken |
 | `Ctrl-Y` | Opnieuw uitvoeren |
 
-Escape annuleert ook het aanmaken wanneer een werkbalkknop de focus heeft. Als u in een tekstveld typt of een menu of dialoogvenster gebruikt, voltooi of sluit u dat eerst.
+Escape annuleert ook het maken wanneer een werkbalkknop focus heeft. Wanneer u in een
+tekstveld typt of een menu of dialoogvenster gebruikt, moet u dat eerst voltooien of sluiten.
 
-Sommige sneltoetsen kunnen door de browser worden onderschept en in plaats daarvan browseracties activeren.
-
-- Terug naar [Naslag](../Reference/)
-- Terug naar [Inhoud van v4](../CONTENTS/)
+Sommige sneltoetsen kunnen door de browser worden onderschept en in plaats daarvan
+browseracties activeren.

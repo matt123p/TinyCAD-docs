@@ -1,28 +1,32 @@
 ---
 layout: default
 ---
-# TinyCAD - Avanzate
-{: #tinycad---advanced}
+# Generazione di distinte base e file di progetto
+{: #generating-parts-lists-and-design-files}
 
-Questa sezione illustra i flussi di lavoro avanzati per la modifica, la convalida e la generazione degli output.
+[Controllare prima il circuito](../Checking/). Scegliere il risultato in base alle esigenze del destinatario.
 
-Vedere anche [Simulazione e SPICE](../Simulation/) per l’analisi dei circuiti integrati e [Modelli SPICE e generazione dell’output netlist](../SPICE-output/) per i modelli e l’esportazione verso simulatori esterni.
+| Destinatario o attività | Cosa produrre |
+| --- | --- |
+| Ordinare i componenti o stimare i costi | [Generare una distinta base](../Bill-Of-Materials/). Aggiungere i campi fornitore, codice componente e prezzo, quindi salvare il CSV. |
+| Trasferire le connessioni a uno strumento per PCB | [Preparare i riferimenti e i package](../PCB-Preparation/), quindi [esportare la netlist](../Generate-Netlist/) nel formato dello strumento di destinazione. |
+| Eseguire un simulatore esterno | [Esportare una netlist SPICE ](../SPICE-output/#inspect-and-export-a-spice-netlist) e controllare le dipendenze dei modelli. |
+| Descrivere hardware digitale | [Preparare i simboli e generare VHDL](../VHDL-output/). |
+| Inserire un circuito in una relazione | [Stampare o esportare in PDF o SVG](../Printing/). |
 
-## Pagine
-{: #pages}
+<aside class="manual-ai-callout" markdown="1">
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+**Assistente AI · TinyCAD Desktop**
 
-- Torna ai [contenuti della v4](../CONTENTS/)
+**Cercare componenti e prezzi per la distinta base**
+
+Con la ricerca sul Web abilitata, chiedere all'assistente di trovare i codici dei fornitori e i prezzi unitari. Esaminare i risultati prima di fargli compilare i campi di acquisto.
+
+[Connettere l'assistente AI](../AI-Setup/)
+[Assegnare prezzi ai componenti e generare una distinta base](../AI-Tasks/#research-parts-for-a-bill-of-materials)
+
+</aside>
+
+Per controllare quali pin sono collegati durante la modifica, usare la [vista Netlist in tempo reale](../Netlist-Editor/). È anche possibile [eseguire una simulazione in TinyCAD](../Simulation/) senza esportare un file.
+
+Salvare anche il disegno originale. Una distinta base o una netlist esportata non possono ripristinare l'impaginazione dello schema.

@@ -1,86 +1,52 @@
 ---
 layout: default
-title: Simulation tutorials for TinyCAD
+title: Simulation tutorial downloads and resources
 ---
-# Samouczki symulacji
-{: #simulation-tutorials}
+# Pobieranie samouczków i zasoby
+{: #tutorial-downloads-and-resources}
 
-Zacznij od [Jak korzystać z tych samouczków i otwierać dołączone przykłady](/v4/Tutorial-Start-Here/),
-a następnie przejdź do [SPICE: omówienie i pierwsza symulacja](/v4/SPICE-Tutorial-01/).
-W przypadku logiki sterowanej zdarzeniami zacznij od osobnego [kursu XSPICE i układów cyfrowych](/v4/XSPICE-Tutorial-01/).
+Na tej stronie znajdziesz nagranie lub konkretny rysunek i odpowiadający mu tekst SPICE. Aby przejść lekcje po kolei, [wybierz kurs](../Tutorial-Start-Here/) i postępuj zgodnie z listą rozdziałów [SPICE](../SPICE-Tutorial/) lub [XSPICE](../XSPICE-Tutorial/).
 
-Wspólny rozdział wprowadzający obejmuje jedenaście rozdziałów SPICE i sześć rozdziałów XSPICE.
-Kompletne kursy, rysunki gotowe do uruchomienia, obrazy i nagrania są dołączone do tego podręcznika. Wszystkie przykłady z samouczków są dołączone do TinyCAD; nie
-trzeba pobierać samouczków. Wybierz **Otwórz przykład (Open Example)** na pasku tytułu przeglądarki albo **Plik → Otwórz przykład (File → Open Example)** w wersji desktopowej, wybierz
-**Samouczek SPICE** lub **Samouczek XSPICE i układów cyfrowych**, wybierz przykład wymieniony
-w rozdziale, a następnie wybierz **Otwórz rysunek (Open Drawing)**. Zostanie otwarta edytowalna kopia;
-użyj polecenia **Zapisz jako (Save As)**, aby zachować swoje eksperymenty, i ponownie otwórz osadzony przykład,
-aby zacząć od początku. Rysunki zawierają osadzone symbole, definicje modeli,
-ustawienia analizy i zachowany przebieg referencyjny.
+Wszystkie te przykłady są dołączone do programu. W przeglądarce użyj polecenia **Open Example** (Otwórz przykład), a w wersji Desktop wybierz **File → Open Example** (Plik → Otwórz przykład), wskaż kurs i rysunek, a następnie wybierz **Open Drawing** (Otwórz rysunek). Użyj polecenia **Save As** (Zapisz jako), aby zachować wprowadzone zmiany.
 
-## SPICE
-{: #spice}
+- [Filmy instruktażowe](#video-walkthroughs)
+- [Rysunki analogowe i listy węzłów](#analogue-drawing-downloads)
+- [Rysunki cyfrowe i listy węzłów](#xspice-drawing-downloads)
 
-1. [Omówienie i pierwsze uruchomienie](/v4/SPICE-Tutorial-01/)
-2. [Napięcie, prąd i moc DC](/v4/SPICE-Tutorial-02/)
-3. [Generatory sygnałów i wymuszenia](/v4/SPICE-Tutorial-03/)
-4. [Analiza stanów nieustalonych i ładowanie obwodu RC](/v4/SPICE-Tutorial-04/)
-5. [Charakterystyka częstotliwościowa i filtry](/v4/SPICE-Tutorial-05/)
-6. [Diody, prostowanie i tętnienia](/v4/SPICE-Tutorial-06/)
-7. [Odtworzenie AMP.DSN](/v4/SPICE-Tutorial-07/)
-8. [Wzmocnienie i pasmo wzmacniacza](/v4/SPICE-Tutorial-08/)
-9. [Wyjście wzmacniacza, obcinanie i moc](/v4/SPICE-Tutorial-09/)
-10. [Przemiatanie, szum i badania konstrukcyjne](/v4/SPICE-Tutorial-10/)
-11. [Jak TinyCAD realizuje SPICE: silniki, symbole i przepływ pracy](/v4/SPICE-Tutorial-11/)
-
-## Instruktaże wideo
+## Filmy instruktażowe
 {: #video-walkthroughs}
 
-Pięć krótkich filmów pokazuje kroki, w których najbardziej pomaga obserwacja elementów sterujących.
-Filmy wykorzystują TinyCAD w przeglądarce z dołączonym ngspice. Odtwórz je w
-wbudowanym odtwarzaczu lekcji albo użyj tych łączy w przeglądarce Markdown:
+Pięć krótkich filmów pokazuje te czynności, w których najbardziej przydatne jest obejrzenie elementów sterujących.
+Filmy przedstawiają TinyCAD w przeglądarce z dołączonym ngspice. Odtwórz je w odtwarzaczu osadzonym w lekcji
+lub skorzystaj z tych łączy w przeglądarce Markdown:
 
 | Lekcja | Demonstracja |
 | --- | --- |
-| 1 | [Otwieranie, uruchamianie i modyfikowanie dzielnika](/v4/videos/simulation-tutorials/spice/first-run.mp4) |
+| 1 | [Otwieranie, uruchamianie i zmiana dzielnika](/v4/videos/simulation-tutorials/spice/first-run.mp4) |
 | 3 | [Ustawienia źródła i podgląd przebiegu](/v4/videos/simulation-tutorials/spice/source-settings.mp4) |
 | 4 | [Ładowanie obwodu RC, krok czasowy i stała czasowa](/v4/videos/simulation-tutorials/spice/rc-transient.mp4) |
 | 5 | [Moduł AC, dB, faza i częstotliwość graniczna](/v4/videos/simulation-tutorials/spice/ac-response.mp4) |
 | 6 | [Pomiar ustalonych tętnień prostownika](/v4/videos/simulation-tutorials/spice/rectifier-ripple.mp4) |
 
-Filmy uzupełniają instrukcje i ilustracje. Równania, założenia i oczekiwane wartości
-znajdziesz w tekście rozdziału. Menu wersji desktopowej różni się od menu przeglądarkowego; użyj tam Plik → Otwórz przykład.
+Filmy uzupełniają instrukcje i ilustracje. Równania, założenia i oczekiwane wartości znajdziesz w tekście rozdziałów. Menu wersji Desktop różnią się od menu przeglądarki; w wersji Desktop użyj polecenia File → Open Example.
 
-## XSPICE i symulacja cyfrowa
+## Przykłady cyfrowe
+{: #digital-examples}
 {: #xspice-and-digital-simulation}
 
-1. [Modele, mostki i pierwsze uruchomienie](/v4/XSPICE-Tutorial-01/)
-2. [Bramki i tablice prawdy](/v4/XSPICE-Tutorial-02/)
-3. [Opóźnienie propagacji i hazardy](/v4/XSPICE-Tutorial-03/)
-4. [Przerzutniki, zegary i reset](/v4/XSPICE-Tutorial-04/)
-5. [Liczniki i dzielone sygnały zegarowe](/v4/XSPICE-Tutorial-05/)
-6. [Filtrowanie mieszanych sygnałów i stany nieznane](/v4/XSPICE-Tutorial-06/)
+Przykłady XSPICE wymagają natywnego silnika TinyCAD Desktop. Zwykłe przykłady SPICE korzystają z modeli analogowych, ale kwalifikację numeryczną tego pakietu przeprowadzono przy użyciu dołączonego natywnego ngspice 47. Pomyślne uruchomienie natywne nie oznacza, że przetestowano wszystkie kombinacje przeglądarek i wersji.
 
-Przykłady XSPICE wymagają natywnego silnika TinyCAD Desktop. Zwykłe przykłady SPICE
-korzystają z modeli analogowych, ale numeryczną kwalifikację tego pakietu
-przeprowadzono za pomocą dołączonego natywnego ngspice 47. Pomyślne uruchomienie natywne nie oznacza,
-że przetestowano każdą kombinację przeglądarki i wersji.
+Rysunki obwodów są renderowane z ponownie otwartych rysunków TinyCAD. Rysunki wyników przedstawiają wykresy rzeczywistych danych solvera, a nie ręcznie narysowane oczekiwane przebiegi. Podpisy osobno oznaczają zrzuty ekranu aplikacji. Niewielkie różnice numeryczne względem podanych wartości są normalne przy zmianie modelu, temperatury, kroku czasowego lub wersji silnika.
 
-Ilustracje obwodów są generowane z ponownie otwartych rysunków TinyCAD. Ilustracje wyników
-to wykresy rzeczywistych danych solvera, a nie odręcznie narysowane oczekiwane przebiegi. Podpisy
-osobno wskazują zrzuty ekranu aplikacji. Niewielkie różnice liczbowe względem wydrukowanych wartości są normalne, gdy zmieni się model, temperatura, krok czasowy lub
-wersja silnika.
-
-
-## Dokumentacja
+## Dokumentacja referencyjna
 {: #manual-reference}
 
-Informacje o aktualnych elementach sterujących, modelach, ustawieniach analizy, wykresach i rozwiązywaniu problemów znajdziesz w sekcjach [Symulacja](/v4/Simulation/) oraz [Dołączone przykłady](/v4/Bundled-Examples/). W wersji desktopowej użyj **Plik → Otwórz przykład** i **Widok → Pokaż objaśnienie (View → View Explanation)**.
+Informacje o bieżących elementach sterujących, modelach, ustawieniach analizy, wykresach i rozwiązywaniu problemów znajdziesz w sekcjach [Symulacja](/v4/Simulation/) i [Dołączone przykłady](/v4/Bundled-Examples/). W wersji Desktop wybierz **File → Open Example** (Plik → Otwórz przykład) lub **View → View Explanation** (Widok → Wyświetl objaśnienie).
 
 ## Pobieranie rysunków analogowych
 {: #analogue-drawing-downloads}
 
-Użyj przeglądarki dołączonych przykładów albo pobierz tutaj rysunek i otwórz go w TinyCAD. Listy węzłów są udostępniane osobno jako tekst.
+Skorzystaj z wbudowanej przeglądarki przykładów albo pobierz stąd rysunek i otwórz go w TinyCAD. Listy węzłów są udostępnione osobno w postaci tekstu.
 
 | Przykład | Rysunek | Lista węzłów |
 | --- | --- | --- |
@@ -109,7 +75,7 @@ Użyj przeglądarki dołączonych przykładów albo pobierz tutaj rysunek i otw�
 ## Pobieranie rysunków XSPICE
 {: #xspice-drawing-downloads}
 
-Użyj przeglądarki dołączonych przykładów albo pobierz tutaj rysunek i otwórz go w TinyCAD. Listy węzłów są udostępniane osobno jako tekst.
+Skorzystaj z wbudowanej przeglądarki przykładów albo pobierz stąd rysunek i otwórz go w TinyCAD. Listy węzłów są udostępnione osobno w postaci tekstu.
 
 | Przykład | Rysunek | Lista węzłów |
 | --- | --- | --- |
@@ -119,4 +85,4 @@ Użyj przeglądarki dołączonych przykładów albo pobierz tutaj rysunek i otw�
 | logic-filter | [Rysunek TinyCAD](/v4/examples/simulation-tutorials/xspice/logic-filter.dzn) | [Tekst SPICE](/v4/examples/simulation-tutorials/xspice/logic-filter.cir) |
 | logic-hazard | [Rysunek TinyCAD](/v4/examples/simulation-tutorials/xspice/logic-hazard.dzn) | [Tekst SPICE](/v4/examples/simulation-tutorials/xspice/logic-hazard.cir) |
 | logic-nand | [Rysunek TinyCAD](/v4/examples/simulation-tutorials/xspice/logic-nand.dzn) | [Tekst SPICE](/v4/examples/simulation-tutorials/xspice/logic-nand.cir) |
-| logic-unknown | [Rysunek TinyCAD](/v4/examples/simulation-tutorials/xspice/logic-unknown.dzn) | [Tekst SPICE](/v4/examples/simulation-tutorials/xspice/logic-unknown.cir) |
+| logic-unknown | [Rysunek TinyCAD](/v4/examples/simulation-tutorials/xspice/logic-unknown.dzn) | [Tekst SPICETCAD](/v4/examples/simulation-tutorials/xspice/logic-unknown.cir) |

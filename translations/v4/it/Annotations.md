@@ -1,15 +1,10 @@
 ---
 layout: default
 ---
----
-layout: default
----
-
 # Annotazioni
 {: #annotations}
 
-Questa pagina è stata rinominata [Forme](../Shapes/).
+- Per numerare i componenti, ad esempio R1 e R2, [annota i simboli](../Annotate-Symbols/).
+- Per spiegare una parte del disegno, [aggiungi testo](../Text/) o [disegna forme](../Shapes/).
 
-- Vedi anche: [Testo](../Text/)
-- Torna a [Disegno](../User-guide/)
-- Torna a [contenuti v4](../CONTENTS/)
+[Torna alla directory delle attività](../)

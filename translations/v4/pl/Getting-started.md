@@ -1,42 +1,45 @@
 ---
 layout: default
 ---
-# TinyCAD — pierwsze kroki
-{: #tinycad---getting-started}
+# Pierwsze kroki
+{: #getting-started}
 
-Aby uzyskać pomoc w tworzeniu symboli, bibliotek lub schematów na podstawie instrukcji tekstowych i kart katalogowych, zobacz [przewodnik asystenta AI ](../AI-Assistant/), zawierający konfigurację dostawcy i przykładowe polecenia.
+Wybierz miejsce pracy, a następnie [narysuj swój pierwszy schemat](../Your-first-drawing/) lub [otwórz przykład](../Bundled-Examples/). Obie drogi pozwalają rozpocząć od pojedynczego rysunku.
 
-TinyCAD v4 jest dostępny w dwóch wersjach:
-
-## Aplikacja komputerowa
+## TinyCAD Desktop
+{: #tinycad-desktop}
 {: #desktop-app}
 
-Zainstalowana wersja TinyCAD może być lepszym wyborem, jeśli chcesz pracować w trybie offline lub mieć pewność,
-że zawsze będziesz mieć dostęp do TinyCAD.
+[Zainstaluj TinyCAD Desktop](../TinyCAD-Desktop-App/), aby pracować w trybie offline, otwierać lokalne foldery projektów lub korzystać z funkcji Desktop, takich jak Git, sprawdzanie reguł projektowych i sterowany zdarzeniami XSPICE.
 
-Instrukcje pobierania, instalowania i uruchamiania tej wersji TinyCAD znajdziesz w sekcji [Instrukcje instalacji](../TinyCAD-Desktop-App/).
-
-## Aplikacja online
+## TinyCAD Web
+{: #tinycad-web}
 {: #online-app}
 
-Wersja online może być lepszym wyborem, jeśli nie chcesz lub nie możesz instalować TinyCAD — na przykład w środowisku edukacyjnym lub w miejscu pracy, gdzie instalowanie aplikacji jest niedozwolone.
+[Otwórz TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/), aby pracować bez instalowania oprogramowania. Zapisuj pojedyncze rysunki lokalnie lub [połącz się z Google Drive, OneDrive albo Dropbox](../Cloud-storage/), aby korzystać z projektów w chmurze.
 
-Instrukcje rozpoczynania pracy z TinyCAD bezpośrednio w przeglądarce internetowej, bez konieczności instalacji, znajdziesz w sekcji [Szybki start z TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/).
+## Workspace
+{: #workspace}
 
-Edytor w przeglądarce obsługuje pliki lokalne oraz opcjonalne [połączenia z Google Drive, OneDrive i Dropbox](../Cloud-storage/). Wersje Desktop i Workspace korzystają z systemu plików.
+Jeśli Twoja organizacja udostępnia TinyCAD Workspace, używaj jego systemu plików serwera do przechowywania rysunków i projektów. [Porównaj funkcje](../Feature-Differences/) przed wyborem wersji do danego zadania.
 
 ## Strona powitalna
 {: #welcome-page}
 
-Strona powitalna pokazuje używaną wersję TinyCAD i udostępnia skróty do rozpoczęcia rysowania, otwarcia zapisanego rysunku oraz powrotu do ostatnio wykonywanej pracy. W wersji Desktop, Workspace lub w przeglądarce z podłączonym dostawcą chmury wybierz ostatni projekt, aby ponownie otworzyć go wraz z jego plikami. Użyj opcji **Pokaż stronę powitalną przy uruchamianiu**, aby ustawić preferencje uruchamiania.
+Strona powitalna pokazuje wersję TinyCAD i udostępnia skróty umożliwiające rozpoczęcie rysunku, otwarcie zapisanego rysunku oraz powrót do ostatnio wykonywanych prac. W Desktop, Workspace lub przeglądarce z połączonym dostawcą usług w chmurze wybierz ostatni projekt, aby ponownie otworzyć go wraz z plikami. Użyj opcji **Pokazuj stronę powitalną przy uruchamianiu**, aby ustawić preferencje dotyczące uruchamiania.
 
-Sekcja **Pomoc** zawiera odnośniki do przewodników dotyczących pierwszego rysunku, symulacji i Asystenta AI, dostępnych w wybranym języku, jeśli jest on obsługiwany. Zawiera również odnośniki do Discorda, gdzie można zadawać pytania, oraz do GitHuba, gdzie można zgłaszać problemy.
+Sekcja **Pomoc** zawiera łącza do przewodników dotyczących tworzenia pierwszego rysunku, symulacji i Asystenta AI w wybranym języku, jeśli jest dostępny. Zawiera również łącza do Discorda, gdzie można zadawać pytania, oraz do GitHub, gdzie można zgłaszać problemy.
 
 ## Poznaj gotowy rysunek
 {: #explore-a-ready-made-drawing}
 
-Skorzystaj z [dołączonych przykładów](../Bundled-Examples/), aby poznać projekt sieci, stacji czujnikowej, układu audio, stanowiska laboratoryjnego lub układu sterowania silnikiem. W przeglądarce opcja Open Example (Otwórz przykład) znajduje się na pasku tytułu, a w wersji Desktop — w menu File (Plik).
+Skorzystaj z [dołączonych przykładów](../Bundled-Examples/), aby poznać projekt sieci, stacji czujników, układu audio, stanowiska laboratoryjnego lub sterowania silnikiem. Polecenie Otwórz przykład (Open Example) znajduje się na pasku tytułu przeglądarki lub w menu Plik w Desktop.
 
 [Dołączone biblioteki](../Bundled-Libraries/) znajdują się po lewej stronie, w sekcji **Standard**. Wybierz kolekcję, wyszukaj element i przeciągnij jego podgląd na rysunek.
 
-Aby obliczyć zachowanie obwodu, zacznij od sekcji [Symulacja i SPICE](../Simulation/) lub skorzystaj z kompletnego [samouczka SPICE](../SPICE-Tutorial/). Zintegrowany silnik jest dołączony do obu produktów. Wersja Desktop umożliwia skorzystanie z osobnego [kursu cyfrowego XSPICE](../XSPICE-Tutorial/).
+Aby obliczyć zachowanie obwodu, zacznij od sekcji [Symulacja i SPICE](../Simulation/) lub skorzystaj z pełnego [samouczka SPICE](../SPICE-Tutorial/). Zintegrowany silnik jest dostępny w obu produktach. W przypadku osobnego [kursu cyfrowego XSPICE](../XSPICE-Tutorial/) użyj Desktop.
+
+## Zachowaj swoją pracę
+{: #keep-your-work}
+
+[Zapisz rysunek i otwórz go ponownie](../Save-and-share/) lub [rozpocznij projekt](../Projects/), aby przechowywać powiązane pliki razem. Jeśli używasz tabletu, zobacz [sterowanie dotykowe](../Touch-controls/). Aby skorzystać z opcjonalnej pomocy w Desktop, [skonfiguruj asystenta AI](../AI-Setup/).

@@ -4,12 +4,12 @@ layout: default
 # Współtworzenie podręcznika TinyCAD
 {: #contributing-to-the-tinycad-manual}
 
-Podręcznik jest publikowany za pomocą GitHub Pages. Jeśli znajdziesz błąd, brakujący krok, niejasny 
-zrzut ekranu lub nieaktualne informacje, możesz zaproponować poprawkę za pomocą Pull Requesta (PR).
+Ten podręcznik jest publikowany za pomocą GitHub Pages. Jeśli znajdziesz błąd, brakujący krok, niejasny
+zrzut ekranu lub nieaktualne informacje, możesz zaproponować poprawkę, wysyłając Pull Request (PR).
 
 Ten przewodnik opisuje dwa sposoby pracy:
 
-- **Szybkie poprawki w przeglądarce** (najlepsze do drobnych poprawek tekstu)
+- **Szybkie poprawki w przeglądarce** (najlepsze w przypadku drobnych poprawek tekstu)
 - **Edycja lokalna i podgląd** (najlepsze w przypadku większych zmian)
 
 ## Zanim zaczniesz
@@ -20,19 +20,19 @@ Potrzebne będą:
 - Konto GitHub
 - Do edycji lokalnej: Git, Node.js, Ruby i Bundler
 
-Informacje o repozytorium:
+Szczegóły repozytorium:
 
 - **Repozytorium źródłowe:** `https://github.com/matt123p/TinyCAD-docs`
-- **Opublikowana witryna:** wynik publikacji tego repozytorium za pomocą GitHub Pages
+- **Opublikowana witryna:** wynik działania GitHub Pages dla tego repozytorium
 - **Folder źródłowy dokumentacji:** `docs/`
 - **Strony v4:** `docs/v4/`
 
-## Opcja A: Szybka edycja w GitHubie (bez konfiguracji lokalnej)
+## Opcja A: Szybka edycja w GitHub (bez konfiguracji lokalnej)
 {: #option-a-quick-edit-in-github-no-local-setup}
 
-Użyj tej metody do poprawiania literówek, krótkich doprecyzowań lub aktualizacji odnośników.
+Użyj tej metody do poprawiania literówek, krótkich wyjaśnień lub aktualizowania odnośników.
 
-### 1) Otwórz źródło strony w GitHubie
+### 1) Otwórz źródło strony w GitHub
 {: #open-the-page-source-on-github}
 
 1. Przejdź do repozytorium dokumentacji TinyCAD:
@@ -43,37 +43,36 @@ Użyj tej metody do poprawiania literówek, krótkich doprecyzowań lub aktualiz
 ### 2) Rozpocznij edycję
 {: #start-editing}
 
-1. Kliknij ikonę ołówka (**Edytuj ten plik**).
-2. Jeśli pojawi się monit, GitHub pomoże automatycznie utworzyć fork.
+1. Kliknij ikonę ołówka (**Edytuj ten plik (Edit this file)**).
+2. Jeśli pojawi się odpowiedni monit, GitHub pomoże automatycznie utworzyć fork.
 3. Wprowadź zmiany w Markdown.
 
 ### 3) Zatwierdź zmianę
 {: #commit-your-change}
 
-1. Przewiń do sekcji **Commit changes**.
+1. Przewiń do sekcji **Zatwierdź zmiany (Commit changes)**.
 2. Użyj jasnego komunikatu zatwierdzenia, na przykład:
   `docs(v4): clarify ruler units in Rulers`
-3. Wybierz **Create a new branch for this commit**.
-4. Kliknij **Propose changes**.
+3. Wybierz **Utwórz nową gałąź dla tego zatwierdzenia (Create a new branch for this commit)**.
+4. Kliknij **Zaproponuj zmiany (Propose changes)**.
 
 ### 4) Otwórz Pull Request
 {: #open-a-pull-request}
 
-1. Kliknij **Compare & pull request**.
-2. Ustaw repozytorium bazowe na `matt123p/TinyCAD-docs` i gałąź bazową na `main`.
-3. Wpisz tytuł i opis PR (szablon poniżej).
-4. Wyślij PR.
+1. Kliknij **Porównaj i utwórz pull request (Compare & pull request)**.
+2. Ustaw repozytorium bazowe na `matt123p/TinyCAD-docs`, a gałąź bazową na `main`.
+3. Wypełnij tytuł i opis PR (szablon poniżej).
+4. Prześlij PR.
 
-
-## Opcja B: Edycja lokalna + podgląd (zalecana przy większych zmianach)
+## Opcja B: Edycja lokalna i podgląd (zalecane przy większych zmianach)
 {: #option-b-local-edit--preview-recommended-for-bigger-changes}
 
-Użyj tej metody, gdy chcesz edytować wiele plików, sprawdzić odnośniki lub podejrzeć formatowanie.
+Użyj tej metody, gdy trzeba edytować wiele plików, sprawdzić odnośniki lub wyświetlić podgląd formatowania.
 
 ### 1) Utwórz fork i sklonuj repozytorium
 {: #fork-and-clone}
 
-1. Utwórz fork repozytorium `matt123p/TinyCAD-docs` w GitHubie.
+1. Utwórz fork repozytorium `matt123p/TinyCAD-docs` w GitHub.
 2. Sklonuj swój fork:
 
 ```bash
@@ -90,7 +89,7 @@ git remote add upstream https://github.com/matt123p/TinyCAD-docs.git
 ### 2) Zainstaluj zależności
 {: #install-dependencies}
 
-To repozytorium udostępnia skrypty npm, które uruchamiają Bundler + Jekyll:
+To repozytorium udostępnia skrypty npm, które uruchamiają Bundler i Jekyll:
 
 ```bash
 npm install
@@ -104,7 +103,7 @@ npm run bundle:install
 git checkout -b docs/v4-fix-rulers
 ```
 
-Pomysły na nazwy gałęzi:
+Przykładowe nazwy gałęzi:
 
 - `docs/fix-typo-...`
 - `docs/v4-update-...`
@@ -113,11 +112,11 @@ Pomysły na nazwy gałęzi:
 ### 4) Wprowadź zmiany
 {: #make-your-edits}
 
-Większość stron widocznych dla użytkowników znajduje się w:
+Większość stron przeznaczonych dla użytkowników znajduje się w:
 
 - `docs/v4/*.md` (strony podręcznika v4)
 - `docs/v3/*.md` (strony podręcznika v3)
-- `docs/_data/navigation.yml` (lewa nawigacja)
+- `docs/_data/navigation.yml` (nawigacja po lewej stronie)
 
 Jeśli dodajesz nową stronę, zaktualizuj również nawigację, aby użytkownicy mogli ją znaleźć.
 
@@ -134,7 +133,7 @@ Sprawdź, czy:
 
 - Struktura nagłówków jest czytelna
 - Odnośniki wewnętrzne działają
-- Nawigacja zawiera nową/przemianowaną stronę
+- Nawigacja zawiera nową/zmienioną stronę
 - Obrazy ładują się prawidłowo
 
 ### 6) Zatwierdź i wypchnij zmiany
@@ -149,10 +148,10 @@ git push -u origin docs/v4-fix-rulers
 ### 7) Utwórz PR
 {: #create-the-pr}
 
-1. Otwórz swój fork w GitHubie.
-2. Kliknij **Compare & pull request** dla swojej gałęzi.
-3. Wskaż jako cel `matt123p/TinyCAD-docs:main`.
-4. Uzupełnij tytuł i opis PR, a następnie go wyślij.
+1. Otwórz swój fork w GitHub.
+2. Kliknij **Porównaj i utwórz pull request (Compare & pull request)** dla swojej gałęzi.
+3. Wybierz `matt123p/TinyCAD-docs:main` jako gałąź docelową.
+4. Uzupełnij tytuł i opis PR, a następnie go prześlij.
 
 ## Lista kontrolna jakości tekstu
 {: #writing-quality-checklist}
@@ -160,18 +159,18 @@ git push -u origin docs/v4-fix-rulers
 Przed otwarciem PR szybko sprawdź, czy:
 
 - Zakres jest ograniczony (jeden temat/problem na PR)
-- Instrukcje są zgodne z aktualnym działaniem TinyCAD
+- Instrukcje są zgodne z bieżącym działaniem TinyCAD
 - Język jest jasny i zwięzły
-- Odnośniki prowadzą do właściwych miejsc
+- Adresy docelowe odnośników działają
 - W razie potrzeby strona jest połączona z nawigacją
 - Zachowano istniejący styl i terminologię
 
-## Współdzielone zestawy kart przeglądarka/aplikacja desktopowa
+## Wielokrotnego użytku zestawy kart przeglądarka/aplikacja na komputer
 {: #reusable-browserdesktop-tabsets}
 
-Gdy strona wymaga odrębnych instrukcji dla TinyCAD w przeglądarce i w aplikacji
-desktopowej, użyj współdzielonego komponentu zestawu kart zamiast tworzyć
-własne znaczniki dla danej strony.
+Jeśli strona wymaga odrębnych instrukcji dotyczących TinyCAD w przeglądarce i
+aplikacji na komputer, użyj wspólnego komponentu zestawu kart zamiast tworzyć
+znaczniki specyficzne dla danej strony.
 
 ```md
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
@@ -189,10 +188,12 @@ Desktop-specific content.
 
 Uwagi:
 
-- `data-tabset` to klucz synchronizacji/przechowywania. Użyj tej samej wartości, aby synchronizować wiele
-  zestawów kart na tej samej stronie.
-- `data-default-tab` ustawia kartę wybraną podczas pierwszej wizyty.
-- Utrzymuj ten sam poziom nagłówków kart (`###` w powyższym przykładzie).
+- Użyj `product-mode` dla instrukcji dotyczących przeglądarki i aplikacji na komputer. Umieść kartę przeglądarki jako pierwszą,
+  a aplikacji na komputer jako ostatnią. W przypadku osobnych instrukcji przechowywania danych w przeglądarce użyj kolejno: przeglądarki — plików lokalnych, przeglądarki — przechowywania w chmurze i aplikacji na komputer.
+- Układ dodaje informację o wersji i zapamiętuje wybór czytelnika na kolejnych
+  stronach. Pojedyncza karta przeglądarki obejmuje również czytelników, którzy wybrali przechowywanie danych w chmurze.
+- `data-default-tab` ma zastosowanie, gdy czytelnik nie dokonał zapisanego wyboru.
+- Zachowaj ten sam poziom nagłówków dla wszystkich kart (`###` w powyższym przykładzie).
 
 ## Proponowany szablon PR
 {: #suggested-pr-template}
@@ -237,22 +238,20 @@ git push
 ## Typowe problemy i rozwiązania
 {: #common-issues-and-fixes}
 
-- **PR pokazuje niepowiązane zmiany plików**
-  - Utwórz nową gałąź na podstawie zaktualizowanego `main` i wybierz cherry-pick wyłącznie swoich zatwierdzeń.
-- **Brakuje elementu nawigacji**
+- **PR zawiera niepowiązane zmiany w plikach**
+  - Utwórz nową gałąź na podstawie zaktualizowanego `main` i wybiórczo zastosuj wyłącznie swoje zatwierdzenia za pomocą cherry-pick.
+- **Brak elementu nawigacji**
   - Zaktualizuj `docs/_data/navigation.yml` i sprawdź, czy adres URL jest zgodny ze ścieżką permalink strony.
 - **Strona wyświetla się nieprawidłowo**
   - Sprawdź poziomy nagłówków, wcięcia list i znaczniki bloków kodu.
 - **Odnośnik działa lokalnie, ale nie w Pages**
-  - Preferuj odnośniki względne używane w innych miejscach tego repozytorium i zachowaj spójne nazwy stron.
+  - Preferuj odnośniki względne używane w innych miejscach repozytorium i zachowaj spójne nazwy stron.
 
-## Po wysłaniu
+## Po przesłaniu
 {: #after-submission}
 
-Opiekunowie mogą poprosić o wprowadzenie zmian. Dodaj kolejne zatwierdzenia do tej samej gałęzi/PR;
-PR zaktualizuje się automatycznie. Po zatwierdzeniu i scaleniu zmiany pojawią się
-w opublikowanym podręczniku po ponownym zbudowaniu witryny przez GitHub Pages.
+Opiekunowie repozytorium mogą poprosić o wprowadzenie zmian. Dodawaj kolejne zatwierdzenia do tej samej gałęzi/PR;
+PR zostanie zaktualizowany automatycznie. Po zatwierdzeniu i scaleniu zmiany pojawią się
+w opublikowanym podręczniku po ponownym zbudowaniu witryny GitHub Pages.
 
 Dziękujemy za ulepszanie dokumentacji TinyCAD.
-
-- Wróć do [spisu treści v4](../CONTENTS/)

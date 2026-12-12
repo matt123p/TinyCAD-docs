@@ -1,27 +1,27 @@
 ---
 layout: default
 ---
-# Skróty klawiaturowe
+# Skróty
 {: #shortcuts}
 
 Korzystanie ze skrótów klawiaturowych zamiast klikania przycisków paska narzędzi przyspiesza rysowanie.
 
 | Klawisz | Działanie |
 |---|---|
-| `Esc` | Anuluj bieżące umieszczanie lub rysowanie; jeśli nie jest ono wykonywane, wyczyść zaznaczenie |
-| `W` | Narzędzie przewodu |
+| `Esc` | Anuluj bieżące umieszczanie lub rysowanie; w przeciwnym razie wyczyść zaznaczenie |
+| `W` | Narzędzie przewodu (Wire) |
 | `N` | Brak połączenia (No Connect) |
-| `P` | Zasilanie |
-| `L` | Etykieta |
-| `T` | Tekst |
-| `B` | Magistrala |
+| `P` | Zasilanie (Power) |
+| `L` | Etykieta (Label) |
+| `T` | Tekst (Text) |
+| `B` | Magistrala (Bus) |
 | `S` | Kształt (prostokąt/elipsa/linia) |
 | `+` | Powiększ |
 | `=` | Powiększ |
 | `-` | Pomniejsz |
 | `_` | Pomniejsz |
-| Klawisze strzałek | Przesuń zaznaczone elementy o odstęp siatki, gdy przyciąganie jest włączone, lub małymi krokami, gdy jest wyłączone; gdy nic nie jest zaznaczone, przesuń widok |
-| `Ctrl` + klawisze strzałek | Przesuń zaznaczone elementy małymi krokami lub przesuń widok mniejszymi krokami |
+| Klawisze strzałek | Przesuwaj zaznaczone elementy o odstęp siatki, gdy przyciąganie jest włączone, lub małymi krokami, gdy jest wyłączone; przesuwaj widok, gdy nic nie jest zaznaczone |
+| `Ctrl` + klawisze strzałek | Przesuwaj zaznaczone elementy małymi krokami lub przesuwaj widok mniejszymi krokami |
 | `Ctrl-F` | Znajdź |
 | `Ctrl-P` | Drukuj |
 | `Ctrl-C` | Kopiuj |
@@ -31,10 +31,8 @@ Korzystanie ze skrótów klawiaturowych zamiast klikania przycisków paska narz�
 | `Ctrl-Z` | Cofnij |
 | `Ctrl-Y` | Ponów |
 
-Klawisz Escape anuluje również tworzenie, gdy fokus znajduje się na przycisku paska narzędzi. Podczas wpisywania tekstu
-w polu tekstowym lub korzystania z menu albo okna dialogowego najpierw zakończ wprowadzanie lub zamknij ten element sterujący.
+Klawisz Escape również anuluje tworzenie, gdy fokus znajduje się na przycisku
+paska narzędzi. Podczas wpisywania tekstu w polu tekstowym lub korzystania z menu albo okna dialogowego najpierw zakończ pracę z tym elementem lub zamknij go.
 
-Niektóre skróty mogą być przechwytywane przez przeglądarkę i zamiast tego uruchamiać jej działania.
-
-- Wróć do [Dokumentacji](../Reference/)
-- Wróć do [spisu treści v4](../CONTENTS/)
+Niektóre skróty mogą zostać przechwycone przez przeglądarkę i zamiast tego
+wywołać jej działania.

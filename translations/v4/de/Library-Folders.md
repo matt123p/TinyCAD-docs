@@ -1,14 +1,10 @@
 ---
 layout: default
 ---
-# Bibliotheksordner
-{: #library-folders}
+# Bibliotheken in Ordnern organisieren
+{: #organise-libraries-into-folders}
 
-## Übersicht
-{: #overview}
-
-Im Bereich „Meine Bibliotheken“ können Sie Ordner verwenden, um installierte Bibliotheken in Gruppen zu organisieren.
-
+Gruppieren Sie Bibliotheken in **TinyCAD Desktop** unter **Meine Bibliotheken**, damit sie leichter zu finden sind. Diese Gruppen organisieren die Auswahlliste. Informationen zum Verschieben von Bibliotheksdateien zusammen mit einem Entwurf finden Sie unter [Projektbibliotheken](../Projects/#project-libraries).
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
@@ -24,9 +20,9 @@ Ordner werden zusammen mit Ihrer Bibliotheksliste gespeichert, sodass die Strukt
 
 Bibliotheksordner sind nur in der Desktop-App verfügbar.
 
-Browserbasierte Modi zeigen, sofern unterstützt, weiterhin „Meine Bibliotheken“ an, bieten jedoch keine Möglichkeit, Ordner zu erstellen oder Bibliotheken in Ordnern zu gruppieren oder per Drag-and-drop zu verschieben.
+Browserbasierte Modi zeigen weiterhin „Meine Bibliotheken“ an, sofern unterstützt, bieten jedoch keine Funktionen zum Erstellen und Gruppieren von Ordnern oder zum Ziehen und Ablegen von Ordnern.
 
-![Desktopansicht von „Meine Bibliotheken“ mit dem aufgeklappten Ordner „Schaltungskomponenten“, einem leeren Ordner „Sensoren und Module“ und nicht zugeordneten Bibliotheken.](../Images/library-folders/folders-overview.png){: width="460" style="max-width: 100%;"}
+![„Meine Bibliotheken“ in der Desktop-App mit den aufgeklappten Schaltkreiskomponenten, einem leeren Ordner „Sensoren und Module“ und nicht zugeordneten Bibliotheken.](../Images/library-folders/folders-overview.png){: width="460" style="max-width: 100%;"}
 
 #### Verfügbare Aktionen
 {: #what-you-can-do}
@@ -34,23 +30,23 @@ Browserbasierte Modi zeigen, sofern unterstützt, weiterhin „Meine Bibliotheke
 - Ordner erstellen, um zusammengehörige Bibliotheken zu gruppieren
 - Ordner umbenennen
 - Ordner löschen
-- Ordner per Drag-and-drop neu anordnen
-- Bibliotheken per Drag-and-drop zwischen Ordnern verschieben
-- Mehrere vorhandene Bibliotheksdateien in einem Schritt hinzufügen
+- Ordner durch Ziehen und Ablegen neu anordnen
+- Bibliotheken durch Ziehen und Ablegen zwischen Ordnern verschieben
+- Mehrere vorhandene Bibliotheksdateien in einem Vorgang hinzufügen
 - Bibliotheken direkt zum aktuell ausgewählten Ordner hinzufügen
 
-Bibliotheken, die keinem Ordner zugeordnet sind, werden im Abschnitt „Nicht zugeordnet“ angezeigt.
+Bibliotheken, die keinem Ordner zugeordnet sind, werden im Bereich „Nicht zugeordnet“ angezeigt.
 
 #### Ordner erstellen
 {: #create-a-folder}
 
 1. Öffnen Sie den Bereich „Bibliotheken“.
 2. Wechseln Sie zu „Meine Bibliotheken“.
-3. Wählen Sie die Ordnerschaltfläche in der Kopfzeile des Bereichs.
+3. Wählen Sie im Kopfbereich des Bereichs die Ordnerschaltfläche aus.
 4. Geben Sie einen Namen für den neuen Ordner ein, z. B. `Project libraries`.
 5. Wählen Sie **Hinzufügen**.
 
-![Dialogfeld „Ordner erstellen“ mit der Eingabe „Projektbibliotheken“ und der Schaltfläche „Hinzufügen“, bereit zum Bestätigen.](../Images/library-folders/folder-create.png){: width="600" style="max-width: 100%;"}
+![Dialogfeld „Ordner erstellen“ mit eingetragenen Projektbibliotheken und der Schaltfläche „Hinzufügen“, bereit zur Bestätigung.](../Images/library-folders/folder-create.png){: width="600" style="max-width: 100%;"}
 
 Der neue Ordner wird in der Bibliotheksliste angezeigt und kann sofort ausgewählt werden.
 
@@ -66,26 +62,26 @@ Wenn Sie auf eine Bibliothek klicken, wählt TinyCAD automatisch den Ordner aus,
 #### Bibliotheken zu einem Ordner hinzufügen
 {: #add-libraries-to-a-folder}
 
-1. Wählen Sie in „Meine Bibliotheken“ den Zielordner aus.
+1. Wählen Sie den Zielordner unter „Meine Bibliotheken“ aus.
 2. Wählen Sie „Hinzufügen“.
 3. Wählen Sie eine oder mehrere vorhandene Bibliotheksdateien aus.
 
-Die ausgewählten Bibliotheken werden dem ausgewählten Ordner hinzugefügt.
+Die ausgewählten Bibliotheken werden zum ausgewählten Ordner hinzugefügt.
 
-![In „Meine Bibliotheken“ ausgewählte Projektbibliotheken mit einem leeren Ablagebereich und der Schaltfläche zum Hinzufügen von Bibliotheken in der Kopfzeile.](../Images/library-folders/folder-selected.png){: width="460" style="max-width: 100%;"}
+![In „Meine Bibliotheken“ ausgewählte Projektbibliotheken mit einem leeren Ablagebereich und der Schaltfläche zum Hinzufügen von Bibliotheken im Kopfbereich.](../Images/library-folders/folder-selected.png){: width="460" style="max-width: 100%;"}
 
-Wenn Sie keinen eigenen Ordner auswählen, werden Bibliotheken unter „Nicht zugeordnet“ hinzugefügt.
+Wenn Sie keinen benutzerdefinierten Ordner auswählen, werden Bibliotheken unter „Nicht zugeordnet“ hinzugefügt.
 
 #### Bibliotheken zwischen Ordnern verschieben
 {: #move-libraries-between-folders}
 
-Ziehen Sie eine Bibliothek von ihrem aktuellen Speicherort auf einen anderen Ordner.
+Ziehen Sie eine Bibliothek aus ihrem aktuellen Speicherort auf einen anderen Ordner.
 
-Sie können eine Bibliothek auch auf „Nicht zugeordnet“ ziehen, um sie aus einem eigenen Ordner zu entfernen.
+Sie können eine Bibliothek auch auf „Nicht zugeordnet“ ziehen, um sie aus einem benutzerdefinierten Ordner zu entfernen.
 
-Ist ein Ordner leer, zeigt TinyCAD ein Ablageziel an, auf das Sie Bibliotheken verschieben können.
+Wenn ein Ordner leer ist, zeigt TinyCAD ein Ablageziel an, damit Sie Bibliotheken dorthin verschieben können.
 
-![Die Schnittstellen für Sensoren wurden aus „Nicht zugeordnet“ in „Sensoren und Module“ verschoben. Die Steuerelemente zum Neuordnen, Umbenennen und Entfernen des ausgewählten Ordners sind sichtbar.](../Images/library-folders/folder-organise.png){: width="460" style="max-width: 100%;"}
+![Sensorschnittstellen wurden aus „Nicht zugeordnet“ nach „Sensoren und Module“ verschoben; die Steuerelemente zum Neuordnen, Umbenennen und Entfernen des ausgewählten Ordners sind sichtbar.](../Images/library-folders/folder-organise.png){: width="460" style="max-width: 100%;"}
 
 #### Ordner neu anordnen
 {: #reorder-folders}
@@ -93,7 +89,7 @@ Ist ein Ordner leer, zeigt TinyCAD ein Ablageziel an, auf das Sie Bibliotheken v
 Ordner können direkt im Bereich neu angeordnet werden.
 
 1. Bewegen Sie den Mauszeiger über den Ordner, den Sie verschieben möchten.
-2. Ziehen Sie den Anfasser zum Neuordnen.
+2. Ziehen Sie den Ziehpunkt zum Neuordnen.
 3. Legen Sie den Ordner an der gewünschten Position ab.
 
 Die neue Reihenfolge wird automatisch gespeichert.
@@ -101,35 +97,33 @@ Die neue Reihenfolge wird automatisch gespeichert.
 #### Ordner umbenennen oder löschen
 {: #rename-or-delete-a-folder}
 
-Die Schaltflächen für Ordneraktionen werden angezeigt, wenn Sie mit dem Mauszeiger auf einen Ordner zeigen oder ihn auswählen.
+Die Ordneraktionsschaltflächen werden angezeigt, wenn Sie auf einen Ordner zeigen oder ihn auswählen.
 
 - Wählen Sie **Ordner umbenennen** (das Stiftsymbol), um den Ordner umzubenennen. Geben Sie den neuen Namen ein und wählen Sie **Umbenennen**.
 - Wählen Sie **Ordner entfernen** (das Papierkorbsymbol), um den Ordner zu entfernen. Bestätigen Sie mit **Löschen**.
 
-![Dialogfeld „Ordner umbenennen“, in dem „Sensoren und Module“ in „Sensoren und Anzeigen“ geändert wird.](../Images/library-folders/folder-rename.png){: width="600" style="max-width: 100%;"}
+![Dialogfeld „Ordner umbenennen“, in dem „Sensoren und Module“ in „Sensoren und Displays“ geändert wird.](../Images/library-folders/folder-rename.png){: width="600" style="max-width: 100%;"}
 
-Beim Löschen eines Ordners werden alle darin enthaltenen Bibliotheken nach „Nicht zugeordnet“ verschoben. Die Bibliotheksdateien selbst werden nicht aus TinyCAD entfernt.
+Wenn ein Ordner gelöscht wird, werden alle darin enthaltenen Bibliotheken nach „Nicht zugeordnet“ verschoben. Die Bibliotheksdateien selbst werden nicht aus TinyCAD entfernt.
 
 #### Nicht zugeordnete Bibliotheken
 {: #unfiled-libraries}
 
-„Nicht zugeordnet“ ist der Standardspeicherort für Bibliotheken, die keinem eigenen Ordner zugewiesen sind.
+„Nicht zugeordnet“ ist der Standardspeicherort für Bibliotheken, die keinem benutzerdefinierten Ordner zugeordnet sind.
 
-- Neue Bibliotheken werden unter „Nicht zugeordnet“ abgelegt, wenn kein eigener Ordner ausgewählt ist
+- Neue Bibliotheken werden unter „Nicht zugeordnet“ abgelegt, wenn kein benutzerdefinierter Ordner ausgewählt ist
 - Bibliotheken aus einem gelöschten Ordner werden nach „Nicht zugeordnet“ verschoben
-- Sie können Bibliotheken aus „Nicht zugeordnet“ in einen beliebigen eigenen Ordner ziehen
+- Sie können Bibliotheken aus „Nicht zugeordnet“ in jeden beliebigen benutzerdefinierten Ordner ziehen
 
-Wenn keine eigenen Ordner vorhanden sind, zeigt TinyCAD die Bibliotheksliste einfach ohne die Überschrift „Nicht zugeordnet“ an.
+Wenn keine benutzerdefinierten Ordner vorhanden sind, zeigt TinyCAD die Bibliotheksliste ohne Überschrift „Nicht zugeordnet“ an.
 
 #### Hinweise
 {: #notes}
 
-- Änderungen an der Ordnerstruktur werden zusammen mit Ihrer gespeicherten Bibliothekskonfiguration abgelegt
-- Das gleichzeitige Hinzufügen mehrerer Bibliotheken wird bei der Auswahl vorhandener Bibliotheksdateien unterstützt
-- Die Ordnerreihenfolge und die Zuordnung der Bibliotheken zu Ordnern bleiben zwischen Sitzungen erhalten
+- Änderungen an der Ordnerstruktur werden mit Ihrer gespeicherten Bibliothekskonfiguration gespeichert
+- Das Hinzufügen mehrerer Bibliotheken auf einmal wird bei der Auswahl vorhandener Bibliotheksdateien unterstützt
+- Die Ordnerreihenfolge und die Zuordnungen von Bibliotheken zu Ordnern bleiben zwischen Sitzungen erhalten
 
 </div>
 
-
-- Zurück zu [Symbole und Bibliotheken](../Symbols-and-Libraries/)
-- Zurück zu [Inhaltsverzeichnis v4](../)
+Um die tatsächlichen Dateien in eine Zeichnung aufzunehmen, verwenden Sie [Projektbibliotheken](../Projects/#project-libraries).

@@ -1,15 +1,10 @@
 ---
 layout: default
 ---
----
-layout: default
----
-
 # Anmerkungen
 {: #annotations}
 
-Diese Seite wurde umbenannt in [Formen](../Shapes/).
+- Um Bauteile wie R1 und R2 zu nummerieren, [Symbole annotieren](../Annotate-Symbols/).
+- Um einen Teil einer Zeichnung zu erläutern, [Text hinzufügen](../Text/) oder [Formen zeichnen](../Shapes/).
 
-- Siehe auch: [Text](../Text/)
-- Zurück zu [Zeichnen](../User-guide/)
-- Zurück zu [Inhalt von v4](../CONTENTS/)
+[Zurück zum Aufgabenverzeichnis](../)

@@ -1,46 +1,67 @@
 ---
 layout: default
 ---
-# XSPICE i symulacja cyfrowa
-{: #xspice-and-digital-simulation}
+# Symulowanie układów cyfrowych
+{: #simulate-digital-circuits}
+{: #simulate-digital-and-mixed-signal-circuits}
 
-XSPICE rozszerza ngspice o modele kodowe i system symulacji sterowany zdarzeniami, koordynowany z solverem analogowym. Przydaje się do symulacji bramek, zegarów, układów pamięci i systemów mieszanych analogowo-cyfrowych. Zobacz oficjalny [przegląd XSPICE](https://ngspice.sourceforge.io/xspice.html), aby poznać architekturę projektu źródłowego.
+Użyj XSPICE w TinyCAD Desktop, aby testować bramki logiczne, zegary i układy łączące sygnały analogowe i cyfrowe.
 
-**XSPICE jest obsługiwany w TinyCAD Desktop i nie jest obsługiwany w wersjach przeglądarkowych.** Natywny silnik Desktop zawiera dołączone biblioteki modeli kodowych.
+## Uruchom przykład cyfrowy
+{: #run-a-digital-example}
+{: #run-the-digital-course}
 
-*Wyświetlanie zapisanych wyników:* przeglądarka może nadal otworzyć rysunek zawierający wcześniejszy zapis wyników symulacji XSPICE. Pozwala to na ich sprawdzenie; do uruchomienia symulacji wymagany jest Desktop.
+1. Wybierz **File → Open Example → XSPICE and digital tutorial**.
+2. Otwórz **logic-hazard** i wybierz jego arkusz Simulation.
+3. Wybierz **Run**. Porównaj impuls wyjściowy z [przykładem przebiegów czasowych](../XSPICE-Tutorial-03/).
 
-## Wybór odpowiedniego modelu logicznego
+<aside class="manual-ai-callout" markdown="1">
+
+**Asystent AI · TinyCAD Desktop**
+
+**Sprawdź założenia przyjęte w modelu cyfrowym**
+
+Poproś asystenta o wskazanie opóźnień bramek i progów mostków w modelu. Jeśli brakuje danych, poproś o wyraźnie oznaczone wartości szacunkowe, a następnie ponownie uruchom symulację układu z innymi wartościami.
+
+**AI może się mylić. Nie polegaj na AI przy projektowaniu krytycznych układów.**
+{: .manual-ai-warning}
+
+[Połącz z asystentem AI](../AI-Setup/)
+[Sprawdź założenia XSPICE](../AI-Tasks/#check-xspice-assumptions)
+
+</aside>
+
+**Korzystasz z przeglądarki?** Możesz wyświetlić zapisane wyniki XSPICE. Aby uruchomić nową symulację XSPICE, otwórz rysunek w Desktop.
+
+## Wybierz odpowiedni model logiczny
 {: #choose-the-right-logic-model}
 
 | Podejście | Zasada działania | Zastosowanie |
 | --- | --- | --- |
-| Dołączone **Bramki cyfrowe** i **Bloki funkcjonalne** | Przenośne analogowe behawioralne modele SPICE z skonfigurowanymi zasilaniami i progami | Analizy systemowe w przeglądarce i Desktop |
-| Symbole/modele z samouczka XSPICE | Logika sterowana zdarzeniami, opóźnienia, układy pamięci i jawne mostki analogowo-cyfrowe | Natywna symulacja mieszana w Desktop |
+| Wbudowane **Digital logic** i **Functional blocks** | Przenośne analogowe behawioralne modele SPICE ze skonfigurowanymi zasilaniami i progami | Badania systemowe w przeglądarce i Desktop |
+| Symbole/modele z samouczka XSPICE | Logika sterowana zdarzeniami, opóźnienia, pamięć i jawne mostki analogowo-cyfrowe | Natywna symulacja mieszanych sygnałów w Desktop |
 
-Podobnie wyglądająca bramka może zatem mieć inny kontrakt modelowania. Nie zastępuj jednego modelu drugim wyłącznie ze względu na wygląd. Żadne z tych podejść nie sprawia, że obrazek płytki ESP32, Raspberry Pi lub Arduino wykonuje oprogramowanie układowe. Integracja TinyCAD nie jest uniwersalnym środowiskiem wykonywania kodu HDL ani oprogramowania wbudowanego.
+Zatem bramki o podobnym wyglądzie mogą opierać się na różnych założeniach modelowania. Nie zastępuj jednego modelu drugim wyłącznie ze względu na wygląd. Żadne z tych podejść nie sprawia, że obraz płytki ESP32, Raspberry Pi lub Arduino wykonuje firmware. Integracja TinyCAD nie jest uniwersalnym środowiskiem do uruchamiania kodu HDL ani oprogramowania wbudowanego.
 
 ## Węzły analogowe i cyfrowe
 {: #analogue-and-digital-nodes}
 
-Węzły analogowe przenoszą napięcia/prądy o wartościach ciągłych. Cyfrowe węzły zdarzeń przenoszą stany. **Mostek ADC** stosuje progi, aby przekształcić wejście analogowe w stany cyfrowe; **mostek DAC** przekształca stan cyfrowy z powrotem na analogowy poziom wyjściowy. Mostki te opisują konwersję między domenami symulatora, a niekoniecznie kompletny fizyczny układ ADC/DAC.
+Węzły analogowe przenoszą napięcia/prądy o wartościach ciągłych. Węzły zdarzeń cyfrowych przenoszą stany. **Mostek ADC** stosuje progi, aby przekształcić wejście analogowe w stany cyfrowe; **mostek DAC** przekształca stan cyfrowy z powrotem na analogowy poziom wyjściowy. Mostki te opisują konwersję między domenami symulatora, a niekoniecznie kompletny fizyczny przetwornik ADC/DAC.
 
-Sprawdź progi, poziomy zasilania i obciążenie wyjścia. Napięcie między prawidłowymi progami logicznymi może dać stan nieznany. Stan układu pamięci może pozostać nieznany do czasu ustalenia go przez warunki zegara/resetu. Nieznany stan jest przydatną informacją diagnostyczną; zastąpienie go założonym 0 może ukryć rzeczywisty problem z czasem lub inicjalizacją.
+Sprawdź progi, poziomy zasilania i obciążenie wyjścia. Napięcie mieszczące się między prawidłowymi progami logicznymi może dać nieznany stan. Stan pamięci może pozostać nieznany, dopóki warunki zegara/resetu go nie ustalą. Nieznany stan jest użyteczną informacją diagnostyczną; zastąpienie go przyjętym 0 może ukryć rzeczywisty problem z synchronizacją czasową lub inicjalizacją.
 
-Opóźnienie propagacji sprawia, że czas ma znaczenie. Bramki o różnych opóźnieniach ścieżek mogą powodować hazard, nawet jeśli statyczna tabela prawdy wygląda poprawnie. Wybierz maksymalny krok analizy nieustalonej, który pozwoli odwzorować odpowiedź analogową i mierzone czasy. Nie wnioskuj o opóźnieniu zdarzenia wyłącznie na podstawie zbyt mało szczegółowego wykresu.
+Opóźnienie propagacji sprawia, że czas ma znaczenie. Bramki o różnych opóźnieniach ścieżek mogą powodować hazard, nawet jeśli statyczna tabela prawdy wygląda poprawnie. Wybierz maksymalny krok analizy przebiegów przejściowych, który pozwoli odwzorować odpowiedź analogową i mierzone czasy. Nie wyciągaj wniosków o opóźnieniu zdarzenia wyłącznie na podstawie wykresu o zbyt małej rozdzielczości.
 
-## Przejdź kurs dotyczący układów cyfrowych
-{: #run-the-digital-course}
+## Zapoznaj się z kursem cyfrowym
+{: #explore-the-digital-course}
 
-1. W Desktop wybierz **Plik → Otwórz przykład → Samouczek XSPICE i układów cyfrowych**.
-2. Otwórz rysunek wskazany w lekcji. Dołączono symbole, deklaracje modeli kodowych i zachowane wyniki.
-3. Przeczytaj objaśnienie, korzystając z **Widok → Wyświetl objaśnienie**, i wybierz jego arkusz Simulation.
-4. Wybierz **Uruchom**, aby uzyskać nowy natywny wynik symulacji, a następnie porównaj stany i czasy z lekcją.
-5. Zapisz kopię przed zmianą progów, opóźnień, czasu resetu lub zegara.
+[Samouczek XSPICE składający się z sześciu rozdziałów](../XSPICE-Tutorial/) obejmuje mostki i pierwsze uruchomienie, bramki i tabele prawdy, hazardy, przerzutniki, liczniki oraz filtrowanie mieszanych sygnałów. Zawiera schematy układów, wykresy solvera i materiały do pobrania.
 
-[Sześcioczęściowy samouczek XSPICE](../XSPICE-Tutorial/) obejmuje mostki i pierwsze uruchomienie, bramki i tabele prawdy, hazardy, przerzutniki, liczniki oraz filtrowanie mieszanych sygnałów. Zawiera schematy obwodów, wykresy solvera i materiały do pobrania.
+Użyj **View → View Explanation**, aby wyświetlić notatki do lekcji. Każdy przykład zawiera modele kodowe i zapisany przebieg symulacji. Zapisz kopię przed zmianą progów, opóźnień, resetu lub czasu zegara.
 
 ## Dokumentacja źródłowa
 {: #upstream-reference}
 
-Skorzystaj z oficjalnej [dokumentacji i podręcznika ngspice](https://ngspice.sourceforge.io/docs.html), aby poznać składnię modeli kodowych i obsługiwane porty. [XSPICE HOWTO](https://ngspice.sourceforge.io/xspicehowto.html) omawia tworzenie modeli kodowych, a [korzystanie z XSPICE](https://ngspice.sourceforge.io/xspiceusage.html) zawiera dalsze przykłady i informacje wprowadzające. Zasoby te opisują ngspice jako całość. TinyCAD korzysta z dołączonych natywnych modułów; nie ładuje dowolnych modeli kodowych skompilowanych przez użytkownika z załącznika do rysunku.
+XSPICE rozszerza ngspice o modele kodowe i system symulacji sterowany zdarzeniami, skoordynowany z solverem analogowym. Jest przydatny do symulacji bramek, zegarów, pamięci i układów mieszanych analogowo-cyfrowych. Architekturę projektu źródłowego opisuje oficjalny [przegląd XSPICE](https://ngspice.sourceforge.io/xspice.html).
+
+Skorzystaj z oficjalnej [dokumentacji ngspice i podręcznika](https://ngspice.sourceforge.io/docs.html), aby poznać składnię modeli kodowych i obsługiwane porty. [XSPICE HOWTO](https://ngspice.sourceforge.io/xspicehowto.html) omawia tworzenie modeli kodowych, a [korzystanie z XSPICE](https://ngspice.sourceforge.io/xspiceusage.html) zawiera dodatkowe przykłady i informacje. Materiały te opisują ngspice jako całość. TinyCAD korzysta z dołączonych modułów natywnych; nie wczytuje dowolnych, skompilowanych modeli kodowych dostarczonych przez użytkownika jako załącznik do rysunku.

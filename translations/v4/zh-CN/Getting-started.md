@@ -1,41 +1,45 @@
 ---
 layout: default
 ---
-# TinyCAD - 入门指南
-{: #tinycad---getting-started}
+# 入门
+{: #getting-started}
 
-如需根据文字说明和数据手册创建符号、库或电路，请参阅 [AI 助手](../AI-Assistant/) 指南，其中包含服务提供商设置和提示词示例。
+选择工作方式，然后[绘制您的第一个电路](../Your-first-drawing/)，或[打开示例](../Bundled-Examples/)。两种方式都可以从单个图纸开始。
 
-TinyCAD v4 有两种使用方式：
-
-## 桌面应用
+## TinyCAD Desktop
+{: #tinycad-desktop}
 {: #desktop-app}
 
-如果您希望离线工作，或希望确保始终能够使用 TinyCAD，可能会更倾向于使用已安装的 TinyCAD 版本。
+[安装 TinyCAD Desktop](../TinyCAD-Desktop-App/)，即可离线工作、打开本地项目文件夹，或使用 Git、设计规则检查和事件驱动的 XSPICE 等 Desktop 功能。
 
-有关如何下载、安装和运行此版本 TinyCAD 的说明，请参阅[安装说明](../TinyCAD-Desktop-App/)。
-
-## 在线应用
+## TinyCAD Web
+{: #tinycad-web}
 {: #online-app}
 
-如果您不想或无法安装 TinyCAD，可能会更倾向于使用在线版本——例如，在不允许安装应用程序的教育或工作环境中。
+[打开 TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/)，无需安装软件即可使用。您可以在本地保存单个图纸，也可以[连接 Google Drive、OneDrive 或 Dropbox](../Cloud-storage/)来使用云端项目。
 
-有关如何直接在 Web 浏览器中开始使用 TinyCAD、无需安装的说明，请参阅 [TinyCAD Web 快速入门](../TinyCAD-Web-overview-and-quick-start/)。
+## Workspace
+{: #workspace}
 
-浏览器编辑器支持本地文件以及可选的 [Google Drive、OneDrive 和 Dropbox 连接](../Cloud-storage/)。桌面版和 Workspace 版使用文件系统存储。
+如果您的组织提供 TinyCAD Workspace，请使用其服务器文件系统来存储图纸和项目。选择适合特定任务的版本前，请先[比较功能](../Feature-Differences/)。
 
 ## 欢迎页面
 {: #welcome-page}
 
-欢迎页面会显示您的 TinyCAD 版本，并提供快捷方式，用于开始绘图、打开已保存的图纸以及返回最近的工作。在桌面版、Workspace 版或已连接云服务提供商的浏览器中，选择一个最近的项目，即可连同其文件一起重新打开。使用**启动时显示欢迎页面**设置启动首选项。
+欢迎页面会显示您的 TinyCAD 版本，并提供快捷入口，供您新建图纸、打开已保存的图纸以及返回最近使用的内容。在 Desktop、Workspace 或已连接云服务提供商的浏览器中，选择最近使用的项目即可连同其文件一起重新打开。使用 **启动时显示欢迎页面** 来设置启动偏好。
 
-**帮助**部分提供指向首次绘图、仿真和 AI 助手指南的链接（在有相应语言版本时使用所选语言）。其中还提供 Discord 链接，供您提出问题，以及 GitHub 链接，供您报告问题。
+**帮助**部分提供指向首个图纸、仿真以及 AI Assistant 指南的链接，并在有相应语言版本时显示该语言的指南。这里还提供 Discord 问题交流区和 GitHub 问题报告页面的链接。
 
-## 探索现成的图纸
+## 浏览现成图纸
 {: #explore-a-ready-made-drawing}
 
-使用[附带的示例](../Bundled-Examples/)，探索网络、传感器站、音频设置、实验台或电机控制项目。在浏览器中，“打开示例”(Open Example) 位于标题栏中；在桌面版中则位于“文件”(File) 菜单下。
+使用[内置示例](../Bundled-Examples/)来探索网络、传感器站、音频设备、实验台或电机控制项目。浏览器标题栏中有“打开示例”（Open Example），Desktop 中则可在“文件”（File）菜单下找到。
 
-[附带的库](../Bundled-Libraries/) 位于左侧的**标准**下方。选择一个集合，搜索并将预览拖到图纸上。
+[内置库](../Bundled-Libraries/)位于左侧的 **标准**（Standard）下方。选择一个库集合，搜索所需内容，然后将预览拖到图纸上。
 
-要计算电路行为，请从[仿真和 SPICE](../Simulation/) 开始，或学习完整的 [SPICE 教程](../SPICE-Tutorial/)。两款产品均包含集成引擎。使用桌面版学习单独的 [XSPICE 数字课程](../XSPICE-Tutorial/)。
+要计算电路行为，请从[仿真和 SPICE](../Simulation/)开始，或按照完整的[SPICE 教程](../SPICE-Tutorial/)进行学习。两款产品都内置了仿真引擎。要学习独立的 [XSPICE 数字课程](../XSPICE-Tutorial/)，请使用 Desktop。
+
+## 保存您的工作
+{: #keep-your-work}
+
+[保存并重新打开图纸](../Save-and-share/)，或[开始一个项目](../Projects/)，以便将相关文件保存在一起。如果您使用平板电脑，请参阅[触控操作](../Touch-controls/)。在 Desktop 中如需使用可选的帮助功能，请[设置 AI assistant](../AI-Setup/)。

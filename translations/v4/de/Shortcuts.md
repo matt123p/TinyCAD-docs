@@ -1,18 +1,18 @@
 ---
 layout: default
 ---
-# Tastenkombinationen
+# Tastenkürzel
 {: #shortcuts}
 
-Mit Tastenkombinationen statt Symbolleistenklicks können Sie schneller zeichnen.
+Mit Tastenkürzeln statt Mausklicks auf die Symbolleiste können Sie schneller zeichnen.
 
 | Taste | Aktion |
 |---|---|
 | `Esc` | Aktuelle Platzierungs- oder Zeichenaktion abbrechen; andernfalls die Auswahl aufheben |
 | `W` | Werkzeug „Draht“ |
 | `N` | Keine Verbindung (No Connect) |
-| `P` | Stromversorgung |
-| `L` | Beschriftung |
+| `P` | Versorgung |
+| `L` | Bezeichnung |
 | `T` | Text |
 | `B` | Bus |
 | `S` | Form (Rechteck/Ellipse/Linie) |
@@ -20,8 +20,8 @@ Mit Tastenkombinationen statt Symbolleistenklicks können Sie schneller zeichnen
 | `=` | Vergrößern |
 | `-` | Verkleinern |
 | `_` | Verkleinern |
-| Pfeiltasten | Ausgewählte Elemente bei aktiviertem Einrasten um den Rasterabstand verschieben oder bei deaktiviertem Einrasten in kleinen Schritten; schwenken, wenn nichts ausgewählt ist |
-| `Ctrl` + Pfeiltasten | Ausgewählte Elemente in kleinen Schritten verschieben oder in kleineren Schritten schwenken |
+| Pfeiltasten | Ausgewählte Elemente bei aktiviertem Rasterfang um den Rasterabstand oder bei deaktiviertem Rasterfang in kleinen Schritten verschieben; wenn nichts ausgewählt ist, die Ansicht verschieben |
+| `Ctrl` + Pfeiltasten | Ausgewählte Elemente in kleinen Schritten verschieben oder die Ansicht in kleineren Schritten verschieben |
 | `Ctrl-F` | Suchen |
 | `Ctrl-P` | Drucken |
 | `Ctrl-C` | Kopieren |
@@ -31,10 +31,7 @@ Mit Tastenkombinationen statt Symbolleistenklicks können Sie schneller zeichnen
 | `Ctrl-Z` | Rückgängig |
 | `Ctrl-Y` | Wiederholen |
 
-Escape bricht die Erstellung ebenfalls ab, wenn eine Symbolleistenschaltfläche den Fokus hat. Wenn Sie in ein
-Textfeld tippen oder ein Menü oder Dialogfeld verwenden, schließen Sie zunächst die Eingabe ab oder schließen Sie das Steuerelement.
+Escape bricht die Erstellung ebenfalls ab, wenn eine Schaltfläche der Symbolleiste den Fokus hat. Wenn Sie in ein
+Textfeld schreiben oder ein Menü bzw. Dialogfeld verwenden, schließen Sie dieses Steuerelement zuerst ab oder.
 
-Einige Tastenkombinationen können vom Browser abgefangen werden und stattdessen Browseraktionen auslösen.
-
-- Zurück zu [Referenz](../Reference/)
-- Zurück zu [Inhaltsverzeichnis von v4](../CONTENTS/)
+Einige Tastenkürzel können vom Browser abgefangen werden und stattdessen Browseraktionen auslösen.

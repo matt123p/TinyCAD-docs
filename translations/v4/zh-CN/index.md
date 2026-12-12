@@ -1,44 +1,133 @@
 ---
 layout: default
 ---
+<div class="manual-welcome" markdown="1">
+
+<div markdown="1">
+
 # TinyCAD 手册
 {: #tinycad-manual}
+{: #tinycad-v4-manual}
 
-TinyCAD v4 既可作为桌面应用程序使用，也可作为基于浏览器的在线应用程序使用。这两个版本之间只有
-少量功能差异。
+绘制原理图、检查连接，并将设计转换为物料清单或仿真。
 
-如果想了解 TinyCAD 各版本之间的具体差异，请访问[功能差异](Feature-Differences/) 页面。
+[绘制你的第一个电路 →](Your-first-drawing/)
+{: #draw-your-first-circuit}
 
-## 警告
-{: #warning}
+</div>
 
-**TinyCAD** 是一个开源、由社区驱动的项目，以免费方式编写并提供。它按“原样”提供，可能存在错误或功能不完整的情况。  
+<img src="/v4/Images/media/image1.png" alt="Battery, resistor and LED in the first circuit exercise" />
+</div>
 
-备份您的工作并防止数据丢失是您的责任。在构建电路或打印 PCB 之前，仔细检查也是您的责任。
+## 你想做什么？
+{: #what-would-you-like-to-do}
 
-## 为本手册做出贡献
-{: #contribute-to-this-manual}
+<div class="task-directory" markdown="1">
 
-TinyCAD 手册是开源的，由 GitHub Pages 维护。
-欢迎社区贡献，包括修正错别字、改进措辞、添加新截图以及扩展示例。
+<section markdown="1">
 
-- [如何为手册做出贡献](Contributing-to-the-Manual/)
+### <i class="bi bi-cursor" aria-hidden="true"></i> 开始绘图
+{: #start-drawing}
 
-## 核心链接
-{: #core-links}
+- [打开 TinyCAD Web](TinyCAD-Web-overview-and-quick-start/)
+- [安装 TinyCAD Desktop](TinyCAD-Desktop-App/)
+- [浏览示例图纸](Bundled-Examples/)
 
-- [入门](Getting-started/)
-- [AI 助手](AI-Assistant/)
-- [绘图](User-guide/)
-- [项目](Projects/)
-- [符号与库](Symbols-and-Libraries/)
-- [内置库](Bundled-Libraries/)
-- [内置示例](Bundled-Examples/)
-- [仿真与 SPICE](Simulation/)
-- [SPICE 教程](SPICE-Tutorial/)
-- [XSPICE 与数字电路教程](XSPICE-Tutorial/)
-- [高级](Advanced/)
-- [参考](Reference/)
-- [更新日志](Changelog/)
-- [许可证](Licence/)
-- [为手册做出贡献](Contributing-to-the-Manual/)
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-bezier2" aria-hidden="true"></i> 构建电路
+{: #build-a-circuit}
+
+- [查找并放置元件](Symbols/)
+- [连接并标记导线](Wires/)
+- [检查电路](Checking/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-folder2-open" aria-hidden="true"></i> 组织设计
+{: #organise-a-design}
+
+- [添加另一张图纸](Multiple-Sheet-Drawings/)
+- [打开项目文件夹](Projects/)
+- [重复使用电路块](Hierarchical-Designs/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-collection" aria-hidden="true"></i> 创建符号
+{: #create-symbols}
+
+- [制作元件符号](Editing-a-Symbol/)
+- [从 KiCad 导入](Importing-Symbols-from-KiCAD/)
+- [共享库](Projects/#project-libraries)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> 打印和导出
+{: #print-and-export}
+
+- [打印或保存为 PDF](Printing/)
+- [生成物料清单](Bill-Of-Materials/)
+- [准备 PCB 布局](PCB-Preparation/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-activity" aria-hidden="true"></i> 仿真电路
+{: #simulate-a-circuit}
+
+- [运行首次仿真](First-simulation/)
+- [学习 SPICE](SPICE-Tutorial/)
+- [探索数字逻辑](XSPICE-Tutorial/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-cloud" aria-hidden="true"></i> 保存和共享
+{: #save-and-share}
+
+- [打开和保存图纸](Save-and-share/)
+- [连接云存储](Cloud-storage/)
+- [共享项目](Share-projects/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-stars" aria-hidden="true"></i> 使用 AI 助手
+{: #use-the-ai-assistant}
+
+- [连接服务提供商](AI-Setup/)
+- [创建电路块](AI-Tasks/#generate-a-circuit-block)
+- [根据数据手册开展工作](AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-book" aria-hidden="true"></i> 快速参考
+{: #quick-reference}
+
+- [键盘快捷键](Shortcuts/)
+- [比较版本](Feature-Differences/)
+- [文件格式](File-formats/)
+
+</section>
+
+</div>
+
+## 开始构建之前
+{: #before-you-build}
+
+TinyCAD 是一个免费、开源的社区项目，按“现状”提供。请备份你的工作。在构建或订购电路板之前，请仔细检查电路、元件引脚排列和 PCB 数据。
+
+[关于 TinyCAD 和本手册](About/) · [语言支持](Language-translation/)

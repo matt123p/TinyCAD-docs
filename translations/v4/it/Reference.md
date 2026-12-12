@@ -1,24 +1,25 @@
 ---
 layout: default
 ---
-# TinyCAD - Riferimento
-{: #tinycad---reference}
+# Riferimento
+{: #reference}
 
-## Pagine
-{: #pages}
+## Durante il disegno
+{: #while-drawing}
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+- [Scorciatoie da tastiera](../Shortcuts/) e [gesti tattili](../Touch-controls/)
+- [Estensioni dei file e relativo contenuto](../File-formats/)
+- [Glossario dei termini relativi agli schemi e alla simulazione](../Glossary/)
 
-- Torna ai [contenuti della v4](../CONTENTS/)
+## Incluso con TinyCAD
+{: #supplied-with-tinycad}
+
+- [Catalogo della libreria dei simboli](../Bundled-Libraries/)
+- [Disegni e progetti di esempio](../Bundled-Examples/)
+- [Catalogo e fonti dei modelli SPICE](../Bundled-SPICE-Models/#catalog-contents-and-sources)
+- [Disegni, registrazioni e netlist dei tutorial](../Simulation-Tutorials/)
+
+## Edizioni e lingue
+{: #editions-and-languages}
+
+[Confronta le funzionalità del browser, della versione Desktop e della v3](../Feature-Differences/) oppure [verifica il supporto linguistico](../Language-translation/).

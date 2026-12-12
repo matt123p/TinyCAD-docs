@@ -1,41 +1,38 @@
 ---
 layout: default
 ---
-# Znaczniki niepodłączenia
-{: #no-connects}
+# Oznaczanie nieużywanych pinów
+{: #mark-unused-pins}
 
-Znaczniki niepodłączenia wskazują, że pin jest celowo pozostawiony bez połączenia.
+Znaczniki braku połączenia wskazują, że pin celowo pozostawiono niepodłączony.
 
-Używaj ich, gdy pin symbolu nie jest używany w projekcie, ale chcesz wyraźnie
-zaznaczyć to dla osób czytających schemat oraz dla narzędzia sprawdzającego reguły
-projektowe.
+Używaj ich, gdy pin symbolu nie jest wykorzystywany w projekcie, ale chcesz
+wyraźnie zaznaczyć to osobom czytającym schemat oraz weryfikatorowi reguł
+projektowych.
 
-## Do czego służą znaczniki niepodłączenia
+## Do czego służą znaczniki braku połączenia
 {: #what-no-connects-are-for}
 
 - dokumentują celowo nieużywane piny,
-- ograniczają niejednoznaczność podczas przeglądu,
+- zmniejszają niejednoznaczność podczas przeglądu,
 - pozwalają uniknąć ostrzeżeń i błędów DRC dotyczących pinów celowo pozostawionych bez połączenia.
 
-Typowe przykłady obejmują nieużywane wejścia logiczne, zapasowe kanały wzmacniacza
+Typowe przykłady to nieużywane wejścia logiczne, wolne kanały wzmacniacza
 operacyjnego lub nieużywane piny złącza.
 
-## Jak umieszczać znaczniki niepodłączenia
+## Jak umieszczać znaczniki braku połączenia
 {: #how-to-place-no-connects}
 
-1. Wybierz narzędzie No Connect (brak połączenia).
+1. Wybierz narzędzie Brak połączenia (No Connect).
 2. Umieść znacznik bezpośrednio na nieużywanym pinie (lub w miejscu, które ma pozostać niepodłączone).
-3. Powtórz dla każdego pinu, który ma celowo pozostać niepodłączony.
+3. Powtórz czynność dla każdego pinu celowo pozostawionego bez połączenia.
 
-Znaczniki niepodłączenia są prostymi oznaczeniami: po umieszczeniu można je
-przenosić lub usuwać, ale nie można ich w inny sposób edytować.
+Znaczniki braku połączenia są proste: po umieszczeniu można je przenosić lub
+usuwać, ale nie można ich w inny sposób edytować.
 
 ## Dobre praktyki
 {: #best-practices}
 
-- Konsekwentnie stosuj znaczniki niepodłączenia dla wszystkich pinów celowo pozostawionych bez połączenia.
-- Nie umieszczaj znaczników niepodłączenia na pinach, które mają zostać później połączone przewodami.
-- Po większych zmianach uruchom DRC, aby wykryć nowo odłączone piny.
-
-- Wróć do [Rysowania](../User-guide/)
-- Wróć do [spisu treści v4](../CONTENTS/)
+- Konsekwentnie stosuj znaczniki braku połączenia dla wszystkich pinów celowo pozostawionych bez połączenia.
+- Nie umieszczaj znaczników braku połączenia na pinach, które mają zostać później połączone przewodami.
+- [Sprawdź połączenia](../Checking/) po większych zmianach. W wersji Desktop [uruchom weryfikację reguł projektowych (Design Rules Check)](../Design-Rules-Check/), aby wykryć nowo powstałe niepodłączone piny.

@@ -1,20 +1,12 @@
 ---
 layout: default
 ---
-# Symbolen
-{: #symbols}
+# Componenten zoeken en plaatsen
+{: #find-and-place-components}
 
-<aside class="manual-ai-callout" markdown="1">
+Symbolen vormen de bouwstenen van een TinyCAD-schema. Je plaatst symbolen uit bibliotheken, stelt hun attributen in en verbindt vervolgens hun pinnen om een elektrisch geldig ontwerp te maken.
 
-[Een symbool genereren met AI](../AI-Assistant/#create-a-symbol-from-a-datasheet)
-
-Vraag de TinyCAD-assistent om een bewerkbaar symbool voor een specifiek onderdeel en pakket te maken en te plaatsen. Upload een gegevensblad of gebruik een ChatGPT-verbinding met webtoegang om de assistent te vragen het gegevensblad van de fabrikant te zoeken. Controleer de pinbezetting voordat u het symbool bedraadt.
-
-</aside>
-
-Symbolen zijn de belangrijkste bouwstenen van een TinyCAD-schema. U plaatst symbolen uit bibliotheken, stelt hun attributen in en verbindt vervolgens hun pinnen om een elektrisch geldig ontwerp te maken.
-
-De bibliotheekkiezer aan de linkerkant biedt drie bronnen: **Standaard (Standard)** voor meegeleverde bibliotheken, **Online** voor zoeken op TinyCAD.net en **Mijn bibliotheken (My Libraries)** voor uw eigen bibliotheekbestanden.
+De bibliotheekkiezer aan de linkerkant biedt drie bronnen: **Standaard** voor meegeleverde bibliotheken, **Online** voor zoeken op TinyCAD.net en **Mijn bibliotheken** voor je eigen bibliotheekbestanden.
 
 ## Een symbool zoeken
 {: #find-a-symbol}
@@ -22,42 +14,53 @@ De bibliotheekkiezer aan de linkerkant biedt drie bronnen: **Standaard (Standard
 ### De meegeleverde bibliotheken gebruiken
 {: #use-the-bundled-libraries}
 
-Selecteer **Standaard (Standard)** en kies vervolgens een verzameling bij **Een standaardbibliotheek kiezen (Choose a standard library)**. Blader door de onderdelen of typ een naam in **Bibliotheken zoeken... (Search libraries...)** om de geselecteerde verzameling te filteren. U kunt van verzameling wisselen zonder symbolen te verwijderen die al in uw tekening zijn geplaatst.
+Selecteer **Standaard** en kies vervolgens een verzameling bij **Een standaardbibliotheek kiezen**. Blader door de componenten of typ een naam in **Bibliotheken doorzoeken...** om de geselecteerde verzameling te filteren. Je kunt van verzameling wisselen zonder symbolen te verwijderen die al in je tekening zijn geplaatst.
 
-De [meegeleverde bibliotheken](../Bundled-Libraries/) bevatten gemodelleerde circuitonderdelen en fysieke apparatuur voor netwerk-, embedded-, audio-, laboratorium-, bewegingsregelings- en zonne-energieontwerpen. Ze worden met TinyCAD meegeleverd, zowel in de browser als in de Desktop App; u hebt geen account, afzonderlijke download of bibliotheekimport nodig. Raadpleeg de bibliotheekgids voor de inhoud en het doel van elke verzameling.
+De [meegeleverde bibliotheken](../Bundled-Libraries/) bevatten zowel gemodelleerde circuitcomponenten als fysieke apparatuur voor netwerk-, embedded-, audio-, laboratorium-, bewegingsbesturings- en zonne-energieontwerpen. Ze worden met TinyCAD meegeleverd, zowel in de browser als in de Desktop-app; je hebt geen account, aparte download of bibliotheekimport nodig. Raadpleeg de bibliotheekhandleiding voor de inhoud en het doel van elke verzameling.
 
 ### Online zoeken
 {: #search-online}
 
-Als de meegeleverde verzamelingen niet bevatten wat u nodig hebt, selecteert u **Online** en voert u een onderdeelnaam of onderdeelnummer in bij **Bibliotheken zoeken... (Search libraries...)**. TinyCAD doorzoekt de symboolverzameling op TinyCAD.net en toont overeenkomende symbolen met voorbeeldafbeeldingen. Voor online zoeken is een internetverbinding vereist.
+Als de meegeleverde verzamelingen niet bevatten wat je nodig hebt, selecteer je **Online** en voer je een componentnaam of onderdeelnummer in bij **Bibliotheken doorzoeken...**. TinyCAD doorzoekt de symboolverzameling van TinyCAD.net en toont overeenkomende symbolen met voorbeelden van de illustraties. Voor online zoeken is een internetverbinding vereist.
 
-Selecteer een resultaat om het voorbeeld en de beschrijving te bekijken en sleep de afbeelding vervolgens naar uw tekening. U hoeft niet eerst een afzonderlijke bibliotheek te downloaden. Controleer of de pinnamen en -nummers overeenkomen met het onderdeel en pakket dat u wilt gebruiken.
+Selecteer een resultaat om het voorbeeld en de beschrijving te bekijken en sleep de illustratie vervolgens naar je tekening. Je hoeft niet eerst een aparte bibliotheek te downloaden. Controleer of de pinnamen en -nummers overeenkomen met de component en behuizing die je wilt gebruiken.
 
-### Als u het gewenste symbool niet kunt vinden
+### Als je het gewenste symbool niet kunt vinden
 {: #if-you-cannot-find-the-symbol-you-want}
 
-Gebruik [Aangepaste symboolbibliotheken](../Custom-symbol-libraries/) om een `.tclib`-bibliotheek te maken of een bestaande bibliotheek te openen. Uw bibliotheken zijn beschikbaar via **Mijn bibliotheken (My Libraries)** in de kiezer.
+<aside class="manual-ai-callout" markdown="1">
 
-U kunt een nieuw symbool tekenen of een kopie van een geschikt bestaand symbool aanpassen; zie [Een symbool bewerken](../Editing-a-Symbol/) voor informatie over de grafische elementen, pinnen en eigenschappen. U kunt ook [symbolen uit KiCad importeren](../Importing-Symbols-from-KiCAD/) in een aangepaste bibliotheek. Meegeleverde bibliotheken zijn alleen-lezen, dus bewaar uw eigen definities in een aangepaste bibliotheek.
+**AI-assistent · TinyCAD Desktop**
+
+**Een componentsymbool genereren**
+
+Voeg het gegevensblad toe en vermeld de exacte behuizing. Vraag de assistent het symbool te tekenen en de pinnen te labelen; controleer daarna de pinout voordat je de bedrading aanlegt.
+
+[De AI-assistent verbinden](../AI-Setup/)
+[Een symbool maken op basis van een gegevensblad](../AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</aside>
+
+Gebruik [Aangepaste symboolbibliotheken](../Custom-symbol-libraries/) om een `.tclib`-bibliotheek te maken of een bestaande te openen. Je bibliotheken zijn beschikbaar via **Mijn bibliotheken** in de kiezer.
+
+Je kunt een nieuw symbool tekenen of een kopie van een geschikt bestaand symbool aanpassen; zie [Een symbool bewerken](../Editing-a-Symbol/) voor informatie over de grafische elementen, pinnen en eigenschappen. Je kunt ook [symbolen uit KiCad importeren](../Importing-Symbols-from-KiCAD/) in een aangepaste bibliotheek. Meegeleverde bibliotheken zijn alleen-lezen, dus bewaar je eigen definities in een aangepaste bibliotheek.
 
 ## Het gekozen symbool plaatsen
 {: #place-the-chosen-symbol}
 
-1. Kies **Standaard (Standard)**, **Online** of **Mijn bibliotheken (My Libraries)** en blader of zoek vervolgens in die bron.
+1. Kies **Standaard**, **Online** of **Mijn bibliotheken** en blader of zoek vervolgens in die bron.
 2. Selecteer een resultaat om het grotere voorbeeld en de beschrijving te bekijken.
-3. Sleep de afbeelding van het symbool vanuit de lijst of het voorbeeld naar de tekening en plaats deze vervolgens op het raster.
-4. Druk op **Escape** of klik met de rechtermuisknop wanneer u klaar bent met het plaatsen van kopieën.
+3. Sleep de illustratie van het symbool vanuit de lijst of het voorbeeld naar de tekening en plaats deze vervolgens op het raster.
+4. Druk op **Escape** of klik met de rechtermuisknop wanneer je klaar bent met het plaatsen van kopieën.
 
-De onderstaande video laat zien hoe u een symbool zoekt en plaatst. Zie [Symboolbibliotheken gebruiken](../Using-Symbol-Libraries/) voor meer informatie over het doorzoeken en beheren van de kiezer.
+De onderstaande video laat zien hoe je een symbool zoekt en plaatst. Zie [Symboolbibliotheken gebruiken](../Using-Symbol-Libraries/) voor meer informatie over het bladeren door de kiezer en het beheren ervan.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 6.mp4"
 	width=1280
 	height=822
-	caption="Videohandleiding over het zoeken en plaatsen van een symbool."
+	caption="Video-uitleg over het zoeken en plaatsen van een symbool."
 %}
-
-
 
 ## Oriëntatie tijdens het plaatsen
 {: #orientation-while-placing}
@@ -66,50 +69,25 @@ Stel tijdens het plaatsen van een symbool de oriëntatie in met de knoppen voor 
 
 <img src="/v4/Images/media/image5.png" alt="Rotate and flip controls used to change symbol orientation" />
 
-
 ## Symbooltekst bewerken en verplaatsen
 {: #editing-and-moving-symbol-text}
 
-Na plaatsing kunt u het hele symbool verplaatsen door het te slepen.
-
-U kunt tekstvelden van het symbool (bijvoorbeeld waarde/naam/referentie) ook afzonderlijk verplaatsen door het symbool te selecteren en elk veld naar een betere locatie te slepen.
-
-U kunt de tekst bewerken door erop te klikken.
-
-{% include video-player.html
-	src="/v4/Images/video/Video 1.mp4"
-	width=284
-	height=248
-	caption="Videohandleiding over het bewerken en verplaatsen van symbooltekst."
-%}
+[Een geplaatst component bewerken](../Component-properties/) om velden afzonderlijk te verplaatsen.
 
 ## Symboolattributen in een schema
 {: #symbol-attributes-in-a-schematic}
 
-Geplaatste symbolen bevatten doorgaans de volgende belangrijke attributen:
+[Waarden, referenties en behuizingsinformatie instellen](../Component-properties/#symbol-attributes-in-a-schematic) voordat je een onderdelenlijst genereert.
 
-- **Naam/waarde (Name/Value)**: wat het onderdeel is (bijvoorbeeld `10k`, `100nF`, apparaattype)
-- **Referentie (Reference)**: unieke aanduiding in het blad/project (bijvoorbeeld `R1`, `U3`)
-- **Pakket (Package)** (optioneel): aanduiding van de footprint/het pakket die wordt gebruikt bij verdere export
-
-Referentievelden moeten uniek blijven. TinyCAD-hulpmiddelen kunnen zo nodig helpen om referenties automatisch te genereren of opnieuw te annoteren.
-
-Gebruik **Attribuut toevoegen (Add Attribute)** in **Symboleigenschappen (Symbol Properties)** om inkoopvelden toe te voegen, zoals **Inkoopnotities (Purchasing Notes)** en **Onderdeelnummer fabrikant (Manufacturer Part Number)**. De [stuklijstgids](../Bill-Of-Materials/#add-purchasing-information-to-a-symbol) legt uit welke velden beschikbaar zijn en hoe u deze in de uitvoer opneemt.
-
-## Het lettertype en de grootte van symboolattributen wijzigen
+## Lettertype en grootte van symboolattributen wijzigen
 {: #change-the-font-and-size-of-symbol-attributes}
 
-Selecteer een of meer symbolen en open **Tekengrootte (Text Size)** in **Symboleigenschappen (Symbol Properties)**. Stel het lettertype of de grootte in voor een zichtbaar attribuut, zoals **Ref**, **Naam (Name)** of een aangepast attribuut. **Opnieuw instellen (Reset)** herstelt de standaardinstelling van de tekening. Als u het lettertype of de grootte wijzigt, blijven de tekstwaarde en positie behouden.
+[Afzonderlijke tekstgroottes of standaardwaarden wijzigen](../Component-properties/#change-the-font-and-size-of-symbol-attributes).
 
-Kies **Standaardwaarden (Defaults)** op hetzelfde tabblad om de standaardinstellingen voor lettertype en grootte voor alle bladen in de tekening in te stellen. Bestaande en nieuw geplaatste symbolen nemen deze instellingen over, tenzij ze een individuele instelling hebben.
-
-## Verwante pagina's
+## Gerelateerde pagina's
 {: #related-pages}
 
 - [Draden](../Wires/)
 - [Labels](../Labels/)
-- [Niet-verbonden pinnen](../No-Connects/)
+- [Niet verbonden](../No-Connects/)
 - [Een symbool bewerken](../Editing-a-Symbol/)
-
-- Terug naar [Tekenen](../User-guide/)
-- Terug naar [Inhoud van v4](../CONTENTS/)

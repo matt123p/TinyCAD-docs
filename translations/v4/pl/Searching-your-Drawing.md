@@ -1,10 +1,16 @@
 ---
 layout: default
 ---
-# Wyszukiwanie na rysunku
-{: #searching-your-drawing}
+# Znajdowanie i edytowanie obiektów
+{: #find-and-edit-objects}
 
-Użyj polecenia **Wyszukaj (Search)** w dolnym panelu, aby wyszukać tekst na rysunku:
+1. Otwórz **Wyszukiwanie** w dolnym panelu lub naciśnij **Ctrl+F**, gdy rysunek jest aktywny.
+2. Wpisz tekst, taki jak **R1**. Wybierz wynik i sprawdź, który element został podświetlony.
+3. Zaznacz komponent na arkuszu, aby [edytować jego wartość lub oznaczenie](../Component-properties/). Wyszukaj ponownie, aby sprawdzić nowy tekst.
+
+Aby prześledzić sygnał przez kilka komponentów, zamiast tego [wyszukaj w widoku Netlist](../Netlist-Editor/#find-a-net). W przypadku powiązanego rysunku użyj polecenia [Wyszukaj w hierarchii (Search hierarchy)](../Hierarchical-Designs/#browse-the-hierarchy).
+
+Spróbuj znaleźć oznaczenie w poniższym przykładzie do pobrania.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 3.mp4"
@@ -19,8 +25,18 @@ Użyj polecenia **Wyszukaj (Search)** w dolnym panelu, aby wyszukać tekst na ry
 	</a>
 </p>
 
-Wpisz tekst, aby wyświetlić pasujące elementy. Wybranie wyniku podświetla ten element na
-rysunku. To przydatne, gdy chcesz szybko znaleźć odwołania.
+## Tymczasowe ukrywanie obiektów
+{: #temporarily-hiding-objects}
 
-- Wróć do [Rysunku](../User-guide/)
-- Wróć do [spisu treści v4](../CONTENTS/)
+Aby uzyskać dostęp do obiektów znajdujących się pod zatłoczoną częścią rysunku:
+
+1. Zaznacz obiekty, które chcesz odsunąć na bok.
+2. Otwórz menu kontekstowe rysunku (kliknij prawym przyciskiem myszy lub naciśnij i przytrzymaj na ekranie dotykowym)
+   i wybierz **Ukryj zaznaczone (Hide selected)**.
+3. Po zakończeniu otwórz menu kontekstowe i wybierz **Pokaż wszystkie ukryte obiekty (Show all hidden objects)**,
+   aby przywrócić wszystkie ukryte obiekty na bieżącym arkuszu.
+
+Ukrytych obiektów nie można zaznaczać na obszarze roboczym. Ukrywanie to
+tymczasowe ustawienie widoku: nie usuwa obiektów ani nie zapisuje flagi ukrycia w pliku
+rysunku. Ukryte obiekty nadal uczestniczą w połączeniach elektrycznych i
+listach sieci, a także są widoczne na wydrukach i w plikach PDF.

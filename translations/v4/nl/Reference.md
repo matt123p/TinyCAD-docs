@@ -1,24 +1,25 @@
 ---
 layout: default
 ---
-# TinyCAD - Referentie
-{: #tinycad---reference}
+# Naslag
+{: #reference}
 
-## Pagina's
-{: #pages}
+## Tijdens het tekenen
+{: #while-drawing}
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+- [Sneltoetsen](../Shortcuts/) en [aanraakgebaren](../Touch-controls/)
+- [Bestandsextensies en hun inhoud](../File-formats/)
+- [Verklarende woordenlijst met schema- en simulatietermen](../Glossary/)
 
-- Terug naar [inhoudsopgave v4](../CONTENTS/)
+## Meegeleverd met TinyCAD
+{: #supplied-with-tinycad}
+
+- [Catalogus met symboolbibliotheken](../Bundled-Libraries/)
+- [Voorbeeldtekeningen en -projecten](../Bundled-Examples/)
+- [Catalogus met SPICE-modellen en bronnen](../Bundled-SPICE-Models/#catalog-contents-and-sources)
+- [Tutorialtekeningen, opnamen en netlists](../Simulation-Tutorials/)
+
+## Edities en talen
+{: #editions-and-languages}
+
+[Vergelijk de functies van Browser, Desktop en v3](../Feature-Differences/) of [controleer de taalondersteuning](../Language-translation/).

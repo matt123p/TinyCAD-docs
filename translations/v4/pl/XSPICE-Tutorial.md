@@ -4,9 +4,25 @@ layout: default
 # Samouczek XSPICE i układów cyfrowych
 {: #xspice-and-digital-tutorial}
 
-Sześć rozdziałów omawia logikę sterowaną zdarzeniami i układy mieszane. Aby rozpocząć od nowa, wybierz **TinyCAD Desktop → File → Open Example (Otwórz przykład) → XSPICE and digital tutorial**.
+Sześć rozdziałów poświęcono logice sterowanej zdarzeniami i układom mieszanym. Aby rozpocząć od nowa, wybierz **TinyCAD Desktop → Plik (File) → Otwórz przykład (Open Example) → Samouczek XSPICE i układów cyfrowych**.
 
-Najpierw przeczytaj [Zacznij tutaj: jak korzystać z samouczków](../Tutorial-Start-Here/). Każdy rozdział zawiera objaśnienia, rysunki obwodów, rzeczywiste wyniki symulacji oraz rysunki i listy sieci do pobrania. Oryginalny kurs jest dołączony w całości.
+Najpierw przeczytaj [Zacznij tutaj: jak korzystać z samouczków](../Tutorial-Start-Here/). Każdy rozdział zawiera objaśnienia, schematy obwodów, rzeczywiste wyniki solvera oraz rysunki i listy sieci do pobrania. Oryginalny kurs zamieszczono w całości.
+
+<aside class="manual-ai-callout" markdown="1">
+
+**Asystent AI · TinyCAD Desktop**
+
+**Zbadaj założenie dotyczące czasu**
+
+Poproś asystenta o wyjaśnienie opóźnień w przykładzie hazardu logicznego i przewidzenie, jak zmiana jednego z opóźnień może wpłynąć na wyjście. Sprawdź tę prognozę w TinyCAD Desktop.
+
+**AI może się mylić. Nie polegaj na AI przy projektowaniu krytycznych układów.**
+{: .manual-ai-warning}
+
+[Połącz asystenta AI (Connect the AI assistant)](../AI-Setup/)
+[Sprawdź założenia XSPICE (Check XSPICE assumptions)](../AI-Tasks/#check-xspice-assumptions)
+
+</aside>
 
 - [1. Symulacja XSPICE i układów cyfrowych](../XSPICE-Tutorial-01/)
 - [2. Bramki i tabele prawdy](../XSPICE-Tutorial-02/)
@@ -15,4 +31,4 @@ Najpierw przeczytaj [Zacznij tutaj: jak korzystać z samouczków](../Tutorial-St
 - [5. Liczniki i zegary dzielone](../XSPICE-Tutorial-05/)
 - [6. Filtrowanie sygnałów mieszanych i stany nieznane](../XSPICE-Tutorial-06/)
 
-Zobacz [Dokumentację symulacji](../Simulation/), aby poznać aktualne elementy sterujące, oraz [wszystkie materiały do samouczków](../Simulation-Tutorials/), aby uzyskać dostęp do nagrań kursu.
+Informacje o aktualnych elementach sterujących znajdziesz w [Dokumentacji symulacji](../Simulation/), a nagrania kursu w [wszystkich materiałach samouczków](../Simulation-Tutorials/).

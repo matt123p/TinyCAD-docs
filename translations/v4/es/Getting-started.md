@@ -1,43 +1,45 @@
 ---
 layout: default
 ---
-# TinyCAD: primeros pasos
-{: #tinycad---getting-started}
+# Primeros pasos
+{: #getting-started}
 
-Para obtener ayuda para crear símbolos, bibliotecas o circuitos a partir de instrucciones escritas y hojas de datos, consulta la [guía del asistente de IA](../AI-Assistant/), que incluye la configuración del proveedor y ejemplos de indicaciones.
+Elige dónde trabajar y, después, [dibuja tu primer circuito](../Your-first-drawing/) o [abre un ejemplo](../Bundled-Examples/). Ambas opciones te permiten empezar con un único dibujo.
 
-TinyCAD v4 está disponible de dos maneras diferentes:
-
-## Aplicación de escritorio
+## TinyCAD Desktop
+{: #tinycad-desktop}
 {: #desktop-app}
 
-Quizá prefieras una versión instalada de TinyCAD si quieres trabajar sin conexión o asegurarte
-de tener siempre acceso a TinyCAD.
+[Instala TinyCAD Desktop](../TinyCAD-Desktop-App/) para trabajar sin conexión, abrir carpetas de proyectos locales o usar funciones de Desktop, como Git, la comprobación de reglas de diseño (Design Rules Check) y XSPICE basado en eventos.
 
-Consulta las [instrucciones de instalación](../TinyCAD-Desktop-App/) para saber cómo descargar, instalar y ejecutar esta versión de TinyCAD.
-
-## Aplicación en línea
+## TinyCAD Web
+{: #tinycad-web}
 {: #online-app}
 
-Quizá prefieras la versión en línea si no deseas o no puedes instalar TinyCAD; por ejemplo, en un entorno educativo o laboral donde no se permite instalar aplicaciones.
+[Abre TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/) para trabajar sin instalar software. Guarda dibujos individuales localmente o [conecta Google Drive, OneDrive o Dropbox](../Cloud-storage/) para usar proyectos en la nube.
 
-Consulta la [guía de inicio rápido de TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/) para saber cómo
-empezar a usar TinyCAD directamente en el navegador, sin necesidad de instalarlo.
+## Workspace
+{: #workspace}
 
-El editor del navegador admite archivos locales y conexiones opcionales con [Google Drive, OneDrive y Dropbox](../Cloud-storage/). Las ediciones Desktop y Workspace usan almacenamiento del sistema de archivos.
+Si tu organización ofrece TinyCAD Workspace, usa su sistema de archivos del servidor para guardar dibujos y proyectos. [Compara las funciones](../Feature-Differences/) antes de elegir una edición para una tarea concreta.
 
 ## Página de bienvenida
 {: #welcome-page}
 
-La página de bienvenida muestra tu versión de TinyCAD y ofrece accesos directos para iniciar un dibujo, abrir un dibujo guardado y volver a trabajos recientes. En Desktop, Workspace o el navegador con un proveedor de nube conectado, selecciona un proyecto reciente para volver a abrirlo junto con sus archivos. Usa **Mostrar la página de bienvenida al iniciar** para establecer tu preferencia de inicio.
+La página de bienvenida muestra tu versión de TinyCAD y ofrece accesos directos para iniciar un dibujo, abrir uno guardado y volver al trabajo reciente. En Desktop, Workspace o el navegador con un proveedor de servicios en la nube conectado, selecciona un proyecto reciente para volver a abrirlo junto con sus archivos. Usa **Mostrar página de bienvenida al iniciar (Show welcome page on startup)** para establecer tus preferencias de inicio.
 
-La sección **Ayuda** enlaza a guías para crear tu primer dibujo, realizar simulaciones y usar el Asistente de IA en el idioma seleccionado, cuando esté disponible. También incluye enlaces a Discord para hacer preguntas y a GitHub para informar de problemas.
+La sección **Ayuda** incluye enlaces a guías para crear tu primer dibujo, realizar una simulación y usar el Asistente de IA, en el idioma seleccionado cuando esté disponible. También incluye enlaces a Discord para hacer preguntas y a GitHub para informar de problemas.
 
-## Explorar un dibujo listo para usar
+## Explora un dibujo listo para usar
 {: #explore-a-ready-made-drawing}
 
-Usa los [ejemplos incluidos](../Bundled-Examples/) para explorar proyectos de redes, estaciones de sensores, sistemas de audio, bancos de laboratorio o control de motores. Abrir ejemplo (Open Example) está en la barra de título del navegador o, en Desktop, en Archivo (File).
+Usa [los ejemplos incluidos](../Bundled-Examples/) para explorar un sistema de red, una estación de sensores, una configuración de audio, un banco de laboratorio o un proyecto de control de motores. Abrir ejemplo (Open Example) está en la barra de título del navegador o, en Desktop, en Archivo.
 
-Las [bibliotecas incluidas](../Bundled-Libraries/) están a la izquierda, bajo **Estándar**. Elige una colección, busca y arrastra una vista previa al dibujo.
+[Las bibliotecas incluidas](../Bundled-Libraries/) están a la izquierda, bajo **Estándar**. Elige una colección, busca y arrastra una vista previa a tu dibujo.
 
-Para calcular el comportamiento del circuito, empieza con [Simulación y SPICE](../Simulation/) o sigue el [tutorial completo de SPICE](../SPICE-Tutorial/). El motor integrado está incluido en ambos productos. Usa Desktop para el [curso independiente de XSPICE sobre lógica digital](../XSPICE-Tutorial/).
+Para calcular el comportamiento del circuito, empieza por [Simulación y SPICE](../Simulation/) o sigue el [tutorial completo de SPICE](../SPICE-Tutorial/). El motor integrado está incluido en ambos productos. Usa Desktop para el [curso independiente de XSPICE digital](../XSPICE-Tutorial/).
+
+## Conserva tu trabajo
+{: #keep-your-work}
+
+[Guarda y vuelve a abrir el dibujo](../Save-and-share/) o [inicia un proyecto](../Projects/) para mantener juntos los archivos relacionados. Si usas una tableta, consulta [los controles táctiles](../Touch-controls/). Para obtener ayuda opcional en Desktop, [configura el asistente de IA](../AI-Setup/).

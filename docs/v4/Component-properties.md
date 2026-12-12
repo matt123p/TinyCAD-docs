@@ -37,7 +37,7 @@ Placed symbols usually include these key attributes:
 - **Reference**: unique designator in the sheet/project (for example `R1`, `U3`)
 - **Package** (optional): footprint/package identifier used in downstream export flows
 
-[Number components automatically](../Annotate-Symbols/) if several parts still have question marks. Check **Package** on each placed part before [PCB export](../PCB-Preparation/).
+[Fill in missing references](../Annotate-Symbols/#fill-in-missing-numbers) across the drawing or [use the reference painter](../Annotate-Symbols/#use-the-reference-painter) to number parts in click order. Check **Package** on each placed part before [PCB export](../PCB-Preparation/).
 
 Use **Add Attribute** in **Symbol Properties** to add purchasing fields such as **Purchasing Notes** and **Manufacturer Part Number**. The [Bill of Materials guide](../Bill-Of-Materials/#add-purchasing-information-to-a-symbol) explains the available fields and how to include them in the output.
 

@@ -1,53 +1,42 @@
 ---
 layout: default
 ---
-# Uitlijnen op raster
-{: #snap-to-grid}
+# Het raster en uitlijnen gebruiken
+{: #use-the-grid-and-snapping}
 
-Met Uitlijnen op raster wordt de muispositie tijdens het tekenen of plaatsen van items
-uitgelijnd op het dichtstbijzijnde rasterpunt. Zo blijven symbolen en draden uitgelijnd en
-landen verbindingen precies op geldige aansluitpunten.
+Met Uitlijnen op raster springt de muispositie tijdens het tekenen of plaatsen van items naar het dichtstbijzijnde rasterpunt. Zo blijven symbolen en draden uitgelijnd en komen verbindingen precies op geldige aansluitpunten terecht.
 
 ## Waarom dit belangrijk is
 {: #why-it-matters}
 
-- Zorgt ervoor dat draadeinden en symboolpinnen verbonden zijn: als u Uitlijnen op raster niet gebruikt, loopt u
-    het risico dat draden geen verbinding maken met pinnen.
-- Voorkomt visuele verschuivingen die er correct uit kunnen zien, maar elektrisch
-	geen verbinding vormen voor TinyCAD-hulpmiddelen.
+- Houdt draadeinden en symboolpennen verbonden: als u Uitlijnen op raster niet gebruikt, bestaat het risico dat draden geen verbinding maken met pennen.
+- Voorkomt visuele verschuivingen die er correct uit kunnen zien, maar volgens de TinyCAD-hulpmiddelen elektrisch niet verbonden zijn.
 
-Voor normaal schemawerk moet Uitlijnen op raster ingeschakeld blijven.
+Bij normaal schemawerk moet Uitlijnen op raster ingeschakeld blijven.
 
 ## Het raster weergeven en uitlijnen inschakelen
 {: #showing-the-grid-and-enabling-snapping}
 
-Open het werkbalkmenu **Settings** en kies vervolgens **Settings** om deze
-onafhankelijke opties te wijzigen:
+Open het werkbalkmenu **Settings** en kies vervolgens **Settings** om deze onafhankelijke opties te wijzigen:
 
 - **Show the grid** bepaalt of de rasterpunten zichtbaar zijn. Als u deze optie uitschakelt, wordt uitlijnen niet uitgeschakeld.
-- **Snap to grid** bepaalt de uitlijning tijdens het plaatsen en verplaatsen van objecten. Als u deze optie uitschakelt, wordt het raster niet verborgen.
+- **Snap to grid** bepaalt hoe objecten worden uitgelijnd tijdens het plaatsen en verplaatsen. Als u deze optie uitschakelt, wordt het raster niet verborgen.
 
-Rasterpunten worden mogelijk verborgen als er te ver is uitgezoomd om ze duidelijk weer te geven.
+Rasterpunten worden mogelijk niet weergegeven als u zo ver uitzoomt dat ze niet duidelijk zichtbaar zijn.
 
-![Het dialoogvenster Settings met afzonderlijke selectievakjes voor Show the grid en Snap to grid.](../Images/grid-settings.png)
+![Dialoogvenster Settings met afzonderlijke selectievakjes voor Show the grid en Snap to grid.](../Images/grid-settings.png)
 
-Wanneer objecten zijn geselecteerd, verplaatsen de pijltoetsen ze met de rasterafstand als uitlijnen is ingeschakeld.
-Als uitlijnen is uitgeschakeld, worden ze in kleine stappen verplaatst zonder
-terug naar het raster te worden afgerond. Houd **Ctrl** ingedrukt voor kleine stappen, ongeacht de instelling voor uitlijnen.
-Als er niets is geselecteerd, verschuiven de pijltoetsen de weergave.
+Als er objecten zijn geselecteerd, verplaatsen de pijltoetsen deze met de rasterafstand wanneer uitlijnen is ingeschakeld. Als uitlijnen is uitgeschakeld, worden ze in kleine stappen verplaatst zonder terug te springen naar het raster. Houd **Ctrl** ingedrukt om kleine stappen te maken, ongeacht de instelling voor uitlijnen. Als er niets is geselecteerd, verschuiven de pijltoetsen de weergave.
 
 ## Rasterafstand
 {: #grid-spacing}
 
-TinyCAD ondersteunt 3 modi voor rasterafstand:
+TinyCAD ondersteunt 3 modi voor de rasterafstand:
 
-- **Normale rasterafstand**: het meest geschikt voor de meeste schemabewerkingen.
-- **Fijne rasterafstand**: hogere puntdichtheid (tweemaal zoveel punten), handig
-	voor annotaties en het tekenen van symbolen.
-- **Gebruikersrasterafstand**: een aangepaste afstandswaarde die u invoert in het dialoogvenster Settings,
-	in mm of inches, afhankelijk van de huidige eenheden.
+- **Normal grid spacing**: het meest geschikt voor de meeste schema-aanpassingen.
+- **Fine grid spacing**: een hogere puntdichtheid (tweemaal zoveel punten), handig voor annotaties en het tekenen van symbolen.
+- **User grid spacing**: een aangepaste rasterafstand die u in het dialoogvenster Settings invoert, in mm of inches, afhankelijk van de huidige eenheden.
 
-Het wordt aanbevolen om voor alle tekeningen **Fijn raster** te gebruiken.
+Het wordt aanbevolen om voor alle tekeningen **Fine grid** te gebruiken.
 
-- Terug naar [Tekenen](../User-guide/)
-- Terug naar [Inhoudsopgave v4](../CONTENTS/)
+Probeer [twee pennen met elkaar te verbinden](../Wires/). Als een draad er alleen maar verbonden uitziet, [controleer dan de eindpunten](../Connection-problems/).

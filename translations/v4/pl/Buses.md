@@ -1,13 +1,15 @@
 ---
 layout: default
 ---
-# Magistrale
-{: #buses}
+# Grupowanie sygnałów za pomocą magistral
+{: #group-signals-with-buses}
 
-Magistrala jest pomocą w rysowaniu schematów, służącą do przedstawiania grup powiązanych sygnałów. Magistrale
-zwiększają czytelność, zwłaszcza gdy wiele podobnych przewodów biegnie obok siebie.
+Magistrala to pomocniczy element rysunku schematu, który służy do przedstawiania
+powiązanych grup sygnałów. Magistrale zwiększają czytelność, zwłaszcza gdy obok
+siebie biegnie wiele podobnych przewodów.
 
-W TinyCAD rzeczywiste połączenia elektryczne nadal tworzy się za pomocą **przewodów i etykiet sieci**. Sama magistrala nie łączy sygnałów elektrycznie.
+W TinyCAD rzeczywiste połączenia elektryczne nadal tworzy się za pomocą **przewodów i etykiet
+sieci**. Sama magistrala nie łączy sygnałów elektrycznie.
 
 ## Przykładowy rysunek
 {: #example-drawing}
@@ -20,45 +22,44 @@ W TinyCAD rzeczywiste połączenia elektryczne nadal tworzy się za pomocą **pr
 	</a>
 </p>
 
-
 ## Praca z magistralą
 {: #bus-workflow}
 
 1. Narysuj linię magistrali w miejscu, w którym mają przebiegać zgrupowane sygnały.
-2. Umieść wejścia magistrali w miejscach, w których poszczególne sygnały mają się odgałęziać.
-3. Narysuj przewody od każdego wejścia magistrali do wyprowadzeń symboli lub punktów połączeń.
+2. Umieść wejścia magistrali w miejscach, w których poszczególne sygnały mają się od niej odgałęziać.
+3. Narysuj przewody od każdego wejścia magistrali do pinów symboli lub punktów połączeń.
 4. Umieść etykiety na tych przewodach (na przykład `D0`, `D1`, `D2`...).
-5. Powtórz etykiety/przewody przy magistrali docelowej, używając tych samych nazw.
+5. Powtórz etykiety i przewody przy magistrali docelowej, używając tych samych nazw.
 
-Gdy etykiety są zgodne, te sieci są połączone.
+Zgodne etykiety oznaczają, że dane sieci są połączone.
 
 ## Obiekty magistrali w TinyCAD
 {: #bus-objects-in-tinycad}
 
 - **Magistrala**: główna ścieżka grupująca; przydatna do porządkowania wielu połączeń.
-- **Wejście magistrali**: wizualne wejście z magistrali do pojedynczego przewodu lub wyjście z niej.
-- **Nazwa magistrali**: tekst umieszczony wzdłuż magistrali (na przykład `Data Bus` lub liczba przewodów).
+- **Wejście magistrali**: graficzne wejście do magistrali lub wyjście z niej, prowadzące do pojedynczego przewodu.
+- **Nazwa magistrali**: tekst umieszczony nad magistralą (na przykład `Data Bus` lub liczba przewodów).
 
-Nazwy magistrali opisują jej przeznaczenie dla użytkowników; etykiety na przewodach określają tożsamość sieci elektrycznej dla narzędzi.
+Nazwy magistral opisują ich przeznaczenie dla użytkowników; to etykiety na przewodach
+określają tożsamość sieci elektrycznych dla narzędzi.
 
 ## Wskazówki dotyczące nazewnictwa i powtarzania
 {: #naming-and-repeat-tips}
 
-- Zachowuj spójność etykiet sygnałów magistrali na całej długości (`A0..A15`, `D0..D7` itd.).
-- Używaj opcji powtarzania, aby przyspieszyć rozmieszczanie wejść i nadawanie kolejnych etykiet.
-- Kolejność nazw sygnałów może być różna na każdym końcu, o ile nazwy są zgodne.
+- Zachowuj spójne etykiety sygnałów magistrali na całej jej długości (`A0..A15`, `D0..D7` itd.).
+- Używaj opcji powtarzania, aby szybciej rozmieszczać wejścia i kolejne etykiety.
+- Kolejność nazw sygnałów może być różna na obu końcach, o ile nazwy są zgodne.
 
-## Węzły
+## Węzły połączeń
 {: #junctions}
 
-Magistrale nie wymagają kropek węzłów na samej linii magistrali.
+Magistrale nie wymagają kropek węzłów połączeń na samej linii magistrali.
 
 ## Magistrale i rysunki wieloarkuszowe
 {: #buses-and-multi-sheet-drawings}
 
-Na różnych arkuszach używaj ponownie tych samych etykiet sygnałów, aby połączyć odpowiadające sobie sieci.
-Grafika i nazwy magistrali zwiększają czytelność, natomiast nazwy etykiet określają połączenia
-na potrzeby tworzenia listy sieci/DRC.
+Na różnych arkuszach używaj tych samych etykiet sygnałów, aby połączyć odpowiadające
+sobie sieci. Grafika i nazwy magistral poprawiają czytelność, natomiast nazwy etykiet
+definiują połączenia na potrzeby tworzenia listy sieci i kontroli reguł projektowych (DRC).
 
-- Powrót do [Rysowanie](../User-guide/)
-- Powrót do [spisu treści v4](../CONTENTS/)
+[Sprawdź etykiety sygnałów](../Labels/) na każdym [arkuszu](../Multiple-Sheet-Drawings/), a następnie [podświetl każdą sieć](../Netlist-Editor/), aby zweryfikować punkty końcowe.

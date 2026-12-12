@@ -1,17 +1,17 @@
 ---
 layout: default
 ---
-# Wyjście VHDL
-{: #vhdl-output}
+# Generowanie VHDL
+{: #generate-vhdl}
 
-TinyCAD wykorzystuje połączenia na schemacie, definicje wyprowadzeń symboli oraz symbole przeznaczone do VHDL, aby wygenerować opis projektu w języku VHDL.
+TinyCAD używa połączeń na schemacie, definicji wyprowadzeń symboli oraz symboli przeznaczonych do VHDL, aby wygenerować opis projektu w języku VHDL.
 
-Eksport do VHDL jest dostępny w wersjach Desktop i TinyCAD Web. Wersje Desktop i Workspace oraz połączona pamięć masowa w chmurze pozwalają wybrać miejsce zapisania pliku. W trybie lokalnych plików przeglądarka pobiera plik.
+Eksport VHDL jest dostępny w wersjach Desktop i TinyCAD Web. Wersje Desktop, Workspace oraz połączona pamięć w chmurze umożliwiają wybór miejsca zapisu pliku. W trybie lokalnych plików przeglądarka pobiera plik.
 
 ## Do czego służy VHDL
 {: #what-vhdl-is-used-for}
 
-VHDL to skrót od Very High Speed Integrated Circuit Hardware Description Language (język opisu sprzętu dla układów scalonych o bardzo dużej szybkości działania). Służy do opisywania sprzętu cyfrowego, takiego jak bramki logiczne, liczniki, automaty stanów, magistrale i większe bloki wielokrotnego użytku.
+VHDL to skrót od Very High Speed Integrated Circuit Hardware Description Language (języka opisu sprzętu dla układów scalonych o bardzo dużej szybkości). Służy do opisywania sprzętu cyfrowego, takiego jak bramki logiczne, liczniki, automaty stanów, magistrale i większe bloki wielokrotnego użytku.
 
 VHDL jest powszechnie używany do:
 
@@ -22,83 +22,80 @@ VHDL jest powszechnie używany do:
 
 W praktyce projekt VHDL zwykle definiuje:
 
-- **encję**: zewnętrzne porty bloku
-- **architekturę**: logikę wewnętrzną lub strukturę
+- **jednostkę (entity)**: zewnętrzne porty bloku
+- **architekturę (architecture)**: logikę lub strukturę wewnętrzną
 
-Obsługa VHDL w TinyCAD jest najbardziej przydatna, gdy chcesz przedstawić strukturę projektu cyfrowego na schemacie i wyeksportować ją w postaci VHDL.
+Obsługa VHDL w TinyCAD jest najbardziej przydatna, gdy chcesz przedstawić strukturę projektu cyfrowego w postaci schematu i wyeksportować ją do VHDL.
 
 ## Przygotowanie schematu
 {: #preparing-the-schematic}
 
-Aby utworzyć wyjście VHDL, zbuduj schemat, korzystając z symboli z biblioteki VHDL. Symbole te zaprojektowano tak, aby TinyCAD mógł rozpoznać, które wyprowadzenia są wejściami, wyjściami i nazwanymi połączeniami.
+Aby utworzyć wynik w VHDL, zbuduj schemat za pomocą symboli z biblioteki VHDL. Symbole te zaprojektowano tak, aby TinyCAD mógł rozpoznawać, które wyprowadzenia są wejściami, wyjściami i nazwanymi połączeniami.
 
-Symbole przeznaczone do VHDL znajdziesz także na stronie [tinycad.net](https://www.tinycad.net/Search?key=%23vhdl).
+Symbole przeznaczone do VHDL znajdziesz również na stronie [tinycad.net](https://www.tinycad.net/Search?key=%23vhdl).
 
-Korzystaj z tych symboli tak jak z innych symboli TinyCAD, zwracając jednak szczególną uwagę na nazewnictwo:
+Korzystaj z tych symboli tak jak z dowolnych innych symboli TinyCAD, zwracając jednak szczególną uwagę na nazewnictwo:
 
 - W przypadku wejść i wyjść najwyższego poziomu używaj symboli z biblioteki VHDL i nadaj każdemu wymaganą nazwę sygnału.
-- Przewody wewnętrzne powinny mieć spójne nazwy wszędzie tam, gdzie ten sam sygnał ma być połączony.
-- Nazwy, kierunki i numery wyprowadzeń w symbolach niestandardowych muszą być poprawne.
+- Przewody wewnętrzne powinny mieć spójne nazwy wszędzie tam, gdzie ma być połączony ten sam sygnał.
+- Nazwy, kierunki i numery wyprowadzeń niestandardowych symboli muszą być poprawne.
 
-TinyCAD automatycznie nadaje nazwy połączonym przewodom, ale jawne etykiety nadal są najczytelniejszym sposobem kontrolowania nazw sygnałów w eksportowanym pliku.
+TinyCAD automatycznie nadaje nazwy połączonym przewodom, ale jawne etykiety nadal są najczytelniejszym sposobem kontrolowania nazw sygnałów w wyeksportowanym pliku.
 
-## Jak TinyCAD dopasowuje symbole do VHDL
+## Jak TinyCAD łączy symbole z VHDL
 {: #how-tinycad-pairs-symbols-with-vhdl}
 
-TinyCAD można wykorzystać do hierarchicznego projektowania zorientowanego na VHDL bez korzystania z funkcji hierarchicznych schematów wieloplikowych TinyCAD.
+TinyCAD umożliwia projektowanie hierarchiczne z użyciem VHDL bez korzystania z funkcji hierarchicznych schematów wieloplikowych TinyCAD.
 
 Oczekiwany przebieg pracy:
 
 1. Utwórz lub zbierz pliki VHDL definiujące działanie bloków wielokrotnego użytku.
-2. Utwórz pasujące symbole TinyCAD dla tych bloków w bibliotece projektu.
-3. Nadaj każdemu symbolowi tę samą nazwę co odpowiadającemu mu plikowi VHDL lub jednostce projektowej.
-4. Upewnij się, że każde wyprowadzenie symbolu ma prawidłową nazwę i kierunek oraz unikatowy numer.
+2. Utwórz odpowiadające im symbole TinyCAD dla tych bloków w bibliotece projektu.
+3. Nadaj każdemu symbolowi taką samą nazwę jak odpowiadającemu mu plikowi VHDL lub jednostce projektowej.
+4. Upewnij się, że każde wyprowadzenie symbolu ma poprawną nazwę i kierunek oraz unikatowy numer.
 
-Za każdym razem, gdy umieścisz jeden z tych symboli na schemacie, TinyCAD może dopasować jego instancję do bloku VHDL o tej samej nazwie.
+Za każdym razem, gdy umieścisz jeden z tych symboli na schemacie, TinyCAD może powiązać jego instancję z blokiem VHDL o tej samej nazwie.
 
-Ułatwia to budowanie większych projektów z mniejszych modułów opisanych w VHDL, przy jednoczesnym przedstawieniu struktury najwyższego poziomu na schemacie.
+Dzięki temu można praktycznie budować większe projekty z mniejszych modułów zdefiniowanych w VHDL, rysując jednocześnie strukturę najwyższego poziomu w postaci schematu.
 
 ## Praca z magistralami
 {: #working-with-buses}
 
-Przy generowaniu wyjścia VHDL nie używaj funkcji rysowania BUS w TinyCAD do logicznego definiowania magistrali. Zamiast tego definiuj magistrale, nadając nazwy bezpośrednio przewodom.
+W przypadku wyjściowego pliku VHDL nie używaj funkcji rysowania magistrali BUS w TinyCAD do logicznego definiowania magistrali. Zamiast tego definiuj magistrale, nadając nazwy bezpośrednio przewodom.
 
 Przykłady:
 
 - `A(7:0)` definiuje 8-bitową magistralę o nazwie `A`
 - `A(3)` odnosi się do jednego bitu tej magistrali
-- `A(7:4)` odnosi się do fragmentu tej magistrali
+- `A(7:4)` odnosi się do wycinka tej magistrali
 
 Stosuj ten sam styl nazewnictwa na symbolach wejściowych i wyjściowych, gdy reprezentują magistrale.
 
-W przypadku zakresów magistrali w postaci `A(i:j)` wartość `i` powinna być większa niż `j`.
+W przypadku zakresów magistrali w postaci `A(i:j)` zachowaj `i` większe niż `j`.
 
-Możesz nadal rysować połączenie magistrali dla czytelności, ale przy eksporcie do VHDL najważniejsze są nazwy przewodów, a nie graficzne przedstawienie magistrali.
+Możesz nadal rysować połączenie magistrali dla czytelności, ale podczas eksportu VHDL ważne jest nazewnictwo przewodów, a nie graficzne przedstawienie magistrali.
 
 ## Generowanie pliku VHDL
 {: #generating-the-vhdl-file}
 
-Gdy schemat będzie gotowy, wybierz **Tools → Create VHDL file (Narzędzia → Utwórz plik VHDL)** w wersji Desktop lub **File → Generate → Create VHDL file (Plik → Generuj → Utwórz plik VHDL)** na pasku narzędzi przeglądarki. Przed wygenerowaniem pliku użyj najpierw funkcji [Design Rules Check (Kontrola reguł projektowych)](../Design-Rules-Check/), aby znaleźć problemy z połączeniami lub symbolami.
+Gdy schemat będzie gotowy, wybierz **Narzędzia → Utwórz plik VHDL (Tools → Create VHDL file)** w wersji Desktop lub **Plik → Generuj → Utwórz plik VHDL (File → Generate → Create VHDL file)** na pasku narzędzi przeglądarki. Przed wygenerowaniem pliku użyj funkcji [Sprawdzanie reguł projektowych (Design Rules Check)](../Design-Rules-Check/), aby znaleźć problemy z połączeniami lub symbolami.
 
-## Praktyczna lista kontrolna
+## Lista kontrolna
 {: #practical-checklist}
 
 Przed eksportem sprawdź, czy:
 
-- wejścia i wyjścia najwyższego poziomu mają dokładnie takie nazwy, jakie chcesz uzyskać w VHDL
-- symbole niestandardowe mają prawidłowo określone kierunki wyprowadzeń
+- wejścia i wyjścia najwyższego poziomu mają dokładnie takie nazwy, jakie mają pojawić się w VHDL
+- niestandardowe symbole mają poprawnie określone kierunki wyprowadzeń
 - numery wyprowadzeń są unikatowe w każdym symbolu
-- wspólne sieci, które powinny być połączone, rzeczywiście mają tę samą nazwę
-- nazwy magistral używają zakresów w stylu VHDL, takich jak `DATA(15:0)`
+- współdzielone sieci, które mają być połączone, rzeczywiście mają tę samą nazwę
+- magistrale mają nazwy z zakresami w stylu VHDL, takimi jak `DATA(15:0)`
 
-Jeśli wygenerowany plik VHDL nie spełnia oczekiwań, przyczyną jest zwykle nieprawidłowa definicja wyprowadzenia, brak nazwy przewodu lub niespójne nazewnictwo magistrali.
+Jeśli wygenerowany plik VHDL nie odpowiada oczekiwaniom, przyczyną jest zwykle niepoprawna definicja wyprowadzenia, brak nazwy przewodu lub niespójne nazewnictwo magistrali.
 
-## Projekty przykładowe
+## Przykładowe projekty
 {: #example-designs}
 
-Drzewo źródłowe TinyCAD zawiera niewielki przykład VHDL oparty na projekcie 4-bitowego procesora. Analiza tych plików to dobry sposób na zrozumienie oczekiwanego nazewnictwa symboli i struktury projektu.
+Drzewo źródłowe TinyCAD zawiera niewielki przykład VHDL oparty na 4-bitowym projekcie procesora. Przejrzenie tych plików to dobry sposób na zrozumienie oczekiwanego nazewnictwa symboli i struktury projektu.
 
-Przykład jest dostępny w [folderze repozytorium przykładów VHDL TinyCAD](https://github.com/matt123p/TinyCAD/tree/master/examples/vhdl).
-
-- Wróć do sekcji [Zaawansowane](../Advanced/)
-- Wróć do [spisu treści v4](../CONTENTS/)
+Przykład jest dostępny w [katalogu repozytorium przykładów VHDL TinyCAD](https://github.com/matt123p/TinyCAD/tree/master/examples/vhdl).

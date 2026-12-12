@@ -1,53 +1,63 @@
 ---
 layout: default
 ---
-# Impresión y exportación
-{: #printing-and-exporting}
+# Imprimir o exportar un dibujo
+{: #print-or-export-a-drawing}
+{: #print-or-export-pdf-and-svg}
+
+Imprima las hojas seleccionadas, guarde un PDF o exporte la hoja actual como ilustración SVG.
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
 ### Navegador
 {: #browser}
 
-En el menú **Archivo (File)** de la barra de herramientas, elija **Imprimir… (Print…)** en la parte inferior para abrir la Vista previa de impresión (Print Preview). Para abrir el dibujo como PDF en una pestaña nueva, elija **Archivo (File) → Exportar (Export) → Exportar a PDF (Export to PDF)**. Use el visor de PDF para guardarlo o imprimirlo.
+#### Imprimir un dibujo
+{: #print-a-drawing}
 
+1. Abra **Archivo → Imprimir** en la barra de herramientas.
+2. Compruebe la página en **Vista previa de impresión** y, después, imprímala.
+
+#### Guardar un PDF
+{: #save-a-pdf}
+
+1. Seleccione **Archivo → Exportar → Exportar a PDF**.
+2. En la nueva pestaña, use el botón **Guardar** del visor de PDF.
 
 ### Aplicación de escritorio
 {: #desktop-app}
 
-Elija **Archivo (File) → Imprimir (Print)** para abrir la **Vista previa de impresión (Print Preview)**. El dibujo aparece a la izquierda y los ajustes de la impresora, a la derecha.
+Seleccione **Archivo → Imprimir** para abrir **Vista previa de impresión**. El dibujo aparece a la izquierda y la configuración de la impresora, a la derecha.
 
 <img src="/v4/Images/desktop-print-preview.png" alt="TinyCAD Print Preview showing a drawing, printer settings and sheet selection" />
 
 #### Imprimir directamente
 {: #print-directly}
 
-1. Si el dibujo contiene varias hojas, use **Anterior (Prev)** y **Siguiente (Next)** para obtener una vista previa de cada una. Inicialmente, todas las hojas están seleccionadas. Desmarque las casillas de **Hojas para imprimir (Sheets to Print)** de las hojas que quiera omitir.
-2. Elija una **Impresora (Printer)** o deje seleccionada **Impresora predeterminada del sistema (System default printer)**. Configure **Tamaño del papel (Paper Size)**, **Orientación (Orientation)**, **Copias (Copies)**, **Modo de color (Colour mode)** e **Impresión a doble cara (Double-sided printing)**. Elija **Igualar al dibujo (Match drawing)** para usar la orientación de la primera hoja seleccionada.
-3. Seleccione **Imprimir (Print)** para enviar las hojas seleccionadas directamente a la impresora. Para volver a usar los ajustes la próxima vez, seleccione **Guardar ajustes de impresora (Save printer settings)** antes de imprimir.
+1. Si el dibujo contiene varias hojas, use **Anterior** y **Siguiente** para verlas en la vista previa. Inicialmente, todas las hojas están seleccionadas. Desmarque las casillas de **Hojas que se imprimirán** de las hojas que quiera omitir.
+2. Elija una **Impresora** o deje seleccionada **Impresora predeterminada del sistema**. Configure **Tamaño de papel**, **Orientación**, **Copias**, **Modo de color** e **Impresión a doble cara**. Elija **Coincidir con el dibujo** para usar la orientación de la primera hoja seleccionada.
+3. Seleccione **Imprimir** para enviar directamente a la impresora las hojas seleccionadas. Para volver a usar la configuración la próxima vez, seleccione **Guardar configuración de impresora** antes de imprimir.
 
-El **Tamaño del papel (Paper Size)** de la Vista previa de impresión se aplica al trabajo de impresión. Para cambiar las dimensiones de la hoja del dibujo, abra [Tamaño de página](../Page-Size/) en el menú **Ajustes (Settings)**. Puede introducir las dimensiones en milímetros o pulgadas.
+El **Tamaño de papel** de Vista previa de impresión se aplica al trabajo de impresión. Para cambiar las dimensiones de la hoja del dibujo, abra [Tamaño de página](../Page-Size/) en el menú **Configuración**. Puede introducir las dimensiones en milímetros o pulgadas.
 
 #### Impresión avanzada
 {: #advanced-print}
 
-Seleccione **Impresión avanzada… (Advanced Print…)** para crear un PDF de las hojas seleccionadas con sus tamaños de dibujo. En Windows y macOS, TinyCAD abre el PDF en el visor de PDF predeterminado. Use los controles de impresión de ese visor para elegir la impresora y cualquier opción adicional. En Linux, TinyCAD abre el PDF y muestra el diálogo de impresión del sistema. Si cancela ese diálogo, el PDF permanece abierto.
+Seleccione **Impresión avanzada…** para crear un PDF de las hojas seleccionadas con el tamaño de dibujo correspondiente. En Windows y macOS, TinyCAD abre el PDF en el visor de PDF predeterminado. Use los controles de impresión de ese visor para elegir la impresora y las opciones adicionales. En Linux, TinyCAD abre el PDF y muestra el cuadro de diálogo de impresión del sistema. Si cancela ese cuadro de diálogo, el PDF permanece abierto.
 
-**Impresión avanzada… (Advanced Print…)** también está disponible cuando TinyCAD no encuentra ninguna impresora. Para guardar un archivo PDF y usarlo más adelante, utilice **Archivo (File) → Exportar (Export) → Exportar a PDF (Export to PDF)**.
+**Impresión avanzada…** también está disponible cuando TinyCAD no encuentra ninguna impresora. Para guardar un archivo PDF y usarlo más tarde, seleccione **Archivo → Exportar → Exportar a PDF**.
 
 </div>
 
-## Exportación SVG
+## Exportar un SVG
+{: #export-an-svg}
 {: #svg-export}
 
-Elija **Archivo (File) → Exportar (Export) → Exportar a SVG (Export to SVG)** para crear un SVG que pueda usar en documentos o páginas web.
-Notas:
+Seleccione **Archivo → Exportar → Exportar a SVG**. TinyCAD exporta solo la hoja actual. Para usarlo como DXF, convierta el archivo exportado con un conversor de SVG a DXF.
 
-- La exportación SVG incluye solo la hoja actual (formato de una sola página)
-- Hay convertidores gratuitos de SVG a DXF disponibles en línea
-- Consulte [Tamaño de página](../Page-Size/) si necesita ajustar las dimensiones de la hoja antes de imprimir o exportar.
-- Consulte [Cuadro de detalles del diseño](../Design-Details-box/) si quiere incluir los detalles del bloque de título en la salida.
-- Consulte [Dibujos con varias hojas](../Multiple-Sheet-Drawings/) si su diseño utiliza más de una hoja.
+## Comprobar la página antes de exportar
+{: #check-the-page-before-export}
 
-- Volver a [Dibujo](../User-guide/)
-- Volver a [Contenido de v4](../CONTENTS/)
+- [Configurar el tamaño y la orientación de la hoja](../Page-Size/).
+- [Añadir un cuadro de rotulación](../Design-Details-box/).
+- [Revisar dibujos con varias hojas](../Multiple-Sheet-Drawings/).

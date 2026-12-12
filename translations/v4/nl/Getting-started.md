@@ -1,43 +1,45 @@
 ---
 layout: default
 ---
-# TinyCAD - Aan de slag
-{: #tinycad---getting-started}
+# Aan de slag
+{: #getting-started}
 
-Zie de [handleiding voor de AI-assistent](../AI-Assistant/), inclusief providerconfiguratie en voorbeeldprompts, voor hulp bij het maken van symbolen, bibliotheken of schakelingen aan de hand van schriftelijke instructies en gegevensbladen.
+Kies waar je wilt werken en [teken vervolgens je eerste schakeling](../Your-first-drawing/) of [open een voorbeeld](../Bundled-Examples/). Met beide opties kun je beginnen met één tekening.
 
-TinyCAD v4 is op twee verschillende manieren beschikbaar:
-
-## Desktop-app
+## TinyCAD Desktop
+{: #tinycad-desktop}
 {: #desktop-app}
 
-Een geïnstalleerde versie van TinyCAD heeft wellicht uw voorkeur als u offline wilt werken of er zeker van wilt zijn
-dat u altijd toegang hebt tot TinyCAD.
+[Installeer TinyCAD Desktop](../TinyCAD-Desktop-App/) om offline te werken, lokale projectmappen te openen of Desktop-functies te gebruiken, zoals Git, Design Rules Check en eventgestuurde XSPICE.
 
-Raadpleeg de [installatie-instructies](../TinyCAD-Desktop-App/) voor instructies over het downloaden, installeren en starten van deze versie van TinyCAD.
-
-## Online-app
+## TinyCAD Web
+{: #tinycad-web}
 {: #online-app}
 
-De online versie heeft wellicht uw voorkeur als u TinyCAD niet wilt of kunt installeren, bijvoorbeeld in een onderwijs- of werkomgeving waar u geen toepassingen mag installeren.
+[Open TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/) om zonder software-installatie te werken. Sla afzonderlijke tekeningen lokaal op of [koppel Google Drive, OneDrive of Dropbox](../Cloud-storage/) om cloudprojecten te gebruiken.
 
-Raadpleeg [Snel aan de slag met TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/) voor instructies over hoe u
-TinyCAD rechtstreeks in uw webbrowser kunt gebruiken, zonder dat u iets hoeft te installeren.
+## Workspace
+{: #workspace}
 
-De browsereditor ondersteunt lokale bestanden en optionele verbindingen met [Google Drive, OneDrive en Dropbox](../Cloud-storage/). De Desktop- en Workspace-edities gebruiken opslag in het bestandssysteem.
+Als je organisatie TinyCAD Workspace aanbiedt, gebruik je het serverbestandssysteem voor tekeningen en projecten. [Vergelijk de functies](../Feature-Differences/) voordat je een editie voor een specifieke taak kiest.
 
 ## Welkomstpagina
 {: #welcome-page}
 
-Op de welkomstpagina ziet u uw TinyCAD-versie en vindt u snelkoppelingen om een tekening te starten, een opgeslagen tekening te openen en terug te keren naar recent werk. Selecteer in Desktop, Workspace of de browser met een verbonden cloudprovider een recent project om het met de bijbehorende bestanden opnieuw te openen. Gebruik **Welkomstpagina weergeven bij opstarten** om uw opstartvoorkeur in te stellen.
+Op de welkomstpagina zie je je TinyCAD-versie en vind je snelkoppelingen om een tekening te maken, een opgeslagen tekening te openen en verder te gaan met recent werk. Selecteer in Desktop, Workspace of de browser met een gekoppelde cloudprovider een recent project om het met de bijbehorende bestanden opnieuw te openen. Gebruik **Welkomstpagina weergeven bij opstarten** om je opstartvoorkeur in te stellen.
 
-Het gedeelte **Help** bevat koppelingen naar handleidingen voor uw eerste tekening, simulaties en de AI-assistent, in de geselecteerde taal indien beschikbaar. Het bevat ook een koppeling naar Discord voor vragen en naar GitHub om problemen te melden.
+In het gedeelte **Help** vind je koppelingen naar handleidingen voor je eerste tekening, simulatie en de AI-assistent, indien beschikbaar in de geselecteerde taal. Je vindt er ook koppelingen naar Discord voor vragen en GitHub voor het melden van problemen.
 
 ## Een kant-en-klare tekening verkennen
 {: #explore-a-ready-made-drawing}
 
-Gebruik de [meegeleverde voorbeelden](../Bundled-Examples/) om een netwerk, sensorstation, audio-opstelling, laboratoriumwerkplek of motorbesturingsproject te verkennen. Voorbeeld openen (Open Example) staat in de titelbalk van de browser of onder Bestand (File) in Desktop.
+Gebruik [meegeleverde voorbeelden](../Bundled-Examples/) om een netwerk, sensorstation, audio-opstelling, laboratoriumwerkbank of motorbesturingsproject te verkennen. Voorbeeld openen (Open Example) staat in de titelbalk van de browser of onder Bestand in Desktop.
 
-De [meegeleverde bibliotheken](../Bundled-Libraries/) staan links onder **Standaard (Standard)**. Kies een verzameling, zoek en sleep een voorbeeld naar uw tekening.
+De [meegeleverde bibliotheken](../Bundled-Libraries/) staan links onder **Standaard**. Kies een verzameling, zoek en sleep een voorbeeld naar je tekening.
 
-Begin met [Simulatie en SPICE](../Simulation/) of volg de volledige [SPICE-zelfstudie](../SPICE-Tutorial/) om het gedrag van een schakeling te berekenen. De geïntegreerde engine is bij beide producten inbegrepen. Gebruik Desktop voor de afzonderlijke [XSPICE-cursus digitale schakelingen](../XSPICE-Tutorial/).
+Om het gedrag van een schakeling te berekenen, begin je met [Simulatie en SPICE](../Simulation/) of volg je de volledige [SPICE-zelfstudie](../SPICE-Tutorial/). De geïntegreerde engine is in beide producten opgenomen. Gebruik Desktop voor de afzonderlijke [XSPICE-cursus digitale elektronica](../XSPICE-Tutorial/).
+
+## Je werk bewaren
+{: #keep-your-work}
+
+[De tekening opslaan en opnieuw openen](../Save-and-share/) of [een project starten](../Projects/) om gerelateerde bestanden bij elkaar te houden. Gebruik je een tablet, bekijk dan de [aanraakbediening](../Touch-controls/). Voor optionele hulp in Desktop kun je [de AI-assistent instellen](../AI-Setup/).

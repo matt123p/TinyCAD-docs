@@ -1,40 +1,37 @@
 ---
 layout: default
 ---
-# Nichtanschlüsse
-{: #no-connects}
+# Nicht verwendete Pins markieren
+{: #mark-unused-pins}
 
-Nichtanschluss-Markierungen zeigen an, dass ein Pin absichtlich nicht angeschlossen ist.
+Nicht verbunden-Markierungen zeigen an, dass ein Pin absichtlich unbeschaltet bleibt.
 
-Verwenden Sie sie, wenn ein Symbol-Pin in Ihrem Entwurf nicht verwendet wird, Sie dies aber
-für alle Personen, die den Schaltplan lesen, und für den Design Rule Checker deutlich machen möchten.
+Verwenden Sie sie, wenn ein Symbol-Pin in Ihrem Entwurf nicht verwendet wird, Sie dies
+aber allen Personen, die den Schaltplan lesen, und der Entwurfsregelprüfung deutlich machen möchten.
 
-## Wozu Nichtanschlüsse dienen
+## Wozu Nicht verbunden-Markierungen dienen
 {: #what-no-connects-are-for}
 
 - absichtlich nicht verwendete Pins dokumentieren,
-- Mehrdeutigkeiten bei der Überprüfung reduzieren,
-- DRC-Warnungen und -Fehler für absichtlich offen gelassene Pins vermeiden.
+- Mehrdeutigkeiten bei der Überprüfung verringern,
+- DRC-Warnungen und -Fehler für Pins vermeiden, die absichtlich offen gelassen werden.
 
 Typische Beispiele sind nicht verwendete Logikeingänge, ungenutzte Operationsverstärkerkanäle oder nicht verwendete
-Anschlusspins.
+Steckerpins.
 
-## Nichtanschlüsse platzieren
+## Nicht verbunden-Markierungen platzieren
 {: #how-to-place-no-connects}
 
-1. Wählen Sie das Werkzeug „Kein Anschluss“ (No Connect).
+1. Wählen Sie das Werkzeug „Nicht verbunden“ (No Connect).
 2. Platzieren Sie die Markierung direkt auf dem nicht verwendeten Pin (oder dem vorgesehenen offenen Punkt).
-3. Wiederholen Sie den Vorgang für jeden Pin, der absichtlich nicht angeschlossen ist.
+3. Wiederholen Sie dies für jeden Pin, der absichtlich unbeschaltet bleibt.
 
-Nichtanschlüsse sind einfache Markierungen: Nach dem Platzieren können sie verschoben oder gelöscht werden,
+Nicht verbunden-Markierungen sind einfache Markierungen: Nach dem Platzieren können sie verschoben oder gelöscht werden,
 aber nicht anderweitig bearbeitet werden.
 
 ## Bewährte Vorgehensweisen
 {: #best-practices}
 
-- Verwenden Sie Nichtanschlüsse konsequent für alle absichtlich offenen Pins.
-- Platzieren Sie keine Nichtanschlüsse auf Pins, die später verdrahtet werden sollen.
-- Führen Sie nach größeren Änderungen eine DRC-Prüfung durch, um neu entstandene nicht angeschlossene Pins zu erkennen.
-
-- Zurück zu [Zeichnen](../User-guide/)
-- Zurück zu [Inhalt von v4](../CONTENTS/)
+- Verwenden Sie Nicht verbunden-Markierungen konsequent für alle Pins, die absichtlich offen bleiben.
+- Platzieren Sie keine Nicht verbunden-Markierungen auf Pins, die später verdrahtet werden sollen.
+- [Verbindungen prüfen](../Checking/) nach größeren Änderungen. Führen Sie in Desktop die [Entwurfsregelprüfung (Design Rules Check) aus](../Design-Rules-Check/), um neu hinzugekommene unbeschaltete Pins zu erkennen.

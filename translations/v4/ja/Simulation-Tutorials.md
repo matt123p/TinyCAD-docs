@@ -1,83 +1,52 @@
 ---
 layout: default
-title: Simulation tutorials for TinyCAD
+title: Simulation tutorial downloads and resources
 ---
-# シミュレーションチュートリアル
-{: #simulation-tutorials}
+# チュートリアルのダウンロードとリソース
+{: #tutorial-downloads-and-resources}
 
-まず[チュートリアルの使い方と同梱例の開き方](/v4/Tutorial-Start-Here/)から始め、
-続いて[SPICE：概要と最初のシミュレーション](/v4/SPICE-Tutorial-01/)に進んでください。
-イベント駆動型ロジックについては、別冊の[XSPICEとデジタル回路コース](/v4/XSPICE-Tutorial-01/)から始めてください。
+このページでは、録画または特定の回路図とそのSPICEテキストを探せます。レッスンを順番に学ぶには、[コース](../Tutorial-Start-Here/)を選び、[SPICE](../SPICE-Tutorial/)または[XSPICE](../XSPICE-Tutorial/)の章一覧に従ってください。
 
-共通の導入章、SPICEの章が11章、XSPICEの章が6章あります。
-コース全編、実行可能な回路図、画像、録画はこのマニュアルに含まれています。すべてのチュートリアル例はTinyCADに同梱されているため、
-チュートリアルをダウンロードする必要はありません。ブラウザーのタイトルバーで**Open Example**を選択するか、デスクトップ版で**File → Open Example**を選択し、
-**SPICE tutorial**または**XSPICE and digital tutorial**を選択して、章で指定されている例を選び、
-**Open Drawing**を選択してください。編集可能なコピーが開きます。
-実験結果を保存するには**Save As**を使用し、最初からやり直すには埋め込み例を再度開いてください。回路図にはシンボル、モデル定義、
-解析設定、および保持された参照用の測定結果が埋め込まれています。
+これらの例はすべて同梱されています。ブラウザーでは**例を開く**、デスクトップ版では**ファイル → 例を開く**を使用し、コースと回路図を選択してから**回路図を開く**を選択します。変更を保存するには**名前を付けて保存**を使用してください。
 
-## SPICE
-{: #spice}
+- [ビデオによる解説](#video-walkthroughs)
+- [アナログ回路図とネットリスト](#analogue-drawing-downloads)
+- [デジタル回路図とネットリスト](#xspice-drawing-downloads)
 
-1. [概要と最初の実行](/v4/SPICE-Tutorial-01/)
-2. [直流電圧、電流、電力](/v4/SPICE-Tutorial-02/)
-3. [信号発生器と刺激信号](/v4/SPICE-Tutorial-03/)
-4. [過渡解析とRC充電](/v4/SPICE-Tutorial-04/)
-5. [周波数応答とフィルター](/v4/SPICE-Tutorial-05/)
-6. [ダイオード、整流、リップル](/v4/SPICE-Tutorial-06/)
-7. [AMP.DSNの再構築](/v4/SPICE-Tutorial-07/)
-8. [アンプの利得と帯域幅](/v4/SPICE-Tutorial-08/)
-9. [アンプの出力、クリッピング、電力](/v4/SPICE-Tutorial-09/)
-10. [スイープ、ノイズ、設計検討](/v4/SPICE-Tutorial-10/)
-11. [TinyCADでのSPICEの実装方法：エンジン、シンボル、ワークフロー](/v4/SPICE-Tutorial-11/)
-
-## ビデオチュートリアル
+## ビデオによる解説
 {: #video-walkthroughs}
 
-操作部を見ながら学ぶと特に役立つ手順を、5本の短い動画で説明します。
-動画では、同梱のngspiceを使用したブラウザー版TinyCADを使用します。レッスンに埋め込まれたプレーヤーで再生するか、
-Markdownビューアーで以下のリンクを使用してください。
+操作部を見たほうが分かりやすい手順を、5本の短い動画で解説します。
+動画では、同梱のngspiceを使用するブラウザー版TinyCADを使います。
+レッスンに埋め込まれたプレーヤーで再生するか、Markdownビューアーで次のリンクを使用してください。
 
-| レッスン | 説明 |
+| レッスン | 解説内容 |
 | --- | --- |
-| 1 | [分圧回路を開き、実行し、変更する](/v4/videos/simulation-tutorials/spice/first-run.mp4) |
-| 3 | [信号源の設定と波形プレビュー](/v4/videos/simulation-tutorials/spice/source-settings.mp4) |
+| 1 | [分圧回路を開き、実行して変更する](/v4/videos/simulation-tutorials/spice/first-run.mp4) |
+| 3 | [ソース設定と波形プレビュー](/v4/videos/simulation-tutorials/spice/source-settings.mp4) |
 | 4 | [RC充電、時間刻み、時定数](/v4/videos/simulation-tutorials/spice/rc-transient.mp4) |
-| 5 | [AC振幅、dB、位相、遮断周波数](/v4/videos/simulation-tutorials/spice/ac-response.mp4) |
-| 6 | [整流回路の定常リップルを測定する](/v4/videos/simulation-tutorials/spice/rectifier-ripple.mp4) |
+| 5 | [ACの振幅、dB、位相、カットオフ周波数](/v4/videos/simulation-tutorials/spice/ac-response.mp4) |
+| 6 | [整定後の整流器リップルを測定する](/v4/videos/simulation-tutorials/spice/rectifier-ripple.mp4) |
 
-動画は、文書による手順と図を補足するものです。数式、前提条件、期待値については章の本文を参照してください。
-デスクトップ版のメニューはブラウザー版と異なります。デスクトップ版ではFile → Open Exampleを使用してください。
+動画は、文章による手順と図を補足するものです。数式、前提条件、期待値については章の本文を参照してください。デスクトップ版ではブラウザー版とメニューが異なります。デスクトップ版では「ファイル → 例を開く」を使用してください。
 
-## XSPICEとデジタルシミュレーション
+## デジタルの例
+{: #digital-examples}
 {: #xspice-and-digital-simulation}
 
-1. [モデル、ブリッジ、最初の実行](/v4/XSPICE-Tutorial-01/)
-2. [ゲートと真理値表](/v4/XSPICE-Tutorial-02/)
-3. [伝搬遅延とハザード](/v4/XSPICE-Tutorial-03/)
-4. [フリップフロップ、クロック、リセット](/v4/XSPICE-Tutorial-04/)
-5. [カウンターと分周クロック](/v4/XSPICE-Tutorial-05/)
-6. [ミックスドシグナルフィルタリングと不定状態](/v4/XSPICE-Tutorial-06/)
+XSPICEの例には、TinyCAD Desktopのネイティブエンジンが必要です。通常のSPICEの例ではアナログモデルを使用していますが、このバンドルの数値検証は、同梱のネイティブngspice 47で実施しました。ネイティブエンジンで正常に実行できたことは、すべてのブラウザーとバージョンの組み合わせでテスト済みであることを意味しません。
 
-XSPICEの例を実行するには、TinyCAD Desktopのネイティブエンジンが必要です。通常のSPICEの例ではアナログモデルを使用しますが、このバンドルの数値検証は
-同梱のネイティブngspice 47で実施しました。ネイティブで正常に実行できたことは、すべてのブラウザーとバージョンの組み合わせがテスト済みであることを
-意味するものではありません。
+回路図は、TinyCADで開き直した回路図から描画しています。結果の図は、手描きの期待波形ではなく、実際のソルバーのデータをプロットしたものです。キャプションでは、アプリケーションのスクリーンショットを別途明記しています。モデル、温度、時間刻み、またはエンジンのバージョンが変わると、印刷された値との間にわずかな数値差が生じるのは正常です。
 
-回路図は、TinyCADで開き直した回路図から生成されています。結果の図は、手描きの期待波形ではなく、実際のソルバーデータをプロットしたものです。キャプションでは
-アプリケーションのスクリーンショットを区別して示しています。モデル、温度、時間刻み、またはエンジンの
-バージョンが変わると、印刷された値との間に小さな数値差が生じるのは正常です。
-
-
-## マニュアルのリファレンス
+## マニュアルの参照先
 {: #manual-reference}
 
-現在の操作、モデル、解析設定、グラフ、トラブルシューティングについては、[シミュレーション](/v4/Simulation/)と[同梱例](/v4/Bundled-Examples/)を参照してください。デスクトップ版では**File → Open Example**および**View → View Explanation**からアクセスできます。
+現在の操作項目、モデル、解析設定、グラフ、トラブルシューティングについては、[シミュレーション](/v4/Simulation/)と[同梱の例](/v4/Bundled-Examples/)を参照してください。デスクトップ版では**ファイル → 例を開く**および**表示 → 説明を表示**からアクセスできます。
 
 ## アナログ回路図のダウンロード
 {: #analogue-drawing-downloads}
 
-同梱例のブラウザーを使用するか、ここから回路図をダウンロードしてTinyCADで開いてください。ネットリストは別途テキストとして用意されています。
+同梱のサンプルブラウザーを使用するか、ここから回路図をダウンロードしてTinyCADで開いてください。ネットリストは別途テキストで提供されています。
 
 | 例 | 回路図 | ネットリスト |
 | --- | --- | --- |
@@ -106,7 +75,7 @@ XSPICEの例を実行するには、TinyCAD Desktopのネイティブエンジ�
 ## XSPICE回路図のダウンロード
 {: #xspice-drawing-downloads}
 
-同梱例のブラウザーを使用するか、ここから回路図をダウンロードしてTinyCADで開いてください。ネットリストは別途テキストとして用意されています。
+同梱のサンプルブラウザーを使用するか、ここから回路図をダウンロードしてTinyCADで開いてください。ネットリストは別途テキストで提供されています。
 
 | 例 | 回路図 | ネットリスト |
 | --- | --- | --- |

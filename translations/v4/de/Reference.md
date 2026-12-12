@@ -1,24 +1,25 @@
 ---
 layout: default
 ---
-# TinyCAD – Referenz
-{: #tinycad---reference}
+# Referenz
+{: #reference}
 
-## Seiten
-{: #pages}
+## Beim Zeichnen
+{: #while-drawing}
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+- [Tastenkürzel](../Shortcuts/) und [Touch-Gesten](../Touch-controls/)
+- [Dateierweiterungen und ihre Inhalte](../File-formats/)
+- [Glossar zu Schaltplan- und Simulationsterminologie](../Glossary/)
 
-- Zurück zum [Inhaltsverzeichnis von v4](../CONTENTS/)
+## Im Lieferumfang von TinyCAD
+{: #supplied-with-tinycad}
+
+- [Katalog der Symbolbibliotheken](../Bundled-Libraries/)
+- [Beispielzeichnungen und -projekte](../Bundled-Examples/)
+- [Katalog und Quellen der SPICE-Modelle](../Bundled-SPICE-Models/#catalog-contents-and-sources)
+- [Tutorialzeichnungen, Aufzeichnungen und Netzlisten](../Simulation-Tutorials/)
+
+## Editionen und Sprachen
+{: #editions-and-languages}
+
+[Browser-, Desktop- und v3-Funktionen vergleichen](../Feature-Differences/) oder [Sprachunterstützung überprüfen](../Language-translation/).

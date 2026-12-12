@@ -62,7 +62,7 @@
           </a>
           {% if focused %}
             <label class="version-picker">
-              <select data-manual-version aria-label="Manual version">
+              <select data-manual-version aria-label="{{ page.manual_ui.manualVersion | default: 'Manual version' | escape }}">
                 {% for ver in site.data.versions.versions %}
                   {% assign version_path = ver.path %}
                   {% if ver.id == 'v4' %}{% assign version_path = nav_items.first.url %}{% endif %}
@@ -126,7 +126,7 @@
       <div class="manual-content-scroll">
         <div class="manual-layout{% unless show_sidebar %} single-column{% endunless %}">
           {%- if show_sidebar -%}
-            <aside id="chapter-menu" class="manual-sidebar" aria-label="Manual contents">
+            <aside id="chapter-menu" class="manual-sidebar" aria-label="{{ page.manual_ui.contents | default: 'Manual contents' | escape }}">
               {% if active_chapter %}
                 <a class="all-chapters" href="{{ nav_items.first.url | relative_url }}"><i class="bi bi-arrow-left" aria-hidden="true"></i> {{ page.manual_ui.contents | default: 'All chapters' | escape }}</a>
                 <nav aria-label="{{ active_chapter.title | escape }}">
@@ -299,7 +299,7 @@
 
           nav.className = 'manual-tabset-nav';
           nav.setAttribute('role', 'tablist');
-          nav.setAttribute('aria-label', tabset.getAttribute('data-tabset-label') || 'Choose view');
+          nav.setAttribute('aria-label', product ? manualText('chooseProduct', 'Choose your TinyCAD product') : tabset.getAttribute('data-tabset-label') || 'Choose view');
 
           function readPreference() {
             try { return window.localStorage.getItem(storageKey); } catch (e) { return null; }

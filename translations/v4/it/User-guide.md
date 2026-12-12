@@ -1,51 +1,40 @@
 ---
 layout: default
 ---
-# TinyCAD - Disegno
-{: #tinycad---drawing}
+# Disegnare un circuito
+{: #drawing-a-circuit}
 
-L'[assistente AI ](../AI-Assistant/) può creare un circuito o aggiungere componenti al disegno aperto a partire da istruzioni scritte. Le modifiche restano modificabili e supportano Annulla.
+Usi TinyCAD per la prima volta? [Disegna il tuo primo circuito](../Your-first-drawing/) con una batteria, un resistore e un LED.
 
-Questa sezione illustra il flusso di lavoro di disegno di base, compresa la configurazione del primo disegno,
-le etichette, i bus, i punti di non connessione, le annotazioni e la stampa.
+<aside class="manual-ai-callout" markdown="1">
 
-Per ridisporre un circuito esistente, vedere [Riordino del layout](../Layout-Tidy-Up/). La sezione illustra gli ambiti del layout automatico, le impostazioni di intensità e come ripristinare un risultato con Annulla.
+**Assistente IA · TinyCAD Desktop**
 
-Per loghi, immagini di riferimento e diagrammi acquisiti tramite scansione, vedere [Immagini](../Images/). La sezione illustra copia e incolla, importazione di file, ridimensionamento, proporzioni fisse e ritaglio dei pixel.
+**Genera un blocco circuitale**
+
+Descrivi gli ingressi, le uscite e i valori dei componenti. Chiedi all'assistente di disegnare e collegare il blocco nel foglio, lasciando invariato il resto del circuito.
+
+[Connettere l'assistente IA](../AI-Setup/)
+[Disegnare un blocco circuitale](../AI-Tasks/#generate-a-circuit-block)
+
+</aside>
+
+## Costruire il circuito
+{: #build-the-circuit}
+
+1. [Trovare e posizionare i componenti](../Symbols/), quindi [impostare valori e riferimenti](../Component-properties/).
+2. [Collegare i pin con fili](../Wires/). Se il filo non raggiunge un pin, [verificare l'aggancio alla griglia](../Snap-to-Grid/).
+3. [Assegnare un nome ai segnali](../Labels/) per collegare punti distanti. Usare i [simboli di alimentazione](../Power-symbols/) per le alimentazioni condivise e i [bus](../Buses/) per gruppi di segnali.
+4. [Contrassegnare i pin intenzionalmente inutilizzati](../No-Connects/) e [controllare il circuito](../Checking/).
+
+## Migliorare un disegno esistente
+{: #improve-an-existing-drawing}
+
+[Trovare un componente](../Searching-your-Drawing/), [modificare i colori e lo spessore dei fili](../Netlist-Editor/#how-to-assign-a-type-to-a-net) o [riordinare il layout](../Layout-Tidy-Up/). Se il disegno si estende oltre un singolo foglio, [scegliere come organizzarlo](../Organising-designs/).
 
 ## Nascondere temporaneamente gli oggetti
 {: #temporarily-hiding-objects}
 
-Per raggiungere gli oggetti sotto una parte affollata del disegno:
+[Nascondere gli oggetti selezionati e ripristinarli](../Searching-your-Drawing/#temporarily-hiding-objects) per lavorare in un'area affollata. Gli oggetti nascosti sono comunque visibili nell'output stampato.
 
-1. Selezionare gli oggetti che si desidera spostare temporaneamente.
-2. Aprire il menu contestuale del disegno (fare clic con il pulsante destro del mouse oppure tenere premuto su un touchscreen)
-   e scegliere **Nascondi selezionati**.
-3. Al termine, aprire il menu contestuale e scegliere **Mostra tutti gli oggetti nascosti**
-   per ripristinare tutti gli oggetti nascosti nel foglio corrente.
-
-Gli oggetti nascosti non possono essere selezionati sulla tela mentre sono nascosti. Nascondere è un'impostazione
-visiva temporanea: non elimina gli oggetti né salva un flag di visibilità nel file del
-disegno. Gli oggetti nascosti continuano a partecipare alla connettività elettrica e
-alle netlist e compaiono comunque nei risultati di stampa e PDF.
-
-Per i gesti touchscreen e il posizionamento preciso, vedere [Comandi touch](../Touch-controls/).
-
-## Pagine
-{: #pages}
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Torna ai [contenuti della v4](../CONTENTS/)
+Per aggiungere note e immagini e preparare l'output, [preparare un disegno per la presentazione](../Presentation/).

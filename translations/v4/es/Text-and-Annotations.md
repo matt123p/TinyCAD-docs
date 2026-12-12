@@ -9,8 +9,8 @@ Este contenido se ha dividido en páginas separadas:
 - [Texto](../Text/)
 - [Formas](../Shapes/)
 
-La antigua página combinada se conserva por compatibilidad, pero la nueva documentación debería usar
+La antigua página combinada se mantiene por compatibilidad, pero la nueva documentación debería usar
 esas páginas específicas.
 
-- Volver a [Dibujo](../User-guide/)
-- Volver a [contenido de v4](../CONTENTS/)
+- Volver a [Presentación de un dibujo](../Presentation/)
+- Volver a [contenido de v4](../)

@@ -1,57 +1,58 @@
 ---
 layout: default
 ---
-# Générer une netlist
-{: #generate-netlist}
+# Exporter une netlist pour PCB
+{: #export-a-pcb-netlist}
 
-TinyCAD peut générer un fichier netlist à utiliser pour la conception de circuits imprimés et d’autres outils en aval.
+TinyCAD peut générer un fichier de netlist à utiliser pour le routage de PCB et d’autres outils en aval.
 
 Une netlist est une description textuelle de deux éléments principaux :
 
-- les instances de composants présentes dans la conception
+- les instances de composants présentes dans le schéma
 - les broches connectées entre elles sur chaque réseau
 
-TinyCAD lit les connexions électriques du schéma et écrit ces informations dans le format de sortie que vous choisissez.
+TinyCAD lit les connexions électriques de votre dessin et écrit ces informations dans le format de sortie que vous choisissez.
 
 ## À quoi sert une netlist générée
 {: #what-a-generated-netlist-is-for}
 
-La netlist générée sert principalement à transférer un schéma terminé vers un autre outil, en particulier un logiciel de conception de circuits imprimés.
+La netlist générée sert principalement à transférer un schéma terminé vers un autre outil, en particulier un logiciel de routage de PCB.
 
 Voici quelques utilisations courantes :
 
-- importer le circuit dans un outil de conception de circuits imprimés
-- vérifier que les connexions du circuit imprimé correspondent au schéma
-- examiner les références des composants et les noms des réseaux dans un format texte brut
+- importer le circuit dans un outil de conception de PCB
+- vérifier que les connexions du PCB correspondent au schéma
+- examiner les références des composants et les noms des réseaux au format texte brut
 
-TinyCAD ne réalise pas le placement des composants sur le circuit imprimé. Il exporte les données de connexion afin qu’un autre outil puisse les utiliser.
+TinyCAD ne réalise pas le routage du PCB à votre place. Il exporte les données de connexion afin qu’un autre outil puisse les utiliser.
 
 ## Avant de générer la netlist
 {: #before-generating-the-netlist}
 
-L’exportation de la netlist dépend de connexions électriques conformes aux attentes de TinyCAD. Il est recommandé d’exécuter d’abord [Vérification des règles de conception](../Design-Rules-Check/).
+[Vérifiez les références des composants, les empreintes et les correspondances de broches](../PCB-Preparation/) avec l’outil PCB de destination.
+
+L’exportation de la netlist dépend de la connectivité électrique du schéma, qui doit être conforme aux attentes de TinyCAD. Il est recommandé d’exécuter d’abord le [contrôle des règles de conception](../Design-Rules-Check/).
 
 ## L’attribut `Package`
 {: #the-package-attribute}
 
-Pour l’exportation vers un circuit imprimé, de nombreux outils de destination ont besoin que chaque composant comporte un nom d’empreinte ou de boîtier.
+Pour l’exportation vers un PCB, de nombreux outils de destination exigent que chaque composant possède un nom d’empreinte ou de boîtier.
 
 Dans TinyCAD, cette information est généralement stockée dans un attribut de symbole nommé `Package`.
 
-Lors de l’exportation de la netlist, TinyCAD écrit cet attribut dans le fichier de sortie afin que le logiciel de conception de circuits imprimés puisse associer le symbole du schéma à l’empreinte appropriée.
+Lors de l’exportation de la netlist, TinyCAD écrit cet attribut dans le fichier de sortie afin que le logiciel de PCB puisse associer le symbole du schéma à l’empreinte correcte.
 
-Un même symbole peut utiliser différentes valeurs de boîtier selon les parties de la conception. Vérifiez donc l’attribut du composant placé, et pas uniquement la valeur par défaut de la bibliothèque.
+Un même symbole peut utiliser différentes valeurs de boîtier selon les éléments d’un schéma ; vérifiez donc l’attribut du composant placé, et pas seulement la valeur par défaut de la bibliothèque.
 
 ## Comment générer la netlist
 {: #how-to-generate-the-netlist}
 
-1. Ouvrez la conception à exporter.
-2. Dans Desktop, choisissez **Outils → Générer une netlist (Generate Netlist)**, ou dans la barre d’outils du navigateur, choisissez **Fichier → Générer → Générer une netlist (Generate Netlist)**.
+1. Ouvrez le schéma que vous souhaitez exporter.
+2. Dans Desktop, choisissez **Tools → Generate Netlist** ; dans la barre d’outils du navigateur, choisissez **File → Generate → Generate Netlist**.
 3. Choisissez le format de sortie requis par l’outil de destination.
-4. Utilisez **Enregistrer sous (Save As)** pour choisir le nom et l’emplacement du fichier dans Desktop, Workspace ou le stockage cloud connecté. En mode fichiers locaux du navigateur, choisissez **Télécharger (Download)**.
+4. Utilisez **Save As** pour choisir le nom et l’emplacement du fichier dans Desktop, Workspace ou le stockage cloud connecté. En mode fichier local du navigateur, choisissez **Download**.
 
-
-## Formats de la boîte de dialogue Générer une netlist
+## Formats de la boîte de dialogue Generate Netlist
 {: #formats-in-the-generate-netlist-dialog}
 
 La boîte de dialogue propose actuellement les formats suivants :
@@ -68,44 +69,44 @@ La boîte de dialogue propose actuellement les formats suivants :
 ### PADS-PCB
 {: #pads-pcb}
 
-Crée un fichier netlist au format PADS.
+Crée un fichier de netlist au format PADS.
 
 ### PADS-PCB-WITH-VALUE
 {: #pads-pcb-with-value}
 
-Crée un fichier netlist au format PADS et inclut également la valeur du composant, si elle est disponible.
+Crée un fichier de netlist au format PADS et inclut également la valeur du composant lorsqu’elle est disponible.
 
 ### Eagle SCR
 {: #eagle-scr}
 
-Crée un fichier script Eagle.
+Crée un fichier de script Eagle.
 
 ### Protel
 {: #protel}
 
-Crée un fichier netlist au format Protel.
+Crée un fichier de netlist au format Protel.
 
 ### gEDA PCB
 {: #geda-pcb}
 
-Crée un fichier netlist gEDA PCB.
+Crée un fichier de netlist gEDA PCB.
 
 ## SPICE et VHDL
 {: #spice-and-vhdl}
 
 Les exportations SPICE et VHDL sont gérées séparément de la boîte de dialogue principale `Generate Netlist`.
 
-Pour ces exportations, utilisez :
+Si vous en avez besoin, utilisez :
 
-- `Generate Spice NetList`
-- `Create VHDL File`
+- [Generate Spice NetList](../SPICE-output/#inspect-and-export-a-spice-netlist)
+- [Create VHDL File](../VHDL-output/)
 
-Ces commandes génèrent d’abord les données des réseaux, mais utilisent leurs propres exportateurs dédiés.
+Ces commandes génèrent toujours d’abord les données de réseau, mais utilisent leurs propres exportateurs dédiés.
 
 ## Nom de fichier utilisé
 {: #what-file-name-is-used}
 
-TinyCAD utilise le nom du dessin courant et modifie l’extension du fichier pour l’adapter au format d’exportation.
+TinyCAD utilise le nom du dessin actif et modifie l’extension du fichier pour qu’elle corresponde au format d’exportation.
 
 Exemples :
 
@@ -114,17 +115,16 @@ Exemples :
 - `.cir`
 - `.vhdl`
 
-
 ## Vérifications après l’exportation
 {: #what-to-check-after-export}
 
-Comme les netlists sont des fichiers texte, il est facile de les examiner dans un éditeur de texte.
+Les netlists étant des fichiers texte, elles sont faciles à examiner dans un éditeur de texte.
 
 Vérifiez au minimum les points suivants :
 
 - les références des composants sont présentes et uniques
-- les noms des réseaux attendus figurent dans le fichier
-- les valeurs de boîtier ou d’empreinte sont présentes lorsque nécessaire
+- les noms de réseaux attendus figurent dans le fichier
+- les valeurs de boîtier ou d’empreinte sont présentes lorsque cela est nécessaire
 - aucun composant ni aucune connexion ne semble manquer
 
 Si le résultat semble incorrect, la cause se trouve généralement dans les données du schéma plutôt que dans l’étape d’exportation elle-même.
@@ -134,16 +134,13 @@ Si le résultat semble incorrect, la cause se trouve généralement dans les don
 
 - une ligne de dessin a été utilisée à la place d’un fil
 - un fil s’arrête près d’une broche sans y être réellement accroché
-- une référence est absente d’un composant
-- un attribut `Package` requis est absent ou incohérent
-- des étiquettes censées établir une connexion ne correspondent pas exactement
+- une référence manque à un composant
+- un attribut `Package` requis est manquant ou incohérent
+- les étiquettes censées établir une connexion ne correspondent pas exactement
 
-## Pages associées
+## Pages connexes
 {: #related-pages}
 
-- [Éditeur de netlist](../Netlist-Editor/)
-- [Vérification des règles de conception](../Design-Rules-Check/)
-- [Sortie SPICE](../SPICE-output/)
-
-- Retour à [Fonctions avancées](../Advanced/)
-- Retour à [Sommaire de la v4](../CONTENTS/)
+- [Netlist Editor](../Netlist-Editor/)
+- [Design Rules Check](../Design-Rules-Check/)
+- [SPICE output](../SPICE-output/)

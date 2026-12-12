@@ -9,6 +9,14 @@ const hash = (text) => crypto.createHash('sha256').update(normalize(text)).diges
 const read = (file) => normalize(fs.readFileSync(file, 'utf8'));
 const UI = {
   manualTitle: 'TinyCAD Manual', contents: 'Contents', overview: 'Overview', skip: 'Skip to main content',
+  manualVersion: 'Manual version',
+  chooseProduct: 'Choose your TinyCAD product',
+  workspaceNotice: 'For TinyCAD Workspace. Select Browser or Desktop App above for other editions.',
+  desktopNotice: 'For TinyCAD Desktop.',
+  browserNotice: 'For TinyCAD Web.',
+  chooseBrowserStorage: 'Choose a Browser tab above for local files or cloud storage.',
+  chooseBrowser: 'Using the web app? Select Browser above.',
+  chooseDesktop: 'Using the desktop app? Select the Desktop App tab above.',
   primary: 'Primary', editPage: 'Edit this page on GitHub', visitSite: 'Visit tinycad.net',
   language: 'Language', fallback: 'This page is not yet translated. The current English version is shown.',
   stale: 'The English source has changed. The current English version is shown until this translation is updated.',

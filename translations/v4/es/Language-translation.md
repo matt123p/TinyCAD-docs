@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-# Traducción de idiomas
+# Traducción del idioma
 {: #language-translation}
 
 TinyCAD puede cambiarse entre varios idiomas de interfaz.
@@ -20,7 +20,7 @@ Las opciones de idioma actuales son:
 | `de` | Alemán |
 | `it` | Italiano |
 | `ja` | 日本語 |
-| `pl` | Polaco |
+| `pl` | Polski |
 | `zh-CN` | 中文 (简体) |
 
 ## Calidad de la traducción y comentarios
@@ -28,9 +28,5 @@ Las opciones de idioma actuales son:
 
 Estas traducciones se mantienen mediante IA.
 
-Si observa expresiones poco naturales, términos técnicos incorrectos o texto sin traducir,
-agradecemos mucho sus comentarios. También agradecemos las sugerencias de idiomas adicionales
-para la traducción.
-
-- Volver a [Referencia](../Reference/)
-- Volver al [contenido de v4](../CONTENTS/)
+Agradecemos mucho los comentarios de los usuarios si detectan expresiones poco naturales, términos técnicos incorrectos o texto sin traducir.
+También son bienvenidas las sugerencias de idiomas adicionales para la traducción.

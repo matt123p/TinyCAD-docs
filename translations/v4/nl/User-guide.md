@@ -1,51 +1,40 @@
 ---
 layout: default
 ---
-# TinyCAD - Tekenen
-{: #tinycad---drawing}
+# Een schakeling tekenen
+{: #drawing-a-circuit}
 
-De [AI-assistent](../AI-Assistant/) kan op basis van geschreven instructies een schakeling maken of onderdelen toevoegen aan de geopende tekening. De wijzigingen blijven bewerkbaar en kunnen ongedaan worden gemaakt.
+Nieuw met TinyCAD? [Teken je eerste schakeling](../Your-first-drawing/) met een batterij, een weerstand en een led.
 
-In dit gedeelte komen de belangrijkste tekenhandelingen aan bod, waaronder het instellen van een eerste tekening,
-labels, bussen, niet-aansluitingen, annotaties en afdrukken.
+<aside class="manual-ai-callout" markdown="1">
 
-Zie [Indeling opruimen](../Layout-Tidy-Up/) voor het herschikken van een bestaande schakeling. Hierin worden de bereiken van Automatische indeling, de instellingen voor de sterkte en het ongedaan maken van een resultaat met Ongedaan maken behandeld.
+**AI-assistent · TinyCAD Desktop**
 
-Zie [Afbeeldingen](../Images/) voor logo's, referentieafbeeldingen en gescande schema's. Hierin komen kopiëren en plakken, bestanden importeren, het formaat wijzigen, een vaste beeldverhouding en het afsnijden van pixels aan bod.
+**Een schakelingblok genereren**
+
+Beschrijf de in- en uitgangen en de componentwaarden. Vraag de assistent om het blok op je tekenblad te tekenen en te bedraden, zonder de rest van de schakeling te wijzigen.
+
+[De AI-assistent verbinden](../AI-Setup/)
+[Een schakelingblok tekenen](../AI-Tasks/#generate-a-circuit-block)
+
+</aside>
+
+## De schakeling opbouwen
+{: #build-the-circuit}
+
+1. [Onderdelen zoeken en plaatsen](../Symbols/) en vervolgens [waarden en referenties instellen](../Component-properties/).
+2. [Pinnen verbinden met draden](../Wires/). Als de draad een pin mist, [controleer dan het vastklikken](../Snap-to-Grid/).
+3. [Signalen een naam geven](../Labels/) om punten die ver uit elkaar liggen met elkaar te verbinden. Gebruik [voedingssymbolen](../Power-symbols/) voor gedeelde voedingslijnen en [buslijnen](../Buses/) voor groepen signalen.
+4. [Opzettelijk ongebruikte pinnen markeren](../No-Connects/) en [de schakeling controleren](../Checking/).
+
+## Een bestaande tekening verbeteren
+{: #improve-an-existing-drawing}
+
+[Een component zoeken](../Searching-your-Drawing/), [draadkleuren en -diktes wijzigen](../Netlist-Editor/#how-to-assign-a-type-to-a-net) of [de indeling opruimen](../Layout-Tidy-Up/). Als de tekening groter is geworden dan één tekenblad, [kies je hoe je die wilt indelen](../Organising-designs/).
 
 ## Objecten tijdelijk verbergen
 {: #temporarily-hiding-objects}
 
-Zo krijgt u toegang tot objecten onder een druk deel van een tekening:
+[De geselecteerde objecten verbergen en herstellen](../Searching-your-Drawing/#temporarily-hiding-objects) om in een druk gebied te werken. Verborgen objecten zijn nog steeds zichtbaar in de afdruk.
 
-1. Selecteer de objecten die u uit de weg wilt halen.
-2. Open het contextmenu van de tekening (klik met de rechtermuisknop of houd op een touchscreen lang ingedrukt)
-   en kies **Selectie verbergen**.
-3. Open wanneer u klaar bent het contextmenu en kies **Alle verborgen objecten weergeven**
-   om alle verborgen objecten op het huidige blad te herstellen.
-
-Verborgen objecten kunnen zolang ze verborgen zijn niet op het canvas worden geselecteerd. Verbergen is een
-tijdelijke weergave-instelling: objecten worden niet verwijderd en er wordt geen verborgen status in het
-tekenbestand opgeslagen. Verborgen objecten blijven van invloed op de elektrische verbindingen en
-netlijsten, en worden nog steeds weergegeven in afdrukken en PDF-uitvoer.
-
-Zie [Aanraakbediening](../Touch-controls/) voor aanraakbewegingen en nauwkeurige plaatsing.
-
-## Pagina's
-{: #pages}
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Terug naar [inhoudsopgave v4](../CONTENTS/)
+Voor notities, afbeeldingen en uitvoer kun je [een tekening voorbereiden voor presentatie](../Presentation/).

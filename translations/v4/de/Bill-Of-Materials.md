@@ -1,73 +1,89 @@
 ---
 layout: default
 ---
-# Stückliste
-{: #bill-of-materials}
+# Stückliste erstellen
+{: #generate-a-bill-of-materials}
+{: #generate-and-cost-a-bill-of-materials}
+
+Erstellen Sie aus Ihrem Schaltplan eine Teileliste und speichern Sie sie als CSV-Datei. Fügen Sie Stückpreise hinzu, um die Gesamtkosten zu schätzen.
+
+## Teileliste erstellen
+{: #generate-the-parts-list}
+{: #choose-columns-and-generate-the-bom}
+
+1. Öffnen Sie Ihren Schaltplan und [prüfen Sie die Nummerierung](../Annotate-Symbols/). Öffnen Sie bei einem Projekt mit verknüpften Zeichnungen den **übergeordneten Schaltplan**, um dessen untergeordnete Komponenten einzubeziehen.
+2. Wählen Sie in Desktop **Tools → Stückliste (Bill of Materials)** oder in TinyCAD Web und Workspace **File → Stückliste (Bill of Materials)**.
+3. Wählen Sie **Spalte hinzufügen (Add column)**, um die benötigten Felder einzubeziehen. Ziehen Sie die Zeilen, um die Spalten anzuordnen.
+4. Wählen Sie **Stückliste erstellen (Generate BOM)**. Prüfen Sie die Mengen anhand Ihrer Zeichnung.
 
 <aside class="manual-ai-callout" markdown="1">
 
-[Stücklistenattribute mit AI ausfüllen](../AI-Assistant/#attach-datasheets-and-circuit-images)
+**KI-Assistent · TinyCAD Desktop**
 
-Stelle bei einer ChatGPT-Verbindung mit Webzugriff den TinyCAD-Assistenten so ein, dass er Bauteile recherchiert und die Stücklistenattribute in deinem geöffneten Schaltplan aktualisiert. Nenne die Website deines bevorzugten Händlers, damit er dort nach Artikelnummern, Stückpreisen und Produktlinks suchen kann.
+**Teile und Preise für Ihre Stückliste suchen**
+
+Aktivieren Sie die Websuche und bitten Sie den Assistenten, Lieferantennummern und Stückpreise zu finden. Überprüfen Sie die Treffer, bevor die Einkaufsfelder ausgefüllt werden.
+
+[KI-Assistent verbinden](../AI-Setup/)
+[Teile bepreisen und Stückliste erstellen](../AI-Tasks/#research-parts-for-a-bill-of-materials)
 
 </aside>
 
-Die Stückliste (BOM) führt die Bauteile in einem Schaltplan auf, fasst gleiche Bauteile zusammen und summiert die von dir eingegebenen Preise. Im [Projektmodus](../Projects/) enthält eine aus einem übergeordneten Schaltplan erstellte Stückliste auch Bauteile aus den damit verknüpften Zeichnungen.
+![Dialogfeld „Stücklistenspalten auswählen“ mit ausgewählter Zeile „Hersteller-Teilenummer“ und sichtbaren Schaltflächen zum Verschieben und Entfernen](/v4/Images/bom/bom-columns.png)
+
+Verwenden Sie die Pfeile nach oben und unten, um die Spalten neu anzuordnen, oder die Schaltfläche mit dem Papierkorb, um eine Spalte zu entfernen. Bewegen Sie den Mauszeiger über eine Zeile oder fokussieren Sie sie, um die Steuerelemente anzuzeigen. Speichern Sie Ihre Zeichnung, um die Spalteneinstellungen beizubehalten.
+
+## CSV-Datei speichern
+{: #save-the-csv}
+
+### Eigenständige Zeichnung
+{: #standalone-drawing}
+{: #normal-mode-a-standalone-drawing}
+
+Die Stückliste wird als zusätzliches Blatt **BOM** im Zeichnungsfenster geöffnet. Um eine separate CSV-Datei zu behalten, verwenden Sie in der Symbolleiste der Stückliste **Speichern unter (Save As)**. **Speichern (Save)** ist verfügbar, sobald TinyCAD einen Exportpfad gespeichert hat. Verwenden Sie im lokalen Dateimodus des Browsers **Stückliste herunterladen (Download BOM)**. Wählen Sie **Stückliste schließen (Close BOM)**, um zum Schaltplan zurückzukehren.
+
+![Eigenständiges Stücklistenblatt mit R1 und R2, gruppiert mit einer Menge von zwei, Gesamtkosten von 0.16 und der Stücklisten-Symbolleiste](/v4/Images/bom/standalone-bom.png)
+
+### Projektmodus
+{: #project-mode}
+
+Die Stückliste wird als separate, ungespeicherte Registerkarte mit einer **CSV**-Datei neben dem Schaltplan geöffnet. Der Punkt auf der Registerkarte weist auf ungespeicherte Änderungen hin. Verwenden Sie **Speichern (Save)** oder **Alle speichern (Save All)**, um die CSV-Datei im Projekt zu behalten. Schaltplan und CSV-Datei sind separate Dateien. Speichern Sie daher auch den Schaltplan, wenn Sie die Stücklisteneinstellungen beibehalten möchten.
+
+![Projektarbeitsbereich mit einer ungespeicherten Registerkarte „Parts example CSV“ neben dem Quellschaltplan und der in der Tabellenansicht geöffneten Stückliste](/v4/Images/bom/project-bom.png)
+
+#### CSV-Spalten anzeigen und Größe ändern
+{: #view-and-resize-csv-columns}
+
+CSV-Dateien werden standardmäßig in der Ansicht **Tabelle** geöffnet. Dabei bleiben die Spaltenüberschriften beim Scrollen sichtbar. Wechseln Sie zu **Text**, um den Inhalt der CSV-Datei zu bearbeiten.
+
+Die Spalten beginnen mit einer inhaltsabhängigen Breite, die auf etwa 250 Pixel begrenzt ist. Ziehen Sie zum Ändern der Größe den rechten Rand einer Spaltenüberschrift, oder fokussieren Sie den Trenner und verwenden Sie die Pfeiltasten Links und Rechts. Ändern Sie bei einer erstellten Projektstückliste die Spaltenbreite, während der Quellschaltplan geöffnet ist, und speichern Sie dann den Schaltplan, damit diese Breiten bei der nächsten Erstellung einer Stückliste daraus wiederverwendet werden.
 
 ## Einkaufsinformationen zu einem Symbol hinzufügen
 {: #add-purchasing-information-to-a-symbol}
 
-Wähle ein platziertes Symbol aus und öffne **Attribut hinzufügen** in **Symboleigenschaften**. Wähle im Menü ein Feld aus und gib dann seinen Wert in der Eigenschaftentabelle ein. Jedes Feld ist optional.
+Wählen Sie ein platziertes Symbol aus und öffnen Sie in **Symboleigenschaften (Symbol Properties)** die Option **Attribut hinzufügen (Add Attribute)**. Wählen Sie ein Feld aus dem Menü und geben Sie dann seinen Wert in die Eigenschaftentabelle ein. Jedes Feld ist optional.
 
 | Symbolattribut | Einzugebender Wert |
 | --- | --- |
 | **Hersteller-Teilenummer** | Die vom Hersteller vergebene Teilenummer. |
 | **Einkaufshinweise** | Bestellhinweise, beispielsweise eine Mindestbestellmenge oder ein zulässiger Ersatz. |
-| **Händler** | Der Lieferant, bei dem du bestellen möchtest. |
-| **Artikelnummer** | Der Bestellcode des Lieferanten. |
-| **Preis** | Der Preis für ein Bauteil, mit Dezimalpunkt, zum Beispiel `0.08`. Verwende im gesamten Entwurf dieselbe Währung. |
+| **Lieferant** | Der Lieferant, bei dem Sie bestellen möchten. |
+| **SKU** | Die Bestellnummer des Lieferanten. |
+| **Preis** | Der Preis für ein Teil, mit einem Dezimalpunkt, z. B. `0.08`. Verwenden Sie im gesamten Entwurf dieselbe Währung. |
 | **Weblink** | Ein Link zum Angebot des Lieferanten oder zur Produktseite des Herstellers. |
 
-![Das Menü „Attribut hinzufügen“ in den Symboleigenschaften mit den Einträgen „Einkaufshinweise“ und „Hersteller-Teilenummer“](/v4/Images/bom/symbol-attributes.png)
+![Das Menü „Attribut hinzufügen“ in den Symboleigenschaften mit den Optionen „Einkaufshinweise“ und „Hersteller-Teilenummer“](/v4/Images/bom/symbol-attributes.png)
 
-## Spalten auswählen und Stückliste erstellen
-{: #choose-columns-and-generate-the-bom}
+## Gesamtsumme prüfen
+{: #check-the-total}
 
-1. Wähle in TinyCAD Desktop im Anwendungsmenü **Werkzeuge → Stückliste**. Wähle in TinyCAD Web oder Workspace in der Editor-Symbolleiste **Datei → Stückliste**.
-2. Verwende unter **Stücklistenspalten auswählen** die Option **Spalte hinzufügen**, um ein Feld aufzunehmen. Ziehe eine Zeile am Griff links, um die Ausgabereihenfolge zu ändern. Du kannst auch die Aufwärts- und Abwärtspfeile verwenden. Zeige auf eine Zeile oder wähle sie aus, damit die Pfeile und die Schaltfläche mit dem Papierkorbsymbol angezeigt werden, mit der sich die Spalte entfernen lässt.
-3. Wähle **Stückliste erstellen**. Speichere den Schaltplan, damit Spaltenauswahl und Reihenfolge in seiner `.dsn`- oder `.dzn`-Datei gespeichert bleiben.
+Verfügbare Spalten sind **Referenz**, **Menge**, **Name**, **Lieferant**, **SKU**, **Hersteller-Teilenummer**, **Einkaufshinweise**, **Stückkosten**, **Weblink** und **Gesamtkosten**. **Stückkosten** stammen aus dem Symbolattribut **Preis**. **Gesamtkosten** summiert die Preise aller Teile in der Zeile. Die **Gesamtsumme** am unteren Rand addiert alle verfügbaren Preise, auch die von Teilen, deren Spalte **Stückkosten** ausgeblendet ist. Fehlen Preise, bleiben die entsprechenden Kostenfelder leer.
 
-![Dialog „Stücklistenspalten auswählen“ mit ausgewählter Zeile „Hersteller-Teilenummer“ und sichtbaren Schaltflächen zum Verschieben und Entfernen](/v4/Images/bom/bom-columns.png)
+Prüfen Sie, ob Preise fehlen, und erstellen Sie die Liste erneut, nachdem Sie die Einkaufsfelder aktualisiert haben.
 
-Verfügbare Spalten sind **Referenz**, **Anzahl**, **Name**, **Händler**, **Artikelnummer**, **Hersteller-Teilenummer**, **Einkaufshinweise**, **Stückpreis**, **Weblink** und **Gesamtpreis**. **Stückpreis** stammt aus dem Symbolattribut **Preis**. **Gesamtpreis** summiert die Preise aller Bauteile in der Zeile. Die **Gesamtsumme** unten addiert alle verfügbaren Preise, einschließlich der Preise von Bauteilen, deren Spalte **Stückpreis** ausgeblendet ist. Bei fehlenden Preisen bleiben die entsprechenden Preiszellen leer.
-
-### So fasst TinyCAD Bauteile zusammen
+## So gruppiert TinyCAD Teile
 {: #how-tinycad-groups-parts}
 
-Separate physische Bauteile werden in einer Zeile zusammengefasst, wenn ihre Werte in den ausgewählten Detailspalten übereinstimmen. **Referenz**, **Anzahl** und **Gesamtpreis** werden für die Gruppe berechnet. Zwei gleiche Widerstände werden beispielsweise als **R1, R2** mit einer Anzahl von **2** aufgeführt. Haben die Widerstände unterschiedliche Einkaufshinweise, erhält jeder Widerstand eine eigene Zeile, wenn **Einkaufshinweise** angezeigt wird. Wird diese Spalte ausgeblendet, können sie eine Zeile teilen, sofern die übrigen ausgewählten Details übereinstimmen.
+Separate physische Teile werden in einer Zeile zusammengefasst, wenn ihre Werte in den ausgewählten Detailspalten übereinstimmen. **Referenz**, **Menge** und **Gesamtkosten** werden für die Gruppe berechnet. Zwei identische Widerstände werden beispielsweise als **R1, R2** mit einer Menge von **2** aufgeführt. Haben die Widerstände unterschiedliche Einkaufshinweise, erhält jeder Widerstand eine eigene Zeile, wenn **Einkaufshinweise** angezeigt wird. Wird diese Spalte ausgeblendet, können sie eine Zeile teilen, sofern die anderen ausgewählten Details übereinstimmen.
 
-Bei einem mehrteiligen Symbol zählt TinyCAD das physische Bauteilgehäuse nur einmal. Unterscheiden sich **U6A** und **U6B** nur durch die Einkaufshinweise, zeigt die Stückliste eine Zeile **U6** an und kennzeichnet bei ausgewähltem **Einkaufshinweise** die abweichenden Hinweise mit der jeweiligen Einheit. Unterscheidet sich ein weiteres ausgewähltes Detail, zeigt TinyCAD separate Zeilen in der Reihenfolge der Einheiten an, zum Beispiel zuerst **U6A**, dann **U6B**. Nur die erste Zeile enthält die Anzahl und den Preis.
-
-## Normalmodus (eine eigenständige Zeichnung)
-{: #normal-mode-a-standalone-drawing}
-
-Die Stückliste wird als zusätzliches Blatt **BOM** im Zeichnungsfenster geöffnet. Um eine separate CSV-Datei zu speichern, verwende **Speichern unter** in der BOM-Symbolleiste. **Speichern** ist verfügbar, sobald TinyCAD einen Exportpfad gespeichert hat. Verwende im lokalen Dateimodus des Browsers **BOM herunterladen**. Wähle **BOM schließen**, um zum Schaltplan zurückzukehren.
-
-![Eigenständiges BOM-Blatt mit R1 und R2, zusammengefasst zu einer Anzahl von zwei, einem Gesamtpreis von 0.16 und der BOM-Symbolleiste](/v4/Images/bom/standalone-bom.png)
-
-## Projektmodus
-{: #project-mode}
-
-Die Stückliste wird als separate, ungespeicherte Registerkarte mit einer **CSV**-Datei neben dem Schaltplan geöffnet. Der Punkt auf der Registerkarte zeigt ungespeicherte Änderungen an. Verwende **Speichern** oder **Alle speichern**, um die CSV-Datei im Projekt zu speichern. Schaltplan und CSV-Datei sind separate Dateien. Speichere daher auch den Schaltplan, wenn du die Stücklisteneinstellungen beibehalten möchtest.
-
-![Projektarbeitsbereich mit einer ungespeicherten CSV-Registerkarte „Parts example“ neben dem Quellschaltplan und der in der Tabellenansicht geöffneten Stückliste](/v4/Images/bom/project-bom.png)
-
-### CSV-Spalten anzeigen und ihre Größe ändern
-{: #view-and-resize-csv-columns}
-
-CSV-Dateien werden standardmäßig in der Ansicht **Tabelle** geöffnet. Dabei bleiben die Spaltenüberschriften beim Scrollen sichtbar. Wechsle zu **Text**, um den Inhalt der CSV-Datei zu bearbeiten.
-
-Die Spaltenbreite richtet sich zunächst nach dem Inhalt und ist auf etwa 250 Pixel begrenzt. Ziehe zum Ändern der Breite den rechten Rand einer Spaltenüberschrift, oder fokussiere die Trennlinie und verwende die Pfeiltasten Links und Rechts. Ändere bei einer erstellten Projektstückliste die Spaltenbreite, während der Quellschaltplan geöffnet ist, und speichere anschließend den Schaltplan, damit die Breiten beim nächsten Erstellen einer Stückliste daraus wiederverwendet werden.
-
-- Zurück zu [Zeichnung](../User-guide/)
-- Zurück zu [v4-Inhaltsverzeichnis](../CONTENTS/)
+Bei einem mehrteiligen Symbol zählt TinyCAD das physische Gehäuse nur einmal. Wenn sich **U6A** und **U6B** nur durch ihre Einkaufshinweise unterscheiden, zeigt die Stückliste eine Zeile **U6** an und kennzeichnet die abweichenden Hinweise mit der jeweiligen Einheit, wenn **Einkaufshinweise** ausgewählt ist. Unterscheidet sich ein anderes ausgewähltes Detail, zeigt TinyCAD separate Zeilen in der Reihenfolge der Einheiten an, etwa **U6A** und dann **U6B**. Nur die erste Zeile enthält die Menge und die Kosten.

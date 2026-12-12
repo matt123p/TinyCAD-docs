@@ -1,13 +1,13 @@
 ---
 layout: default
 ---
-# Ramka Szczegółów projektu
-{: #design-details-box}
+# Dodawanie tabliczki rysunkowej i oznaczeń
+{: #add-a-title-block-and-guides}
 
-Każdy projekt przechowuje metadane dokumentu, takie jak tytuł, autor i powiązane
-informacje. Wartości te można edytować za pomocą polecenia **Szczegóły projektu**.
+Każdy projekt przechowuje metadane dokumentu, takie jak tytuł, autor i inne
+powiązane informacje. Te wartości można edytować za pomocą polecenia **Szczegóły projektu (Design Details)**.
 
-Ramka Szczegółów projektu może pojawić się w lewym dolnym rogu rysunku:
+Pole Szczegóły projektu może być wyświetlane w prawym dolnym rogu rysunku:
 
 <img src="/v4/Images/media/image15.png" alt="Design details box displayed on the schematic page with title and document metadata fields" style="width: 4.65625in; height: 2.20833in;" />
 
@@ -15,46 +15,43 @@ Ramka Szczegółów projektu może pojawić się w lewym dolnym rogu rysunku:
 {: #edit-design-details}
 
 1. Otwórz schemat.
-2. Otwórz **Szczegóły projektu** w menu Plik/narzędziach.
+2. Wybierz **Ustawienia (Settings) → Szczegóły projektu (Design Details)**.
 3. Zaktualizuj wybrane pola (na przykład tytuł i autora).
 4. Zapisz projekt.
 
-Możesz je edytować w menu ustawień za pomocą polecenia **Szczegóły projektu**:
+Menu **Ustawienia (Settings)** zawiera poniższe polecenie.
 
 <img src="/v4/Images/media/image16.png" alt="Menu showing the Design Details command used to edit document metadata" />
 
-Po zapisaniu projektu te informacje zostaną zapisane razem z nim.
+Po zapisaniu projektu zapisane zostaną również te szczegóły.
 
-## Wyświetlanie ramki Szczegółów
+## Wyświetlanie pola Szczegóły
 {: #display-details-box}
 
-Opcja **Wyświetl ramkę Szczegółów** określa, czy panel szczegółów jest widoczny
+Opcja **Wyświetlaj pole Szczegóły (Display Details box)** określa, czy panel ze szczegółami jest widoczny
 na rysunku.
 
-- Po włączeniu szczegóły są wyświetlane na schemacie.
-- Ramka szczegółów jest drukowana razem z projektem.
-- Ramka szczegółów pojawia się w prawym dolnym obszarze rysunku.
+- Gdy opcja jest włączona, szczegóły są wyświetlane na schemacie.
+- Pole ze szczegółami jest drukowane razem z projektem.
+- Pole ze szczegółami znajduje się w prawym dolnym obszarze rysunku.
 
-## Linie pomocnicze projektu
+## Oznaczenia projektu
 {: #design-guides}
 
-Można włączać i wyłączać ramkę oraz konfigurować linie pomocnicze projektu (litery/cyfry
+Można włączać i wyłączać pole oraz konfigurować oznaczenia projektu (litery i cyfry
 wzdłuż krawędzi strony):
 
 <img src="/v4/Images/media/image17.png" alt="Design settings panel with options for the details box and page guide markers" style="width: 3.29167in; height: 4.21875in;" />
 
-Linie pomocnicze projektu wyglądają następująco:
+Oznaczenia projektu wyglądają następująco:
 
 <img src="/v4/Images/media/image18.png" alt="Schematic page showing border guide markers around the sheet" style="width: 6.26806in; height: 4.44028in;" />
 
 ## Uwagi
 {: #notes}
 
-Szczegóły projektu są przypisane do arkusza — na rysunkach wieloarkuszowych każdy arkusz może mieć własne szczegóły projektu.
+Szczegóły projektu są przypisane do arkusza — w rysunkach wieloarkuszowych każdy arkusz może mieć własne szczegóły projektu.
 
 - Zobacz [Rysunki wieloarkuszowe](../Multiple-Sheet-Drawings/), jeśli projekt obejmuje kilka stron.
-- Zobacz [Rozmiar strony](../Page-Size/), aby określić układ arkusza wokół ramki szczegółów.
-- Zobacz [Drukowanie](../Printing/), aby dowiedzieć się, jak ramka szczegółów wygląda na wydruku lub w pliku PDF.
-
-- Wróć do [Rysowanie](../User-guide/)
-- Wróć do [spisu treści v4](../CONTENTS/)
+- Zobacz [Rozmiar strony](../Page-Size/), aby określić układ arkusza wokół pola ze szczegółami.
+- Zobacz [Drukowanie](../Printing/), aby dowiedzieć się, jak pole ze szczegółami wygląda na wydruku lub w pliku PDF.

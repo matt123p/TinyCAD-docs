@@ -1,51 +1,40 @@
 ---
 layout: default
 ---
-# TinyCAD – Zeichnen
-{: #tinycad---drawing}
+# Eine Schaltung zeichnen
+{: #drawing-a-circuit}
 
-Der [KI-Assistent](../AI-Assistant/) kann anhand schriftlicher Anweisungen eine Schaltung erstellen oder Bauteile zur geöffneten Zeichnung hinzufügen. Die Änderungen bleiben bearbeitbar und lassen sich rückgängig machen.
+Neu bei TinyCAD? [Zeichnen Sie Ihre erste Schaltung](../Your-first-drawing/) mit einer Batterie, einem Widerstand und einer LED.
 
-Dieser Abschnitt behandelt den grundlegenden Arbeitsablauf beim Zeichnen, einschließlich der Einrichtung der ersten Zeichnung,
-Beschriftungen, Bussen, Nicht verbunden-Markierungen, Anmerkungen und des Druckens.
+<aside class="manual-ai-callout" markdown="1">
 
-Informationen zum Neuanordnen einer vorhandenen Schaltung finden Sie unter [Layout aufräumen](../Layout-Tidy-Up/). Dort werden die Bereiche für das automatische Layout, die Stärkeeinstellungen und das Rückgängigmachen eines Ergebnisses behandelt.
+**KI-Assistent · TinyCAD Desktop**
 
-Informationen zu Logos, Referenzbildern und gescannten Schaltplänen finden Sie unter [Bilder](../Images/). Dort werden Kopieren und Einfügen, Dateiimport, Größenänderung, festes Seitenverhältnis und das Beschneiden von Pixeln behandelt.
+**Einen Schaltungsblock erstellen**
+
+Beschreiben Sie die Ein- und Ausgänge sowie die Bauteilwerte. Bitten Sie den Assistenten, den Block auf Ihrem Blatt zu zeichnen und zu verdrahten, ohne den Rest der Schaltung zu verändern.
+
+[Den KI-Assistenten verbinden](../AI-Setup/)
+[Einen Schaltungsblock zeichnen](../AI-Tasks/#generate-a-circuit-block)
+
+</aside>
+
+## Die Schaltung aufbauen
+{: #build-the-circuit}
+
+1. [Bauteile suchen und platzieren](../Symbols/), dann [Werte und Referenzbezeichnungen festlegen](../Component-properties/).
+2. [Pins mit Drähten verbinden](../Wires/). Wenn der Draht keinen Pin trifft, [das Einrasten überprüfen](../Snap-to-Grid/).
+3. [Signale benennen](../Labels/), um weit voneinander entfernte Punkte zu verbinden. Verwenden Sie [Versorgungssymbole](../Power-symbols/) für gemeinsame Versorgungsspannungen und [Busse](../Buses/) für Signalgruppen.
+4. [Nicht verwendete Pins kennzeichnen](../No-Connects/) und [die Schaltung überprüfen](../Checking/).
+
+## Eine vorhandene Zeichnung verbessern
+{: #improve-an-existing-drawing}
+
+[Ein Bauteil suchen](../Searching-your-Drawing/), [Drahtfarben und -stärken ändern](../Netlist-Editor/#how-to-assign-a-type-to-a-net) oder [das Layout aufräumen](../Layout-Tidy-Up/). Wenn die Zeichnung über ein Blatt hinausgewachsen ist, [festlegen, wie sie organisiert werden soll](../Organising-designs/).
 
 ## Objekte vorübergehend ausblenden
 {: #temporarily-hiding-objects}
 
-So greifen Sie auf Objekte unter einem dicht belegten Teil der Zeichnung zu:
+[Ausgewählte Objekte ausblenden und wieder einblenden](../Searching-your-Drawing/#temporarily-hiding-objects), um in einem überfüllten Bereich zu arbeiten. Ausgeblendete Objekte erscheinen weiterhin in der Druckausgabe.
 
-1. Wählen Sie die Objekte aus, die Sie aus dem Weg räumen möchten.
-2. Öffnen Sie das Kontextmenü der Zeichnung (Rechtsklick oder langes Drücken auf einem Touchscreen)
-   und wählen Sie **Ausgewählte ausblenden**.
-3. Öffnen Sie nach Abschluss das Kontextmenü und wählen Sie **Alle ausgeblendeten Objekte anzeigen**,
-   um alle ausgeblendeten Objekte auf dem aktuellen Blatt wieder einzublenden.
-
-Ausgeblendete Objekte können auf der Arbeitsfläche nicht ausgewählt werden, solange sie ausgeblendet sind. Das Ausblenden ist eine
-vorübergehende Ansichtseinstellung: Es werden keine Objekte gelöscht und in der
-Zeichnungsdatei wird kein Ausgeblendet-Status gespeichert. Ausgeblendete Objekte wirken sich weiterhin auf die elektrische Verbindung und
-Netzlisten aus und erscheinen weiterhin in Druck- und PDF-Ausgaben.
-
-Informationen zu Touchscreen-Gesten und zur präzisen Platzierung finden Sie unter [Touch-Steuerung](../Touch-controls/).
-
-## Seiten
-{: #pages}
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Zurück zu [Inhaltsverzeichnis v4](../CONTENTS/)
+Für Notizen, Bilder und die Ausgabe [eine Zeichnung für die Präsentation vorbereiten](../Presentation/).

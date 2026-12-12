@@ -1,45 +1,133 @@
 ---
 layout: default
 ---
+<div class="manual-welcome" markdown="1">
+
+<div markdown="1">
+
 # TinyCAD-Handbuch
 {: #tinycad-manual}
+{: #tinycad-v4-manual}
 
-TinyCAD v4 ist sowohl als Desktop-App als auch als browserbasierte Online-App verfügbar. Zwischen den beiden Versionen gibt es nur
-eine geringe Anzahl von Funktionsunterschieden.
+Zeichnen Sie einen Schaltplan, überprüfen Sie Ihre Verbindungen und erstellen Sie aus Ihrem Entwurf eine Stückliste oder eine Simulation.
 
-Unter [Funktionsunterschiede](Feature-Differences/) finden Sie die genauen Unterschiede zwischen den TinyCAD-Versionen.
+[Zeichnen Sie Ihre erste Schaltung →](Your-first-drawing/)
+{: #draw-your-first-circuit}
 
-## Warnung
-{: #warning}
+</div>
 
-**TinyCAD** wird als Open-Source-Projekt von der Community entwickelt und kostenlos bereitgestellt. Die Software wird „wie besehen“ bereitgestellt und kann Fehler oder unvollständige Funktionen enthalten.  
+<img src="/v4/Images/media/image1.png" alt="Battery, resistor and LED in the first circuit exercise" />
+</div>
 
-Es liegt in Ihrer Verantwortung, Ihre Arbeit zu sichern und Datenverlust zu verhindern. Es liegt in Ihrer Verantwortung, vor dem Aufbau von Schaltungen oder dem Drucken von PCBs sorgfältige Prüfungen vorzunehmen.
+## Was möchten Sie tun?
+{: #what-would-you-like-to-do}
 
-## Zu diesem Handbuch beitragen
-{: #contribute-to-this-manual}
+<div class="task-directory" markdown="1">
 
-Das TinyCAD-Handbuch ist Open Source und wird auf GitHub Pages gepflegt.
-Beiträge aus der Community sind willkommen, darunter Korrekturen von Tippfehlern, klarere Formulierungen,
-neue Screenshots und erweiterte Beispiele.
+<section markdown="1">
 
-- [So können Sie zum Handbuch beitragen](Contributing-to-the-Manual/)
+### <i class="bi bi-cursor" aria-hidden="true"></i> Mit dem Zeichnen beginnen
+{: #start-drawing}
 
-## Wichtige Links
-{: #core-links}
+- [TinyCAD Web öffnen](TinyCAD-Web-overview-and-quick-start/)
+- [TinyCAD Desktop installieren](TinyCAD-Desktop-App/)
+- [Beispielzeichnungen erkunden](Bundled-Examples/)
 
-- [Erste Schritte](Getting-started/)
-- [KI-Assistent](AI-Assistant/)
-- [Zeichnen](User-guide/)
-- [Projekte](Projects/)
-- [Symbole und Bibliotheken](Symbols-and-Libraries/)
-- [Enthaltene Bibliotheken](Bundled-Libraries/)
-- [Enthaltene Beispiele](Bundled-Examples/)
-- [Simulation und SPICE](Simulation/)
-- [SPICE-Tutorial](SPICE-Tutorial/)
-- [XSPICE- und Digital-Tutorial](XSPICE-Tutorial/)
-- [Erweiterte Themen](Advanced/)
-- [Referenz](Reference/)
-- [Änderungsprotokoll](Changelog/)
-- [Lizenz](Licence/)
-- [Zum Handbuch beitragen](Contributing-to-the-Manual/)
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-bezier2" aria-hidden="true"></i> Eine Schaltung aufbauen
+{: #build-a-circuit}
+
+- [Bauteile finden und platzieren](Symbols/)
+- [Drähte verbinden und beschriften](Wires/)
+- [Ihre Schaltung überprüfen](Checking/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-folder2-open" aria-hidden="true"></i> Einen Entwurf organisieren
+{: #organise-a-design}
+
+- [Ein weiteres Blatt hinzufügen](Multiple-Sheet-Drawings/)
+- [Einen Projektordner öffnen](Projects/)
+- [Einen Schaltungsblock wiederverwenden](Hierarchical-Designs/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-collection" aria-hidden="true"></i> Symbole erstellen
+{: #create-symbols}
+
+- [Ein Bauteilsymbol erstellen](Editing-a-Symbol/)
+- [Aus KiCad importieren](Importing-Symbols-from-KiCAD/)
+- [Eine Bibliothek teilen](Projects/#project-libraries)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Drucken und exportieren
+{: #print-and-export}
+
+- [Drucken oder als PDF speichern](Printing/)
+- [Eine Stückliste erstellen](Bill-Of-Materials/)
+- [Das Leiterplattenlayout vorbereiten](PCB-Preparation/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-activity" aria-hidden="true"></i> Eine Schaltung simulieren
+{: #simulate-a-circuit}
+
+- [Eine erste Simulation durchführen](First-simulation/)
+- [SPICE kennenlernen](SPICE-Tutorial/)
+- [Digitale Logik erkunden](XSPICE-Tutorial/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-cloud" aria-hidden="true"></i> Speichern und teilen
+{: #save-and-share}
+
+- [Zeichnungen öffnen und speichern](Save-and-share/)
+- [Cloud-Speicher verbinden](Cloud-storage/)
+- [Ein Projekt teilen](Share-projects/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-stars" aria-hidden="true"></i> Den KI-Assistenten verwenden
+{: #use-the-ai-assistant}
+
+- [Einen Anbieter verbinden](AI-Setup/)
+- [Einen Schaltungsblock erstellen](AI-Tasks/#generate-a-circuit-block)
+- [Mit einem Datenblatt arbeiten](AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-book" aria-hidden="true"></i> Kurzübersicht
+{: #quick-reference}
+
+- [Tastenkombinationen](Shortcuts/)
+- [Editionen vergleichen](Feature-Differences/)
+- [Dateiformate](File-formats/)
+
+</section>
+
+</div>
+
+## Bevor Sie beginnen
+{: #before-you-build}
+
+TinyCAD ist ein kostenloses Open-Source-Communityprojekt, das ohne Gewähr bereitgestellt wird. Erstellen Sie Sicherungskopien Ihrer Arbeit. Überprüfen Sie die Schaltung, die Bauteil-Pinbelegungen und die Leiterplattendaten sorgfältig, bevor Sie Leiterplatten fertigen oder bestellen.
+
+[Über TinyCAD und dieses Handbuch](About/) · [Sprachunterstützung](Language-translation/)

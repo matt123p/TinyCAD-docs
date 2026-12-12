@@ -4,24 +4,24 @@ layout: default
 # Atajos de teclado
 {: #shortcuts}
 
-El uso de atajos de teclado en lugar de hacer clic en la barra de herramientas agiliza el dibujo.
+Usar atajos de teclado en lugar de hacer clic en la barra de herramientas agiliza el dibujo.
 
 | Tecla | Acción |
 |---|---|
-| `Esc` | Cancelar la acción de colocación o dibujo actual; si no, quitar la selección |
-| `W` | Herramienta de cableado |
+| `Esc` | Cancelar la colocación o acción de dibujo actual; de lo contrario, borrar la selección |
+| `W` | Herramienta Cable |
 | `N` | Sin conexión (No Connect) |
 | `P` | Alimentación (Power) |
 | `L` | Etiqueta (Label) |
 | `T` | Texto (Text) |
-| `B` | Bus (Bus) |
+| `B` | Bus |
 | `S` | Forma (rectángulo/elipse/línea) |
-| `+` | Ampliar |
-| `=` | Ampliar |
-| `-` | Reducir |
-| `_` | Reducir |
-| Teclas de flecha | Mover los elementos seleccionados según el espaciado de la cuadrícula cuando el ajuste está activado, o en pequeños incrementos cuando está desactivado; desplazar la vista cuando no hay nada seleccionado |
-| `Ctrl` + Teclas de flecha | Mover los elementos seleccionados en pequeños incrementos, o desplazar la vista en incrementos menores |
+| `+` | Acercar |
+| `=` | Acercar |
+| `-` | Alejar |
+| `_` | Alejar |
+| Arrow Keys | Mover los elementos seleccionados según el espaciado de la cuadrícula cuando el ajuste a la cuadrícula está habilitado, o en pasos pequeños cuando está deshabilitado; desplazar la vista si no hay nada seleccionado |
+| `Ctrl` + Arrow Keys | Mover los elementos seleccionados en pasos pequeños, o desplazar la vista en pasos más pequeños |
 | `Ctrl-F` | Buscar (Find) |
 | `Ctrl-P` | Imprimir (Print) |
 | `Ctrl-C` | Copiar (Copy) |
@@ -34,8 +34,5 @@ El uso de atajos de teclado en lugar de hacer clic en la barra de herramientas a
 Escape también cancela la creación cuando un botón de la barra de herramientas tiene el foco. Al escribir en un
 campo de texto o usar un menú o cuadro de diálogo, primero termine o cierre ese control.
 
-Algunos atajos pueden ser interceptados por el navegador y activar acciones del
+El navegador puede interceptar algunos atajos y activar acciones del
 navegador en su lugar.
-
-- Volver a [Referencia](../Reference/)
-- Volver al [contenido de v4](../CONTENTS/)

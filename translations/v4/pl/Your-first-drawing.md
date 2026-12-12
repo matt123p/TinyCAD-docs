@@ -1,55 +1,36 @@
 ---
 layout: default
 ---
-# Twój pierwszy rysunek
-{: #your-first-drawing}
+# Narysuj swój pierwszy obwód
+{: #draw-your-first-circuit}
 
-Ta strona przeprowadzi Cię przez etapy tworzenia pierwszego schematu obwodu w TinyCAD.
+Połącz baterię, rezystor i diodę LED. Następnie sprawdź połączenia i zapisz rysunek jako plik PDF.
 
-Na najprostszym poziomie rysunek TinyCAD to zbiór symboli połączonych
-przewodami. W tym przykładzie umieścisz kilka symboli, a następnie połączysz je przewodami.
+<div class="example-circuit" id="example-circuit">
+  <img src="/v4/Images/media/image1.png" alt="Battery, resistor and LED connected in a loop" />
+  <div><strong>Gotowy obwód</strong>
+    <a href="/v4/examples/First%20Drawing.dsn" download><i class="bi bi-download" aria-hidden="true"></i> Pobierz przykład (.dsn)</a>
+  </div>
+</div>
 
-## Przykładowy obwód
-{: #example-circuit}
-
-Oto prosty obwód do narysowania:
-
-<img src="/v4/Images/media/image1.png" alt="Simple battery, resistor, and LED circuit used in the tutorial" style="width: 2.13542in; height: 1.13542in;" />
-
-<p>
-	<a href="/v4/examples/First%20Drawing.dsn" class="btn btn-primary" download>
-		<i class="bi bi-download me-1" aria-hidden="true"></i>&nbsp;Pobierz
-	</a>
-</p>
-
-
-## Przewodnik wideo
-{: #video-walkthrough}
-
-{% include video-player.html
-	src="/v4/Images/video/Video 2.mp4"
-	width=1618
-	height=922
-	caption="Film instruktażowy pokazujący, jak edytować i zmieniać położenie tekstu symbolu."
-%}
-
-# Przewodnik krok po kroku
-{: #step-by-step-guide}
-
-## Biblioteki symboli
+## Umieść elementy
+{: #place-the-components}
 {: #symbol-libraries}
 
-1. Wpisz `battery` w polu wyszukiwania.
-2. Wybierz **Multi Cell Battery**.
-3. Przeciągnij symbol z panelu symboli na rysunek.
+1. Na stronie powitalnej wybierz **Nowy rysunek**.
+2. W wyszukiwarce symboli wyszukaj **battery**. Przeciągnij **Multi Cell Battery** na arkusz.
+3. Wyszukaj **resistor** i **LED**. Umieść po jednym z każdego elementu, a następnie naciśnij <kbd>Esc</kbd>.
 
-Teraz umieść rezystor i diodę LED.
+<details markdown="1">
+<summary>Obracanie, odbijanie lub zmiana położenia elementu</summary>
 
-Użyj przycisków obracania/odwracania na pasku narzędzi, aby ustawić symbole:
+Zobacz [wyszukiwanie elementów](../Symbols/), jeśli brakuje części.
+
+Użyj przycisków obracania/odbijania na pasku narzędzi, aby ustawić symbole:
 
 <img src="/v4/Images/media/image5.png" alt="Rotate and flip controls used to change symbol orientation" />
 
-Jeśli popełnisz błąd, użyj poleceń Cofnij/Ponów (Undo/Redo):
+Jeśli popełnisz błąd, użyj poleceń Cofnij/Ponów:
 
 <img src="/v4/Images/media/image6.png" alt="Undo and Redo toolbar buttons" />
 
@@ -57,55 +38,80 @@ Twój rysunek powinien wyglądać podobnie do tego:
 
 <img src="/v4/Images/media/image7.png" alt="Battery, resistor, and LED symbols placed on the drawing before wiring" style="width: 3.76042in; height: 2.52083in;" />
 
-## Łączenie obwodu przewodami
+</details>
+
+## Połącz obwód przewodami
+{: #wire-the-circuit}
 {: #wiring-up-a-circuit}
 
-1. Wybierz narzędzie **Wire** (Przewód).
-2. Kliknij zacisk baterii, aby rozpocząć rysowanie przewodu.
-3. Przesuń wskaźnik do zacisku rezystora i kliknij ponownie, aby umieścić przewód.
+1. Wybierz narzędzie **Przewód**.
+2. Kliknij zacisk baterii, aby rozpocząć prowadzenie przewodu.
+3. Przejdź do zacisku rezystora i kliknij ponownie, aby umieścić przewód.
+4. Połącz drugi zacisk rezystora z jednym wyprowadzeniem diody LED. Pozostałe wyprowadzenie LED połącz z wolnym zaciskiem baterii. Zachowaj orientację z przykładu.
+5. Naciśnij **Esc**, aby zakończyć prowadzenie przewodów.
 
-Przewody przyciągają się do prawidłowych punktów połączeń symboli. Czerwone kółko wskazuje
-miejsce przyciągania.
+Przewody przyciągają się do prawidłowych punktów połączeń symboli. Czerwone kółko wskazuje punkt
+przyciągania.
 
-Wskazówka: naciśnij `W` na klawiaturze, aby szybko ponownie włączyć tryb rysowania przewodów.
+Wskazówka: naciśnij `W` na klawiaturze, aby szybko ponownie włączyć tryb prowadzenia przewodów.
 
-Po połączeniu przewodami rysunek powinien wyglądać podobnie do tego:
+Po wykonaniu połączeń obwód powinien wyglądać podobnie do tego:
 
 <img src="/v4/Images/media/image8.png" alt="Example circuit after the battery, resistor, and LED have been wired together" style="width: 3.40625in; height: 2.38542in;" />
 
-## Opisywanie rysunku
+## Ustaw wartości i oznaczenia
+{: #set-values-and-references}
 {: #annotating-the-drawing}
 
-Symbole wymagają wartości i oznaczeń elementów. W TinyCAD są to zazwyczaj pola
-**Name** (Nazwa) i **Ref** (Oznaczenie) symbolu.
+Symbole wymagają wartości elementów i oznaczeń. W TinyCAD są to zazwyczaj pola
+symbolu **Name** i **Ref**.
 
 1. Kliknij baterię.
 2. Przejdź do panelu **Symbol** na dole.
 3. Zmień `BATTERY_2` na `9V`.
-4. Zmień oznaczenie `Z?` na `B1`.
+4. Zmień oznaczenie na `B1`. Biblioteka Analog rozpoczyna numerację od `B?`.
 
-Powtórz te czynności dla pozostałych elementów:
+Powtórz dla pozostałych elementów:
 
 - Rezystor: Name `1K`, Ref `R1`
 - LED: Name `Red Led`, Ref `D1`
 
-Jeśli nazwa lub oznaczenie są ukryte, użyj pól wyboru, aby wyświetlić lub ukryć tekst
+Jeśli nazwa/oznaczenie są ukryte, użyj pól wyboru, aby wyświetlić lub ukryć tekst
 na rysunku.
+
+## Instruktaż wideo
+{: #video-walkthrough}
+
+W filmie użyto biblioteki Analog i funkcji [Połączenie punkt-punkt](../Wires/#auto-routing), aby automatycznie poprowadzić każde połączenie. W Twojej bibliotece nazwy symboli mogą być inne.
+
+{% include video-player.html src="/v4/videos/tasks/first-circuit.mp4" poster="/v4/videos/tasks/first-circuit.jpg" width=1280 height=880 caption="Umieść i połącz B1, R1 oraz D1, sprawdź wszystkie trzy węzły, otwórz ponownie pobrany rysunek i wyeksportuj go do PDF." %}
+
+## Sprawdź trzy połączenia
+{: #check-the-three-connections}
+
+Wyczyść zaznaczenie. W dolnym panelu przełącz **Symbole** na [Listę połączeń](../Netlist-Editor/). Sprawdź, czy widoczne są trzy oddzielne połączenia. Najedź kursorem na każdy wiersz i obserwuj podświetlenie.
+
+| Połączenie | Oczekiwane elementy |
+| --- | --- |
+| Bateria z rezystorem | B1 i R1 |
+| Rezystor z LED | R1 i D1 |
+| LED z powrotem do baterii | D1 i B1 |
+
+Jeśli brakuje pary elementów lub wszystkie trzy są połączone jednym przewodem, [sprawdź końce przewodów](../Connection-problems/). W wersji Desktop możesz również [uruchomić kontrolę reguł projektowych](../Design-Rules-Check/).
 
 ## Wczytywanie i zapisywanie
 {: #loading-and-saving}
 
-<div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
+<div class="manual-tabset" data-tabset="product-mode" data-modes="browser browser-cloud desktop" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
 ### Pliki lokalne w przeglądarce
 {: #browser-local-files}
 
-Aby zapisać rysunek, użyj przycisków „Save As” (Zapisz jako) lub „Save” (Zapisz) na pasku narzędzi:
+Wybierz **Zapisz jako** lub **Zapisz** na pasku narzędzi. Jeśli pojawi się prośba, wpisz **First Drawing** i zachowaj rozszerzenie sugerowane przez TinyCAD. Jeśli przeglądarka pobierze kopię, sprawdź nazwę pliku w folderze Pobrane. W filmie pobrana kopia jest ponownie otwierana jako **First Drawing.dzn**.
 
 <img src="/v4/Images/media/image2.png" alt="The toolbar buttons for Save and Save As"  />
 
-
-### Chmura w przeglądarce
+### Chmurowy magazyn w przeglądarce
 {: #browser-cloud-storage}
 
 Twój pierwszy rysunek jest gotowy. Aby zmienić jego nazwę:
@@ -116,48 +122,44 @@ Twój pierwszy rysunek jest gotowy. Aby zmienić jego nazwę:
 
 <img src="/v4/Images/media/image13.png" alt="Editable drawing title field used to rename the current design" style="width: 4.15625in; height: 0.92708in;" />
 
-Połącz Google Drive, Microsoft OneDrive lub Dropbox z menu konta, a następnie użyj ikony **Save** (Zapisz). OneDrive i Dropbox zapisują pliki w folderze aplikacji TinyCAD. Użyj **File → Open** (Plik → Otwórz) lub **Open Recent** (Ostatnio otwierane), aby ponownie otworzyć rysunek. Zobacz [Przechowywanie w chmurze](../Cloud-storage/), aby dowiedzieć się więcej o uprawnieniach i folderach projektów.
+Połącz Google Drive, Microsoft OneDrive lub Dropbox z poziomu menu konta, a następnie użyj ikony **Zapisz**. OneDrive i Dropbox zapisują pliki w folderze aplikacji TinyCAD. Użyj **Plik → Otwórz** lub **Ostatnio otwierane**, aby ponownie otworzyć rysunek. Zobacz [Chmurowy magazyn](../Cloud-storage/), aby dowiedzieć się więcej o uprawnieniach i folderach projektów.
 
-Po zalogowaniu się do Google Drive w TinyCAD i udzieleniu uprawnień do integracji z menu możesz użyć opcji **Open with TinyCAD** (Otwórz za pomocą TinyCAD) bezpośrednio w Drive.
+Po zalogowaniu się do Google Drive w TinyCAD i udzieleniu uprawnień do integracji menu możesz użyć polecenia **Otwórz za pomocą TinyCAD** bezpośrednio w Drive.
 
 Aby ponownie wczytać rysunek z Google Drive:
 
 1. Otwórz <https://drive.google.com/drive/>.
 2. Znajdź rysunek.
-3. Kliknij go prawym przyciskiem myszy i wybierz **Open with -> TinyCAD** (Otwórz za pomocą -> TinyCAD).
+3. Kliknij go prawym przyciskiem myszy i wybierz **Otwórz za pomocą → TinyCAD**.
 
 <img src="/v4/Images/media/image14.png" alt="Google Drive context menu showing Open with TinyCAD for a drawing file" style="width: 5.09138in; height: 3.90625in;" />
 
-Możesz także zmieniać nazwy projektów TinyCAD na Google Drive i je usuwać.
+Możesz również zmieniać nazwy projektów TinyCAD i usuwać je z Google Drive.
 
-### Aplikacja komputerowa
+### Aplikacja Desktop
 {: #desktop-app}
 
-Twój pierwszy rysunek jest gotowy. Aby zapisać go w aplikacji komputerowej:
+Twój pierwszy rysunek jest gotowy. Aby zapisać go w aplikacji desktopowej:
 
-1. Otwórz **File -> Save As** (Plik -> Zapisz jako).
+1. Otwórz **Plik → Zapisz jako**.
 2. Wybierz folder na komputerze.
 3. Zapisz rysunek jako `First Drawing.dsn`.
 
-Aby wczytać go ponownie później:
+Aby później ponownie go wczytać:
 
-1. Otwórz **File -> Open** (Plik -> Otwórz).
+1. Otwórz **Plik → Otwórz**.
 2. Przejdź do `First Drawing.dsn`.
 3. Wybierz plik i otwórz go.
 
-Wersja TinyCAD na komputer używa tego samego formatu `.dsn` co TinyCAD w przeglądarce. Możesz
-pobrać rysunek z Google Drive i otworzyć go w aplikacji komputerowej.
-
-Podobnie możesz używać rysunków utworzonych w komputerowej wersji TinyCAD
-w wersji działającej w przeglądarce.
+TinyCAD Desktop i TinyCAD Web otwierają ten sam plik .dsn. Możesz pobrać kopię z chmurowego magazynu i otworzyć ją na komputerze.
 
 </div>
 
-## Dalsza lektura
-{: #further-reading}
+## Otwórz ponownie rysunek i utwórz plik PDF
+{: #reopen-the-drawing-and-make-a-pdf}
 
-Aby dowiedzieć się więcej o symbolach niestandardowych i bibliotekach, przejdź do
-[Własne biblioteki symboli](../Custom-symbol-libraries/).
+1. [Otwórz ponownie zapisaną kopię](../Save-and-share/) i sprawdź, czy B1, R1 i D1 nadal mają ustawione wartości.
+2. Wybierz **Plik → Eksportuj → Eksportuj do PDF**. W przeglądarce użyj przeglądarki plików PDF, aby zapisać kopię.
+3. Otwórz plik PDF. Sprawdź, czy wszystkie trzy wartości są czytelne i czy obwód mieści się na stronie. W razie potrzeby [zmień rozmiar strony](../Page-Size/) i ponownie wyeksportuj.
 
-- Wróć do [Rysowanie](../User-guide/)
-- Wróć do [spisu treści v4](../CONTENTS/)
+Zachowaj rysunek do edycji. Następnie [narysuj większy obwód](../User-guide/), [poznaj projekt](../Organising-designs/) lub [uruchom symulację z przygotowanym dzielnikiem](../First-simulation/).

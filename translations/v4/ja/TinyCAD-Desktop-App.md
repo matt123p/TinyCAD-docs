@@ -1,58 +1,58 @@
 ---
 layout: default
 ---
-# インストール手順
-{: #installation-instructions}
+# TinyCAD Desktopをインストールする
+{: #install-tinycad-desktop}
 
-このページでは、TinyCAD のインストール方法について説明します。
+このページでは、TinyCADのインストール方法を説明します。
 
-## Windows へのインストール
+## Windowsへのインストール
 {: #install-on-windows}
 
-Windows では、TinyCAD v4 をインストールする方法として、
-[Microsoft Store](https://apps.microsoft.com/detail/9NZQ1M56NM3V) からのインストールを推奨します。
+Windowsでは、TinyCAD v4のインストールには
+[Microsoft Store](https://apps.microsoft.com/detail/9NZQ1M56NM3V)を利用する方法を推奨します。
 
-Windows をお使いの場合、別の方法でインストールする特別な理由がなければ、Microsoft Store 版をお使いください。
+Windowsをお使いの場合、別のソースからインストールする特別な理由がない限り、Microsoft Store版を使用してください。
 
-[GitHub のリリース](https://github.com/matt123p/TinyCADv4/releases) にも、
-Windows 用インストーラーが含まれています。
+[GitHub releases](https://github.com/matt123p/TinyCADv4/releases)にも、
+Windows用インストーラーが含まれています。
 
-## macOS へのインストール
+## macOSへのインストール
 {: #install-on-macos}
 
-macOS では、
-[GitHub のリリース](https://github.com/matt123p/TinyCADv4/releases) から TinyCAD v4 をダウンロードしてください。
-macOS のディスクイメージ (`.dmg`) は、Apple Silicon (ARM64) 向けにビルドされています。
+macOSの場合は、
+[GitHub releases](https://github.com/matt123p/TinyCADv4/releases)からTinyCAD v4をダウンロードしてください。
+macOSのディスクイメージ（`.dmg`）は、Apple Silicon（ARM64）向けにビルドされています。
 
-## Linux へのインストール
+## Linuxへのインストール
 {: #install-on-linux}
 
-TinyCAD は、Ubuntu、Kubuntu、KDE Neon、Pop!_OS、elementary OS、
+TinyCADは、Ubuntu、Kubuntu、KDE Neon、Pop!_OS、elementary OS、
 Debian、Fedora、openSUSE、Manjaro、Arch Linux、CentOS、Red Hat Enterprise
-Linux など、Snap に対応した主要な Linux ディストリビューション向けに、[Snap Store](https://snapcraft.io/tinycad) から入手できます。
+Linuxなど、Snapに対応した主要なLinuxディストリビューション向けに
+[Snap Store](https://snapcraft.io/tinycad)から入手できます。
 
-Ubuntu および多くの Ubuntu ベースのディストリビューションでは、Snap のサポートがすでに有効になっています。
-その場合は、次のコマンドで TinyCAD を直接インストールできます。
+Ubuntuおよび多くのUbuntuベースのディストリビューションでは、Snapのサポートがすでに用意されています。
+その場合、次のコマンドでTinyCADを直接インストールできます。
 
 ```bash
 sudo snap install tinycad
 ```
-If this doesn't work then the TinyCAD page on the [Snap Store](https://snapcraft.io/tinycad) には、サポート対象の各 Linux ディストリビューションに固有のセットアップ手順へのリンクがあります。
+If this doesn't work then the TinyCAD page on the [Snap Store](https://snapcraft.io/tinycad)には、
+対応する各Linuxディストリビューション向けのセットアップ手順へのリンクがあります。
 
-[GitHub のリリース](https://github.com/matt123p/TinyCADv4/releases) には、x64 および ARM64 用の Linux `.deb` パッケージも含まれています。Snap パッケージは x64 向けにビルドされています。現在の Electron ランタイムがそのアーキテクチャをサポートしていないため、Linux ARMv7 (32-bit ARM) 用パッケージの提供は終了しました。
+[GitHub releases](https://github.com/matt123p/TinyCADv4/releases)にも、x64およびARM64向けのLinux `.deb`パッケージが含まれています。Snapパッケージは
+x64向けにビルドされています。現在のElectronランタイムがそのアーキテクチャをサポートしていないため、Linux ARMv7（32ビットARM）用パッケージの提供は終了しました。
 
-## ChromeOS および Chromebook での使用
+## ChromeOSおよびChromebookでの使用
 {: #use-on-chromeos-and-chromebooks}
 
-ChromeOS では、デスクトップアプリケーションをインストールする代わりに、
-[TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/) をお使いください。
+ChromeOSでは、デスクトップアプリケーションをインストールする代わりに、
+[TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/)を使用してください。
 
+## 作図を始める
+{: #start-drawing}
 
-## 関連ページ
-{: #related-pages}
+TinyCADを起動し、**新規作図**を選択します。[最初の回路を描く](../Your-first-drawing/)か、[付属のサンプルを開く](../Bundled-Examples/)ことができます。
 
-- [機能の違い](../Feature-Differences/)
-- [はじめに](../Getting-started/)
-
-- [はじめに](../Getting-started/) に戻る
-- [v4 の目次](../CONTENTS/) に戻る
+[TinyCAD Web](../TinyCAD-Web-overview-and-quick-start/)および[機能の違い](../Feature-Differences/)も参照してください。

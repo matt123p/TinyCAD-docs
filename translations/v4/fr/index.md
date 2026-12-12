@@ -1,45 +1,133 @@
 ---
 layout: default
 ---
+<div class="manual-welcome" markdown="1">
+
+<div markdown="1">
+
 # Manuel TinyCAD
 {: #tinycad-manual}
+{: #tinycad-v4-manual}
 
-TinyCAD v4 est disponible à la fois sous forme d’application de bureau et d’application en ligne dans un navigateur. Il n’existe que
-quelques différences fonctionnelles entre les deux versions.
+Dessinez un schéma, vérifiez vos connexions et transformez votre conception en liste de composants ou en simulation.
 
-Consultez la page [Différences entre les fonctionnalités](Feature-Differences/) si vous souhaitez connaître les différences exactes entre les versions de TinyCAD.
+[Tracez votre premier circuit →](Your-first-drawing/)
+{: #draw-your-first-circuit}
 
-## Avertissement
-{: #warning}
+</div>
 
-**TinyCAD** est développé et distribué gratuitement sous forme de projet communautaire open source. Il est fourni « en l’état » et peut comporter des bogues ou des fonctionnalités incomplètes.  
+<img src="/v4/Images/media/image1.png" alt="Battery, resistor and LED in the first circuit exercise" />
+</div>
 
-Il vous incombe de sauvegarder votre travail et d’éviter toute perte de données. Il vous incombe de vérifier attentivement les circuits avant de les construire ou d’imprimer les PCB.
+## Que souhaitez-vous faire ?
+{: #what-would-you-like-to-do}
 
-## Contribuer à ce manuel
-{: #contribute-to-this-manual}
+<div class="task-directory" markdown="1">
 
-Le manuel TinyCAD est open source et hébergé sur GitHub Pages.
-Les contributions de la communauté sont les bienvenues, notamment les corrections de fautes de frappe, les formulations plus claires,
-les nouvelles captures d’écran et les exemples plus détaillés.
+<section markdown="1">
 
-- [Comment contribuer au manuel](Contributing-to-the-Manual/)
+### <i class="bi bi-cursor" aria-hidden="true"></i> Commencer à dessiner
+{: #start-drawing}
 
-## Liens essentiels
-{: #core-links}
+- [Ouvrir TinyCAD Web](TinyCAD-Web-overview-and-quick-start/)
+- [Installer TinyCAD Desktop](TinyCAD-Desktop-App/)
+- [Découvrir des exemples de schémas](Bundled-Examples/)
 
-- [Bien démarrer](Getting-started/)
-- [Assistant IA ](AI-Assistant/)
-- [Dessin](User-guide/)
-- [Projets](Projects/)
-- [Symboles et bibliothèques](Symbols-and-Libraries/)
-- [Bibliothèques incluses](Bundled-Libraries/)
-- [Exemples inclus](Bundled-Examples/)
-- [Simulation et SPICE](Simulation/)
-- [Tutoriel SPICE](SPICE-Tutorial/)
-- [Tutoriel XSPICE et numérique](XSPICE-Tutorial/)
-- [Fonctionnalités avancées](Advanced/)
-- [Référence](Reference/)
-- [Historique des modifications](Changelog/)
-- [Licence](Licence/)
-- [Contribuer au manuel](Contributing-to-the-Manual/)
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-bezier2" aria-hidden="true"></i> Construire un circuit
+{: #build-a-circuit}
+
+- [Trouver et placer des composants](Symbols/)
+- [Connecter et étiqueter des fils](Wires/)
+- [Vérifier votre circuit](Checking/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-folder2-open" aria-hidden="true"></i> Organiser une conception
+{: #organise-a-design}
+
+- [Ajouter une feuille](Multiple-Sheet-Drawings/)
+- [Ouvrir un dossier de projet](Projects/)
+- [Réutiliser un bloc de circuit](Hierarchical-Designs/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-collection" aria-hidden="true"></i> Créer des symboles
+{: #create-symbols}
+
+- [Créer un symbole de composant](Editing-a-Symbol/)
+- [Importer depuis KiCad](Importing-Symbols-from-KiCAD/)
+- [Partager une bibliothèque](Projects/#project-libraries)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Imprimer et exporter
+{: #print-and-export}
+
+- [Imprimer ou enregistrer un PDF](Printing/)
+- [Générer une nomenclature](Bill-Of-Materials/)
+- [Préparer la disposition du PCB](PCB-Preparation/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-activity" aria-hidden="true"></i> Simuler un circuit
+{: #simulate-a-circuit}
+
+- [Lancer une première simulation](First-simulation/)
+- [Découvrir SPICE](SPICE-Tutorial/)
+- [Découvrir la logique numérique](XSPICE-Tutorial/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-cloud" aria-hidden="true"></i> Enregistrer et partager
+{: #save-and-share}
+
+- [Ouvrir et enregistrer des schémas](Save-and-share/)
+- [Connecter un stockage cloud](Cloud-storage/)
+- [Partager un projet](Share-projects/)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-stars" aria-hidden="true"></i> Utiliser l’assistant IA
+{: #use-the-ai-assistant}
+
+- [Connecter un fournisseur](AI-Setup/)
+- [Créer un bloc de circuit](AI-Tasks/#generate-a-circuit-block)
+- [Travailler à partir d’une fiche technique](AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</section>
+
+<section markdown="1">
+
+### <i class="bi bi-book" aria-hidden="true"></i> Référence rapide
+{: #quick-reference}
+
+- [Raccourcis clavier](Shortcuts/)
+- [Comparer les éditions](Feature-Differences/)
+- [Formats de fichier](File-formats/)
+
+</section>
+
+</div>
+
+## Avant de commencer
+{: #before-you-build}
+
+TinyCAD est un projet communautaire gratuit et open source, fourni en l’état. Conservez des copies de sauvegarde de votre travail. Vérifiez soigneusement le circuit, le brochage des composants et les données du PCB avant de fabriquer ou de commander des cartes.
+
+[À propos de TinyCAD et de ce manuel](About/) · [Prise en charge des langues](Language-translation/)

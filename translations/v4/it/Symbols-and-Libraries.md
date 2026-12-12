@@ -1,27 +1,34 @@
 ---
 layout: default
 ---
-# TinyCAD - Simboli e librerie
-{: #tinycad---symbols--libraries}
+# Creazione e gestione dei simboli
+{: #creating-and-managing-symbols}
 
-Questa sezione illustra l’uso dei simboli e i flussi di lavoro delle librerie, inclusi l’importazione,
-la modifica e la gestione delle librerie personalizzate.
+Per modificare il valore di una sola resistenza, [modifica il componente posizionato](../Component-properties/). Per riutilizzare disegni, pin o attributi predefiniti diversi nei disegni successivi, modifica una libreria.
 
-## Pagine
-{: #pages}
+## Dove posso trovare un simbolo?
+{: #where-can-i-get-a-symbol}
 
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
+- [Scegli una libreria](../Using-Symbol-Libraries/) oppure [sfoglia le raccolte fornite](../Bundled-Libraries/). Se trovi il componente, [posizionalo nel disegno](../Symbols/).
+- Hai già un file? [Apri una libreria TinyCAD](../Custom-symbol-libraries/) oppure [importa un simbolo KiCad](../Importing-Symbols-from-KiCAD/). Scegli una libreria come destinazione dell'importazione per poterlo riutilizzare.
+- Stai lavorando a partire da un datasheet? [Crea un simbolo](../Editing-a-Symbol/), [definisci i pin](../Symbol-pins/) e, se più porte condividono un package, [definisci le parti](../Multi-part-symbols/).
 
-- Torna ai [contenuti v4](../CONTENTS/)
+<aside class="manual-ai-callout" markdown="1">
+
+**Assistente AI · TinyCAD Desktop**
+
+**Genera un simbolo di componente**
+
+Allega il datasheet e indica il package esatto. Chiedi all'assistente di disegnare il simbolo e di etichettarne i pin, quindi verifica la piedinatura prima di collegarlo.
+
+[Connetti l'assistente AI](../AI-Setup/)
+[Crea un simbolo da un datasheet](../AI-Tasks/#create-a-symbol-from-a-datasheet)
+
+</aside>
+
+## Mantieni disponibile la libreria
+{: #keep-your-library-available}
+
+[Crea una libreria personalizzata](../Custom-symbol-libraries/) e salva il lavoro. Inserisci una copia di prova in un disegno e confronta i numeri dei pin con lo schema del package del produttore. Per la simulazione, [verifica la mappatura del modello](../Bundled-SPICE-Models/).
+
+In Desktop, [organizza l'elenco delle librerie in cartelle](../Library-Folders/). Per distribuire la libreria effettiva insieme a un progetto, [aggiungi il file al progetto](../Projects/#project-libraries) e [condividi la cartella](../Share-projects/).

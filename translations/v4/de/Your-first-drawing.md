@@ -1,55 +1,36 @@
 ---
 layout: default
 ---
-# Ihre erste Zeichnung
-{: #your-first-drawing}
+# Zeichnen Sie Ihre erste Schaltung
+{: #draw-your-first-circuit}
 
-Auf dieser Seite werden Sie Schritt für Schritt durch das Erstellen Ihres ersten Schaltplans mit TinyCAD geführt.
+Verbinden Sie eine Batterie, einen Widerstand und eine LED. Prüfen Sie anschließend die Verdrahtung und speichern Sie Ihre Zeichnung als PDF.
 
-Im einfachsten Fall besteht eine TinyCAD-Zeichnung aus einer Sammlung von Symbolen, die
-mit Leitungen verbunden sind. In diesem Beispiel platzieren Sie einige Symbole und verbinden sie anschließend mit Leitungen.
+<div class="example-circuit" id="example-circuit">
+  <img src="/v4/Images/media/image1.png" alt="Battery, resistor and LED connected in a loop" />
+  <div><strong>Die fertige Schaltung</strong>
+    <a href="/v4/examples/First%20Drawing.dsn" download><i class="bi bi-download" aria-hidden="true"></i> Beispiel herunterladen (.dsn)</a>
+  </div>
+</div>
 
-## Beispielschaltung
-{: #example-circuit}
-
-Hier ist eine einfache Schaltung zum Zeichnen:
-
-<img src="/v4/Images/media/image1.png" alt="Simple battery, resistor, and LED circuit used in the tutorial" style="width: 2.13542in; height: 1.13542in;" />
-
-<p>
-	<a href="/v4/examples/First%20Drawing.dsn" class="btn btn-primary" download>
-		<i class="bi bi-download me-1" aria-hidden="true"></i>&nbsp;Herunterladen
-	</a>
-</p>
-
-
-## Videoanleitung
-{: #video-walkthrough}
-
-{% include video-player.html
-	src="/v4/Images/video/Video 2.mp4"
-	width=1618
-	height=922
-	caption="Videoanleitung zum Bearbeiten und Neupositionieren von Symboltext."
-%}
-
-# Schritt-für-Schritt-Anleitung
-{: #step-by-step-guide}
-
-## Symbolbibliotheken
+## Komponenten platzieren
+{: #place-the-components}
 {: #symbol-libraries}
 
-1. Geben Sie `battery` in das Suchfeld ein.
-2. Wählen Sie **Multi Cell Battery** aus.
-3. Ziehen Sie das Symbol aus dem Symbolbereich auf die Zeichnung.
+1. Wählen Sie auf der Willkommensseite **Neue Zeichnung**.
+2. Suchen Sie in der Symbolauswahl nach **battery**. Ziehen Sie **Multi Cell Battery** auf das Blatt.
+3. Suchen Sie nach **resistor** und **LED**. Platzieren Sie jeweils eine Komponente und drücken Sie dann <kbd>Esc</kbd>.
 
-Platzieren Sie nun einen Widerstand und eine LED.
+<details markdown="1">
+<summary>Komponente drehen, spiegeln oder neu positionieren</summary>
 
-Verwenden Sie zum Ausrichten der Symbole die Drehen-/Spiegeln-Steuerelemente in der Symbolleiste:
+Unter [Komponenten finden](../Symbols/) erfahren Sie, was zu tun ist, wenn ein Bauteil fehlt.
+
+Verwenden Sie die Dreh- und Spiegelungssteuerungen in der Symbolleiste, um Symbole auszurichten:
 
 <img src="/v4/Images/media/image5.png" alt="Rotate and flip controls used to change symbol orientation" />
 
-Wenn Sie einen Fehler machen, verwenden Sie Rückgängig/Wiederholen:
+Wenn Sie einen Fehler machen, verwenden Sie Rückgängig/Wiederholen (Undo/Redo):
 
 <img src="/v4/Images/media/image6.png" alt="Undo and Redo toolbar buttons" />
 
@@ -57,55 +38,77 @@ Ihre Zeichnung sollte ungefähr so aussehen:
 
 <img src="/v4/Images/media/image7.png" alt="Battery, resistor, and LED symbols placed on the drawing before wiring" style="width: 3.76042in; height: 2.52083in;" />
 
-## Eine Schaltung verdrahten
+</details>
+
+## Schaltung verdrahten
+{: #wire-the-circuit}
 {: #wiring-up-a-circuit}
 
-1. Wählen Sie das Werkzeug **Wire** (Leitung) aus.
-2. Klicken Sie auf einen Batterieanschluss, um eine Leitung zu beginnen.
-3. Bewegen Sie den Mauszeiger zum Widerstandsanschluss und klicken Sie erneut, um die Leitung zu platzieren.
+1. Wählen Sie das Werkzeug **Draht** (Wire).
+2. Klicken Sie auf einen Batterieanschluss, um einen Draht zu beginnen.
+3. Bewegen Sie den Mauszeiger zum Widerstandsanschluss und klicken Sie erneut, um den Draht zu platzieren.
+4. Verbinden Sie den anderen Widerstandsanschluss mit einem LED-Anschluss. Verbinden Sie den verbleibenden LED-Anschluss mit dem freien Batterieanschluss. Richten Sie sich nach der Ausrichtung im Beispiel.
+5. Drücken Sie **Esc**, um die Verdrahtung abzuschließen.
 
-Leitungen rasten an gültigen Symbolanschlusspunkten ein. Ein roter Kreis zeigt eine
-Einrastposition an.
+Drähte rasten an gültigen Verbindungspunkten von Symbolen ein. Ein roter Kreis zeigt eine Einrastposition an.
 
-Tipp: Drücken Sie `W` auf der Tastatur, um schnell wieder in den Leitungsmodus zu wechseln.
+Tipp: Drücken Sie `W` auf der Tastatur, um schnell wieder in den Drahtmodus zu wechseln.
 
-Nach dem Verdrahten sollte es ungefähr so aussehen:
+Nach der Verdrahtung sollte die Schaltung ungefähr so aussehen:
 
 <img src="/v4/Images/media/image8.png" alt="Example circuit after the battery, resistor, and LED have been wired together" style="width: 3.40625in; height: 2.38542in;" />
 
-## Die Zeichnung beschriften
+## Werte und Referenzbezeichnungen festlegen
+{: #set-values-and-references}
 {: #annotating-the-drawing}
 
-Symbole benötigen Bauteilwerte und Referenzkennzeichen. In TinyCAD sind dies üblicherweise
-die Felder **Name** und **Ref** des Symbols.
+Symbole benötigen Komponentenwerte und Referenzbezeichnungen. In TinyCAD sind dies typischerweise die Felder **Name** und **Ref** des Symbols.
 
 1. Klicken Sie auf die Batterie.
-2. Wechseln Sie zum Bereich **Symbol** am unteren Rand.
+2. Gehen Sie zum Bereich **Symbol** unten.
 3. Ändern Sie `BATTERY_2` in `9V`.
-4. Ändern Sie das Referenzkennzeichen `Z?` in `B1`.
+4. Ändern Sie die Referenzbezeichnung in `B1`. Die Bibliothek Analog beginnt mit `B?`.
 
 Wiederholen Sie dies für die anderen Bauteile:
 
 - Widerstand: Name `1K`, Ref `R1`
 - LED: Name `Red Led`, Ref `D1`
 
-Wenn ein Name/Referenzkennzeichen ausgeblendet ist, verwenden Sie die Kontrollkästchen,
-um den Text in der Zeichnung ein- oder auszublenden.
+Wenn ein Name/eine Referenzbezeichnung ausgeblendet ist, können Sie den Text in der Zeichnung mit den Kontrollkästchen ein- oder ausblenden.
+
+## Videoanleitung
+{: #video-walkthrough}
+
+Im Video wird die Bibliothek Analog verwendet. Mit [Draht von Punkt zu Punkt](../Wires/#auto-routing) wird jede Verbindung automatisch geführt. In Ihrer Bibliothek können andere Symbolnamen verwendet werden.
+
+{% include video-player.html src="/v4/videos/tasks/first-circuit.mp4" poster="/v4/videos/tasks/first-circuit.jpg" width=1280 height=880 caption="Platzieren und verbinden Sie B1, R1 und D1, prüfen Sie alle drei Netze, öffnen Sie die heruntergeladene Zeichnung erneut und exportieren Sie eine PDF-Datei." %}
+
+## Die drei Verbindungen prüfen
+{: #check-the-three-connections}
+
+Heben Sie die Auswahl auf. Wechseln Sie im unteren Bereich von **Symbole** zu [Netzliste](../Netlist-Editor/). Suchen Sie nach drei separaten Verbindungen. Bewegen Sie den Mauszeiger über die einzelnen Zeilen und verfolgen Sie die Hervorhebung.
+
+| Verbindung | Erwartete Komponenten |
+| --- | --- |
+| Batterie zum Widerstand | B1 und R1 |
+| Widerstand zur LED | R1 und D1 |
+| LED zurück zur Batterie | D1 und B1 |
+
+Wenn ein Verbindungspaar fehlt oder alle drei Bauteile an einem einzigen Draht hängen, [prüfen Sie die Drahtendpunkte](../Connection-problems/). In der Desktop-Version können Sie außerdem die [Konstruktionsregelprüfung (Design Rules Check) ausführen](../Design-Rules-Check/).
 
 ## Laden und Speichern
 {: #loading-and-saving}
 
-<div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
+<div class="manual-tabset" data-tabset="product-mode" data-modes="browser browser-cloud desktop" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
 ### Lokale Dateien im Browser
 {: #browser-local-files}
 
-Verwenden Sie zum Speichern Ihrer Zeichnung die Schaltflächen „Save As“ (Speichern unter) oder „Save“ (Speichern) in der Symbolleiste:
+Wählen Sie in der Symbolleiste **Speichern unter** (Save As) oder **Speichern** (Save). Geben Sie bei entsprechender Aufforderung **First Drawing** ein und behalten Sie die von TinyCAD vorgeschlagene Dateierweiterung bei. Wenn der Browser eine Kopie herunterlädt, überprüfen Sie den Dateinamen im Ordner „Downloads“. Im Video wird die Kopie erneut als **First Drawing.dzn** geöffnet.
 
 <img src="/v4/Images/media/image2.png" alt="The toolbar buttons for Save and Save As"  />
 
-
-### Cloudspeicher im Browser
+### Cloud-Speicher im Browser
 {: #browser-cloud-storage}
 
 Ihre erste Zeichnung ist fertig. So benennen Sie sie um:
@@ -116,15 +119,15 @@ Ihre erste Zeichnung ist fertig. So benennen Sie sie um:
 
 <img src="/v4/Images/media/image13.png" alt="Editable drawing title field used to rename the current design" style="width: 4.15625in; height: 0.92708in;" />
 
-Verbinden Sie Google Drive, Microsoft OneDrive oder Dropbox über das Kontomenü und verwenden Sie anschließend das Symbol **Save** (Speichern). OneDrive und Dropbox speichern im App-Ordner von TinyCAD. Verwenden Sie **File → Open** (Datei → Öffnen) oder **Open Recent** (Zuletzt geöffnet), um eine Zeichnung erneut zu öffnen. Informationen zu Berechtigungen und Projektordnern finden Sie unter [Cloudspeicher](../Cloud-storage/).
+Verbinden Sie Google Drive, Microsoft OneDrive oder Dropbox über das Kontomenü und verwenden Sie anschließend das Symbol **Speichern** (Save). OneDrive und Dropbox speichern im App-Ordner von TinyCAD. Verwenden Sie **Datei → Öffnen** (File → Open) oder **Zuletzt geöffnet** (Open Recent), um eine Zeichnung erneut zu öffnen. Unter [Cloud-Speicher](../Cloud-storage/) finden Sie Informationen zu Berechtigungen und Projektordnern.
 
-Nachdem Sie sich in TinyCAD bei Google Drive angemeldet und die Berechtigung für die Men integration erteilt haben, können Sie direkt in Drive **Open with TinyCAD** (Mit TinyCAD öffnen) verwenden.
+Nachdem Sie sich in TinyCAD bei Google Drive angemeldet und die Berechtigung für die Menüintegration erteilt haben, können Sie direkt in Drive **Mit TinyCAD öffnen** (Open with TinyCAD) verwenden.
 
 So laden Sie die Zeichnung erneut aus Google Drive:
 
 1. Öffnen Sie <https://drive.google.com/drive/>.
 2. Suchen Sie die Zeichnung.
-3. Klicken Sie mit der rechten Maustaste darauf und wählen Sie **Open with -> TinyCAD** (Öffnen mit -> TinyCAD).
+3. Klicken Sie mit der rechten Maustaste darauf und wählen Sie **Öffnen mit → TinyCAD** (Open with → TinyCAD).
 
 <img src="/v4/Images/media/image14.png" alt="Google Drive context menu showing Open with TinyCAD for a drawing file" style="width: 5.09138in; height: 3.90625in;" />
 
@@ -135,29 +138,25 @@ Sie können TinyCAD-Entwürfe auch in Google Drive umbenennen und löschen.
 
 Ihre erste Zeichnung ist fertig. So speichern Sie sie in der Desktop-App:
 
-1. Öffnen Sie **File -> Save As** (Datei -> Speichern unter).
-2. Wählen Sie einen Ordner auf Ihrem Computer aus.
+1. Öffnen Sie **Datei → Speichern unter** (File → Save As).
+2. Wählen Sie einen Ordner auf Ihrem Computer.
 3. Speichern Sie die Zeichnung unter `First Drawing.dsn`.
 
 So laden Sie sie später erneut:
 
-1. Öffnen Sie **File -> Open** (Datei -> Öffnen).
+1. Öffnen Sie **Datei → Öffnen** (File → Open).
 2. Navigieren Sie zu `First Drawing.dsn`.
 3. Wählen Sie die Datei aus und öffnen Sie sie.
 
-Die TinyCAD-Desktopversion verwendet dasselbe Format `.dsn` wie TinyCAD im Browser. Sie können
-eine Zeichnung aus Google Drive herunterladen und in der Desktop-App öffnen.
-
-Ebenso können Sie Zeichnungen, die Sie mit der Desktopversion von TinyCAD erstellt haben,
-mit der browserbasierten Version verwenden.
+TinyCAD Desktop und TinyCAD Web können dieselbe .dsn-Datei öffnen. Sie können eine Kopie aus dem Cloud-Speicher herunterladen und auf Ihrem Computer öffnen.
 
 </div>
 
-## Weiterführende Informationen
-{: #further-reading}
+## Zeichnung erneut öffnen und PDF erstellen
+{: #reopen-the-drawing-and-make-a-pdf}
 
-Informationen zu benutzerdefinierten Symbolen und Bibliotheken finden Sie unter
-[Benutzerdefinierte Symbolbibliotheken](../Custom-symbol-libraries/).
+1. [Öffnen Sie die gespeicherte Kopie erneut](../Save-and-share/) und prüfen Sie, ob B1, R1 und D1 noch die festgelegten Werte haben.
+2. Wählen Sie **Datei → Exportieren → Als PDF exportieren** (File → Export → Export to PDF). Speichern Sie im Browser mithilfe des PDF-Viewers eine Kopie.
+3. Öffnen Sie die PDF-Datei. Prüfen Sie, ob alle drei Werte lesbar sind und die Schaltung auf die Seite passt. [Passen Sie bei Bedarf die Seitengröße an](../Page-Size/) und exportieren Sie die Datei erneut.
 
-- Zurück zu [Zeichnen](../User-guide/)
-- Zurück zu [Inhaltsverzeichnis von v4](../CONTENTS/)
+Bewahren Sie die Zeichnung zum Bearbeiten auf. Als Nächstes können Sie [eine größere Schaltung zeichnen](../User-guide/), [ein Projekt erkunden](../Organising-designs/) oder [eine Simulation mit einem vorbereiteten Spannungsteiler ausführen](../First-simulation/).

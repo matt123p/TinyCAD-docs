@@ -1,86 +1,58 @@
 ---
 layout: default
-title: Simulation tutorials for TinyCAD
+title: Simulation tutorial downloads and resources
 ---
-# Simulationstutorials
-{: #simulation-tutorials}
+# Tutorial-Downloads und Ressourcen
+{: #tutorial-downloads-and-resources}
 
-Beginnen Sie mit [Verwendung dieser Tutorials und Öffnen der gebündelten Beispiele](/v4/Tutorial-Start-Here/),
-und fahren Sie dann mit [SPICE: Überblick und Ihre erste Simulation](/v4/SPICE-Tutorial-01/) fort.
-Für ereignisgesteuerte Logik beginnen Sie mit dem separaten [XSPICE- und Digitalkurs](/v4/XSPICE-Tutorial-01/).
+Auf dieser Seite finden Sie eine Aufzeichnung oder eine bestimmte Zeichnung samt SPICE-Text. Für Lektionen in der richtigen Reihenfolge [wählen Sie einen Kurs](../Tutorial-Start-Here/) und folgen Sie der Kapitelübersicht zu [SPICE](../SPICE-Tutorial/) oder [XSPICE](../XSPICE-Tutorial/).
 
-Es gibt ein gemeinsames Einführungskapitel, elf SPICE-Kapitel und sechs XSPICE-
-Kapitel. Die vollständigen Kurse, ausführbaren Zeichnungen, Bilder und Aufzeichnungen sind in diesem Handbuch enthalten. Alle Tutorialbeispiele sind mit TinyCAD gebündelt; ein
-Tutorial-Download ist nicht erforderlich. Wählen Sie **Beispiel öffnen (Open Example)** in der Browser-Titelleiste oder **Datei → Beispiel öffnen (File → Open Example)** in Desktop, wählen Sie
-**SPICE tutorial** oder **XSPICE and digital tutorial**, wählen Sie das im Kapitel genannte Beispiel
-und anschließend **Zeichnung öffnen (Open Drawing)**. Dadurch wird eine bearbeitbare Kopie geöffnet;
-verwenden Sie **Speichern unter (Save As)**, um Ihre Experimente aufzubewahren, und öffnen Sie das eingebettete Beispiel erneut,
-um von vorn zu beginnen. Zeichnungen enthalten eingebettete Symbole, Modelldefinitionen,
-Analyseeinstellungen und eine gespeicherte Referenzmessung.
+Alle diese Beispiele sind im Paket enthalten. Verwenden Sie **Beispiel öffnen** im Browser oder **Datei → Beispiel öffnen** in Desktop, wählen Sie den Kurs und die Zeichnung und klicken Sie anschließend auf **Zeichnung öffnen**. Verwenden Sie **Speichern unter**, um Ihre Änderungen zu behalten.
 
-## SPICE
-{: #spice}
-
-1. [Überblick und erster Lauf](/v4/SPICE-Tutorial-01/)
-2. [Gleichspannung, Strom und Leistung](/v4/SPICE-Tutorial-02/)
-3. [Signalgeneratoren und Anregungssignale](/v4/SPICE-Tutorial-03/)
-4. [Transientenanalyse und RC-Aufladung](/v4/SPICE-Tutorial-04/)
-5. [Frequenzgang und Filter](/v4/SPICE-Tutorial-05/)
-6. [Dioden, Gleichrichtung und Restwelligkeit](/v4/SPICE-Tutorial-06/)
-7. [AMP.DSN neu erstellen](/v4/SPICE-Tutorial-07/)
-8. [Verstärkerverstärkung und Bandbreite](/v4/SPICE-Tutorial-08/)
-9. [Verstärkerausgang, Begrenzung und Leistung](/v4/SPICE-Tutorial-09/)
-10. [Durchläufe, Rauschen und Schaltungsuntersuchungen](/v4/SPICE-Tutorial-10/)
-11. [Implementierung von SPICE in TinyCAD: Engines, Symbole und Arbeitsablauf](/v4/SPICE-Tutorial-11/)
+- [Videoanleitungen](#video-walkthroughs)
+- [Analoge Zeichnungen und Netzlisten](#analogue-drawing-downloads)
+- [Digitale Zeichnungen und Netzlisten](#xspice-drawing-downloads)
 
 ## Videoanleitungen
 {: #video-walkthroughs}
 
 Fünf kurze Videos zeigen die Schritte, bei denen es besonders hilfreich ist, die Bedienelemente zu sehen.
-Die Videos verwenden TinyCAD im Browser mit dem gebündelten ngspice. Spielen Sie sie im
-integrierten Player der Lektion ab oder verwenden Sie diese Links in einer Markdown-Anzeige:
+Die Videos verwenden TinyCAD im Browser mit dem mitgelieferten ngspice. Spielen Sie sie im
+integrierten Player der Lektion ab oder verwenden Sie diese Links in einem Markdown-Viewer:
 
-| Lektion | Vorführung |
+| Lektion | Demonstration |
 | --- | --- |
-| 1 | [Öffnen, Ausführen und Ändern eines Spannungsteilers](/v4/videos/simulation-tutorials/spice/first-run.mp4) |
+| 1 | [Teiler öffnen, simulieren und ändern](/v4/videos/simulation-tutorials/spice/first-run.mp4) |
 | 3 | [Quelleneinstellungen und Vorschau der Wellenform](/v4/videos/simulation-tutorials/spice/source-settings.mp4) |
-| 4 | [RC-Aufladung, Zeitschritt und Zeitkonstante](/v4/videos/simulation-tutorials/spice/rc-transient.mp4) |
+| 4 | [Aufladen des RC-Glieds, Zeitschritt und Zeitkonstante](/v4/videos/simulation-tutorials/spice/rc-transient.mp4) |
 | 5 | [AC-Betrag, dB, Phase und Grenzfrequenz](/v4/videos/simulation-tutorials/spice/ac-response.mp4) |
-| 6 | [Einschwingende Restwelligkeit des Gleichrichters messen](/v4/videos/simulation-tutorials/spice/rectifier-ripple.mp4) |
+| 6 | [Eingeschwungene Restwelligkeit des Gleichrichters messen](/v4/videos/simulation-tutorials/spice/rectifier-ripple.mp4) |
 
-Die Videos ergänzen die schriftlichen Anweisungen und Abbildungen. Verwenden Sie den Kapiteltext
-für Gleichungen, Annahmen und erwartete Werte. Die Desktop-Menüs unterscheiden sich von denen im Browser; verwenden Sie dort Datei → Beispiel öffnen (File → Open Example).
+Die Videos ergänzen die schriftlichen Anleitungen und Abbildungen. Verwenden Sie den Kapiteltext
+für Gleichungen, Annahmen und erwartete Werte. Die Desktop-Menüs unterscheiden sich vom Browser; verwenden Sie dort Datei → Beispiel öffnen.
 
-## XSPICE- und Digitalsimulation
+## Digitale Beispiele
+{: #digital-examples}
 {: #xspice-and-digital-simulation}
 
-1. [Modelle, Brücken und erster Lauf](/v4/XSPICE-Tutorial-01/)
-2. [Logikgatter und Wahrheitstabellen](/v4/XSPICE-Tutorial-02/)
-3. [Laufzeitverzögerung und Hazards](/v4/XSPICE-Tutorial-03/)
-4. [Flipflops, Takte und Rücksetzen](/v4/XSPICE-Tutorial-04/)
-5. [Zähler und geteilte Takte](/v4/XSPICE-Tutorial-05/)
-6. [Gemischt-signale Filterung und unbekannte Zustände](/v4/XSPICE-Tutorial-06/)
-
 XSPICE-Beispiele erfordern die native Engine von TinyCAD Desktop. Die gewöhnlichen SPICE-
-Beispiele verwenden analoge Modelle, die numerische Qualifizierung dieses Pakets wurde jedoch
-mit dem gebündelten nativen ngspice 47 durchgeführt. Ein erfolgreicher nativer Lauf bedeutet nicht,
-dass jede Browser-/Versionskombination getestet wurde.
+Beispiele verwenden analoge Modelle, doch die numerische Qualifizierung dieses Pakets wurde
+mit dem mitgelieferten nativen ngspice 47 durchgeführt. Eine erfolgreiche native Simulation ist keine
+Behauptung, dass jede Browser-/Versionskombination getestet wurde.
 
 Schaltungsabbildungen werden aus erneut geöffneten TinyCAD-Zeichnungen gerendert. Ergebnisabbildungen
 sind Diagramme tatsächlicher Solverdaten und keine handgezeichneten erwarteten Wellenformen. Bildunterschriften
-kennzeichnen Anwendungs-Screenshots gesondert. Kleine numerische Abweichungen von den angegebenen Werten
-sind normal, wenn sich Modell, Temperatur, Zeitschritt oder Engine-Version ändern.
-
+kennzeichnen Anwendungs-Screenshots gesondert. Kleine numerische Abweichungen von den gedruckten Werten sind normal, wenn sich Modell, Temperatur, Zeitschritt oder Engine-Version ändern.
 
 ## Handbuchreferenz
 {: #manual-reference}
 
-Informationen zu aktuellen Bedienelementen, Modellen, Analyseeinstellungen, Diagrammen und Fehlerbehebung finden Sie unter [Simulation](/v4/Simulation/) und [Gebündelte Beispiele](/v4/Bundled-Examples/). Der Zugriff in Desktop erfolgt über **Datei → Beispiel öffnen (File → Open Example)** und **Ansicht → Erklärung anzeigen (View → View Explanation)**.
+Informationen zu aktuellen Bedienelementen, Modellen, Analyseinstellungen, Diagrammen und zur Fehlerbehebung finden Sie unter [Simulation](/v4/Simulation/) und [Mitgelieferte Beispiele](/v4/Bundled-Examples/). Der Zugriff in Desktop erfolgt über **Datei → Beispiel öffnen** und **Ansicht → Erklärung anzeigen**.
 
 ## Downloads analoger Zeichnungen
 {: #analogue-drawing-downloads}
 
-Verwenden Sie den gebündelten Beispielbrowser oder laden Sie hier eine Zeichnung herunter und öffnen Sie sie in TinyCAD. Netzlisten werden separat als Text bereitgestellt.
+Verwenden Sie den mitgelieferten Beispielbrowser oder laden Sie hier eine Zeichnung herunter und öffnen Sie sie in TinyCAD. Netzlisten werden separat als Text bereitgestellt.
 
 | Beispiel | Zeichnung | Netzliste |
 | --- | --- | --- |
@@ -109,7 +81,7 @@ Verwenden Sie den gebündelten Beispielbrowser oder laden Sie hier eine Zeichnun
 ## Downloads von XSPICE-Zeichnungen
 {: #xspice-drawing-downloads}
 
-Verwenden Sie den gebündelten Beispielbrowser oder laden Sie hier eine Zeichnung herunter und öffnen Sie sie in TinyCAD. Netzlisten werden separat als Text bereitgestellt.
+Verwenden Sie den mitgelieferten Beispielbrowser oder laden Sie hier eine Zeichnung herunter und öffnen Sie sie in TinyCAD. Netzlisten werden separat als Text bereitgestellt.
 
 | Beispiel | Zeichnung | Netzliste |
 | --- | --- | --- |

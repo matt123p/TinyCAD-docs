@@ -1,27 +1,34 @@
 ---
 layout: default
 ---
-# Kształty
-{: #shapes}
+# Rysowanie kształtów i dodawanie adnotacji
+{: #draw-shapes-and-annotations}
 
-TinyCAD obsługuje typowe narzędzia kształtów do rysowania nieelektrycznych elementów graficznych,
-w tym:
+TinyCAD obsługuje typowe narzędzia do rysowania kształtów, służące do tworzenia
+elementów graficznych niezwiązanych z elektryką, takich jak:
 
-- prostokątów,
-- okręgów i elips,
-- wielokątów,
-- linii.
+- prostokąty,
+- koła i elipsy,
+- wielokąty,
+- linie.
 
 Używaj ich do grupowania bloków, wyróżniania obszarów i dodawania objaśnień bez
-zmiany połączeń w obwodzie.
+zmieniania połączeń elektrycznych.
+
+## Oznaczanie bloku funkcjonalnego
+{: #mark-a-functional-block}
+
+1. Otwórz menu kształtów i wybierz prostokąt lub elipsę. Narysuj go wokół grupy, którą chcesz oznaczyć.
+2. Zaznacz kształt i dostosuj jego kontur oraz wypełnienie tak, aby przewody pozostały widoczne.
+3. [Dodaj pole tekstowe](../Text/) z nazwą, na przykład **Stopień wejściowy**. Użyj [Przewodu](../Wires/) do połączeń elektrycznych.
 
 ## Rysowanie linii i wielokątów
 {: #drawing-lines--polygons}
 
-Możesz narysować zestaw linii. Aby zakończyć rysowanie, kliknij prawym przyciskiem myszy.
+Możesz narysować zbiór linii. Kliknij prawym przyciskiem myszy, aby zakończyć rysowanie.
 
-Możesz przekształcić je w wielokąt, wybierając w menu kontekstowym polecenie „Zamknij wielokąt” (Close Polygon).
-Po przekształceniu w wielokąt możesz zmienić jego wypełnienie.
+Możesz przekształcić je w wielokąt, wybierając z menu kontekstowego opcję
+„Zamknij wielokąt”. Po przekształceniu w wielokąt możesz zmienić jego wypełnienie.
 
 {% include video-player.html
 	src="/v4/Images/video/Video 7.mp4"
@@ -31,5 +38,3 @@ Po przekształceniu w wielokąt możesz zmienić jego wypełnienie.
 %}
 
 - Zobacz także: [Tekst](../Text/)
-- Wróć do [Rysowanie](../User-guide/)
-- Wróć do [spisu treści v4](../CONTENTS/)

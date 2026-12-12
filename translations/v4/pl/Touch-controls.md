@@ -1,66 +1,64 @@
 ---
 layout: default
 ---
-# Sterowanie dotykowe
-{: #touch-controls}
+# Rysowanie na ekranie dotykowym
+{: #draw-on-a-touchscreen}
 
-Na ekranie dotykowym możesz edytować rysunek bezpośrednio lub użyć lupy, aby
-precyzyjniej umieszczać obiekty. Te elementy sterujące działają w przeglądarce i edytorze
-na komputerze.
+Na ekranie dotykowym możesz edytować rysunek bezpośrednio lub używać lupy, aby
+precyzyjniej umieszczać elementy. Te elementy sterujące działają w przeglądarce i edytorze
+komputerowym.
 
 ## Bezpośrednia obsługa dotykowa
 {: #direct-touch}
 
-- Stuknij, aby zaznaczyć obiekt lub umieścić go za pomocą aktywnego narzędzia.
-- Przeciągnij jednym palcem, aby przesuwać obiekty lub zaznaczać obszar, tak jak za pomocą myszy.
+- Dotknij, aby zaznaczyć lub umieścić obiekt za pomocą aktywnego narzędzia.
+- Przeciągnij jednym palcem, aby przesunąć obiekty lub zaznaczyć obszar, tak jak za pomocą myszy.
 - Przytrzymaj palec nieruchomo przez około sekundę, aby otworzyć menu kontekstowe rysunku.
-- Przesuń dwa palce razem, aby przesuwać rysunek; rozsuń je lub zsuń, aby
-  powiększyć lub pomniejszyć obszar roboczy wokół gestu.
+- Przesuń dwa palce w tym samym kierunku, aby przesunąć widok rysunku; rozsuń je lub zsuń,
+  aby powiększyć lub pomniejszyć płótno wokół miejsca gestu.
 - Przeciągnij podgląd symbolu z panelu biblioteki na rysunek, aby go umieścić.
 
-## Automatyczne prowadzenie przewodów za pomocą dwóch stuknięć
+## Automatyczne prowadzenie przewodów za pomocą dwóch dotknięć
 {: #auto-route-wires-with-two-taps}
 {: #auto-route-wires}
 
-Użyj na pasku narzędzi polecenia **Przewód punkt-punkt (Point-to-Point Wire)**, aby połączyć dwa wyprowadzenia lub wyprowadzenie z istniejącym przewodem bez umieszczania każdego narożnika z osobna. Stuknij początkowy punkt połączenia,
-a następnie stuknij punkt docelowy. TinyCAD wybierze trasę i umieści odcinki przewodu.
-Jest to przydatne także podczas pracy z myszą, ale szczególnie pomocne na ekranie dotykowym, ponieważ ogranicza liczbę precyzyjnych umieszczeń.
+Użyj polecenia **Przewód punkt-punkt (Point-to-Point Wire)** na pasku narzędzi, aby połączyć dwa wyprowadzenia lub wyprowadzenie z istniejącym przewodem bez umieszczania każdego narożnika. Dotknij początkowego punktu połączenia,
+a następnie punktu docelowego. TinyCAD wybierze trasę i umieści odcinki przewodu.
+Jest to przydatne również przy użyciu myszy, ale szczególnie pomocne na ekranie dotykowym, ponieważ
+zmniejsza liczbę precyzyjnych wskazań.
 
-Jeśli punkty końcowe są małe lub blisko siebie, użyj przy każdym z nich przycisku
-**Kliknij (Click)** lupy zamiast stukania bezpośrednio w wyprowadzenia. Zobacz [automatyczne prowadzenie przewodów](../Wires/#auto-routing)
-— pełną procedurę i przykład.
+Jeśli punkty końcowe są małe lub znajdują się blisko siebie, użyj przy każdym z nich
+przycisku **Kliknij (Click)** lupy zamiast dotykać bezpośrednio wyprowadzeń. Zobacz [automatyczne prowadzenie przewodów](../Wires/#auto-routing)
+aby poznać pełną procedurę i przykład.
 
 ## Precyzyjne umieszczanie za pomocą lupy
 {: #precise-placement-with-the-loupe}
 {: #precise-placement-with-the-loupe}
 
 Lupa powiększa obszar wokół celownika, dzięki czemu palec nie
-zasłania punktu połączenia, do którego próbujesz dotrzeć.
+zasłania punktu połączenia, do którego chcesz dotrzeć.
 
-1. W razie potrzeby stuknij rysunek, aby wyświetlić przycisk **Pokaż lupę (Show Loupe)**, a następnie stuknij ten przycisk
+1. W razie potrzeby dotknij rysunku, aby wyświetlić przycisk **Pokaż lupę (Show Loupe)**, a następnie dotknij tego przycisku
    u dołu rysunku.
-2. Przesuwaj jednym palcem po obszarze roboczym, aby ustawić celownik. Porusza się on wolniej
-   niż palec, co zapewnia większą precyzję; oderwanie palca pozostawia celownik w miejscu.
+2. Przesuń jednym palcem po płótnie, aby nakierować celownik. Porusza się on wolniej
+   niż palec, co umożliwia dokładniejsze sterowanie; oderwanie palca pozostawia celownik w miejscu.
 3. Użyj opisanych przycisków pod soczewką:
 
    | Przycisk | Działanie |
    |---|---|
    | **Kliknij (Click)** | Kliknij w miejscu celownika, aby zaznaczyć obiekt lub umieścić punkt za pomocą aktywnego narzędzia. |
-   | **Przeciągnij (Drag)** | Rozpocznij przeciąganie w miejscu celownika. Przesuwaj palcem po obszarze roboczym, aby przemieścić wskaźnik. |
+   | **Przeciągnij (Drag)** | Rozpocznij przeciąganie w miejscu celownika. Przesuń palec po płótnie, aby przesunąć wskaźnik. |
    | **Upuść (Drop)** | Zakończ przeciąganie. Podczas aktywnego przeciągania ten przycisk zastępuje **Przeciągnij (Drag)**. |
-   | **Menu (Menu)** | Otwórz menu kontekstowe w miejscu celownika. |
+   | **Menu** | Otwórz menu kontekstowe w miejscu celownika. |
    | **Zamknij (Close)** | Zamknij lupę i wróć do bezpośredniej obsługi dotykowej. |
 
-4. Stuknij **Ukryj lupę (Hide Loupe)**, aby wrócić do bezpośredniej obsługi dotykowej.
+4. Dotknij przycisku **Ukryj lupę (Hide Loupe)**, aby wrócić do bezpośredniej obsługi dotykowej.
 
 ![Lupa dotykowa pokazująca powiększony obszar połączenia, celownik oraz przyciski Kliknij, Przeciągnij i Menu.](../Images/touch-loupe.png)
 
-Aby na przykład narysować przewód, wybierz **Przewód (Wire)**, ustaw celownik na początkowym wyprowadzeniu i stuknij
-**Kliknij (Click)**. Przesuń palec, aby ustawić celownik na następnym punkcie, i ponownie stuknij **Kliknij (Click)**.
-Użyj przycisku **Menu (Menu)**, aby wyświetlić polecenia kontekstowe narzędzia, gdy chcesz zakończyć lub anulować operację.
+Na przykład, aby narysować przewód, wybierz **Przewód (Wire)**, nakieruj celownik na początkowe wyprowadzenie i dotknij
+przycisku **Kliknij (Click)**. Przesuń palec, aby nakierować celownik na następny punkt, i ponownie dotknij przycisku **Kliknij (Click)**.
+Użyj przycisku **Menu**, aby wyświetlić polecenia kontekstowe narzędzia, gdy chcesz zakończyć lub anulować działanie.
 
-Przesuwanie dwoma palcami i powiększanie przez uszczypnięcie działają również przy otwartej lupie. Zakończ aktywne
-przeciąganie przyciskiem **Upuść (Drop)** przed zmianą widoku.
-
-- Wróć do [Rysowanie](../User-guide/)
-- Wróć do [spisu treści v4](../CONTENTS/)
+Gest przesuwania dwoma palcami i powiększania przez szczypanie działają również przy otwartej lupie. Zakończ aktywne
+przeciąganie przyciskiem **Upuść (Drop)**, zanim zmienisz widok.

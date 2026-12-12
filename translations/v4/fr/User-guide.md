@@ -1,51 +1,40 @@
 ---
 layout: default
 ---
-# TinyCAD - Dessin
-{: #tinycad---drawing}
+# Dessiner un circuit
+{: #drawing-a-circuit}
 
-L'[assistant IA (AI assistant)](../AI-Assistant/) peut créer un circuit ou ajouter des composants au dessin ouvert à partir d'instructions écrites. Ses modifications restent modifiables et peuvent être annulées.
+Vous découvrez TinyCAD ? [Dessinez votre premier circuit](../Your-first-drawing/) avec une pile, une résistance et une LED.
 
-Cette section couvre le flux de travail essentiel du dessin, notamment la configuration du premier dessin,
-les étiquettes, les bus, les connexions non raccordées, les annotations et l'impression.
+<aside class="manual-ai-callout" markdown="1">
 
-Pour réorganiser un circuit existant, consultez [Mise en page](../Layout-Tidy-Up/). Cette section couvre les portées de la disposition automatique, les paramètres de force et l'annulation d'un résultat avec Undo.
+**Assistant IA · TinyCAD Desktop**
 
-Pour les logos, les images de référence et les schémas numérisés, consultez [Images](../Images/). Cette section couvre le copier-coller, l'importation de fichiers, le redimensionnement, le rapport hauteur/largeur fixe et le rognage des pixels.
+**Générer un bloc de circuit**
+
+Décrivez les entrées, les sorties et les valeurs des composants. Demandez à l’assistant de dessiner et de câbler le bloc sur votre feuille, sans modifier le reste du circuit.
+
+[Connecter l’assistant IA](../AI-Setup/)
+[Dessiner un bloc de circuit](../AI-Tasks/#generate-a-circuit-block)
+
+</aside>
+
+## Construire le circuit
+{: #build-the-circuit}
+
+1. [Rechercher et placer les composants](../Symbols/), puis [définir les valeurs et les références](../Component-properties/).
+2. [Relier les broches avec des fils](../Wires/). Si le fil n’atteint pas une broche, [vérifier l’aimantation](../Snap-to-Grid/).
+3. [Nommer les signaux](../Labels/) pour relier des points éloignés. Utilisez des [symboles d’alimentation](../Power-symbols/) pour les alimentations communes et des [bus](../Buses/) pour les groupes de signaux.
+4. [Marquer les broches intentionnellement inutilisées](../No-Connects/) et [vérifier le circuit](../Checking/).
+
+## Améliorer un dessin existant
+{: #improve-an-existing-drawing}
+
+[Rechercher un composant](../Searching-your-Drawing/), [modifier les couleurs et l’épaisseur des fils](../Netlist-Editor/#how-to-assign-a-type-to-a-net) ou [mettre en ordre la disposition](../Layout-Tidy-Up/). Si le dessin dépasse une seule feuille, [choisir comment l’organiser](../Organising-designs/).
 
 ## Masquer temporairement des objets
 {: #temporarily-hiding-objects}
 
-Pour accéder aux objets situés sous une partie encombrée d'un dessin :
+[Masquer les objets sélectionnés et les rétablir](../Searching-your-Drawing/#temporarily-hiding-objects) pour travailler dans une zone encombrée. Les objets masqués apparaissent toujours à l’impression.
 
-1. Sélectionnez les objets que vous souhaitez écarter.
-2. Ouvrez le menu contextuel du dessin (clic droit ou appui long sur un écran tactile)
-   et choisissez **Masquer la sélection (Hide selected)**.
-3. Lorsque vous avez terminé, ouvrez le menu contextuel et choisissez **Afficher tous les objets masqués (Show all hidden objects)**
-   pour rétablir tous les objets masqués sur la feuille actuelle.
-
-Les objets masqués ne peuvent pas être sélectionnés sur le canevas tant qu'ils sont masqués. Le masquage est un
-paramètre d'affichage temporaire : il ne supprime pas les objets et n'enregistre pas d'indicateur de masquage dans le
-fichier de dessin. Les objets masqués continuent de participer à la connectivité électrique et aux
-listes de réseaux, et apparaissent toujours dans les sorties imprimées et PDF.
-
-Pour les gestes tactiles et le placement précis, consultez [Commandes tactiles](../Touch-controls/).
-
-## Pages
-{: #pages}
-
-{% assign current_version = page.url | split: '/' | slice: 1, 1 | first -%}
-{% assign section = nil -%}
-{% for entry in site.data.navigation[current_version] -%}
-	{% if entry.url == page.url -%}
-		{% assign section = entry -%}
-		{% break -%}
-	{% endif -%}
-{% endfor -%}
-{% if section and section.children %}
-{% for child in section.children -%}
-- [{{ child.title }}]({{ child.url | relative_url }})
-{% endfor %}
-{% endif %}
-
-- Retour au [sommaire v4](../CONTENTS/)
+Pour ajouter des notes, des images et des éléments de sortie, [préparer un dessin pour une présentation](../Presentation/).

@@ -1,104 +1,101 @@
 ---
 layout: default
 ---
-# VHDL-Ausgabe
-{: #vhdl-output}
+# VHDL erzeugen
+{: #generate-vhdl}
 
-TinyCAD verwendet die Konnektivität Ihres Schaltplans, die Symbol-Pindefinitionen und VHDL-orientierte Symbole, um eine VHDL-Beschreibung des Entwurfs zu erzeugen.
+TinyCAD verwendet die Verbindungen in Ihrem Schaltplan, die Pin-Definitionen der Symbole und VHDL-orientierte Symbole, um eine VHDL-Beschreibung des Entwurfs zu erzeugen.
 
-Der VHDL-Export ist in TinyCAD Desktop und TinyCAD Web verfügbar. In Desktop, Workspace und verbundenem Cloud-Speicher können Sie auswählen, wo die Datei gespeichert werden soll. Im lokalen Dateimodus des Browsers wird sie heruntergeladen.
+Der VHDL-Export ist in Desktop und TinyCAD Web verfügbar. In Desktop, Workspace und verbundenem Cloud-Speicher können Sie auswählen, wo die Datei gespeichert werden soll. Im lokalen Dateimodus des Browsers wird sie heruntergeladen.
 
 ## Wofür VHDL verwendet wird
 {: #what-vhdl-is-used-for}
 
-VHDL steht für Very High Speed Integrated Circuit Hardware Description Language. Es dient zur Beschreibung digitaler Hardware wie Logikgattern, Zählern, Zustandsautomaten, Bussen und größeren wiederverwendbaren Blöcken.
+VHDL steht für Very High Speed Integrated Circuit Hardware Description Language. Damit wird digitale Hardware wie Logikgatter, Zähler, Zustandsautomaten, Busse und größere wiederverwendbare Blöcke beschrieben.
 
-VHDL wird häufig verwendet, um:
+VHDL wird häufig verwendet für:
 
-- digitale Logik vor dem Bau der Hardware zu simulieren
-- wiederverwendbare Entwurfsblöcke mit definierten Ein- und Ausgängen zu beschreiben
-- hierarchische FPGA- oder ASIC-Entwürfe aus kleineren Modulen aufzubauen
-- einen Entwurf an nachgelagerte Synthese- oder Verifikationswerkzeuge zu übergeben
+- die Simulation digitaler Logik vor dem Aufbau der Hardware
+- die Beschreibung wiederverwendbarer Entwurfsblöcke mit festgelegten Ein- und Ausgängen
+- den Aufbau hierarchischer FPGA- oder ASIC-Entwürfe aus kleineren Modulen
+- die Übergabe eines Entwurfs an nachgelagerte Synthese- oder Verifikationswerkzeuge
 
-In der Praxis definiert ein VHDL-Entwurf üblicherweise:
+In der Praxis definiert ein VHDL-Entwurf in der Regel:
 
 - eine **Entity**: die externen Ports des Blocks
 - eine **Architecture**: die interne Logik oder Struktur
 
-Die VHDL-Unterstützung von TinyCAD ist besonders nützlich, wenn Sie die Struktur eines digitalen Entwurfs als Schaltplan erfassen und diese Struktur in VHDL-Form exportieren möchten.
+Die VHDL-Unterstützung von TinyCAD ist besonders nützlich, wenn Sie die Struktur eines digitalen Entwurfs als Schaltplan erfassen und diese Struktur im VHDL-Format exportieren möchten.
 
-## Vorbereiten des Schaltplans
+## Schaltplan vorbereiten
 {: #preparing-the-schematic}
 
-Um eine VHDL-Ausgabe zu erzeugen, erstellen Sie den Schaltplan mit Symbolen aus der VHDL-Bibliothek. Diese Symbole sind so gestaltet, dass TinyCAD erkennen kann, welche Pins Eingänge, Ausgänge und benannte Verbindungen sind.
+Um eine VHDL-Ausgabe zu erstellen, erstellen Sie den Schaltplan mit Symbolen aus der VHDL-Bibliothek. Diese Symbole sind so ausgelegt, dass TinyCAD erkennen kann, welche Pins Eingänge, Ausgänge und benannte Verbindungen sind.
 
 VHDL-orientierte Symbole finden Sie auch auf [tinycad.net](https://www.tinycad.net/Search?key=%23vhdl).
 
-Verwenden Sie die Symbole wie alle anderen TinyCAD-Symbole, achten Sie dabei aber besonders auf die Benennung:
+Verwenden Sie die Symbole wie alle anderen TinyCAD-Symbole, achten Sie jedoch besonders auf die Benennung:
 
-- Verwenden Sie für Ein- und Ausgänge der obersten Ebene die Symbole der VHDL-Bibliothek und weisen Sie jedem den erforderlichen Signalnamen zu.
-- Interne Leitungen sollten überall einheitlich benannt werden, wenn dasselbe Signal verbunden werden soll.
-- Pinnamen, Richtungen und Pinnummern benutzerdefinierter Symbole müssen korrekt sein.
+- Verwenden Sie für Ein- und Ausgänge auf oberster Ebene die Symbole aus der VHDL-Bibliothek und geben Sie jedem den erforderlichen Signalnamen.
+- Interne Leitungen sollten überall einheitlich benannt werden, wo dasselbe Signal verbunden werden muss.
+- Bei benutzerdefinierten Symbolen müssen Pin-Namen, Richtungen und Pinnummern korrekt sein.
 
-TinyCAD benennt verbundene Leitungen automatisch. Explizite Beschriftungen sind jedoch weiterhin die eindeutigste Möglichkeit, die exportierten Signalnamen festzulegen.
+TinyCAD benennt verbundene Leitungen automatisch, aber explizite Beschriftungen sind nach wie vor die eindeutigste Möglichkeit, die exportierten Signalnamen festzulegen.
 
-## Wie TinyCAD Symbole VHDL-Blöcken zuordnet
+## Wie TinyCAD Symbole und VHDL einander zuordnet
 {: #how-tinycad-pairs-symbols-with-vhdl}
 
-Mit TinyCAD lassen sich hierarchische VHDL-orientierte Entwürfe erstellen, ohne die mehrteilige hierarchische Schaltplanfunktion von TinyCAD zu verwenden.
+TinyCAD kann für hierarchische VHDL-orientierte Entwürfe verwendet werden, ohne auf TinyCADs Funktion für hierarchische Schaltpläne mit mehreren Dateien angewiesen zu sein.
 
-Der vorgesehene Arbeitsablauf sieht folgendermaßen aus:
+Der vorgesehene Arbeitsablauf lautet:
 
 1. Erstellen oder sammeln Sie die VHDL-Dateien, die das Verhalten Ihrer wiederverwendbaren Blöcke definieren.
-2. Erstellen Sie in einer Projektbibliothek passende TinyCAD-Symbole für diese Blöcke.
-3. Benennen Sie jedes Symbol genauso wie die zugehörige VHDL-Datei oder Entwurfseinheit.
-4. Stellen Sie sicher, dass jeder Symbol-Pin den korrekten Pinnamen, die korrekte Richtung und eine eindeutige Pinnummer hat.
+2. Erstellen Sie passende TinyCAD-Symbole für diese Blöcke in einer Projektbibliothek.
+3. Geben Sie jedem Symbol denselben Namen wie der entsprechenden VHDL-Datei oder Entwurfseinheit.
+4. Stellen Sie sicher, dass jeder Symbol-Pin den richtigen Pin-Namen und die richtige Richtung sowie eine eindeutige Pinnummer hat.
 
 Jedes Mal, wenn Sie eines dieser Symbole im Schaltplan platzieren, kann TinyCAD die Symbolinstanz dem gleichnamigen VHDL-Block zuordnen.
 
-So lassen sich größere Entwürfe praktisch aus kleineren VHDL-definierten Modulen aufbauen, während die Struktur der obersten Ebene weiterhin als Schaltplan gezeichnet wird.
+So lassen sich größere Entwürfe praktisch aus kleineren, in VHDL definierten Modulen aufbauen, während die Struktur auf oberster Ebene weiterhin als Schaltplan gezeichnet wird.
 
-## Arbeiten mit Bussen
+## Mit Bussen arbeiten
 {: #working-with-buses}
 
-Verwenden Sie für die VHDL-Ausgabe die BUS-Zeichenfunktion von TinyCAD nicht zur logischen Definition des Busses. Definieren Sie Busse stattdessen, indem Sie Leitungen direkt benennen.
+Verwenden Sie für die VHDL-Ausgabe die BUS-Zeichenfunktion von TinyCAD nicht, um den Bus logisch zu definieren. Definieren Sie Busse stattdessen durch die direkte Benennung von Leitungen.
 
 Beispiele:
 
 - `A(7:0)` definiert einen 8-Bit-Bus namens `A`
-- `A(3)` bezeichnet ein Bit dieses Busses
-- `A(7:4)` bezeichnet einen Ausschnitt dieses Busses
+- `A(3)` verweist auf ein Bit dieses Busses
+- `A(7:4)` verweist auf einen Ausschnitt dieses Busses
 
-Verwenden Sie bei Ein- und Ausgangssymbolen dieselbe Benennungsweise, wenn sie Busse darstellen.
+Verwenden Sie bei Eingangs- und Ausgangssymbolen denselben Benennungsstil, wenn sie Busse darstellen.
 
-Bei Busbereichen der Form `A(i:j)` muss `i` größer als `j` sein.
+Bei Busbereichen der Form `A(i:j)` muss `i` größer als `j` bleiben.
 
 Sie können zur besseren Lesbarkeit weiterhin einen Busabzweig zeichnen. Für den VHDL-Export ist jedoch die Benennung der Leitungen entscheidend, nicht die grafische Darstellung des Busses.
 
-## Erzeugen der VHDL-Datei
+## VHDL-Datei erzeugen
 {: #generating-the-vhdl-file}
 
-Wenn der Schaltplan fertig ist, wählen Sie in Desktop **Tools → Create VHDL file (VHDL-Datei erstellen)** oder in der Browsersymbolleiste **File → Generate → Create VHDL file (Datei → Erzeugen → VHDL-Datei erstellen)**. Führen Sie zuvor den [Design Rules Check](../Design-Rules-Check/) aus, um Verdrahtungs- oder Symbolprobleme zu finden, bevor Sie die Ausgabe erzeugen.
+Wenn der Schaltplan fertig ist, wählen Sie in Desktop **Werkzeuge → VHDL-Datei erstellen (Create VHDL file)** oder in der Browser-Symbolleiste **Datei → Erzeugen → VHDL-Datei erstellen (Create VHDL file)**. Führen Sie zuerst die [Designregelnprüfung (Design Rules Check)](../Design-Rules-Check/) aus, um Verdrahtungs- oder Symbolprobleme vor dem Erzeugen der Ausgabe zu finden.
 
 ## Praktische Checkliste
 {: #practical-checklist}
 
-Überprüfen Sie vor dem Export Folgendes:
+Prüfen Sie vor dem Export Folgendes:
 
-- Ein- und Ausgänge der obersten Ebene sind genau so benannt, wie sie in VHDL erscheinen sollen
-- benutzerdefinierte Symbole haben die richtigen Pinrichtungen
-- Pinnummern sind bei jedem Symbol eindeutig
-- gemeinsam genutzte Netze, die verbunden sein sollen, haben tatsächlich denselben Namen
-- Busse sind mit VHDL-typischen Bereichen wie `DATA(15:0)` benannt
+- Die Ein- und Ausgänge auf oberster Ebene sind genau so benannt, wie sie in VHDL erscheinen sollen.
+- Benutzerdefinierte Symbole haben die korrekten Pin-Richtungen.
+- Die Pinnummern sind bei jedem Symbol eindeutig.
+- Gemeinsame Netze, die verbunden sein sollen, haben tatsächlich denselben Namen.
+- Busse sind mit VHDL-typischen Bereichen benannt, zum Beispiel `DATA(15:0)`
 
-Wenn die erzeugte VHDL-Datei nicht Ihren Erwartungen entspricht, liegt die Ursache meist an einer falschen Pindefinition, einer fehlenden Leitungsbezeichnung oder einer uneinheitlichen Busbenennung.
+Wenn die erzeugte VHDL-Datei nicht Ihren Erwartungen entspricht, liegt die Ursache meist in einer falschen Pin-Definition, einem fehlenden Leitungsnamen oder einer uneinheitlichen Busbenennung.
 
 ## Beispielentwürfe
 {: #example-designs}
 
-Der TinyCAD-Quellbaum enthält ein kleines VHDL-Beispiel, das auf einem 4-Bit-Prozessorentwurf basiert. Die Durchsicht dieser Dateien ist hilfreich, um die erwartete Symbolbenennung und Projektstruktur zu verstehen.
+Der TinyCAD-Quellbaum enthält ein kleines VHDL-Beispiel, das auf einem 4-Bit-Prozessorentwurf basiert. Die Dateien bieten einen guten Einblick in die erwartete Symbolbenennung und Projektstruktur.
 
-Das Beispiel ist im [VHDL-Beispielordner des TinyCAD-Repository](https://github.com/matt123p/TinyCAD/tree/master/examples/vhdl) verfügbar.
-
-- Zurück zu [Erweitert](../Advanced/)
-- Zurück zum [Inhaltsverzeichnis v4](../CONTENTS/)
+Das Beispiel ist im [Repository-Ordner mit TinyCAD-VHDL-Beispielen](https://github.com/matt123p/TinyCAD/tree/master/examples/vhdl) verfügbar.

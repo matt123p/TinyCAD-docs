@@ -1,8 +1,8 @@
 ---
 layout: default
 ---
-# Voedingssymbolen
-{: #power-symbols}
+# Voeding en massa toevoegen
+{: #add-power-and-ground}
 
 Voedingssymbolen geven verbindingen aan met benoemde voedingsnetten, zoals `GND`, `+5V`,
 `VCC` of `+3V3`.
@@ -13,7 +13,7 @@ Alle voedingssymbolen met dezelfde naam worden beschouwd als elektrisch verbonde
 	src="/v4/Images/video/Video 5.mp4"
 	width=1596
 	height=700
-	caption="Video-uitleg over het plaatsen van voedingssymbolen."
+	caption="Videohandleiding over het plaatsen van voedingssymbolen."
 %}
 
 <p>
@@ -25,27 +25,27 @@ Alle voedingssymbolen met dezelfde naam worden beschouwd als elektrisch verbonde
 ## Werking van voedingssymbolen
 {: #how-power-symbols-work}
 
-- Netverbindingen worden bepaald door de **voedingsnaam**.
-- De **vorm** is uitsluitend visueel en verandert de verbindingen niet.
-- Keuzes voor oriëntatie en vorm zijn bedoeld voor de leesbaarheid en tekenstijl.
+- De netverbinding wordt bepaald door de **voedingsnaam**.
+- De **vorm** is alleen visueel en verandert de verbinding niet.
+- Keuzes voor oriëntatie en vorm dienen de leesbaarheid en tekenstijl.
 
 Gebruik overal in het ontwerp consistente namen om te voorkomen dat voedingsnetten worden opgesplitst.
 
 ## Plaatsingsregels
 {: #placement-rules}
 
-1. Selecteer het Power-gereedschap (Power tool).
+1. Selecteer het gereedschap Voeding.
 2. Kies de oriëntatie, vorm en naam.
-3. Plaats het symbool en maak verbinding met het uiteinde van de symboolpin.
+3. Plaats het symbool en maak aan het uiteinde van de symboolpin verbinding.
 
-Sluit draden aan op het uiteinde van de voedingssymboolpin (niet alleen in de buurt van de afbeelding), zodat de
+Verbind draden met het uiteinde van de voedingssymboolpin (niet alleen vlak bij de afbeelding), zodat de
 verbinding wordt herkend.
 
 ## Verborgen voedingspinnen op symbolen
 {: #hidden-power-pins-on-symbols}
 
-Sommige bibliotheeksymbolen hebben verborgen voedingspinnen (bijvoorbeeld veel logische families).
-Deze pinnen worden automatisch verbonden met voedingsnetten met overeenkomende namen.
+Sommige bibliotheeksymbolen gebruiken verborgen voedingspinnen (bijvoorbeeld veel logische families).
+Deze pinnen worden automatisch verbonden met overeenkomende voedingsnetnamen.
 
 Gebruik de namen die door de symboolbibliotheek worden verwacht (bijvoorbeeld `VCC`/`GND` wanneer
 dat vereist is), zodat automatische voedingsverbindingen correct werken.
@@ -53,14 +53,13 @@ dat vereist is), zodat automatische voedingsverbindingen correct werken.
 ## Bewerken en stijlen
 {: #editing-and-styles}
 
-U kunt de vorm van een voedingssymbool wijzigen door het te selecteren en vervolgens een nieuwe vorm te selecteren op
+U kunt de vorm van een voedingssymbool wijzigen door het te selecteren en vervolgens een nieuwe vorm te kiezen in
 de werkbalk.
 
 ## Gedrag op meerdere bladen
 {: #multi-sheet-behavior}
 
-Voedingsnetnamen zijn globaal binnen de ontwerpcontext die voor het genereren van netlijsten wordt gebruikt.
+Voedingsnetnamen zijn globaal binnen de ontwerpcontext die voor het genereren van de netlijst wordt gebruikt.
 Consistente naamgeving op alle bladen zorgt voor de beoogde voedingsverbindingen.
 
-- Terug naar [Tekenen](../User-guide/)
-- Terug naar [inhoud van v4](../CONTENTS/)
+[Verborgen voedingspinnen controleren](../Symbol-pins/#power-and-hidden-pins) bij het maken van een bibliotheeksymbool. Sluit voor simulatie [SPICE-knooppunt 0 aan](../Simulation/#ground-connections-and-models). Een net met alleen de naam GND vormt die referentie niet.

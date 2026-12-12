@@ -4,20 +4,36 @@ layout: default
 # SPICE-Tutorial
 {: #spice-tutorial}
 
-In elf Kapiteln gelangen Sie von einem ersten DC-Ergebnis zu Quellen, Filtern, Gleichrichtern, Verstärkern und Untersuchungen zum Schaltungsentwurf. Die Schaltungen finden Sie unter **Beispiel öffnen (Open Example) → SPICE-Tutorial**; sowohl der Browser als auch die Desktop-Version können die Analogbeispiele ausführen.
+Elf Kapitel führen Sie von einem ersten Gleichstromergebnis über Quellen, Filter, Gleichrichter und Verstärker bis hin zu Untersuchungen zum Schaltungsentwurf. Die Schaltungen finden Sie unter **Beispiel öffnen (Open Example) → SPICE-Tutorial**; sowohl im Browser als auch in der Desktop-Version können die Analogbeispiele simuliert werden.
 
-Lesen Sie zuerst [Hier starten: So verwenden Sie die Tutorials](../Tutorial-Start-Here/). Jedes Kapitel umfasst Erläuterungen, Schaltungsabbildungen, tatsächliche Solver-Ergebnisse und herunterladbare Schaltpläne/Netzlisten. Der ursprüngliche Kurs ist vollständig enthalten.
+Lesen Sie zuerst [Erste Schritte: So verwenden Sie die Tutorials](../Tutorial-Start-Here/). Jedes Kapitel enthält Erläuterungen, Schaltungsabbildungen, tatsächliche Simulationsergebnisse und herunterladbare Schaltpläne/Netzlisten. Der ursprüngliche Kurs ist vollständig enthalten.
+
+<aside class="manual-ai-callout" markdown="1">
+
+**KI-Assistent · TinyCAD Desktop**
+
+**Eine andere Komponente untersuchen**
+
+Arbeiten Sie in einer Kopie einer Lektion und bitten Sie den Assistenten, ein SPICE-Modell für ein anderes Bauteil zu finden. Überprüfen Sie die Pinbelegung und vergleichen Sie den neuen Lauf mit dem ursprünglichen, bevor Sie Schlussfolgerungen ziehen.
+
+**KI kann Fehler machen. Verlassen Sie sich bei kritischen Schaltungsentwürfen nicht auf KI.**
+{: .manual-ai-warning}
+
+[KI-Assistent verbinden](../AI-Setup/)
+[Ein SPICE-Modell finden und überprüfen](../AI-Tasks/#find-or-attach-a-spice-model)
+
+</aside>
 
 - [1. SPICE: Überblick und Ihre erste Simulation](../SPICE-Tutorial-01/)
 - [2. Gleichspannung, Strom und Leistung messen](../SPICE-Tutorial-02/)
 - [3. Signalgeneratoren auswählen und konfigurieren](../SPICE-Tutorial-03/)
-- [4. Transientenanalyse: Einen Kondensator aufladen](../SPICE-Tutorial-04/)
-- [5. AC-Analyse: Verstärkung, Phase und ein RC-Filter](../SPICE-Tutorial-05/)
+- [4. Transientenanalyse: einen Kondensator laden](../SPICE-Tutorial-04/)
+- [5. Wechselstromanalyse: Verstärkung, Phase und ein RC-Filter](../SPICE-Tutorial-05/)
 - [6. Dioden, Gleichrichtung und Restwelligkeit](../SPICE-Tutorial-06/)
-- [7. AMP.DSN neu erstellen und seine Vorspannung überprüfen](../SPICE-Tutorial-07/)
+- [7. AMP.DSN neu aufbauen und den Arbeitspunkt überprüfen](../SPICE-Tutorial-07/)
 - [8. Verstärkung und Bandbreite eines Verstärkers messen](../SPICE-Tutorial-08/)
-- [9. Verstärker-Wellenform, Clipping und Leistungsaufnahme](../SPICE-Tutorial-09/)
+- [9. Verstärkerverlauf, Begrenzung und Leistungsaufnahme](../SPICE-Tutorial-09/)
 - [10. Untersuchungen zum Schaltungsentwurf: Sweeps, Toleranzen, Rauschen und Diagnose](../SPICE-Tutorial-10/)
-- [11. So implementiert TinyCAD SPICE](../SPICE-Tutorial-11/)
+- [11. Optionaler Hintergrund — wie TinyCAD SPICE implementiert](../SPICE-Tutorial-11/)
 
-Unter [Simulationsreferenz](../Simulation/) finden Sie die aktuellen Bedienelemente und unter [Alle Tutorial-Ressourcen](../Simulation-Tutorials/) die Kursaufzeichnungen.
+Aktuelle Steuerelemente finden Sie in der [Simulationsreferenz](../Simulation/) und die Kursaufzeichnungen unter [alle Tutorial-Ressourcen](../Simulation-Tutorials/).

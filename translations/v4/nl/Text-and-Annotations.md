@@ -9,8 +9,8 @@ Deze inhoud is opgesplitst in afzonderlijke pagina's:
 - [Tekst](../Text/)
 - [Vormen](../Shapes/)
 
-De oude gecombineerde pagina blijft behouden voor compatibiliteit, maar nieuwe documentatie moet naar
- deze speciale pagina's verwijzen.
+De oude gecombineerde pagina blijft beschikbaar voor compatibiliteit, maar nieuwe documentatie moet
+naar die specifieke pagina's verwijzen.
 
-- Terug naar [Tekenen](../User-guide/)
-- Terug naar [v4-inhoud](../CONTENTS/)
+- Terug naar [Een tekening presenteren](../Presentation/)
+- Terug naar [Inhoudsopgave v4](../)

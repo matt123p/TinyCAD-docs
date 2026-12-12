@@ -23,14 +23,11 @@ De huidige taalopties zijn:
 | `pl` | Pools |
 | `zh-CN` | 中文 (简体) |
 
-## Kwaliteit van de vertaling en feedback
+## Kwaliteit van vertalingen en feedback
 {: #translation-quality-and-feedback}
 
 Deze vertalingen worden onderhouden met behulp van AI.
 
 Als u onhandige formuleringen, onjuiste technische termen of onvertaalde tekst opmerkt,
-stellen we uw feedback zeer op prijs. Suggesties voor aanvullende vertalingstalen
+stellen we uw feedback zeer op prijs. Suggesties voor aanvullende vertaalde talen
 zijn ook welkom.
-
-- Terug naar [Referentie](../Reference/)
-- Terug naar [inhoud van v4](../CONTENTS/)

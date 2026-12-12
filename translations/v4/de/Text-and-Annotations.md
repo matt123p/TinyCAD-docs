@@ -9,8 +9,8 @@ Dieser Inhalt wurde auf separate Seiten aufgeteilt:
 - [Text](../Text/)
 - [Formen](../Shapes/)
 
-Die alte kombinierte Seite bleibt aus Kompatibilitätsgründen erhalten. Neue Dokumentation sollte jedoch
-auf die entsprechenden Seiten verweisen.
+Die alte kombinierte Seite bleibt aus Kompatibilitätsgründen erhalten, aber neue Dokumentation sollte
+stattdessen diese eigens dafür vorgesehenen Seiten verwenden.
 
-- Zurück zu [Zeichnen](../User-guide/)
-- Zurück zu [Inhalt von v4](../CONTENTS/)
+- Zurück zu [Eine Zeichnung präsentieren](../Presentation/)
+- Zurück zu [Inhalt von v4](../)
