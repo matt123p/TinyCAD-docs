@@ -1,8 +1,20 @@
 # TinyCAD v4 manual media backlog
 
-Capture after the English structure and UI have been reviewed. These are proposed additions. The pages work without them. Use the existing examples where possible and avoid real account details.
+## Open follow-up
 
-| Priority | Page | Missing or replacement asset | Acceptance check |
+- **Annotate Symbols** — TinyCAD Web v4.1.3 changed R1, R?, R? to R2, R3, R4 with Add References, Unnumbered references, start 0 and All Sheets. The selection test in `src/manipulators/updateDrawing.ts` computes `matching` but does not skip non-matches. After the behaviour is corrected, repeat this test, replace `number-after.png` and revise the warning. The separate All references capture produced R1, R2, R3.
+
+## Captured for English review
+
+The screenshots are in `docs/v4/Images/tasks/`. The two captioned, silent recordings and posters are in `docs/v4/videos/tasks/`. The original videos remain available for existing links. No translations were changed.
+
+- **First circuit** uses the Analog library from the local TinyCAD library collection, Point-to-Point Wire and a browser download. The final close-up shows the actual exported PDF.
+- **Auto-layout** uses `docs/v4/examples/Resistor-chain.dsn`. All seven nets had the same pin membership before and after layout and after Redo.
+- **Other screenshots** cover the remaining rows below. The browser download came from localhost and the Workspace save used an isolated local server.
+
+## Original capture brief
+
+| Priority | Page | Requested asset | Acceptance check |
 | --- | --- | --- | --- |
 | High | Your-first-drawing | Replace or verify Video 2. Its current caption describes moving text. Show the complete battery, resistor and LED walkthrough through PDF export. | B1, R1 and D1 match the instructions and all three nets are visible. |
 | High | Annotate-Symbols | Screenshot of Annotate Symbols with Add References, Unnumbered references, 0 and All Sheets. | Show R1 and two R? parts before, R1–R3 after. |

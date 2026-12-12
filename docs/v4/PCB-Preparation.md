@@ -18,4 +18,17 @@ Ask which netlist format and footprint names the receiving PCB tool expects. Tin
 
 Open the export in a text editor. Pick a known signal and compare the component and pin pairs against TinyCAD. In the divider example, **OUT** should join **R1.2** and **R2.1**.
 
+<details markdown="1">
+<summary>Compare a placed resistor with its PADS-PCB export</summary>
+
+Select R1. The **Package** field in this example contains `R_0805_2012Metric`. Use the footprint name required by your own PCB library.
+
+![R1 selected on the schematic with Package set to R_0805_2012Metric](/v4/Images/tasks/package.png)
+
+Find R1 in the exported file’s `*PART*` section. The name beside it should match the Package field exactly.
+
+![The PADS-PCB export pairs R1 with R_0805_2012Metric](/v4/Images/tasks/pads.png)
+
+</details>
+
 After import, review missing footprints and unmatched pads. Compare physical parts against the [bill of materials](../Bill-Of-Materials/). If a connection is missing, [correct it in the drawing](../Connection-problems/) and regenerate the file so future exports retain the fix.

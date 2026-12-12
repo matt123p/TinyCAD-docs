@@ -17,6 +17,23 @@ Use **New drawing** for a blank sheet or **File → Open** for an existing file.
 
 Within a project, **Save** applies to the active file. **Save All** keeps edits across open files. Check the dots on the file tabs before switching projects.
 
+<details markdown="1">
+<summary>Compare a browser download with a Workspace save</summary>
+
+**Local browser download**
+
+When the browser downloads a copy, open the browser’s downloads list. Use the folder button beside the latest file to locate it. This example came from a local TinyCAD Web session.
+
+![The browser downloads list shows LED.dzn and a button to open its folder](/v4/Images/tasks/download-list.png)
+
+**Workspace**
+
+Choose **Save As**, select the destination in **Workspace**, enter a filename and choose **Save**. Reopen the file from that workspace.
+
+![Workspace Save File dialog with Indicator.dsn entered in the file name box](/v4/Images/tasks/workspace-save.png)
+
+</details>
+
 ## Send a copy
 
 1. Save the drawing. Reopen the saved file and check a recent change.

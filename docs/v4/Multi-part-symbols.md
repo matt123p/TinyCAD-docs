@@ -36,4 +36,17 @@ For heterogeneous parts:
 
 For a quad gate, draw one gate and use the manufacturer's table to assign the input and output numbers for each of the four parts. Check [supply pins](../Symbol-pins/#power-and-hidden-pins) against the same package diagram.
 
+<details markdown="1">
+<summary>Compare two gates in a 14-pin package</summary>
+
+Select **Part A**. The first gate uses pins 1 and 2 for its inputs and pin 3 for its output.
+
+![Part A of a quad NAND gate with pins 1, 2 and 3 and the shared power pins 7 and 14](/v4/Images/tasks/unit-a.png)
+
+Select **Part B**. The second gate uses pins 4 and 5 for its inputs and pin 6 for its output. Both gates belong to the same device.
+
+![Part B selected in the same library component with pin numbers 4, 5 and 6](/v4/Images/tasks/unit-b.png)
+
+</details>
+
 Save the library. Place the units in a test drawing, [check the references](../Annotate-Symbols/) and inspect the pin numbers in the [netlist](../Netlist-Editor/). Verify that the [parts list](../Bill-Of-Materials/) counts the physical package correctly.

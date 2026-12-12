@@ -182,15 +182,15 @@ test('Liquid layouts render localized navigation and language links without chan
   assert.match(html, /data-manual-language="fr"/);
   assert.doesNotMatch(html, /var manualUi =\s*\|\|/);
   assert.match(html, /\/docs\/v4\/User-guide.md/);
-  const groupTags = html.match(/<details class="manual-nav-group[^\"]*"[^>]*>/g) || [];
-  assert.equal(groupTags.length, navigation.v4.filter(entry => entry.children).length);
-  assert.equal(groupTags.filter(tag => /\sopen(?:\s|=|>)/.test(tag)).length, 1, 'Only the current chapter opens on load');
-  for (const tag of groupTags) assert.equal(/\sopen(?:\s|=|>)/.test(tag), tag.includes('has-active-page'));
-  assert.match(html, /manual-nav-group has-active-page/);
-  assert.match(html, /aria-label="Drawing: Overview"/);
+  const chapter = navigation.v4.find(entry => entry.url === '/v4/User-guide/');
+  assert.ok(html.includes('class="chapter-pages"'));
+  assert.ok(html.includes('href="/v4/fr/"'));
+  for (const child of chapter.children) assert.ok(html.includes('href="' + child.url.replace('/v4/', '/v4/fr/') + '"'));
+  assert.ok(!html.includes('class="manual-nav-group'));
+  const directory = await engine.parseAndRender(template, { page: { ...page, url: '/v4/fr/' }, site, content: '' });
   for (const entry of navigation.v4.filter(item => item.children)) {
-    assert.ok(html.includes('href="' + entry.url.replace('/v4/', '/v4/fr/') + '"'), 'Keep the overview link');
-    for (const child of entry.children) assert.ok(html.includes('href="' + child.url.replace('/v4/', '/v4/fr/') + '"'), 'Keep crawlable child links');
+    assert.ok(directory.includes('href="' + entry.url.replace('/v4/', '/v4/fr/') + '"'), 'Keep the overview link');
+    for (const child of entry.children) assert.ok(directory.includes('href="' + child.url.replace('/v4/', '/v4/fr/') + '"'), 'Keep crawlable child links');
   }
   const v3 = await engine.parseAndRender(template, { page: { url: '/v3/' }, site, content: '<h1>v3</h1>' });
   assert.doesNotMatch(v3, /manual-language-control/);

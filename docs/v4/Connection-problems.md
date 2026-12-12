@@ -25,4 +25,12 @@ Pick two pins that should be connected. [Open the Netlist view](../Netlist-Edito
 
 ## Verify the repair
 
-Return to the same row. Check that both intended pins appear and any unrelated pin has disappeared. In Desktop, [repeat the design rules check](../Design-Rules-Check/). Regenerate an exported netlist or rerun a simulation to see the change in its results.
+In this example, follow the highlighted wire from R1.1. It stops just above the LED. Net 3 lists only R1.1, and D1.1 appears on a separate row.
+
+![Highlighted net 3 stops short of D1.1 and lists only R1.1](/v4/Images/tasks/missed.png)
+
+Redraw the last segment so it snaps to D1.1. Hover over net 3 again. The highlight now reaches the LED and **Symbols** lists both pins.
+
+![The same net now reaches the LED and lists R1.1 and D1.1](/v4/Images/tasks/connected.png)
+
+Check that no unrelated pins remain. In Desktop, [repeat the design rules check](../Design-Rules-Check/). Regenerate an exported netlist or rerun a simulation to see the change in its results.

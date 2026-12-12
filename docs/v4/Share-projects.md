@@ -23,3 +23,9 @@ A parent drawing can depend on child drawings in other folders. Keep the relativ
 ## Test the copy
 
 Open the copied folder as a project, then open the parent. Expand **Hierarchy** and open each child. If a symbol shows **?**, [repair the link](../Hierarchical-Designs/#update-symbols-and-repair-links). Check that custom libraries appear and compare the [parent BOM](../Bill-Of-Materials/#project-mode) with the original before distributing the copy.
+
+![Copied stereo project with Audio.tclib, the stereo parent, Mono amplifier.dsn and Power supply.dsn in Files](/v4/Images/tasks/stereo-files.png)
+
+In this copy, the parent and both child files sit beside the shared library. **Hierarchy** shows two uses of the same mono amplifier file, U1 and U2. U3 links to the power supply.
+
+![The reopened stereo amplifier has two mono amplifier instances and one power supply child](/v4/Images/tasks/stereo-tree.png)

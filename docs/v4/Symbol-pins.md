@@ -29,6 +29,10 @@ Place pins carefully on-grid so wiring in the schematic is straightforward.
 
 ## Pin panel
 
+In the library editor, open **Pins**. Match the number beside each connection point to the package drawing. In this DB9 example, pin 1 is the top left connection and its electrical type is **Passive**.
+
+![DB9 connector with pin 1 at the top left and its number and Passive type in the Pins table](/v4/Images/tasks/db-pin.png)
+
 You can edit pins in the **Pin** panel in the **bottom panel** area.
 
 The Pin panel edits are **live**: every field change dispatches an immediate

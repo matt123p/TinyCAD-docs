@@ -12,6 +12,8 @@ Select a component on the schematic. Changes here apply to this placement. To ch
 2. Set **Name** to `10k` and **Ref** to an unused reference such as `R3`. Use the visibility controls to display them.
 3. Clear the selection. Check that the text is legible and [search for R3](../Searching-your-Drawing/) to find it again.
 
+![Selected resistor with Ref R3, Name 10k, Package and the Show checkboxes in Symbol Properties](/v4/Images/tasks/resistor.png)
+
 ## Editing and moving symbol text
 
 After placement, you can move the entire symbol by dragging it.

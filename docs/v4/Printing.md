@@ -2,15 +2,24 @@
 layout: default
 ---
 
-# Print or export PDF and SVG
+# Print or export a drawing
+{: #print-or-export-pdf-and-svg}
 
-For paper or PDF, [check sheet dimensions](../Page-Size/) and [title details](../Design-Details-box/) before choosing the output. To put the current sheet in a document, [export SVG](#svg-export).
+Print selected sheets, save a PDF or export the current sheet as an SVG illustration.
 
 <div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
 ### Browser
 
-In the toolbar’s **File** menu, choose **Print…** at the bottom to open Print Preview. To open the drawing as a PDF in a new tab, choose **File → Export → Export to PDF**. Use the PDF viewer to save or print it.
+#### Print a drawing
+
+1. Open **File → Print** on the toolbar.
+2. Check the page in **Print Preview**, then print it.
+
+#### Save a PDF
+
+1. Choose **File → Export → Export to PDF**.
+2. In the new tab, use the PDF viewer's **Save** button.
 
 ### Desktop App
 
@@ -34,13 +43,13 @@ Select **Advanced Print…** to create a PDF of the selected sheets at their dra
 
 </div>
 
-## SVG export
+## Export an SVG
+{: #svg-export}
 
-Choose **File → Export → Export to SVG** to create an SVG for use in documents or on web pages.
-Notes:
+Choose **File → Export → Export to SVG**. TinyCAD exports only the current sheet. To use it as a DXF, convert the exported file with an SVG-to-DXF converter.
 
-- SVG export contains the current sheet only (single page format)
-- Free SVG-to-DXF converters are available online
-- See [Page Size](../Page-Size/) if you need to adjust the sheet dimensions before printing or exporting.
-- See [Design Details box](../Design-Details-box/) if you want title block details included in the output.
-- See [Multiple Sheet Drawings](../Multiple-Sheet-Drawings/) if your design uses more than one sheet.
+## Check the page before export
+
+- [Set the sheet size and orientation](../Page-Size/).
+- [Add a title block](../Design-Details-box/).
+- [Review drawings with several sheets](../Multiple-Sheet-Drawings/).

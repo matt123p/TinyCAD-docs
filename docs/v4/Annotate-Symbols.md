@@ -14,7 +14,26 @@ A reference identifies a component in the drawing, parts list and netlist. For e
 4. Choose **All Sheets** to consider existing numbers across the drawing, or **This sheet** to limit the operation to the active sheet.
 5. Select **OK**. Check a previously unnumbered part and an existing reference.
 
-For example, with a single-part **R1** and two **R?** resistors, the default across all sheets gives the new resistors **R2** and **R3**. A sheet-only operation can reuse numbers from other sheets. Check the rest of the drawing afterwards.
+**Check existing references before saving.** In the tested v4.1.3 web build, **Unnumbered references** also changed an existing R1. If existing numbers must stay fixed, [edit the missing references individually](../Component-properties/).
+
+![Annotate Symbols with Add References, a start value of 0, Unnumbered references and All Sheets selected](/v4/Images/tasks/number-dialog.png)
+
+<details markdown="1">
+<summary>Compare the results on three resistors</summary>
+
+Start with one numbered resistor and two unnumbered ones.
+
+![Three resistors marked R1, R? and R?](/v4/Images/tasks/number-before.png)
+
+With **Unnumbered references**, the tested build started at R2 and renumbered all three.
+
+![The original R1 is now R2 and the other two are R3 and R4](/v4/Images/tasks/number-after.png)
+
+Starting again from the original copy, **All references** with a start value of **0** produced this sequence. This option can change every number in scope.
+
+![All references produces R1, R2 and R3 in this example](/v4/Images/tasks/number-all.png)
+
+</details>
 
 ## Change existing numbers
 

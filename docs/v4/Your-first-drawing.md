@@ -4,37 +4,26 @@ layout: default
 
 # Draw your first circuit
 
-Choose **New drawing** on the welcome page. You will place three components, connect them in a loop, check each connection and save an editable drawing and a PDF.
+Connect a battery, a resistor and an LED. Then check the wiring and save your drawing as a PDF.
 
-## Example circuit
-
-Here is a simple circuit to draw:
-
-<img src="/v4/Images/media/image1.png" alt="Simple battery, resistor, and LED circuit used in the tutorial" style="width: 2.13542in; height: 1.13542in;" />
-
-<p>
-	<a href="/v4/examples/First%20Drawing.dsn" class="btn btn-primary" download>
-		<i class="bi bi-download me-1" aria-hidden="true"></i>&nbsp;Download
-	</a>
-</p>
-
-## Video walkthrough
-
-{% include video-player.html
-	src="/v4/Images/video/Video 2.mp4"
-	width=1618
-	height=922
-	caption="Video walkthrough showing how to edit and reposition symbol text."
-%}
+<div class="example-circuit" id="example-circuit">
+  <img src="/v4/Images/media/image1.png" alt="Battery, resistor and LED connected in a loop" />
+  <div><strong>The finished circuit</strong>
+    <a href="/v4/examples/First%20Drawing.dsn" download><i class="bi bi-download" aria-hidden="true"></i> Download example (.dsn)</a>
+  </div>
+</div>
 
 ## Place the components
 {: #symbol-libraries}
 
-1. Type `battery` in the search box.
-2. Select **Multi Cell Battery**.
-3. Drag the symbol from the symbol panel onto the drawing.
+1. Choose **New drawing** on the welcome page.
+2. Search for **battery** in the symbol picker. Drag **Multi Cell Battery** onto the sheet.
+3. Search for **resistor** and **LED**. Place one of each, then press <kbd>Esc</kbd>.
 
-Repeat the search for `resistor` and `LED`. Drag one of each onto the sheet. Press **Esc** to finish placing copies. See [finding components](../Symbols/) if a part is missing.
+<details markdown="1">
+<summary>Rotate, flip or reposition a component</summary>
+
+See [finding components](../Symbols/) if a part is missing.
 
 Use the toolbar rotate/flip controls to orient symbols:
 
@@ -48,7 +37,10 @@ Your drawing should look similar to:
 
 <img src="/v4/Images/media/image7.png" alt="Battery, resistor, and LED symbols placed on the drawing before wiring" style="width: 3.76042in; height: 2.52083in;" />
 
-## Wiring up a circuit
+</details>
+
+## Wire the circuit
+{: #wiring-up-a-circuit}
 
 1. Select the **Wire** tool.
 2. Click a battery terminal to start a wire.
@@ -65,7 +57,8 @@ After wiring, it should look similar to:
 
 <img src="/v4/Images/media/image8.png" alt="Example circuit after the battery, resistor, and LED have been wired together" style="width: 3.40625in; height: 2.38542in;" />
 
-## Annotating the drawing
+## Set values and references
+{: #annotating-the-drawing}
 
 Symbols need component values and references. In TinyCAD these are typically
 the symbol **Name** and **Ref** fields.
@@ -73,7 +66,7 @@ the symbol **Name** and **Ref** fields.
 1. Click the battery.
 2. Go to the **Symbol** panel at the bottom.
 3. Change `BATTERY_2` to `9V`.
-4. Change reference `Z?` to `B1`.
+4. Change the reference to `B1`. The Analog library starts with `B?`.
 
 Repeat for the other parts:
 
@@ -82,6 +75,12 @@ Repeat for the other parts:
 
 If a name/reference is hidden, use the checkbox controls to show or hide text
 on the drawing.
+
+## Video walkthrough
+
+The video uses the Analog library and [Point-to-Point Wire](../Wires/#auto-routing) to route each connection automatically. Your library may use different symbol names.
+
+{% include video-player.html src="/v4/videos/tasks/first-circuit.mp4" poster="/v4/videos/tasks/first-circuit.jpg" width=1280 height=880 caption="Place and connect B1, R1 and D1, check all three nets, reopen the downloaded drawing and export a PDF." %}
 
 ## Check the three connections
 
@@ -97,11 +96,11 @@ If a pair is missing or all three parts share one wire, [check the wire endpoint
 
 ## Loading and saving
 
-<div class="manual-tabset" data-tabset="product-mode" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
+<div class="manual-tabset" data-tabset="product-mode" data-modes="browser browser-cloud desktop" data-tabset-label="Choose your TinyCAD product" data-default-tab="Browser" markdown="1">
 
 ### Browser Local Files
 
-Choose **Save As** or **Save** on the toolbar. Name the file **First Drawing.dsn**. If your browser downloads a copy, check its location before reopening it.
+Choose **Save As** or **Save** on the toolbar. If asked, enter **First Drawing** and keep the extension TinyCAD suggests. If the browser downloads a copy, check the filename in Downloads. The video reopens the copy as **First Drawing.dzn**.
 
 <img src="/v4/Images/media/image2.png" alt="The toolbar buttons for Save and Save As"  />
 

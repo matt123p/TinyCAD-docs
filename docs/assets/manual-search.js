@@ -126,7 +126,7 @@
     input.placeholder = t('searchPlaceholder', 'Search this manual...');
     input.setAttribute('aria-label', t('searchLabel', 'Search this manual'));
     searchContainer.querySelector('button[type="submit"]').setAttribute('aria-label', t('search', 'Search'));
-    var navbar = document.querySelector('.manual-navbar-actions') || document.querySelector('.manual-navbar-inner');
+    var navbar = document.querySelector('.chapter-search') || document.querySelector('.manual-navbar-actions') || document.querySelector('.manual-navbar-inner');
     if (navbar) {
       navbar.appendChild(searchContainer);
     }
@@ -228,6 +228,13 @@
     });
 
     document.addEventListener('keydown', function (event) {
+      if (event.key === '/' && !event.ctrlKey && !event.altKey && !event.metaKey &&
+          !event.target.closest('input, textarea, select, [contenteditable]') && container.closest('.chapter-search')) {
+        event.preventDefault();
+        setExpanded(true);
+        input.focus();
+        return;
+      }
       if (event.key !== 'Escape') {
         return;
       }

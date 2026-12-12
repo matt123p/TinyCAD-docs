@@ -43,11 +43,13 @@ Start with Low when you want to preserve the main arrangement. Use Medium or Hig
 
 1. Open a drawing, or an editable copy of a [bundled example](../Bundled-Examples/).
 2. Select the area to tidy if you want to limit the operation.
-3. Open **Auto-layout**, choose **Apply to** and **Strength**, then choose **Go**.
+3. Open **Auto-layout**, choose **Apply to** and **Strength**, then choose **Apply**.
 4. Wait while **Arranging layout…** is displayed. A successful result is applied immediately and the dialog closes.
 5. Inspect the result. Use **Undo** to revert the entire tidy-up in one step if you prefer the original arrangement.
 
-{% include video-player.html src="/v4/videos/simulation/layout-tidy-up.mp4" poster="/v4/videos/simulation/layout-tidy-up.jpg" caption="Open Auto-layout, choose the scope and strength, tidy the amplifier example, then undo the change." %}
+[Download the untidy resistor chain](/v4/examples/Resistor-chain.dsn) to try the same steps. Choose **Whole sheet** and **High**. Compare the pin pairs in the Netlist panel before and after you tidy the wires.
+
+{% include video-player.html src="/v4/videos/tasks/auto-layout.mp4" poster="/v4/videos/tasks/auto-layout.jpg" width=1280 height=880 caption="Shorten the wire detours between six resistors. Use Undo and Redo to compare the routing at the same zoom." %}
 
 **Cancel** stops the calculation and closes the dialog without applying changes. If the sheet changes while the tool is running, the result is discarded; run it again for the current sheet.
 

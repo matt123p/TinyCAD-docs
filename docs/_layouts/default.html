@@ -30,17 +30,53 @@
       {%- assign show_sidebar = false -%}
     {%- endif -%}
 
+    {% assign focused = false %}
+    {% if current_version == 'v4' and show_sidebar %}
+      {% assign focused = true %}
+      {% assign active_chapter = nil %}
+      {% for section in nav_items %}
+        {% if section.children %}
+          {% assign match = section.children | where: 'url', page.url | first %}
+          {% if section.url == page.url or match %}
+            {% assign active_chapter = section %}
+            {% break %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+
     <div class="manual-shell">
       <!-- ===== Navbar ===== -->
       <header class="manual-navbar">
         <div class="manual-navbar-inner">
-          <a class="manual-brand" href="{{ '/v4/' | relative_url }}">
-            {% if page.manual_ui %}{{ page.manual_ui.manualTitle | escape }}{% else %}Tiny<span class="brand-highlight">CAD</span> Manual{% endif %}
+          <a class="manual-brand" href="{% if focused %}{{ nav_items.first.url | relative_url }}{% else %}{{ '/v4/' | relative_url }}{% endif %}">
+            {% if focused %}
+              <svg width="33" height="33" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <rect x="1" y="1" width="34" height="34" rx="9" fill="#205bd6"/>
+                <g stroke="white" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+                  <path d="M7 18h5l2.7-6 5.6 12 2.7-6h6"/><circle cx="7" cy="18" r="1.5"/><circle cx="29" cy="18" r="1.5"/>
+                </g>
+              </svg>
+            {% endif %}
+            {% if focused and manual_language == 'en' %}<b>TinyCAD</b> Manual{% elsif page.manual_ui %}{{ page.manual_ui.manualTitle | escape }}{% else %}Tiny<span class="brand-highlight">CAD</span> Manual{% endif %}
           </a>
-          <button class="manual-navbar-toggle" type="button" aria-label="{{ page.manual_ui.primary | default: 'Primary' | escape }}" aria-expanded="false" aria-controls="manual-navbar-menu">
+          {% if focused %}
+            <label class="version-picker">
+              <select data-manual-version aria-label="Manual version">
+                {% for ver in site.data.versions.versions %}
+                  {% assign version_path = ver.path %}
+                  {% if ver.id == 'v4' %}{% assign version_path = nav_items.first.url %}{% endif %}
+                  <option value="{{ version_path | relative_url }}"{% if current_version == ver.id %} selected{% endif %}>{{ ver.id }}</option>
+                {% endfor %}
+              </select>
+            </label>
+          {% endif %}
+          {% if focused %}<div class="chapter-search"></div>{% endif %}
+          <button class="manual-navbar-toggle" type="button" aria-label="{{ page.manual_ui.primary | default: 'Primary' | escape }}" aria-expanded="false" aria-controls="manual-navbar-menu{% if focused %} chapter-menu{% endif %}">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
           </button>
           <div class="manual-navbar-menu" id="manual-navbar-menu">
+          {% unless focused %}
           <nav class="manual-navbar-links" aria-label="{{ page.manual_ui.primary | default: 'Primary' | escape }}">
             {%- for ver in site.data.versions.versions -%}
               {%- assign version_path = ver.path -%}
@@ -54,9 +90,11 @@
               </a>
             {%- endfor -%}
           </nav>
+          {% endunless %}
           <div class="manual-navbar-actions">
             {% if current_version == 'v4' and site.data.manual_languages.size > 1 %}
               <label class="manual-language-control">
+                {% if focused %}<i class="bi bi-globe2" aria-hidden="true"></i>{% endif %}
                 <span>{{ page.manual_ui.language | default: 'Language' | escape }}</span>
                 <select data-manual-language-select aria-label="{{ page.manual_ui.language | default: 'Language' | escape }}">
                   {% assign source_url = page.manual_source_url | default: page.url %}
@@ -76,7 +114,7 @@
             {% endif %}
             <a href="https://www.tinycad.net/" class="btn-site-link" target="_blank" rel="noopener" aria-label="{{ page.manual_ui.visitSite | default: 'Visit tinycad.net' | escape }}">
               <i class="bi bi-globe2 nav-site-icon" aria-hidden="true"></i>
-              <span class="nav-site-full">tinycad.net</span>
+              <span class="nav-site-full">tinycad.net</span>{% if focused %}<i class="bi bi-arrow-up-right" aria-hidden="true"></i>{% endif %}
               <span class="nav-site-short" aria-hidden="true">Site</span>
             </a>
           </div>
@@ -88,13 +126,26 @@
       <div class="manual-content-scroll">
         <div class="manual-layout{% unless show_sidebar %} single-column{% endunless %}">
           {%- if show_sidebar -%}
-            <aside class="manual-sidebar" aria-label="Manual contents">
-              <details class="manual-contents">
+            <aside id="chapter-menu" class="manual-sidebar" aria-label="Manual contents">
+              {% if active_chapter %}
+                <a class="all-chapters" href="{{ nav_items.first.url | relative_url }}"><i class="bi bi-arrow-left" aria-hidden="true"></i> {{ page.manual_ui.contents | default: 'All chapters' | escape }}</a>
+                <nav aria-label="{{ active_chapter.title | escape }}">
+                  <h2>{{ active_chapter.title | escape }}</h2>
+                  <ul class="chapter-pages">
+                    <li><a href="{{ active_chapter.url | relative_url }}"{% if active_chapter.url == page.url %} aria-current="page"{% endif %}>{{ page.manual_ui.overview | default: 'Overview' | escape }}</a></li>
+                    {% for item in active_chapter.children %}
+                      <li><a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </nav>
+              {% else %}
+              <details class="manual-contents"{% if focused %} open{% endif %}>
                 <summary><i class="bi bi-list-ul me-1"></i>{{ page.manual_ui.contents | default: 'Contents' | escape }}</summary>
                 <ul>
                   {%- for entry in nav_items -%}
                     {%- assign entry_url = entry.url | relative_url -%}
                     {%- assign page_url = page.url | relative_url -%}
+                    {% if entry.group and manual_language == 'en' %}<li class="chapter-section">{{ entry.group | escape }}</li>{% endif %}
                     <li>
                       {%- if entry.children -%}
                         {%- assign group_active = false -%}
@@ -125,10 +176,18 @@
                   {%- endfor -%}
                 </ul>
               </details>
+              {% endif %}
             </aside>
           {%- endif -%}
 
           <main id="main-content" class="manual-main" tabindex="-1">
+            {% if active_chapter %}
+              <nav class="breadcrumb-trail" aria-label="{{ page.manual_ui.contents | default: 'Contents' | escape }}">
+                <a href="{{ nav_items.first.url | relative_url }}">{{ page.manual_ui.manualTitle | default: 'Manual' | escape }}</a>
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                <a href="{{ active_chapter.url | relative_url }}">{{ active_chapter.title | escape }}</a>
+              </nav>
+            {% endif %}
             {% if page.manual_fallback %}
               <p class="manual-translation-notice" role="status" lang="{{ manual_language }}">{% if page.manual_stale %}{{ page.manual_ui.stale | escape }}{% else %}{{ page.manual_ui.fallback | escape }}{% endif %}</p>
             {% endif %}
@@ -180,6 +239,17 @@
               navbarToggle.focus();
             }
           });
+          {% if focused %}
+          document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && navbarMenu.classList.contains('is-open')) {
+              closeNavbar();
+              navbarToggle.focus();
+            }
+          });
+          document.querySelector('[data-manual-version]').addEventListener('change', function (event) {
+            window.location.assign(event.target.value);
+          });
+          {% endif %}
           window.matchMedia('(min-width: 992px)').addEventListener('change', closeNavbar);
         }
         var languageSelect = document.querySelector('[data-manual-language-select]');
@@ -221,6 +291,7 @@
           var product = groupName === 'product-mode';
           var storageKey = product ? 'manual-tabset:product-mode' : 'manual-tabset:' + location.pathname + ':' + groupName;
           var values = [];
+          var modes = (tabset.getAttribute('data-modes') || (sectionHeadings.length === 3 ? 'browser browser-cloud desktop' : '')).split(' ');
           var nav = document.createElement('div');
           var tabs = [];
           var panels = [];
@@ -239,15 +310,20 @@
             notice.className = 'manual-tabset-notice';
             notice.setAttribute('role', 'note');
             var title = document.createElement('strong');
+            if (mode === 'workspace') {
+              notice.textContent = manualText('workspaceNotice', 'For TinyCAD Workspace. Select Browser or Desktop App above for other editions.');
+              panel.prepend(notice);
+              return;
+            }
             var desktop = mode === 'desktop';
             title.textContent = desktop
-              ? manualText('desktopNotice', 'These instructions are for TinyCAD Desktop.')
-              : manualText('browserNotice', 'These instructions are for TinyCAD in the browser.');
+              ? manualText('desktopNotice', 'For TinyCAD Desktop.')
+              : manualText('browserNotice', 'For TinyCAD Web.');
             notice.appendChild(title);
             var hint = desktop
-              ? (values.length === 3
-                ? manualText('chooseBrowserStorage', 'Using the browser? Choose the Browser tab above for local files or cloud storage.')
-                : manualText('chooseBrowser', 'Using the browser? Select the Browser tab above.'))
+              ? (values.includes('browser-cloud')
+                ? manualText('chooseBrowserStorage', 'Choose a Browser tab above for local files or cloud storage.')
+                : manualText('chooseBrowser', 'Using the web app? Select Browser above.'))
               : manualText('chooseDesktop', 'Using the desktop app? Select the Desktop App tab above.');
             notice.appendChild(document.createTextNode(' ' + hint));
             panel.insertBefore(notice, panel.firstChild);
@@ -260,8 +336,7 @@
             // Product tabs use stable identifiers even when the displayed headings differ.
             var value = label;
             if (product) {
-              value = sectionIndex === sectionHeadings.length - 1 ? 'desktop' : 'browser';
-              if (sectionHeadings.length === 3 && sectionIndex === 1) value = 'browser-cloud';
+              value = modes[sectionIndex] || (sectionIndex === sectionHeadings.length - 1 ? 'desktop' : 'browser');
             }
             values.push(value);
             var tabId = groupName + '-tab-' + slug + '-' + sectionIndex;
@@ -271,7 +346,7 @@
             var node = heading.nextSibling;
 
             panel.className = 'manual-tabset-panel';
-            panel.id = panelId;
+            panel.id = heading.id || panelId;
             panel.setAttribute('role', 'tabpanel');
             panel.setAttribute('aria-labelledby', tabId);
 
@@ -279,10 +354,12 @@
             button.className = 'manual-tabset-tab';
             button.id = tabId;
             button.setAttribute('role', 'tab');
-            button.setAttribute('aria-controls', panelId);
             button.setAttribute('aria-selected', 'false');
             button.setAttribute('tabindex', '-1');
             button.textContent = label;
+            button.setAttribute('aria-label', label);
+            if (product) button.dataset.mode = value;
+            button.setAttribute('aria-controls', panel.id);
 
             while (node && !(node.nodeType === 1 && node.tagName === headingTag)) {
               var nextNode = node.nextSibling;
@@ -306,7 +383,10 @@
 
           function selectPreference(preference) {
             var index = values.indexOf(preference);
-            if (product && preference === 'browser-cloud' && index < 0) index = values.indexOf('browser');
+            if (product && index < 0) {
+              if (preference === 'browser-cloud') index = values.indexOf('browser');
+              if (preference === 'browser') index = values.indexOf('browser-cloud');
+            }
             if (index < 0) index = sectionHeadings.findIndex(function (heading) {
               return heading.textContent.trim() === defaultLabel;
             });
@@ -367,6 +447,18 @@
             if (event.key === storageKey) selectPreference(event.newValue);
           });
           selectPreference(readPreference());
+
+          // A link into a hidden panel takes priority for this visit only.
+          function revealFragment() {
+            if (!location.hash) return;
+            var target = document.getElementById(location.hash.slice(1));
+            var index = panels.findIndex(function (panel) { return panel.contains(target); });
+            if (index < 0) return;
+            setActiveTab(index);
+            (panels[index] === target ? tabset : target).scrollIntoView();
+          }
+          revealFragment();
+          window.addEventListener('hashchange', revealFragment);
         }
 
         document.querySelectorAll('.manual-tabset').forEach(setupTabset);
@@ -476,6 +568,7 @@
 
         setupVideoPlayers();
 
+        {% unless focused %}
         var sidebar = document.querySelector('.manual-sidebar');
         var contentsMenu = document.querySelector('.manual-contents');
         if (!contentsMenu || !sidebar) return;
@@ -523,6 +616,7 @@
         else if (typeof mq.addListener === 'function') mq.addListener(syncMenu);
 
         window.addEventListener('pageshow', restoreSidebar);
+        {% endunless %}
       })();
     </script>
   </body>
