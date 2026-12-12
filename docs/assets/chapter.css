@@ -84,7 +84,8 @@ html, body, .manual-shell, .manual-content-scroll, .manual-layout {
 /* Keep both columns aligned when switching between the directory and a chapter. */
 html { scrollbar-gutter: stable; }
 .manual-layout {
-  max-width: 1180px;
+  --chapter-width: 1180px;
+  max-width: var(--chapter-width);
   padding-inline: var(--gutter);
   grid-template-columns: 235px minmax(0, 1fr);
   gap: clamp(3rem, 7vw, 88px);
@@ -171,7 +172,40 @@ html { scrollbar-gutter: stable; }
 .manual-main details[open] summary { margin-bottom: 1rem; }
 .manual-main p > img:only-child { display: block; margin: 1.75rem auto; }
 .manual-main td, .manual-main th { padding: .8rem .9rem; }
-.manual-main .comparison-table { min-width: 50rem; margin: 0; }
+/* Keep the chapter's left edge aligned and give the comparison room on the right. */
+.manual-layout:has(.comparison-table-wrap) {
+  max-width: none;
+}
+@media (min-width: 992px) {
+  .manual-layout:has(.comparison-table-wrap) {
+    padding-inline-start: calc(var(--gutter) + max(0px, 50% - var(--chapter-width) / 2));
+  }
+}
+.manual-main:has(.comparison-table-wrap) { max-width: 60rem; }
+.comparison-table-wrap { container-type: inline-size; overflow: clip; }
+.manual-main .comparison-table { min-width: 0; margin: 0; }
+.manual-main .comparison-table tr > :is(th, td) {
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  padding-inline: .65rem;
+}
+.comparison-table .feature-pill { max-width: 100%; padding-inline: .45rem; }
+
+/* Keep the three editions side by side with a full-width feature and notes. */
+@container (max-width: 46rem) {
+  .comparison-table, .comparison-table :is(thead, tbody) { display: block; }
+  .comparison-table colgroup { display: none; }
+  .comparison-table tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .comparison-table thead { position: sticky; top: 0; z-index: 1; }
+  .comparison-table thead :is(th:first-child, th:last-child),
+  .comparison-table tbody td:last-child:empty { display: none; }
+  .comparison-table tbody tr > :is(:first-child, :last-child) { grid-column: 1 / -1; }
+  .manual-main .comparison-table tr > :is(th, td) { padding: .6rem .45rem; font-size: .875rem; }
+  .comparison-table tbody th[scope="row"] { font-weight: 700; }
+  .comparison-table .feature-status-cell { text-align: center; }
+}
 .manual-main kbd { font: .875em Inter, sans-serif; border: 1px solid #ced7e2; color: #243958; background: white; }
 .manual-main .example-circuit { display: flex; gap: 2rem; padding: 1.45rem 0; border-block: 1px solid var(--line); align-items: center; justify-content: center; }
 .manual-main :is(.example-circuit, .manual-welcome) img { margin: 0; border-radius: 0; box-shadow: none; width: 225px; }
